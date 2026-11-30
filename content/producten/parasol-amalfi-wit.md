@@ -20,7 +20,7 @@ Meta-description (147): Amalfi parasol in wit met beige bies op een stalen paal 
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een parasol bepaalt waar je buiten gaat zitten: onder het doek ontstaat een eigen plek, ook op een terras zonder overkapping. De Amalfi doet dat met een wit doek waarlangs een beige bies loopt, een rand die het ontwerp een klassieke, licht vintage uitstraling geeft zonder het beeld over te nemen. Omdat de paal in het midden staat, valt de schaduw rondom gelijkmatig, en daardoor past hij naast een zithoek, tussen twee ligbedden of midden op een terras. Met een doek van 230 cm breed overkap je een tuintafel of een loungehoek, terwijl hij in een kleine tuin of op een ruim balkon nog niet de hele buitenruimte vult. Bij een hoogte van 220 cm vormt het doek een licht dak boven je zitplek, wit in plaats van een donker vlak tussen het groen.
+Een parasol bepaalt waar je buiten gaat zitten: onder het doek ontstaat een eigen plek, ook op een terras zonder overkapping. De Amalfi doet dat met een wit doek waarlangs een beige bies loopt, een rand die het ontwerp een klassieke, licht vintage uitstraling geeft zonder het beeld over te nemen. Omdat de paal in het midden staat, valt de schaduw rondom gelijkmatig, en daardoor past hij naast een zithoek, tussen twee ligbedden of midden op een terras. Met een doek van 230 cm breed maak je een eigen schaduwplek, terwijl de parasol in een kleine tuin of op een ruim balkon nog niet de hele buitenruimte vult. Bij een hoogte van 220 cm vormt het doek een licht dak boven je zitplek, wit in plaats van een donker vlak tussen het groen.
 ### Materiaal en maakwijze
 De paal heeft een afwerking in houtlook, zodat je de warme uitstraling van hout krijgt met de stevigheid van staal eronder. Het polyester doek in wit krijgt door de beige bies langs de randen een zachte omlijning, die je vooral ziet als je er vanaf het huis naar kijkt. Met zijn gewicht van 5,85 kg til je de parasol zonder moeite op als je hem met de zon mee naar een andere plek wilt zetten. Hij wordt geleverd zonder parasolvoet, en dat geeft je de ruimte om een voet te kiezen die past bij je vloer en bij de plek waar hij komt te staan. De parasol komt in een doos en vraagt montage voordat je hem neerzet. Vuil neem je af met een vochtige, niet natte doek, en agressieve middelen of laten weken laat je achterwege. De Amalfi wordt gemaakt in China.
 
@@ -52,7 +52,7 @@ Ik zet de Amalfi het liefst precies daar waar je echt zit, naast de tafel of bov
 Nee, de Amalfi komt zonder parasolvoet. Die kies je zelf, afgestemd op de plek en de ondergrond.
 
 **Hoe groot is het doek?**  
-Met een doek van 230 cm breed overkap je een tuintafel of een loungehoek. De paal staat in het midden, zodat de schaduw rondom valt, en bij een hoogte van 220 cm hangt het doek als een dak boven je zitplek.
+Met een doek van 230 cm breed maak je een eigen schaduwplek op je terras of balkon. De paal staat in het midden, zodat de schaduw rondom valt, en bij een hoogte van 220 cm hangt het doek als een dak boven je zitplek.
 
 **Van welk materiaal zijn de paal en het doek?**  
 De paal is van staal met een afwerking in houtlook; het doek is van polyester.

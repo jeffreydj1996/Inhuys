@@ -46,7 +46,7 @@ Zet de bundel in natural in een hoge vaas van travertijn of ongeglazuurd keramie
 
 ## Advies van InHuys
 
-Ik zet decoratief hooi het liefst in een vaas met een brede, zware voet, want een hoge pluim in een lichte vaas oogt al snel wankel. Begin met één kleur en voeg pas een tweede toe als je de plek een paar dagen hebt bekeken, omdat je dan ziet hoe het licht over het hooi valt. Natural is voor mij het rustigste startpunt in een kamer met hout en linnen; zwart en copper bewaar ik voor een plek waar de pluim echt mag opvallen.
+Begin met één kleur en voeg pas een tweede toe als je de plek een paar dagen hebt bekeken, omdat je dan ziet hoe het licht over het hooi valt. Natural is voor mij het rustigste startpunt in een kamer met hout en linnen; zwart en copper bewaar ik voor een plek waar de pluim echt mag opvallen.
 
 ## Veelgestelde vragen
 

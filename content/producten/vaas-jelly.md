@@ -23,7 +23,7 @@ Meta-description (130): Vaas Jelly van aluminium in brons, 11 cm hoog en handgem
 Een lage vaas trekt het oog naar het oppervlak waarop hij staat, en daarom werkt de Jelly het best op een salontafel, een dressoir of een brede vensterbank. Met zijn 11 cm hoogte blijft hij onder je blikveld als je op de bank zit, zodat je over de tafel heen gewoon het gesprek blijft volgen. De bronstint brengt een warme metaalkleur in de kamer, die tegen een witte of kalkkleurige muur het sterkst uitkomt. Omdat de vaas met 13 cm breedte iets breder is dan hoog, oogt hij als een object dat ook leeg kan blijven staan. Wil je er toch iets in zetten, kies dan een paar korte droge stelen, zodat de lage vorm zichtbaar blijft en het beeld rustig.
 
 ### Materiaal en maakwijze
-De Jelly is met de hand gemaakt in India, waar metaalbewerkers het aluminium met traditionele technieken vormgeven en afwerken. Het oppervlak heeft een lichte textuur, waardoor de vaas van dichtbij levendiger oogt dan glad metaal en je hem graag even oppakt. Met 1,34 kg weegt hij meer dan je van aluminium zou verwachten, en dat geeft hem een stevige stand op een dressoir of tafel. Montage is niet nodig, dus je haalt hem uit de doos en zet hem meteen op zijn plek. Stof neem je af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of laten weken in water laat je achterwege.
+De Jelly is met de hand gemaakt in India, waar metaalbewerkers het aluminium met traditionele technieken vormgeven en afwerken. Het oppervlak heeft een lichte textuur, waardoor de vaas van dichtbij levendiger oogt dan glad metaal en je hem graag even oppakt. Met zijn 1,34 kg staat hij stevig op een dressoir of tafel. Montage is niet nodig, dus je haalt hem uit de doos en zet hem meteen op zijn plek. Stof neem je af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of laten weken in water laat je achterwege.
 
 ### Combineren
 Op een eiken salontafel vormen het warme hout en de bronstint samen één kleurfamilie, terwijl een blad van marmer of travertijn juist een koel contrast met het metaal geeft. Op een dressoir zet je de Jelly op een linnen loper of naast een stapel boeken, zodat de lage vorm een eigen plek krijgt tussen hogere dingen. In een interieur met zwart staal of donker hout houdt het brons de hoek warm, en bij lichte, zandkleurige stoffen sluit hij rustig aan. Wil je een groepje maken, zet hem dan naast een hogere vaas of een kandelaar, zodat het verschil in hoogte het groepje een duidelijke opbouw geeft.
@@ -52,7 +52,7 @@ Ik zet de Jelly graag midden op een salontafel, omdat je hem daar van bovenaf zi
 Van aluminium in een bronstint, met de hand gemaakt in India. Met 1,34 kg voelt hij stevig in de hand.
 
 **Past de vaas op een smalle vensterbank?**  
-Op een vloeroppervlak van 13 bij 13 cm heeft hij weinig ruimte nodig, dus ook een smalle vensterbank of bijzettafel is genoeg.
+Met een voetafdruk van 13 cm in het vierkant past hij op elke vensterbank die minstens zo diep is.
 
 **Moet ik de vaas in elkaar zetten?**  
 Nee, montage is niet nodig; je zet hem direct neer.
