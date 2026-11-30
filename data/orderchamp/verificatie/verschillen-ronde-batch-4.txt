@@ -1,0 +1,11 @@
+kaarsenhouder-tame: status DRAFT, gelijk
+kunstplant-olijfboom: status DRAFT, gelijk
+kussen-stuco-roze: status DRAFT, gelijk
+pot-lobi-keramiek-wit: status DRAFT, gelijk
+schaal-sheru: status DRAFT, gelijk
+vaas-anyar: status DRAFT, gelijk
+vaas-pulpo: status DRAFT, gelijk
+vaas-sagres: status DRAFT, gelijk
+vaas-sorano: status DRAFT, gelijk
+vaas-trotol-wit: status DRAFT, gelijk
+totaal 10 producten, 0 afwijkingen

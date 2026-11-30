@@ -33,11 +33,8 @@ Boven een eiken dressoir herhaalt het beige van het stro de warme tint van het h
 | Veld | Waarde |
 |---|---|
 | afmetingen | 50 × 100 × 2 cm (h × b × d; diepte volgens fabrikant) |
-| zithoogte | [AANVULLEN] |
-| zitdiepte | [AANVULLEN] |
 | gewicht | 0,34 kg (volgens fabrikant) |
 | materiaal_frame | Stro, bamboe en metaal |
-| materiaal_bekleding | [AANVULLEN] |
 | afwerking | Beige |
 | set_inhoud | 1 wanddecoratie (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; het materiaal niet laten weken |
@@ -52,7 +49,7 @@ Ik hang de J29 altijd boven een meubel en niet los op een kale muur, zodat ze bi
 ## Veelgestelde vragen
 
 **Hoe groot is de J29?**  
-De wanddecoratie is 100 cm breed. De hoogte is 50 cm, en volgens de fabrikant steekt ze 2 cm van de muur.
+Op een wand reken je met 100 cm breedte, genoeg om het middendeel boven een bank of dressoir te vullen. Met haar hoogte van 50 cm blijft ze een lage, horizontale strook, en volgens de fabrikant steekt ze maar 2 cm van de muur.
 
 **Waarvan is de wanddecoratie gemaakt?**  
 Van stro, bamboe en metaal. Ze wordt in Indonesië met de hand gemaakt.
@@ -73,4 +70,4 @@ Orderchamp geeft breedte 100 cm, hoogte 50 cm en "lengte" 100 cm; die lengte is 
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie; zithoogte, zitdiepte en bekleding zijn niet van toepassing) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
