@@ -1,5 +1,7 @@
 # Faseplan 4 · go-live en nazorg
 
+Bijgewerkt 30 november 2026: Maatwerk uit het concept-menu; kleurnamen vertaald via het thema; H1 blijft; redirects aangepast op 23 november (34 doelen, controle schoon); bouclé-artikel gecorrigeerd; concepten met tekst gaan live zodra ze voorraad hebben (regel 2g), besluit 5 vervalt; de stappen voor de eigenaar staan in `plannen/stappen-eigenaar.md`.
+
 Status: **concept, wacht op akkoord van de eigenaar**. Opgesteld 19 november 2026 door de hoofdsessie na afronding van fase 3. Niets uit dit plan is uitgevoerd; elke stap hieronder vraagt zijn expliciete akkoord en `INHUYS_GOLIVE=1` of een nieuwe opening in `tools/guard_shopify.py`.
 
 ## 1. Doel
@@ -42,11 +44,11 @@ Volgorde met reden: eerst de inhoud die niemand tot nu toe ziet, dan de URL-wijz
 - Mutatie: per product `productUpdate {id, handle, redirectNewHandle: true}`; voor oude handles van producten die zelf blijven bestaan en voor alle samengevoegde dubbelen `urlRedirectCreate {path, target}` volgens `analyse/redirects.csv` (141 regels; vooraf `python3 -I tools/redirects_check.py` zonder fouten).
 - Terug: `urlRedirectDelete` en handle terugzetten (`productUpdate` met de oude handle); de oude handles staan in `data/orderchamp/varianten-2026-11-19.json`.
 - Guard: nu verboden (regel 2a sluit handle uit; `urlredirect` staat in `VERBODEN_RE`). Voorstel: opening `live_handle` in `data/ids.json` voor `productUpdate {id, handle, redirectNewHandle}` en opening voor `urlRedirectCreate` waarvan het paar in `analyse/redirects.csv` staat. Zonder deze opening: `INHUYS_GOLIVE=1`.
-- Open: 21 doelhandles horen bij producten die niet live gaan (zie `analyse/13`); die regels pas activeren als het doel bestaat of omleiden naar de collectie.
+- Doelen: op 23 november zijn 34 regels aangepast naar een live product of een collectie (`analyse/13`); `redirects_check.py` is schoon.
 - Aanname: `redirectNewHandle` volstaat voor de hernoemde producten; de CSV dekt de overige regels.
 
 ### Stap 4 · menu's
-- Bezoeker: nieuw hoofdmenu (Interieuradvies, Projecten, Collectie met negen collecties, Inspiratie, Over InHuys) en twee footermenu's.
+- Bezoeker: nieuw hoofdmenu (Interieuradvies, Projecten, Collectie met negen collecties plus Kinderkamer en Alle producten, Inspiratie, Over InHuys; Maatwerk staat er op besluit van de eigenaar niet in; Herroepen staat in de footer) en twee footermenu's.
 - Mutatie: geen. De thema-kopie verwijst naar `hoofdmenu-fase-2`, `footer-inhuys` en `footer-service`; de live menu's (`menu_hoofd`, `menu_footer`) blijven ongewijzigd en vallen weg zodra het thema live is.
 - Terug: oud thema opnieuw publiceren (stap 5).
 - Guard: geen opening nodig. Controle vooraf: elk menulink-doel bestaat (collecties en pagina's gepubliceerd in stap 1 en 2).
@@ -68,7 +70,7 @@ Volgorde met reden: eerst de inhoud die niemand tot nu toe ziet, dan de URL-wijz
 2. **Dubbelen verwijderen** (36, zie `analyse/11-dubbele-producten.md`): in de Orderchamp-app, zodat de koppeling niet opnieuw importeert. Daarna draait de controle opnieuw; tot die tijd gaan alleen de 6 actieve dubbelen naar concept.
 3. **Krab met gedeelde SKU** (`krab-messing` en `krab-l`): eerst in Orderchamp nakijken; het product blijft tot die tijd concept en de twee regels in `redirects.csv` wijzen naar een concept.
 4. **Prijsverschillen per variant** tussen Orderchamp en de oude winkelprijzen: de concepten houden de Orderchamp-prijs (regel 2); bevestig dat die prijzen bij go-live gelden.
-5. **Tien concepten met tekst zonder voorraad** (bank-londen, beide Japandi keukenbarkrukken, vier Tusk, Rainbow taupe, Storm bruin, Wing zwart): blijven concept; de redirects ernaartoe wachten of wijzen naar de collectie.
+5. ~~Tien concepten met tekst zonder voorraad~~ Vervallen (30 november): concepten met onze tekst gaan live zodra ze voorraad hebben, volgens regel 2g en de wekelijkse `/orderchamp-ronde`; zonder voorraad blijven ze concept. Redirects wijzen naar een live doel of de collectie.
 6. **13 live producten zonder voorraad** (Cloud crème, karamel en beide Safiya, vier Breeze, Cloud barkruk karamel twee keer, Luna karamel en mink): actief laten (zichtbaar met de status uitverkocht) of naar concept. Breeze heeft de meeste vertoningen.
 7. **Oude eigen concepten** uit fase 2 (18, zie `analyse/11`): blijven concept of worden verwijderd; verwijderen vraagt zijn akkoord per product.
 8. **Dunne collecties**: Fauteuils (1), Windlichten (2), Decoratie (2, of 11 met de kettingen) en Maatwerk (0), zie `analyse/14`. Publiceren of wachten.
@@ -92,7 +94,7 @@ De bestaande zeven agents volstaan. Nieuw voorgesteld: `redirect-uitvoerder` (al
 Geldt per stap uit sectie 3; de besluiten daar blijven staan. Uitvoering door de shopify-uitvoerder; de eigenaar geeft per stap het akkoord en zet `INHUYS_GOLIVE=1` in de omgeving van die ene aanroep (de guard kent geen openingen voor deze stappen; een opening vraagt apart akkoord). Na de stap zet de eigenaar de variabele weer uit.
 
 **Vooraf, elke stap**
-1. `git status` schoon; `python3 -I tools/redirects_check.py` (24 regels met `/collections/...` als `onbekend_doel` zijn verwacht, zie `analyse/13`) en `/controle alles` zonder fouten.
+1. `git status` schoon; `python3 -I tools/redirects_check.py` (controle schoon op 23 november, zie `analyse/13`) en `/controle alles` zonder fouten.
 2. Momentopname vóór: lezer-agent draait `tools/gql/snapshot.graphql` en schrijft `data/snapshots/snapshot-<datum>-voor-stap<n>.txt`.
 3. Stop bij elke afwijking; na twee mislukte aanroepen rapporteren, niet doorgaan.
 
@@ -121,7 +123,7 @@ Geldt per stap uit sectie 3; de besluiten daar blijven staan. Uitvoering door de
 - Terug: zelfde mutatie met `isPublished: false`.
 
 ### Stap 3 · handles en redirects
-- Vooraf: `python3 -I tools/redirects_check.py` zonder andere melding dan de verwachte collectiedoelen; besluit 6 en 3 uit sectie 4 genomen (Breeze, Safiya, Luna mink eerst naar concept, anders hun regel schrappen); `data/tmp/redirects-voor-2026-11-23.csv` is de oude stand.
+- Vooraf: `python3 -I tools/redirects_check.py` zonder andere melding dan de verwachte collectiedoelen; besluit 6 en 3 uit sectie 4 genomen; de redirects zijn op 23 november aangepast (`analyse/13`); `data/tmp/redirects-voor-2026-11-23.csv` is de oude stand.
 - Bestanden en ids: `analyse/redirects.csv` (141 regels, doel `/collections/<handle>` of een handle), geplande handles uit `producten` en `live_tekst`, oude handles uit `data/orderchamp/varianten-2026-11-19.json`.
 - Volgorde: (a) per live product met plan `productUpdate {id, handle, redirectNewHandle: true}`, één per aanroep; (b) per CSV-regel waarvan de oude handle niet bij (a) is aangemaakt `urlRedirectCreate {path: /products/<oud>, target: /products/<nieuw>}` (collectiedoel: `/collections/<handle>`), aliassen max 5; (c) niet zichtbaar uitvoeren zolang een doel nog concept is.
 - Guard: `INHUYS_GOLIVE=1`.
