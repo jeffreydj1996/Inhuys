@@ -21,7 +21,7 @@ Meta-description (153): Vierkante bistrotafel op keukenhoogte met keramisch blad
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-In een keuken waar het aanrecht de lijnen bepaalt, sluit een vierkant blad op keukenhoogte aan bij de rechte vormen van fronten, tegels en werkblad. Met 93 cm hoogte zit je er op een keukenbarkruk aan, lager dan aan een bar, zodat ook kinderen en oudere gasten er makkelijk op en af komen. Op het blad van 70 bij 70 cm ontbijt je met twee personen, en met één kant tegen de muur blijft de looproute door de keuken vrij. Zo krijgt ook een kleinere keuken een vaste plek voor koffie, krant en een snelle lunch.
+In een keuken waar het aanrecht de lijnen bepaalt, sluit een vierkant blad op keukenhoogte aan bij de rechte vormen van fronten, tegels en werkblad. Met 93 cm hoogte zit je er op een keukenbarkruk aan, lager dan aan de uitvoering op barhoogte. Met een blad van 70 bij 70 cm past de tafel in een hoek of tegen een korte wand, en met één kant tegen de muur blijft de looproute door de keuken vrij. Zo krijgt ook een kleinere keuken een vaste plek voor koffie, krant en een snelle lunch.
 
 ### Materiaal en maakwijze
 Het blad is van keramiek op een drager van MDF, in een lichte marmerlook (Marble) of een warmere travertijnlook (Travertine), en bij Travertine zit er ook een laag papier in de opbouw. Daaronder staan stalen poten met poedercoating en een afwerking in walnotenhout-look, die het koele blad een warme onderkant geven. Met een gewicht van 26,7 kg verplaats je de tafel het makkelijkst met z'n tweeën. Kruimels en vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder water te laten staan. De tafel wordt in delen geleverd en vraagt montage.

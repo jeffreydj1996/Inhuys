@@ -21,7 +21,7 @@ Meta-description (145): Ronde bistrotafel op keukenhoogte met keramisch blad in 
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Tussen een eettafel en een bar in ligt de keukenhoogte, en die maakt van deze ronde tafel een ontbijtplek die past bij het ritme van de keuken. Met 93 cm hoogte zit je er op een keukenbarkruk aan, lager dan aan een bar, zodat ook kinderen en oudere gasten er makkelijk op en af komen. Het ronde blad van 70 cm past in de hoek bij het raam of aan de kop van een kookeiland. Omdat het blad geen hoeken heeft, loop je er in een drukke keuken soepel langs, ook als er iemand aan zit.
+Tussen een eettafel en een bar in ligt de keukenhoogte, en die maakt van deze ronde tafel een ontbijtplek die past bij het ritme van de keuken. Met 93 cm hoogte zit je er op een keukenbarkruk aan, lager dan aan de uitvoering op barhoogte. Het ronde blad van 70 cm past in de hoek bij het raam of aan de kop van een kookeiland. Omdat het blad geen hoeken heeft, loop je er in een drukke keuken soepel langs, ook als er iemand aan zit.
 
 ### Materiaal en maakwijze
 Het blad is van keramiek op een drager van MDF, in een lichte marmerlook (Marble) of een warmere travertijnlook (Travertine), en bij Travertine zit er ook een laag papier in de opbouw. Daaronder staan stalen poten met poedercoating en een afwerking in walnotenhout-look, die het koele blad een warme onderkant geven. Met een gewicht van 23,2 kg verplaats je de tafel het makkelijkst met z'n tweeën. Kruimels en vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder water te laten staan. De tafel wordt in delen geleverd en vraagt montage.
@@ -47,7 +47,7 @@ Bij deze hoogte horen keukenbarkrukken met een zithoogte van 65 cm, zoals de Clo
 
 ## Advies van InHuys
 
-Ik raad keukenhoogte aan als de tafel naast het aanrecht of een kookeiland staat en je er vooral ontbijt of even zit terwijl er gekookt wordt; aan barhoogte zit je hoger, aan eettafelhoogte lager dan het werkblad. Voor lange maaltijden met het hele gezin kies je beter de tafel op eettafelhoogte. Twijfel je over de hoogte, lees dan het volledige advies bij de [Bistrotafel rond](/products/bistrotafel-rond) of kom op afspraak naar de showroom in Purmerend.
+Ik raad keukenhoogte aan als de tafel naast het aanrecht of een kookeiland staat en je er vooral ontbijt of even zit terwijl er gekookt wordt; keukenhoogte ligt tussen de eettafelhoogte en de barhoogte van deze bistrotafel in. Voor lange maaltijden met het hele gezin kies je beter de tafel op eettafelhoogte. Twijfel je over de hoogte, lees dan het volledige advies bij de [Bistrotafel rond](/products/bistrotafel-rond) of kom op afspraak naar de showroom in Purmerend.
 
 ## Veelgestelde vragen
 
