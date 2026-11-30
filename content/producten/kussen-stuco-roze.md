@@ -52,7 +52,7 @@ Ik leg de Stuco het liefst op een bank of bed waar al een paar effen vierkante k
 De hoes is van linnen, een natuurlijke stof die goed samengaat met hout, wol en katoen in de kamer.
 
 **Welk formaat heeft het kussen?**  
-Het is een langwerpig kussen dat 45 bij 30 cm op de bank of het bed beslaat. Met zijn dikte van 3 cm blijft het slank, ook als je het voor andere kussens legt.
+Het is een langwerpig kussen dat met zijn breedte van 45 cm goed op de bank of het bed ligt. Met een hoogte van 30 cm past het als accent voor of tussen grotere kussens. Met zijn dikte van 3 cm blijft het slank, ook als je het voor andere kussens legt.
 
 **Hoe maak ik het kussen schoon?**  
 Neem een vlek af met een vochtige, niet natte doek. Laat het kussen niet weken en gebruik geen agressieve schoonmaakmiddelen.

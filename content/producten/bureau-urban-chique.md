@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-24-4
 Collecties: gid://shopify/Collection/704710639955
 
 Meta-titel (53): Bureau Urban Chique in marmerlook en walnoot · InHuys  
-Meta-description (151): Bureau Urban Chique met een keramisch blad in witte marmerlook en walnootfineer. Op 167 bij 70 cm werk je ruim, in een thuiskantoor of in de woonkamer.
+Meta-description (152): Bureau Urban Chique met een keramisch blad in witte marmerlook en walnootfineer. Op 167 cm breedte werk je ruim, in een thuiskantoor of in de woonkamer.
 
 **Zin onder de titel:** Een bureau met een blad in witte marmerlook en warm walnootfineer, voor een werkplek die ook als meubel in de kamer mag staan.
 
@@ -45,7 +45,7 @@ Op een lichte eiken vloer zet het walnoot zich donkerder af, terwijl het witte b
 
 ## Advies van InHuys
 
-Ik zet dit bureau het liefst op een plek waar je er ook naar kijkt als je niet werkt, in de woonkamer of aan de raamkant van een logeerkamer, want de combinatie van wit en walnoot verdient zicht. Loop vooraf de route van de voordeur naar die plek na, want de langste doos meet 180 cm. Eenmaal opgebouwd blijft het bureau staan waar het staat, dus monteer het meteen op zijn vaste plek. Kies er een bureaustoel bij waarvan je de zithoogte kunt instellen, zodat je ellebogen ontspannen op het blad rusten.
+Ik zet dit bureau het liefst op een plek waar je er ook naar kijkt als je niet werkt, in de woonkamer of aan de raamkant van een logeerkamer, want de combinatie van wit en walnoot verdient zicht. Loop vooraf de route van de voordeur naar die plek na, want de langste doos meet 180 cm. Eenmaal opgebouwd blijft het bureau staan waar het staat, dus monteer het meteen op zijn vaste plek.
 
 ## Veelgestelde vragen
 
@@ -59,7 +59,7 @@ Ja, het bureau komt in drie pakketten en je monteert het zelf. Doe dat op de ple
 Neem het af met een vochtige, niet natte doek. Gebruik geen agressieve schoonmaakmiddelen en laat het blad niet weken.
 
 **Welke bureaustoel past erbij?**  
-Met een totale hoogte van 80 cm vraagt het bureau om een stoel die je in hoogte kunt instellen. Een zitting in cognac of een warme bruine stof sluit aan bij het walnoot.
+Neem de 80 cm hoogte van het bureau mee als je de maten van een stoel naast elkaar legt. Een zitting in cognac of een warme bruine stof sluit aan bij het walnoot.
 
 ## Beelden
 

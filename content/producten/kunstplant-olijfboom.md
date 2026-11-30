@@ -46,7 +46,7 @@ In een plantenbak van terracotta op een eiken vloer of een vloer van lichte natu
 
 ## Advies van InHuys
 
-Ik kies de maat op wat ernaast staat: een olijfboom moet duidelijk boven de kast, de bank of de vensterbank uitkomen, anders lijkt hij verloren in zijn hoek. De uitvoering van 240 cm stel ik alleen voor in een kamer met een hoog plafond, en dan meet ik eerst de plafondhoogte en tel ik de hoogte van de plantenbak erbij op, zodat het blad vrij blijft. De kweekpot laat je liever niet zien, dus de plantenbak reken ik meteen mee in het plan: terracotta bij een warm interieur met hout, beton of keramiek bij een koeler interieur.
+Ik kies de maat op de plek en op wat ernaast staat: naast een dressoir of een bureau past de kleinste uitvoering, in een lege hoek of tussen twee ramen de middelste. De hoogste maat bewaar ik voor een kamer met een hoog plafond of een vide, waar een lange wand een eindpunt nodig heeft. De kweekpot laat je liever niet zien, dus de plantenbak reken ik meteen mee in het plan: terracotta bij een warm interieur met hout, beton of keramiek bij een koeler interieur.
 
 ## Veelgestelde vragen
 
@@ -57,10 +57,10 @@ Nee, deze olijfboom heeft geen zon, water of snoei nodig. Daarom past hij ook in
 Ja, hij komt in een kweekpot. Die zet je in een plantenbak die past bij je vloer en wand.
 
 **Moet ik de olijfboom in elkaar zetten?**  
-De uitvoering van 150 cm niet: je haalt hem uit de doos en zet hem op zijn plek. De maten van 180 en 240 cm zet je eerst zelf in elkaar.
+De uitvoering van 150 cm niet: je haalt hem uit de doos en zet hem op zijn plek. De middelste en de hoogste maat zet je eerst zelf in elkaar.
 
 **Hoe zwaar is de olijfboom?**  
-Het gewicht loopt op met de maat: 3,1 kg voor de kleinste, 4 kg voor de middelste en 11,8 kg voor de hoogste. Voor die laatste kies je een stevige plantenbak waarin de pot recht staat.
+Wil je de boom geregeld verplaatsen, dan is de kleinste uitvoering met 3,1 kg de lichtste van de drie. De middelste maat weegt met 4 kg iets meer en verhuist net zo goed mee als je de kamer anders inricht. Voor de hoogste uitvoering, die 11,8 kg weegt, kies je een stevige plantenbak waarin de pot recht staat.
 
 **Hoe houd ik het blad schoon?**  
 Neem het af met een vochtige, niet natte doek. Laat de boom niet weken en gebruik geen agressieve schoonmaakmiddelen.

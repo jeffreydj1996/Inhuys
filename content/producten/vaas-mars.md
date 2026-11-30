@@ -21,10 +21,10 @@ Meta-description (133): Mars vaas van beige glas, handgemaakt in India, in maat 
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een glazen vaas in een zachte tint brengt kleur op een plek zonder dat het beeld zwaar wordt: op de vensterbank, op een smalle wandplank of midden op de eettafel. De Mars is van beige glas, een rustige kleur die aansluit bij lichte muren, eikenhout en linnen. Op een voet van 9 bij 9 cm zet je de vaas ook neer op een vensterbank waar naast planten en boeken weinig ruimte over is. Maat M komt met zijn 21 cm hoogte het best tot zijn recht op een nachtkastje of een boekenplank, waar je hem van dichtbij ziet. Maat L reikt tot 28 cm en geeft een langere tak de ruimte, zodat hij ook op een dressoir of een eettafel zijn plek houdt zonder het zicht over tafel te blokkeren.
+Een glazen vaas in een zachte tint brengt kleur op een plek zonder dat het beeld zwaar wordt: op de vensterbank, op een smalle wandplank of midden op de eettafel. De Mars is van beige glas, een rustige kleur die aansluit bij lichte muren, eikenhout en linnen. Op een grondvlak van 9 bij 9 cm zet je de vaas ook neer op een vensterbank waar naast planten en boeken weinig ruimte over is. Maat M komt met zijn 21 cm hoogte het best tot zijn recht op een nachtkastje of een boekenplank, waar je hem van dichtbij ziet. Maat L reikt tot 28 cm en geeft een langere tak de ruimte, zodat hij ook op een dressoir of een eettafel zijn plek houdt tussen grotere stukken.
 
 ### Materiaal en maakwijze
-De Mars wordt met de hand gemaakt in India en komt via Pole To Pole naar InHuys. Beide maten hebben dezelfde vorm en hetzelfde beige glas, waardoor ze naast elkaar als één paar ogen. Met zijn 460 g til je maat M met één hand van de vensterbank wanneer je wilt afstoffen, en ook maat L verplaats je met zijn 560 g zonder moeite. Stof neem je af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of het glas laten weken in water laat je achterwege. Er valt niets te monteren: je haalt de vaas uit de doos en zet hem op zijn plek.
+De Mars wordt met de hand gemaakt in India en komt via Pole To Pole naar InHuys. Beide maten hebben dezelfde vorm en hetzelfde beige glas, waardoor ze naast elkaar als één paar ogen. Met zijn 460 g til je maat M met één hand van de vensterbank wanneer je wilt afstoffen. Ook maat L verplaats je met zijn 560 g zonder moeite naar een andere plek in huis. Stof neem je af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of het glas laten weken in water laat je achterwege. Er valt niets te monteren: je haalt de vaas uit de doos en zet hem op zijn plek.
 
 ### Combineren
 Op een eiken dressoir sluit het beige glas aan bij de warme houttint, en een tak eucalyptus of een bosje droge grassen maakt het beeld af. Op een blad van travertijn of licht marmer krijg je een rustig geheel in één kleurfamilie, waarin het glas net iets warmer oogt dan de steen. Tegen een donkere wand in olijfgroen of antraciet steekt het beige juist helder af, zodat de vaas ook zonder bloemen een duidelijk accent geeft. Zet je beide maten samen neer, dan geeft het hoogteverschil tussen M en L het groepje een duidelijke opbouw, vooral als je de grotere vaas iets naar achteren plaatst.
@@ -50,7 +50,7 @@ Ik neem de Mars het liefst in beide maten en zet ze samen op een dressoir of ven
 ## Veelgestelde vragen
 
 **Wat is het verschil tussen maat M en maat L?**  
-Beide maten hebben dezelfde vorm en hetzelfde beige glas. Met zijn 21 cm hoogte past maat M goed op een nachtkastje of boekenplank, terwijl je maat L met zijn 28 cm eerder op een dressoir of tafel zet.
+Beide maten hebben dezelfde vorm en hetzelfde beige glas. Met zijn 21 cm hoogte past maat M goed op een nachtkastje of boekenplank. Maat L zet je met zijn 28 cm eerder op een dressoir of tafel.
 
 **Krijg ik één vaas of een set?**  
 Je bestelt één vaas per maat. Wil je ze als paar neerzetten, kies dan zowel maat M als maat L.

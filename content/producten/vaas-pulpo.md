@@ -23,7 +23,7 @@ Meta-description (133): Pulpo keramische vaas in blauw met een octopusmotief, 25
 Een vaas met een octopus erop trekt de blik, en daarom geef je hem het best een plek waar verder weinig staat: een leeg stuk dressoir, de hoek van een boekenkast of het midden van een salontafel. De Pulpo werkt daar als een klein beeld, ook als er niets in staat. Het blauw brengt een koele kleur in een kamer met veel hout en zandtinten, en tegen een witte of kalkkleurige muur tekent het motief zich duidelijk af. Met zijn 25 cm hoogte blijft de vaas onder ooghoogte als je op de bank zit, zodat je aan een salontafel gewoon over hem heen kijkt en praat. Op een voetafdruk van 17 bij 17 cm houd je op een smalle plank of vensterbank nog ruimte over voor een boek of een kaars ernaast.
 
 ### Materiaal en maakwijze
-De Pulpo is gemaakt van keramiek, een materiaal dat koel aanvoelt en het blauw een egale, rustige diepte geeft. Het octopusmotief maakt van een eenvoudige vaasvorm een object met karakter, en daardoor heeft hij weinig gezelschap nodig. Met een gewicht van 1,9 kg voelt de vaas zwaarder aan dan hij eruitziet, dus kies een plank die dat gewicht zonder doorbuigen draagt. Je hoeft niets te monteren: de vaas komt klaar voor gebruik uit de doos. Hij wordt gemaakt in China en komt via Pole To Pole naar InHuys. Stof neem je af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of de vaas laten weken laat je achterwege.
+De Pulpo is gemaakt van blauwe keramiek. Het octopusmotief maakt van een eenvoudige vaasvorm een object met karakter, en daardoor heeft hij weinig gezelschap nodig. Met een gewicht van 1,9 kg kies je voor de vaas het best een plank die dat zonder doorbuigen draagt. Je hoeft niets te monteren: de vaas komt klaar voor gebruik uit de doos. Hij wordt gemaakt in China en komt via Pole To Pole naar InHuys. Stof neem je af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of de vaas laten weken laat je achterwege.
 
 ### Combineren
 Op een dressoir van eiken of notenhout geeft het blauw tegenwicht aan de warme houttint, en een stapel boeken met linnen of crèmekleurige ruggen ernaast houdt het geheel zacht. Op een salontafel van travertijn of marmer ontstaat een rustig contrast tussen de lichte steen en de koele kleur van de keramiek. Tegen een okerkleurige of terracotta wand wordt het blauw juist sterker en krijgt de vaas de rol van kleuraccent in de kamer. Wil je de octopus het meeste ruimte geven, zet hem dan los van andere decoratie, met alleen een lamp of een schaal op enige afstand.
@@ -49,7 +49,7 @@ Ik zet de Pulpo het liefst op een plek waar hij alleen mag staan, zoals het uite
 ## Veelgestelde vragen
 
 **Van welk materiaal is de Pulpo?**  
-Van keramiek, in blauw met een octopusmotief. De vaas weegt 1,9 kg.
+Van keramiek, in blauw met een octopusmotief. Met zijn 1,9 kg zet je hem het best op een dressoir of een plank die niet doorbuigt.
 
 **Kan ik verse bloemen in de vaas zetten?**  
 Geen van onze bronnen vermeldt of de vaas waterdicht is. Gebruik hem daarom met droogbloemen of een droge tak, of zet hem neer als object zonder iets erin.

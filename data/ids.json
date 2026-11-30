@@ -182,7 +182,17 @@
     "kunstplant-reizigerspalm": "gid://shopify/Product/11180332974419",
     "tafellamp-sahara-loom": "gid://shopify/Product/11180331565395",
     "vaas-jelly": "gid://shopify/Product/11180344607059",
-    "lamp-lume-ridge": "gid://shopify/Product/11180341068115"
+    "lamp-lume-ridge": "gid://shopify/Product/11180341068115",
+    "tafellamp-tierra-gloed": "gid://shopify/Product/11180324585811",
+    "vaas-kristal": "gid://shopify/Product/11180322554195",
+    "kunstplant-bananenboom": "gid://shopify/Product/11180326125907",
+    "lampvoet-keramiek-wit-zand": "gid://shopify/Product/11180332712275",
+    "schelpenketting-j78": "gid://shopify/Product/11180344738131",
+    "eettafel-dubrovnik-travertijn": "gid://shopify/Product/11180329337171",
+    "bureau-urban-chique": "gid://shopify/Product/11180328649043",
+    "fauteuil-plancha": "gid://shopify/Product/11180324454739",
+    "lampvoet-luz": "gid://shopify/Product/11180332777811",
+    "vaas-mars": "gid://shopify/Product/11180322521427"
   },
   "artikelen": {
     "boucle-onderhouden-zo-blijft-je-bank-mooi": "gid://shopify/Article/617286107475",
@@ -1158,7 +1168,17 @@
     "kunstplant-reizigerspalm": "reizigers-palmboom",
     "tafellamp-sahara-loom": "sahara-loom",
     "vaas-jelly": "vase-jelly",
-    "lamp-lume-ridge": "lume-ridge"
+    "lamp-lume-ridge": "lume-ridge",
+    "tafellamp-tierra-gloed": "tierra-gloed",
+    "vaas-kristal": "glazen-vaas-kristal",
+    "kunstplant-bananenboom": "bananenboom",
+    "lampvoet-keramiek-wit-zand": "ceramic-lamp-base-white-sand",
+    "schelpenketting-j78": "j78-shell-necklace-on-stand",
+    "eettafel-dubrovnik-travertijn": "beige",
+    "bureau-urban-chique": "white",
+    "fauteuil-plancha": "zonder-been",
+    "lampvoet-luz": "ceramic-lamp-base-luz",
+    "vaas-mars": "glazen-vaas-mars"
   },
   "live_naar_concept": [],
   "naar_live": [],

@@ -55,7 +55,7 @@ Ik zet de Anyar het liefst op een dressoir of lage kast in de woonkamer, een bee
 Van keramiek in wit. De vaas wordt met de hand gemaakt en afgewerkt in Indonesië en komt via Pole To Pole naar InHuys.
 
 **Hoe groot is de vaas?**  
-Met zijn 31 cm hoogte past de Anyar onder een schilderij of spiegel op een dressoir of lage kast. Voor een vensterbank heb je een diepte nodig waarop zijn voet van 28 cm volledig staat.
+Met zijn 31 cm hoogte past de Anyar onder een schilderij of spiegel op een dressoir of lage kast. Wil je hem in een vensterbank zetten, dan heb je een vensterbank van minstens 28 cm diep nodig, zodat de vaas er helemaal op staat.
 
 **Kan ik de vaas op een wandplank zetten?**  
 Met 4,1 kg is de Anyar vrij zwaar. Zet hem daarom op een stevig meubel of een plank die dat gewicht goed kan dragen.

@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3-67
 Collecties: gid://shopify/Collection/704710672723
 
 Meta-titel (47): Glazen vaas Kristal in wit, drie maten · InHuys  
-Meta-description (133): Glazen vaas Kristal in wit, handgemaakt in India, in drie maten: van 16 cm voor een vensterbank tot 21 cm voor een dressoir of tafel.
+Meta-description (156): Glazen vaas Kristal in wit, handgemaakt in India, in drie maten. Met 16 cm hoogte staat de kleinste op een vensterbank, de grotere op een dressoir of tafel.
 
 **Zin onder de titel:** Een witte glazen vaas in drie maten, die je los neerzet of samen als groepje op een vensterbank, dressoir of tafel.
 
@@ -25,7 +25,7 @@ Meta-description (133): Glazen vaas Kristal in wit, handgemaakt in India, in dri
 Een witte vaas legt de aandacht bij wat erin staat, zodat een vensterbank of dressoir rustig blijft, ook als je er een grillige tak in zet. De Kristal is er in drie maten van hetzelfde witte glas, en daarmee zet je één vaas los neer of maak je een groepje met een duidelijke opbouw. Met haar 16 cm hoogte past de kleine maat op een smalle vensterbank, een boekenplank of het nachtkastje, naast een lamp of een stapel boeken. De middelste en de grote maat brengen met hun 21 cm hoogte meer lengte op een eettafel, een sidetable of een dressoir, waar een kleine vaas snel wegvalt. Het verschil tussen die twee zit in de breedte: de grote vaas neemt met 14 cm breedte meer plek in en oogt daardoor steviger dan de middelste. Tegen een donkere wand springt het witte glas naar voren, terwijl het tegen een witte muur bijna oplost, dus de plek bepaalt hoeveel de vaas zelf meespeelt.
 
 ### Materiaal en maakwijze
-De Kristal wordt met de hand gemaakt in India en komt via Pole To Pole naar InHuys. Het glas is in alle drie de maten even wit, zodat een groepje als één geheel oogt in plaats van als drie losse aankopen. Met 460 g is de kleine vaas licht genoeg voor een smalle wandplank, terwijl de middelste met 1,26 kg stevig op een tafel of dressoir staat. Je hoeft niets te monteren: de vaas gaat uit de doos en kan meteen op haar plek. Voor het onderhoud neem je het glas af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of weken in water laat je achterwege.
+De Kristal wordt met de hand gemaakt in India en komt via Pole To Pole naar InHuys. Het glas is in alle drie de maten even wit, zodat een groepje als één geheel oogt in plaats van als drie losse aankopen. Met haar 1,26 kg staat de middelste vaas stevig op een tafel of dressoir. Je hoeft niets te monteren: de vaas gaat uit de doos en kan meteen op haar plek. Voor het onderhoud neem je het glas af met een vochtige doek die niet nat is, en agressieve schoonmaakmiddelen of weken in water laat je achterwege.
 
 ### Combineren
 Op een eiken dressoir brengt het witte glas licht tegen het warme hout, en een paar droge grassen of een tak eucalyptus geven er kleur aan zonder dat het druk wordt. Zet je de vaas op een salontafel van travertijn of marmer, dan sluit het wit aan bij de lichte steen en krijg je een stil, helder beeld. Tegen een linnen gordijn of een kalkgestucte wand in een warme tint wordt het wit zachter, wat goed werkt in een slaapkamer. Een groepje van alle drie de maten zet je het best op een lange plank of brede vensterbank, met de kleine vaas vooraan en de twee hogere erachter, zodat elke vaas zichtbaar blijft.
