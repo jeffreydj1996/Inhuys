@@ -140,7 +140,17 @@
     "eetkamerstoel-rock-creme-set-van-2": "gid://shopify/Product/10447098478931",
     "barkruk-japandi-tan-set-van-2": "gid://shopify/Product/10447099363667",
     "schelpenketting-h1": "gid://shopify/Product/10447102837075",
-    "krab-l": "gid://shopify/Product/10447102935379"
+    "krab-l": "gid://shopify/Product/10447102935379",
+    "eetkamerstoel-ritz": "gid://shopify/Product/11180334252371",
+    "eetkamerstoel-ritz-met-armleuningen": "gid://shopify/Product/11180341133651",
+    "eetkamerstoel-art-deco": "gid://shopify/Product/11180332941651",
+    "eetkamerstoel-oak": "gid://shopify/Product/11180341100883",
+    "bistrotafel-rond": "gid://shopify/Product/11180324487507",
+    "bistrotafel-rond-bar": "gid://shopify/Product/11180326060371",
+    "bistrotafel-rond-keuken": "gid://shopify/Product/11180325994835",
+    "bistrotafel-vierkant": "gid://shopify/Product/11180325962067",
+    "bistrotafel-vierkant-bar": "gid://shopify/Product/11180335595859",
+    "bistrotafel-vierkant-keuken": "gid://shopify/Product/11180326158675"
   },
   "artikelen": {
     "boucle-onderhouden-zo-blijft-je-bank-mooi": "gid://shopify/Article/617286107475",
@@ -612,7 +622,17 @@
     "eetkamerstoel-boog-karamel-set-van-2": "boogstoel-karamel-set-van-2",
     "eetkamerstoel-whale-beige-set-van-2": "whale-stoel-beige-set-van-2",
     "barkruk-cloud-barkruk-creme": "cloud-barstoel-creme",
-    "krab-l": "h19-krab-l"
+    "krab-l": "h19-krab-l",
+    "eetkamerstoel-ritz": "ritz-chair",
+    "eetkamerstoel-ritz-met-armleuningen": "ritz-fauteuil",
+    "eetkamerstoel-art-deco": "art-deco-chair",
+    "eetkamerstoel-oak": "oak-chair",
+    "bistrotafel-rond": "round-bistro-dining",
+    "bistrotafel-rond-bar": "round-bistro-bar",
+    "bistrotafel-rond-keuken": "round-bistro-kitchen",
+    "bistrotafel-vierkant": "square-bistro-dining-table-ceramic",
+    "bistrotafel-vierkant-bar": "square-bistro-bar",
+    "bistrotafel-vierkant-keuken": "square-bistro-kitchen"
   },
   "live_naar_concept": [],
   "naar_live": [],
