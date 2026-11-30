@@ -1,0 +1,11 @@
+bistrotafel-rond: status DRAFT, gelijk
+bistrotafel-rond-bar: status DRAFT, gelijk
+bistrotafel-rond-keuken: status DRAFT, gelijk
+bistrotafel-vierkant: status DRAFT, gelijk
+bistrotafel-vierkant-bar: status DRAFT, gelijk
+bistrotafel-vierkant-keuken: status DRAFT, gelijk
+eetkamerstoel-art-deco: status DRAFT, gelijk
+eetkamerstoel-oak: status DRAFT, gelijk
+eetkamerstoel-ritz: status DRAFT, gelijk
+eetkamerstoel-ritz-met-armleuningen: status DRAFT, gelijk
+totaal 10 producten, 0 afwijkingen
