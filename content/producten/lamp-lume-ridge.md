@@ -47,7 +47,7 @@ Op een eiken dressoir sluit het beige van de keramiek aan bij de warme tint van 
 
 ## Advies van InHuys
 
-Ik kies de Lume Ridge voor een kamer die 's avonds alleen op het plafondlicht draait, want een tweede lichtbron lager in de ruimte maakt de kamer meteen rustiger. Twijfel je tussen de S en de L, zet dan eerst een stapel boeken op de plek en kijk welke hoogte bij het meubel past. De XL zet ik nooit in een looproute, maar in een vaste hoek naast een zitplek, waar hij overdag een stuk keramiek is en 's avonds de lichtplek bij je stoel.
+Ik kies de Lume Ridge voor een kamer die 's avonds alleen op het plafondlicht draait, zodat je naast dat licht van boven ook een lamp dicht bij je zitplek hebt. Twijfel je tussen de S en de L, zet dan eerst een stapel boeken op de plek en kijk welke hoogte bij het meubel past. De XL zet ik nooit in een looproute, maar in een vaste hoek naast een zitplek, waar hij overdag een stuk keramiek is en 's avonds de lichtplek bij je stoel.
 
 ## Veelgestelde vragen
 

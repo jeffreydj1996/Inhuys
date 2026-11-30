@@ -21,6 +21,6 @@ const fotos = x => `Lees je opdracht in ${W}/data/tmp/ronde/fotos-opdracht.txt e
 const uit = await pipeline(
   modellen,
   x => agent(plaats(x), { agentType: 'shopify-uitvoerder', model: 'sonnet', phase: 'Plaatsen', label: `plaats:${x.model}` }),
-  (r, x) => agent(fotos(x), { model: 'sonnet', phase: "Foto's", label: `fotos:${x.model}` }).then(f => ({ model: x.model, plaatsen: (r || '').slice(0, 300), fotos: (f || '').slice(0, 500) }))
+  (r, x) => agent(fotos(x), { model: 'sonnet', phase: "Foto's", label: `fotos:${x.model}` }).then(f => ({ model: x.model, plaatsen: (r || '').slice(0, 120), fotos: (f || '').slice(0, 260) }))
 )
 return { batch: args.batch, modellen: modellen.map((x, i) => uit[i] || { model: x.model, fout: 'mislukt' }) }
