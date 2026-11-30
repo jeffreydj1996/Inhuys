@@ -38,8 +38,8 @@ Zet het loungedeel naast het [linkerarmdeel](/products/bank-new-york-linkerarm) 
 | zitdiepte | 142 cm |
 | gewicht | 38 kg |
 | materiaal_frame | Beukenhout en multiplex |
-| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; Kokos: stof, 93% polyester en 7% viscose; schuimvulling (38 kg/m³) |
-| afwerking | Beige, Kokos |
+| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; coco: stof, 93% polyester en 7% viscose; schuimvulling (38 kg/m³) |
+| afwerking | Beige, coco |
 | set_inhoud | 1 element (rechter loungedeel) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
 | herkomst | Pole To Pole; gemaakt in China |
@@ -73,6 +73,7 @@ Zithoogte, zitdiepte, zitbreedte (46 cm), armleuninghoogte (65 cm), frame, vulli
 Pole To Pole noemt de kleur Kokos "Coco"; de tekst volgt Orderchamp.
 Volgens Pole To Pole is het deel niet brandvertragend; de Orderchamp-importtekst noemt geen levertijd als getal.
 Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp.
+Orderchamp noemt de kleur Kokos; de tekst gebruikt coco.
 
 ## Aan te vullen door de eigenaar
 

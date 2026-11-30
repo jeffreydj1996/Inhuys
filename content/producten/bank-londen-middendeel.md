@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-22
 Collecties: gid://shopify/Collection/704710508883
 
 Meta-titel (43): Modulaire bank middendeel · Londen · InHuys  
-Meta-description (158): Middendeel van de modulaire bank Londen, 110 cm breed, in Omber of Bruinen. Zet het tussen de twee armdelen en de bank wordt langer zonder dat de lijn breekt.
+Meta-description (154): Middendeel van de modulaire bank Londen, 110 cm breed, in umber of tan. Zet het tussen de twee armdelen en de bank wordt langer zonder dat de lijn breekt.
 
 **Zin onder de titel:** Het element zonder armleuningen, waarmee je de Londen zo lang maakt als je wand vraagt.
 
@@ -24,7 +24,7 @@ Meta-description (158): Middendeel van de modulaire bank Londen, 110 cm breed, i
 Het middendeel is het stuk dat de Londen van een korte bank naar een lange zithoek brengt, zonder dat er een naad of armleuning in het midden komt. Met een breedte van 110 cm schuift het tussen het linker- en het rechterarmdeel, en de zitting loopt aan beide kanten gewoon door. Omdat het dezelfde diepte van 106 cm heeft als de andere delen, blijft de voorkant van de bank één rechte lijn, hoe lang je hem ook maakt. Op een zitdiepte van 84 cm zit je ruim achterover, en de rug houdt met 67 cm hoogte dezelfde lage lijn als de rest van de bank. In een open woonkamer werkt die lage lijn goed als scheiding tussen zithoek en eethoek, omdat je over de bank heen blijft kijken.
 
 ### Materiaal en maakwijze
-Het middendeel staat op een frame van MDF en is bekleed met een stof van 100% polyester, in Omber of in Bruinen, zodat het naadloos aansluit op de armdelen in dezelfde kleur. De zitting is opgebouwd met pocketveren en de rugleuning met een dikke laag schuim. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten weken.
+Het middendeel staat op een frame van MDF en is bekleed met een stof van 100% polyester, in umber of in tan, zodat het naadloos aansluit op de armdelen in dezelfde kleur. De zitting is opgebouwd met pocketveren en de rugleuning met een dikke laag schuim. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten weken.
 
 ### Combineren
 Zet het middendeel tussen het [linkerarmdeel](/products/bank-londen-linkerarmdeel) en het [rechterarmdeel](/products/bank-londen-rechterarmdeel), en voeg de [ottomaan](/products/bank-londen-ottomaan) toe als je ook een ligplek wilt. Kies voor alle delen dezelfde kleur, want de stof oogt het rustigst als één doorlopend vlak. Op een lichte eiken vloer met een groot kleed van wol onder de hele bank lees je de losse delen als één geheel. De vaste opstellingen en het volledige advies vind je bij [Bank Londen](/products/bank-londen).
@@ -39,7 +39,7 @@ Zet het middendeel tussen het [linkerarmdeel](/products/bank-londen-linkerarmdee
 | gewicht | 40 kg |
 | materiaal_frame | MDF |
 | materiaal_bekleding | Stof, 100% polyester; zitting met pocketveren, rugleuning van schuim |
-| afwerking | Omber of Bruinen |
+| afwerking | umber of tan |
 | set_inhoud | 1 element (losse module, combineerbaar met de andere delen van de Londen) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten weken |
 | herkomst | Pole To Pole; gemaakt in China |
@@ -69,6 +69,8 @@ De beelden komen van het Orderchamp-concept `london-middendeel-bank`; hun alt-te
 ## Opmerking
 
 Maten en gewicht komen uit de Orderchamp-uitlezing en kloppen met de productpagina's van Pole To Pole (SKU 871974353133 en 871974353129, geopend op 30 november 2026); Orderchamp geeft het gewicht in grammen, hier omgerekend naar kg. Zitmaten, rughoogte, frame, stof, onderhoud, herkomst en doosmaten komen van Pole To Pole. Kleurnamen volgen Orderchamp (Omber, Bruinen); de fabrikant noemt ze Umber en Tan, en de importtekst van Orderchamp noemt op productniveau "Beige". De fabrikant geeft bij beide kleuren de stofsamenstelling "Tan 100% Polyester"; per kleur te verifiëren. Pocketveren en schuimrug komen uit de Orderchamp-importtekst, die de modulaire bank als geheel beschrijft. Volgens Pole To Pole is het deel niet brandvertragend. Varianten, voorraad en beelden blijven van Orderchamp.
+
+Orderchamp noemt de kleuren Bruinen of Omber; de tekst gebruikt tan en umber.
 
 ## Aan te vullen door de eigenaar
 

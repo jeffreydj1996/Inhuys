@@ -35,12 +35,12 @@ Zet het middendeel tussen het [linkerarmdeel](/products/bank-new-york-linkerarm)
 | Veld | Waarde |
 |---|---|
 | afmetingen | 67 × 90 × 100 cm (h × b × d) |
-| zithoogte | 37 cm (Beige en Kokos); 41 cm (Sand Bouclé) |
-| zitdiepte | 70 cm (Beige en Kokos); 68 cm (Sand Bouclé) |
+| zithoogte | 37 cm (Beige en coco); 41 cm (Sand Bouclé) |
+| zitdiepte | 70 cm (Beige en coco); 68 cm (Sand Bouclé) |
 | gewicht | 24 kg |
 | materiaal_frame | Beukenhout en multiplex |
-| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; Kokos: stof, 93% polyester en 7% viscose; Sand Bouclé: bouclé; schuimvulling (38 kg/m³) |
-| afwerking | Beige, Sand Bouclé, Kokos |
+| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; coco: stof, 93% polyester en 7% viscose; Sand Bouclé: bouclé; schuimvulling (38 kg/m³) |
+| afwerking | Beige, Sand Bouclé, coco |
 | set_inhoud | 1 element (middendeel) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
 | herkomst | Pole To Pole; gemaakt in China |
@@ -75,6 +75,7 @@ Frame, vulling, onderhoud en herkomst staan bij Pole To Pole voor beige en kokos
 Pole To Pole noemt de kleur Kokos "Coco"; de tekst volgt Orderchamp.
 Volgens Pole To Pole is het deel niet brandvertragend; de Orderchamp-importtekst noemt geen levertijd als getal.
 Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp.
+Orderchamp noemt de kleur Kokos; de tekst gebruikt coco.
 
 ## Aan te vullen door de eigenaar
 

@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-22
 Collecties: gid://shopify/Collection/704710508883
 
 Meta-titel (46): Modulaire bank linkerarmdeel · Londen · InHuys  
-Meta-description (157): Linkerarmdeel van de modulaire bank Londen, in Omber of Bruinen. Het begin van je eigen opstelling, aan te vullen met middendeel, rechterarmdeel en ottomaan.
+Meta-description (153): Linkerarmdeel van de modulaire bank Londen, in umber of tan. Het begin van je eigen opstelling, aan te vullen met middendeel, rechterarmdeel en ottomaan.
 
 **Zin onder de titel:** Het element met de armleuning aan de linkerkant, waarmee je je eigen opstelling van de Londen begint.
 
@@ -24,7 +24,7 @@ Meta-description (157): Linkerarmdeel van de modulaire bank Londen, in Omber of 
 Met het linkerarmdeel sluit je de Londen aan de linkerkant af, en vanaf daar bouw je de bank op die bij je wand en je kamer past. De armleuning zit aan de buitenzijde, terwijl de open kant aansluit op een middendeel, het rechterarmdeel of de ottomaan. Met een breedte van 141 cm geeft dit deel een eigen zitplek met ruimte om opzij tegen de armleuning te leunen. Omdat de armleuning op 56 cm hoogte ligt, blijft de bank ook aan de zijkant laag in het beeld en kun je hem vrij in de kamer zetten zonder het zicht te blokkeren. Op een zitdiepte van 84 cm zit je ruim achterover, of trek je je benen op in de hoek tegen de armleuning.
 
 ### Materiaal en maakwijze
-Het linkerarmdeel staat op een frame van MDF en is bekleed met een stof van 100% polyester, in Omber of in Bruinen. De zitting is opgebouwd met pocketveren en de rugleuning met een dikke laag schuim, net als bij de andere delen van de Londen. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten weken.
+Het linkerarmdeel staat op een frame van MDF en is bekleed met een stof van 100% polyester, in umber of in tan. De zitting is opgebouwd met pocketveren en de rugleuning met een dikke laag schuim, net als bij de andere delen van de Londen. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten weken.
 
 ### Combineren
 Het linkerarmdeel vormt samen met het [rechterarmdeel](/products/bank-londen-rechterarmdeel) een korte bank; zet er een of meer [middendelen](/products/bank-londen-middendeel) tussen als je wand langer is. Met de [ottomaan](/products/bank-londen-ottomaan) aan de open kant krijg je een ligplek waarop je je benen strekt. Een lage salontafel van eikenhout en een kleed van wol of jute geven de stoffen bank een warme, natuurlijke tegenhanger. De vaste opstellingen en het volledige advies vind je bij [Bank Londen](/products/bank-londen).
@@ -39,7 +39,7 @@ Het linkerarmdeel vormt samen met het [rechterarmdeel](/products/bank-londen-rec
 | gewicht | 45 kg |
 | materiaal_frame | MDF |
 | materiaal_bekleding | Stof, 100% polyester; zitting met pocketveren, rugleuning van schuim |
-| afwerking | Omber of Bruinen |
+| afwerking | umber of tan |
 | set_inhoud | 1 element (losse module, combineerbaar met de andere delen van de Londen) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten weken |
 | herkomst | Pole To Pole; gemaakt in China |
@@ -49,7 +49,7 @@ Het linkerarmdeel vormt samen met het [rechterarmdeel](/products/bank-londen-rec
 
 ## Advies van InHuys
 
-Ik raad je aan om de opstelling eerst op schaal op je plattegrond te leggen, met de deur, de radiator en de looproute erbij, en pas daarna te kiezen hoeveel delen je nodig hebt. Twijfel je tussen Omber en Bruinen naast je vloer en gordijnen, lees dan het volledige advies bij [Bank Londen](/products/bank-londen) of kom op afspraak naar de showroom in Purmerend.
+Ik raad je aan om de opstelling eerst op schaal op je plattegrond te leggen, met de deur, de radiator en de looproute erbij, en pas daarna te kiezen hoeveel delen je nodig hebt. Twijfel je tussen umber en tan naast je vloer en gordijnen, lees dan het volledige advies bij [Bank Londen](/products/bank-londen) of kom op afspraak naar de showroom in Purmerend.
 
 ## Veelgestelde vragen
 
@@ -69,6 +69,8 @@ De beelden komen van het Orderchamp-concept `london-linkerarmbank`; hun alt-teks
 ## Opmerking
 
 Maten en gewicht komen uit de Orderchamp-uitlezing en kloppen met de productpagina's van Pole To Pole (SKU 871974353131 en 871974353127, geopend op 30 november 2026); Orderchamp geeft het gewicht in grammen, hier omgerekend naar kg. Zitmaten, armleuning, frame, stof, onderhoud, herkomst en doosmaten komen van Pole To Pole. Kleurnamen volgen Orderchamp (Omber, Bruinen); de fabrikant noemt ze Umber en Tan, en de importtekst van Orderchamp noemt op productniveau "Beige". De fabrikant geeft bij beide kleuren de stofsamenstelling "Tan 100% Polyester"; per kleur te verifiëren. Pocketveren en schuimrug komen uit de Orderchamp-importtekst, die de modulaire bank als geheel beschrijft. Volgens Pole To Pole is het deel niet brandvertragend. Varianten, voorraad en beelden blijven van Orderchamp.
+
+Orderchamp noemt de kleuren Bruinen of Omber; de tekst gebruikt tan en umber.
 
 ## Aan te vullen door de eigenaar
 
