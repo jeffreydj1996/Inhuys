@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3-21
 Collecties: gid://shopify/Collection/704710738259
 
 Meta-titel (45): Shanghai rotan schaal L, 45 cm breed · InHuys  
-Meta-description (138): Handgemaakte Shanghai schaal van rotan, 45 cm breed en 10 cm hoog. Als middelpunt op een eettafel, plank of console, of om in te serveren.
+Meta-description (151): Handgemaakte Shanghai schaal van rotan die met 45 cm breedte het middelpunt wordt op een eettafel, plank of console. Of gebruik hem om in te serveren.
 
 **Zin onder de titel:** Een brede, lage rotan schaal in naturel die een eettafel, plank of console een rustig middelpunt geeft.
 

@@ -44,7 +44,7 @@ Op een dressoir van eiken of notenhout brengt het goud van het messing extra war
 
 ## Advies van InHuys
 
-Ik zet het wilde zwijn het liefst alleen op een lege strook van een dressoir of boekenkast, want een dierfiguur heeft ruimte om zich heen nodig om zijn vorm te laten zien. Tussen veel kleine objecten verdwijnt hij, terwijl hij met één stapel boeken of een kale plank ernaast juist het middelpunt wordt. Kijk ook waar het licht vandaan komt: aan de kant van het raam vangt het messing overdag het meeste licht, en 's avonds doet een tafellamp ernaast hetzelfde.
+Ik zet het wilde zwijn het liefst alleen op een lege strook van een dressoir of boekenkast, want een dierfiguur heeft ruimte om zich heen nodig om zijn vorm te laten zien. Tussen veel kleine objecten verdwijnt het, terwijl het met één stapel boeken of een kale plank ernaast juist het middelpunt wordt. Kijk ook waar het licht vandaan komt: aan de kant van het raam vangt het messing overdag het meeste licht, en 's avonds doet een tafellamp ernaast hetzelfde.
 
 ## Veelgestelde vragen
 

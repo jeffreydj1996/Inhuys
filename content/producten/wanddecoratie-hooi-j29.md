@@ -20,7 +20,7 @@ Meta-description (152): Hooi wanddecoratie J29 in beige, 100 cm breed: stro, bam
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een lege wand boven een bank of een dressoir vraagt om iets dat zacht oogt en de kamer niet voller maakt. De J29 doet dat met natuurlijke vezels, die het licht dof terugkaatsen en daardoor rust geven in plaats van glans. Met een breedte van 100 cm vult de wanddecoratie het middendeel boven een driezitsbank of een laag dressoir, zonder dat de muur erdoor wordt overgenomen. Omdat ze met haar 50 cm hoogte breder dan hoog is, volgt ze de horizontale lijn van het meubel eronder, en dat geeft een kamer een rustige, lage opbouw. In beige sluit ze aan bij witte, kalkkleurige of zandkleurige muren, waar vooral de textuur van het stro opvalt. Tegen een donkere wand in olijfgroen of antraciet tekent de lichte vezel zich juist scherp af. In een gang of een slaapkamer, waar vaak weinig meubels staan, wordt ze het ene stuk waar je oog op valt zodra je binnenkomt.
+Een lege wand boven een bank of een dressoir vraagt om iets dat zacht oogt en de kamer niet voller maakt. De J29 doet dat met natuurlijke vezels, die het licht dof terugkaatsen en daardoor rust geven in plaats van glans. Met een breedte van 100 cm vult de wanddecoratie het middendeel boven een bank of een laag dressoir, zonder dat de muur erdoor wordt overgenomen. Omdat ze met haar 50 cm hoogte breder dan hoog is, volgt ze de horizontale lijn van het meubel eronder, en dat geeft een kamer een rustige, lage opbouw. In beige sluit ze aan bij witte, kalkkleurige of zandkleurige muren, waar vooral de textuur van het stro opvalt. Tegen een donkere wand in olijfgroen of antraciet tekent de lichte vezel zich juist scherp af. In een gang of een slaapkamer, waar vaak weinig meubels staan, wordt ze het ene stuk waar je oog op valt zodra je binnenkomt.
 
 ### Materiaal en maakwijze
 De J29 is gemaakt van stro, bamboe en metaal, en wordt in Indonesië met de hand vervaardigd. Stro en bamboe zijn plantaardige materialen met een eigen kleurverloop, en dat geeft het beige een warme, wat korrelige uitstraling die je bij geverfde of bedrukte wanddecoratie mist. Met haar gewicht van 0,34 kg hang je haar zonder moeite op, en wil je de kamer later anders inrichten, dan verplaats je haar net zo makkelijk naar een andere wand. Montage is niet nodig, want de wanddecoratie komt in één stuk uit de doos. Voor het onderhoud neem je stof af met een vochtige, niet natte doek. Laat het materiaal nooit weken en gebruik geen agressieve schoonmaakmiddelen.
@@ -49,7 +49,7 @@ Ik hang de J29 altijd boven een meubel en niet los op een kale muur, zodat ze bi
 ## Veelgestelde vragen
 
 **Hoe groot is de J29?**  
-Op een wand reken je met 100 cm breedte, genoeg om het middendeel boven een bank of dressoir te vullen. Met haar hoogte van 50 cm blijft ze een lage, horizontale strook, en volgens de fabrikant steekt ze maar 2 cm van de muur.
+Op een wand reken je met 100 cm breedte, genoeg om het middendeel boven een bank of dressoir te vullen. Met haar hoogte van 50 cm blijft ze een lage, horizontale strook. Volgens de fabrikant hangt ze met 2 cm diepte vlak tegen de muur, zodat ze ook in een smalle gang niet in de weg zit.
 
 **Waarvan is de wanddecoratie gemaakt?**  
 Van stro, bamboe en metaal. Ze wordt in Indonesië met de hand gemaakt.

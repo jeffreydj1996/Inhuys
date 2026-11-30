@@ -50,7 +50,7 @@ Ik hang deze haak het liefst op ooghoogte naast de voordeur of naast een spiegel
 ## Veelgestelde vragen
 
 **Wat is het verschil tussen de Pineapple en de Nautilus?**  
-Het motief verschilt. Beide zijn van messing en met de hand gemaakt in Indonesië; de Nautilus weegt 130 g, de Pineapple 120 g.
+Het motief verschilt. Beide zijn van messing en met de hand gemaakt in Indonesië. Met 130 g ligt de Nautilus net iets zwaarder in de hand. De Pineapple is met 120 g de lichtste van de twee.
 
 **Ziet elke haak er precies hetzelfde uit?**  
 Nee, elke haak is met de hand gemaakt, dus kleine zichtbare verschillen in het oppervlak horen erbij.
