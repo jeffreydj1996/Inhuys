@@ -1,0 +1,84 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447101559123",
+  "handle": "bank-new-york-4-zits-rechter-lounge-sand-boucle",
+  "title": "Bank New York 4 zits (Rechter Lounge) Sand Boucle",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Banken",
+  "createdAt": "2026-02-23T09:41:33Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm bank die rust brengt in je woonkamer comfortabel, royaal en ontworpen om lang mee te gaan. Het geheel voelt rustig en modern aan, met hout. Fijn voor wie houdt van een interieur dat klopt in detail: geef uw leefruimte een boost met de new york sofa, een modulair meesterwerk dat eigentijds design combineert met uitzonderlijk comfort.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de zandkleurige tint en bouclé textuur en de hoogwaardige afwerking passen bij een modern, luxe interieur. Door de rustige lijnen werkt hij perfect als ankerpunt in de woonkamer.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093255151955",
+     "title": "Default Title",
+     "sku": "71917285932",
+     "price": "3740.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871379493203",
+     "alt": "Bank New York 4 zits (Rechter Lounge) Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d80dafbb-f6b3-4087-836f-1f6c0917f123_1200x1200_fill.jpg?v=1771839698"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871379525971",
+     "alt": "Bank New York 4 zits (Rechter Lounge) Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4d74b908-e07b-40d8-aabf-91fd5560ad03_1200x1200_fill.jpg?v=1771839698"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871379558739",
+     "alt": "Bank New York 4 zits (Rechter Lounge) Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4ca15da1-c2bf-4958-8771-9b9223cbd3dc_1200x1200_fill.jpg?v=1771839696"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871379591507",
+     "alt": "Bank New York 4 zits (Rechter Lounge) Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f4d799d1-e84b-469a-9c2c-f3d4ad5bfbc7_1200x1200_fill.jpg?v=1771839698"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871379624275",
+     "alt": "Bank New York 4 zits (Rechter Lounge) Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a108b1c5-d454-465e-9f18-166af31652b0_1200x1200_fill.jpg?v=1771839696"
+     }
+    }
+   ]
+  }
+ }
+}

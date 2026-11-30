@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447095693651",
+  "handle": "n1-kleine-schelp-ketting",
+  "title": "N1 kleine schelp ketting",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Decoratie",
+  "createdAt": "2026-02-23T09:34:59Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met metaal. Fijn voor wie houdt van een interieur dat klopt in detail: omarm de essentie van indonesië met onze handgemaakte schaalketting, elegant weergegeven op een unieke metalen standaard.</p><p><strong>Details</strong></p><ul><li>Gewicht: 0,56 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: Natuurlijke vormen en de hoogwaardige afwerking geven een subtiele, luxe beach touch zonder ‘druk’ te worden.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093225234771",
+     "title": "Default Title",
+     "sku": "871974353825",
+     "price": "35.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871292821843",
+     "alt": "N1 kleine schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/029cd330-7cbf-4b45-867c-a2af45fcd34f_1200x1200_fill.jpg?v=1771839302"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871292854611",
+     "alt": "N1 kleine schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e0b06178-67a6-45de-911f-5bb9a8d4341e_1200x1200_fill.jpg?v=1771839302"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871292887379",
+     "alt": "N1 kleine schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e748be11-6073-4884-bf93-0be78f09b281_1200x1200_fill.jpg?v=1771839302"
+     }
+    }
+   ]
+  }
+ }
+}

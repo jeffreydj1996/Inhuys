@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180330090835",
+  "handle": "j87-small-shell-necklace",
+  "title": "J87 Small Shell Necklace",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:49Z",
+  "totalInventory": 0,
+  "descriptionHtml": "This shell necklace from Pole to Pole is more than just décor—it's a celebration of craftsmanship, travel, and timeless design. Rooted in our love for culture and connection, this piece brings the soul of faraway places into the comfort of your home.Each necklace is carefully handcrafted using traditional techniques passed down through generations. The composition reflects our passion for blending nature’s finest materials with the unique artistry of makers from around the world. The result is a striking piece that adds warmth, depth, and meaning to your interior.The shell necklace draws the eye and sparks curiosity. It's an invitation to slow down, reflect, and enjoy the beauty of handcrafted design.At Pole to Pole, we create pieces that tell a story—yours, ours, and the world's. The shell necklace is a signature example: simple yet significant, global yet grounded. It’s design with purpose, made to inspire.<br>Breedte: 23cm<br>Hoogte: 26cm<br>Lengte: 7cm<br>Gewicht: 560g<br>kleuren: Roze<br>Materialen: Schelp<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531789<br>SKU: 871974353178",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126489985363",
+     "title": "Default Title",
+     "sku": "871974353178",
+     "price": "39.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278534291795",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/93898b1e-d3f1-4b34-8bfd-cfc3cb334774_1200x1200_fill.jpg?v=1796030991"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278534324563",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a8556fd0-f3bd-461b-b3cf-1fa0a363496a_1200x1200_fill.jpg?v=1796030991"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278534357331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6ea54a75-0e2e-47be-ac32-9a565953e9d7_1200x1200_fill.jpg?v=1796030991"
+     }
+    }
+   ]
+  }
+ }
+}

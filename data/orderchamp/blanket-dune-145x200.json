@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180329304403",
+  "handle": "blanket-dune-145x200",
+  "title": "Blanket Dune 145x200",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:40Z",
+  "totalInventory": 36,
+  "descriptionHtml": "The Blanket Dune 145×200 offers versatility and craftsmanship in a refined, lightweight design. Handwoven in Indonesia with thin linen, it feels soft against the skin and provides just the right balance of warmth and breathability. Its clean weave allows it to layer beautifully over sofas, footboards or outdoor lounges.At Pole to Pole we embrace pieces that feel lived in and natural. The Blanket Dune 145×200 reflects that philosophy. Whether used for a cool evening, a cozy nap, or styled over cushions, it supports a calm and relaxed atmosphere without overwhelming your space.Each blanket may show subtle variations and minor natural imperfections. These are signs of real craftsmanship not flaws. They add charm and uniqueness to every piece. If you prefer a factory‑perfect item, this may not be ideal. But for those who value personality and handwork, the Blanket Dune 145×200 brings character and authenticity.Whether your interior tends toward modern minimal, natural warmth or coastal style, this blanket blends effortlessly. It is light to carry, easy to care for with a damp towel, and made to become part of your everyday life.<br>Breedte: 145cm<br>Hoogte: 1cm<br>Lengte: 145cm<br>Gewicht: 1g<br>kleuren: Beige, Beige<br>Materialen: Linnen, Linnen<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531826<br>SKU: 871974353182",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126488936787",
+     "title": "Default Title",
+     "sku": "871974353182",
+     "price": "119.95",
+     "inventoryQuantity": 36,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278532784467",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4790f5d5-e911-4996-a6d0-4f12f24c39a3_1200x1200_fill.jpg?v=1796030981"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532817235",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/379d8839-4508-4827-b85e-0c9178483339_1200x1200_fill.jpg?v=1796030981"
+     }
+    }
+   ]
+  }
+ }
+}

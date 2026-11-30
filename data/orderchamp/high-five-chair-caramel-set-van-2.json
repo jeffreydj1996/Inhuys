@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447101428051",
+  "handle": "high-five-chair-caramel-set-van-2",
+  "title": "High Five Chair Caramel (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:41:28Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in caramel tinten met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de high five eetstoel is vernoemd naar de surroundback gemaakt van vijf vingers. dit zeer stijlvolle ontwerp is ook uiterst comfortabel en een geweldige aanvull…</p><p><strong>Details</strong></p><ul><li>Gewicht: 0,01 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de caramelkleurige tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093254234451",
+     "title": "Default Title",
+     "sku": "871974353136",
+     "price": "399.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871377985875",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/0daee044-ded3-4989-b665-0da440353bd7_1200x1200_fill.jpg?v=1771839692"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871378018643",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/84b408c8-eaad-4878-871e-d7468faff198_1200x1200_fill.jpg?v=1771839692"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871378051411",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7824ab31-e2e0-400c-b7b9-d4aefe7cb1e3_1200x1200_fill.jpg?v=1771839692"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871378084179",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c809e8d3-6b9b-4702-b42a-120e2349c1a7_1200x1200_fill.jpg?v=1771839691"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871378116947",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6c231dbc-f025-4e13-ba77-86e18aab2184_1200x1200_fill.jpg?v=1771839691"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871378149715",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7a64b410-a5b6-4d54-a757-29a99b77bb60_1200x1200_fill.jpg?v=1771839692"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871378182483",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/44e08f8a-08db-45a9-97e2-cd915981dbf2_1200x1200_fill.jpg?v=1771839693"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871378215251",
+     "alt": "High Five Chair Caramel (set van 2) caramel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/03b7baae-b07e-4bdb-80d0-04d5ad6c7d58_1200x1200_fill.jpg?v=1771839692"
+     }
+    }
+   ]
+  }
+ }
+}

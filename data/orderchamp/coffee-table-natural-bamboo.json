@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180339790163",
+  "handle": "coffee-table-natural-bamboo",
+  "title": "Coffee Table Natural Bamboo",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:20Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Bring natural peace and character into your interior with this handmade bamboo coffee table from Pole to Pole.Manufactured by craftsmen in China, this table is the result of traditional craftsmanship and a keen eye for detail.The open structure and light material provide an airy feeling in your living room.With its round shape and subtle appearance, this table fits effortlessly into various interior styles, from modern to bohemian.Use it as a central element or as an atmospheric accent in a seating area, the natural look always brings balance and warmth.Pole to Pole strives for more than just beautiful design.We work together with craftsmen who have passed on their knowledge for generations and support fair production processes.With this coffee table you not only bring style into your home, but also a piece of global craftsmanship, carefully selected and responsibly produced.This table is light, easy to move and versatile in use.A timeless piece with a natural soul that gives your interior an authentic character.<br>Breedte: 57cm<br>Hoogte: 34cm<br>Lengte: 57cm<br>Gewicht: 2300g<br>Materialen: Rotan<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172852738<br>SKU: 871917285273",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126503485779",
+     "title": "Default Title",
+     "sku": "871917285273",
+     "price": "89.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278558769491",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d5ef0c25-2733-440f-a99e-ea7acb13932a_1200x1200_fill.jpg?v=1796031082"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278558802259",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dfee393b-58fe-4f92-aaa4-9a27f7746671_1200x1200_fill.jpg?v=1796031082"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278558835027",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/70b0d7eb-4a95-4f3b-9c32-167ddd13a0fc_1200x1200_fill.jpg?v=1796031082"
+     }
+    }
+   ]
+  }
+ }
+}

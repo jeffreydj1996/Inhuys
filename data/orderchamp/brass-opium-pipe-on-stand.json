@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180338708819",
+  "handle": "brass-opium-pipe-on-stand",
+  "title": "Brass Opium Pipe On Stand",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:07Z",
+  "totalInventory": 1,
+  "descriptionHtml": "The Brass Opium Pipe On Stand is a striking decorative piece that blends metal craftsmanship with cultural storytelling. Handcrafted in brass it rests on a refined base that allows it to be displayed like an object of art. Its presence brings a sense of curiosity and history to your living room shelf, workspace or display cabinet.At Pole to Pole we curate pieces that evoke emotions and spark conversations while fitting smoothly into diverse interiors. The Brass Opium Pipe On Stand does just that. Its bronze tones and subtle design work beautifully with wood, stone or ceramic surroundings and adds a layer of intrigue to minimalist or eclectic settings.This object is perfect as a centerpiece on a console table or as an accent on a bookcase. It bridges heritage and modern interiors seamlessly and gives rooms a distinctive focal point without overwhelming the space. The careful detailing and material quality reflect purposeful design and lasting value.Whether placed among books and plants or paired with art objects this piece helps create an atmosphere of depth and texture. The Brass Opium Pipe On Stand is more than a decorative object — it’s a timeless collectible that adds sophistication and meaning to your home.<br>Breedte: 90cm<br>Hoogte: 27cm<br>Lengte: 90cm<br>Gewicht: 2g<br>kleuren: Zwart<br>Materialen: Hout, Keramiek, Steen, Metaal<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532069<br>SKU: 871974353206",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126502699347",
+     "title": "Default Title",
+     "sku": "871974353206",
+     "price": "349.95",
+     "inventoryQuantity": 1,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278556836179",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7e619381-8767-48b2-adb6-8f7a03f35615_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278556868947",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/aa8b817c-6533-4e79-a91b-213f1b44e08f_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278556901715",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/48551845-5fee-4fa0-9a75-28425794a498_1200x1200_fill.jpg?v=1796031069"
+     }
+    }
+   ]
+  }
+ }
+}

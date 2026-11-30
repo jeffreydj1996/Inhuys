@@ -1,0 +1,260 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180335694163",
+  "handle": "atlas-rotating-chair",
+  "title": "Atlas Rotating Chair",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:42Z",
+  "totalInventory": 400,
+  "descriptionHtml": "The Atlas Rotating Chair by Pole to Pole is designed for those who appreciate comfort without compromising on style. Combining soft, inviting shapes with refined details, this chair effortlessly bridges timeless elegance and contemporary living.<br>What makes the Atlas Chair truly special is its exceptional seating comfort. The generously upholstered seat is equipped with spring pocket technology, providing superior support and resilience. Combined with its thick cushioning and embracing backrest, the chair offers a seating experience that feels luxurious from the very first moment and remains comfortable even during long dinners or extended conversations.<br>The swivel function adds a practical and dynamic element to the design, allowing effortless movement while maintaining the chair's elegant appearance. Whether used around a dining table, in a hospitality setting, or as an accent chair, the Atlas adapts naturally to its surroundings.<br>Its elegant brass-colored base adds a sophisticated finishing touch. The combination of the warm metallic frame and the softly curved silhouette creates a balanced design that feels both contemporary and timeless. Inspired by the glamour of classic interiors and reinterpreted for modern homes, the Atlas Chair blends seamlessly into a variety of design styles.<br>At Pole to Pole, we create furniture inspired by global lifestyles and evolving interior trends. The Atlas Rotating Chair reflects this philosophy perfectly, offering comfort, elegance, and versatility in one beautifully crafted design.<br>kleuren: Bruin<br>Materialen: Metaal, Messing<br>merk: Pole To Pole<br><br>color: Maze Beige:<br>Breedte: 67cm<br>Hoogte: 77cm<br>Lengte: 64cm<br>Gewicht: 13300.00g<br>EAN/streepjescode: 8721606520144<br>SKU: 872160652014<br><br>color: Maze Brown:<br>Breedte: 67cm<br>Hoogte: 77cm<br>Lengte: 64cm<br>Gewicht: 13300.00g<br>EAN/streepjescode: 8721606520151<br>SKU: 872160652015<br><br>color: Tan:<br>Breedte: 67cm<br>Hoogte: 77cm<br>Lengte: 64cm<br>Gewicht: 13300.00g<br>EAN/streepjescode: 8721606520120<br>SKU: 872160652012<br><br>color: Umber:<br>Breedte: 67cm<br>Hoogte: 77cm<br>Lengte: 64cm<br>Gewicht: 13300.00g<br>EAN/streepjescode: 8721606520137<br>SKU: 872160652013",
+  "options": [
+   {
+    "name": "color",
+    "optionValues": [
+     {
+      "name": "Maze Beige"
+     },
+     {
+      "name": "Maze Brown"
+     },
+     {
+      "name": "Tan"
+     },
+     {
+      "name": "Umber"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126498210131",
+     "title": "Maze Beige",
+     "sku": "872160652014",
+     "price": "449.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Maze Beige"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126498242899",
+     "title": "Maze Brown",
+     "sku": "872160652015",
+     "price": "449.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Maze Brown"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126498275667",
+     "title": "Tan",
+     "sku": "872160652012",
+     "price": "449.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Tan"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126498308435",
+     "title": "Umber",
+     "sku": "872160652013",
+     "price": "449.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Umber"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278551069011",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/45ab6a3c-267e-4941-bb79-caf6c1501006_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551101779",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/811e2c3f-3e8f-4851-8240-2ca002850583_1200x1200_fill.png?v=1796031045"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551134547",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4c49fa2b-5d13-47d9-8d71-9c0c335dcb89_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551167315",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/66f4ffe2-310d-44cc-879f-6b77f8fda383_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551200083",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/696173bb-cac4-41af-91d0-b98f5b79e506_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551232851",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/771c03fe-74c9-4743-89e6-80323f82c255_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551265619",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6d7d3091-f320-4084-a8c8-1da598017766_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551298387",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6501d655-fb38-4bfe-be1a-d4037361cb96_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551331155",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e4ea1938-6e3e-4a83-a228-f44c5869ba9b_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551363923",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/91472f1f-cf4b-406f-aa63-e80d80dfd4f4_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551396691",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8a888cb1-b515-41e1-9240-5b0afcbd51a8_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551429459",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/639ee9e8-1ad7-4a43-a6f8-40f593947d9e_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551462227",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/47920bf1-686d-453a-9f22-e6f32161b5e5_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551494995",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a558da3c-e9e2-4a60-bd53-0c908d771e2d_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551527763",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ca859917-8c13-47e7-b591-dff39af58ae6_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551560531",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/41bc5853-4967-4be4-ac26-b2b6c114011d_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551593299",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b83d1994-7947-4d56-90a9-dd0ea33eadef_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551626067",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/0854aa45-6ecb-4ac0-85b8-2667acceac1a_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551658835",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/aade9cd4-d770-450f-ab1c-8b55323d7fc6_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551691603",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/88e2e595-020a-460e-a5e2-6e6ea4601706_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551724371",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6056ab4f-1162-4614-8c29-3e094815fecb_1200x1200_fill.jpg?v=1796031044"
+     }
+    }
+   ]
+  }
+ }
+}

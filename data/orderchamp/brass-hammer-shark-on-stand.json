@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180334154067",
+  "handle": "brass-hammer-shark-on-stand",
+  "title": "Brass Hammer Shark On Stand",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:30Z",
+  "totalInventory": 0,
+  "descriptionHtml": "The Brass Hammer Shark On Stand XXL is a statement piece that combines craftsmanship and bold design in perfect balance. Mounted on a sleek stand this oversized hammer shark model creates a dramatic touch wherever it is placed. Its sculptural silhouette adds depth and interest to living rooms lounges or workspaces without demanding attention.At Pole to Pole we believe decorative pieces should inspire connection and conversation while staying versatile enough to match different tastes. The Brass Hammer Shark On Stand XXL achieves this with its strong presence yet refined execution. It suits eclectic interiors where it blends with natural textures metals and art objects and also brings dynamic contrast in minimalist settings.This piece works equally well on a console in an entry hall a shelf in the living area or even as a focal point in a study. It adds warmth and visual intrigue without feeling out of place. Because the design is timeless yet distinctive the Brass Hammer Shark On Stand XXL will remain a captivating addition for years to come.<br>Breedte: 110cm<br>Hoogte: 58cm<br>Lengte: 50cm<br>Gewicht: 8520g<br>kleuren: Goud<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532403<br>SKU: 871974353240",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126496702803",
+     "title": "Default Title",
+     "sku": "871974353240",
+     "price": "1249.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278546350419",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/238d42ae-0825-4574-91aa-c4ceaab9ec5c_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546383187",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a09ba378-9e37-4d19-a287-65c38dc338de_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546415955",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/86934640-7af5-4360-b5de-22fba5e150a0_1200x1200_fill.jpg?v=1796031033"
+     }
+    }
+   ]
+  }
+ }
+}

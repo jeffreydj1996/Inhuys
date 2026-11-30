@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180334350675",
+  "handle": "brass-hanging-fatima-hand-xl",
+  "title": "Brass Hanging Fatima Hand XL",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:31Z",
+  "totalInventory": 8,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 29cm<br>Hoogte: 29cm<br>Lengte: 4cm<br>Gewicht: 1000g<br>kleuren: Goud<br>Materialen: Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172857757<br>SKU: 871917285775",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126497128787",
+     "title": "Default Title",
+     "sku": "871917285775",
+     "price": "179.95",
+     "inventoryQuantity": 8,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278547792211",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dfb25e46-52e0-4617-816b-6b345aecf0f8_1200x1200_fill.jpg?v=1796031034"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547824979",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ecadebea-31c6-4dd7-a2b0-34c294e1fbb8_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547857747",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a917d6e2-7af9-46fd-aade-1db37964f506_1200x1200_fill.jpg?v=1796031034"
+     }
+    }
+   ]
+  }
+ }
+}

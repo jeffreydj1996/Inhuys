@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180343198035",
+  "handle": "brass-door-handle-crocodile-set-of-2",
+  "title": "Brass Door Handle Crocodile Set of 2",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:56Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 15cm<br>Hoogte: 49cm<br>Lengte: 14cm<br>Gewicht: 3120g<br>kleuren: Goud, Goud<br>Materialen: Messing, Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532090<br>SKU: 871974353209",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126509416787",
+     "title": "Default Title",
+     "sku": "871974353209",
+     "price": "379.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278569419091",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/0afb1c69-6876-4dea-b577-0358280f37fd_1200x1200_fill.jpg?v=1796031118"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278569451859",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c0bb677d-d872-49e0-988f-7a22ea4972d1_1200x1200_fill.jpg?v=1796031118"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278569484627",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2cafdf7b-9794-491e-a519-4e3d99697078_1200x1200_fill.jpg?v=1796031118"
+     }
+    }
+   ]
+  }
+ }
+}

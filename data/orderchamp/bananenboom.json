@@ -1,0 +1,164 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180326125907",
+  "handle": "bananenboom",
+  "title": "Bananenboom",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:11Z",
+  "totalInventory": 133,
+  "descriptionHtml": "Haal de schoonheid van de tropen in je interieur met de Bananenboom 240 cm Kunstplant. Ontworpen met meerdere realistische stammen, extra grote bananenbladeren en zorgvuldig vervaardigde natuurlijke details, bootst deze premium kunstboom perfect het uiterlijk van een volwassen bananenplant na. Het weelderige groene blad, de authentieke bladtexturen en de subtiele kleurvariaties creëren een opmerkelijk levensechte uitstraling die elke ruimte onmiddellijk transformeert.<br><br>Met een indrukwekkende hoogte van 240 cm is deze kunstmatige bananenboom een ​​spectaculair statement voor ruime woonkamers, kantoren, hotels, restaurants, showrooms, ontvangstruimtes en commerciële interieurs. De royale hoogte en volledige overkapping creëren een luxe tropische sfeer en vormen een aanvulling op moderne, Scandinavische, botanische en hedendaagse interieurstijlen.<br><br>In tegenstelling tot een echte bananenboom heeft deze kunstplant geen water, snoei of zonlicht nodig. Het blijft het hele jaar door prachtig groen en perfect gevormd zonder enig onderhoud. Het is vervaardigd uit materialen van topkwaliteit en is ontworpen voor langdurige duurzaamheid, terwijl het jarenlang zijn realistische uiterlijk behoudt.<br><br>De Bananenboom wordt geleverd in een stevige kwekerspot en kan eenvoudig in een decoratieve plantenbak geplaatst worden, zodat deze perfect bij uw interieur past. Of het nu wordt weergegeven als een prachtig op zichzelf staand middelpunt of gecombineerd met andere kunstplanten, het brengt warmte, frisheid en exotische elegantie in elke kamer.<br>kleuren: Groen<br>Materialen: Plastic<br>merk: Pole To Pole<br><br>Maat: 120 cm:<br>Hoogte: 120cm<br>Gewicht: 2050g<br>EAN/streepjescode: 8719743533790<br>SKU: 871974353379<br><br>Maat: 180 cm:<br>Hoogte: 120cm<br>Gewicht: 5150g<br>EAN/streepjescode: 8719743533806<br>SKU: 871974353380<br><br>Maat: 240 cm:<br>Hoogte: 120cm<br>Gewicht: 12400.00g<br>EAN/streepjescode: 8719743533813<br>SKU: 871974353381",
+  "options": [
+   {
+    "name": "Maat",
+    "optionValues": [
+     {
+      "name": "120 cm"
+     },
+     {
+      "name": "180 cm"
+     },
+     {
+      "name": "240 cm"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126484709715",
+     "title": "120 cm",
+     "sku": "871974353379",
+     "price": "119.95",
+     "inventoryQuantity": 92,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "120 cm"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126484742483",
+     "title": "180 cm",
+     "sku": "871974353380",
+     "price": "224.95",
+     "inventoryQuantity": 32,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "180 cm"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126484775251",
+     "title": "240 cm",
+     "sku": "871974353381",
+     "price": "449.95",
+     "inventoryQuantity": 9,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "240 cm"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278527377747",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8a42a741-348a-474c-8568-c6e47f57611e_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527410515",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e7eeacef-138d-40f0-a8c2-44969eae9055_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527443283",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a153ba0f-9ee0-4e0f-8f59-7bfb8062ea97_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527476051",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b4f1b540-9fd9-42ea-856e-adbafeef342d_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527508819",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c8a150ed-757d-4d66-b842-e8001fab9dba_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527541587",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/66606470-153d-4353-b9f0-381edbd0fd36_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527574355",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fd3dfeec-55c7-4c20-954e-91f21977114c_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527607123",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f4e418fa-05af-46bd-a484-5d89de18e22f_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527639891",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9dd37c20-a880-4c39-a26c-6be39a83ca26_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527672659",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e4233c5c-9ad7-49b6-bd74-9f3a7995533d_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527705427",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7e54ce97-68a9-48e2-874b-0191f482c815_1200x1200_fill.jpg?v=1796030953"
+     }
+    }
+   ]
+  }
+ }
+}

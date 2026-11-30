@@ -1,0 +1,156 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180332974419",
+  "handle": "reizigers-palmboom",
+  "title": "Reizigers palmboom",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:16Z",
+  "totalInventory": 174,
+  "descriptionHtml": "Creëer een prachtig tropisch statement met de Travellers Palmboom 180 cm Kunstplant. Ontworpen met grote, elegante groene bladeren geïnspireerd op de iconische reizigerspalm, brengt deze indrukwekkende kunstboom een ​​frisse, luxueuze sfeer in elk interieur. Elk blad heeft realistische texturen, natuurlijke nerven en subtiele kleurvariaties, waardoor de plant een authentieke uitstraling krijgt die bijna niet van echt te onderscheiden is. Met een hoogte van 180 cm is deze kunstplant perfect voor het creëren van hoogte en visuele impact in woonkamers, kantoren, hotels, restaurants, ontvangstruimtes en commerciële ruimtes. Het sierlijke silhouet maakt het tot een prachtig decoratief stuk dat past bij moderne, Scandinavische, eigentijdse en tropische interieurs. In tegenstelling tot natuurlijke planten heeft de Travellers Palm Tree geen water, snoei of zonlicht nodig. Het blijft het hele jaar door weelderig en levendig en vereist vrijwel geen onderhoud. Deze kunstplant is gemaakt van hoogwaardige materialen en is ontworpen voor langdurige schoonheid en duurzaamheid. De plant wordt geleverd in een stevige kwekerijpot en kan eenvoudig in een decoratieve plantenbak worden geplaatst, zodat hij perfect bij uw interieurstijl past. Of u hem nu op zichzelf laat staan ​​of in combinatie met andere kunstplanten, de Travellers Palm Tree creëert direct een gastvrije en verfijnde tropische sfeer.<br>kleuren: Groen<br>Materialen: Plastic<br>merk: Pole To Pole<br><br>Maat: 90 cm:<br>Hoogte: 120cm<br>Gewicht: 1500g<br>EAN/streepjescode: 8719743533837<br>SKU: 871974353383<br><br>Maat: 150 cm:<br>Hoogte: 120cm<br>Gewicht: 4050g<br>EAN/streepjescode: 8719743533844<br>SKU: 871974353384<br><br>Maat: 180 cm:<br>Hoogte: 120cm<br>Gewicht: 6850g<br>EAN/streepjescode: 8719743533851<br>SKU: 871974353385",
+  "options": [
+   {
+    "name": "Maat",
+    "optionValues": [
+     {
+      "name": "90 cm"
+     },
+     {
+      "name": "150 cm"
+     },
+     {
+      "name": "180 cm"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126494998867",
+     "title": "90 cm",
+     "sku": "871974353383",
+     "price": "69.95",
+     "inventoryQuantity": 120,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "90 cm"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126495031635",
+     "title": "150 cm",
+     "sku": "871974353384",
+     "price": "164.95",
+     "inventoryQuantity": 28,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "150 cm"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126495064403",
+     "title": "180 cm",
+     "sku": "871974353385",
+     "price": "299.95",
+     "inventoryQuantity": 26,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "180 cm"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278543171923",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a703aaaf-e45e-4989-9ef6-1e011e6936ad_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543204691",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b61f0e90-da57-42f5-9348-cfebbf5cc303_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543237459",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a04909b1-9c66-4528-b0e9-8e58e279fa44_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543270227",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d67f6011-959a-400c-b2b8-073a7cf513a7_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543302995",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e35e52d2-6faa-4bd3-b485-a334c5aef012_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543335763",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4e5daf3d-1c21-4a8d-a226-b78de29fd904_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543368531",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5d720cf3-b113-4526-8c1e-fe08d05d5c0e_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543401299",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3c674332-36e2-45df-8dce-2373da5199a2_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543434067",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5a54ccdb-786b-4a1e-a9fd-c4b970cb15ef_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278543466835",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/26f73c88-b235-4a22-a254-b6b8d7b7d81b_1200x1200_fill.jpg?v=1796031019"
+     }
+    }
+   ]
+  }
+ }
+}

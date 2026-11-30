@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180344574291",
+  "handle": "urban-chique-side-table-ceramic-marble-walnut-veneer",
+  "title": "Urban Chique Side Table Ceramic Marble / Walnut Veneer",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:32:11Z",
+  "totalInventory": 10,
+  "descriptionHtml": "The Urban Chique Side Table Ceramic Marble / Walnut Veneer is a refined blend of natural materials and minimalist design.The smooth ceramic marble surface, enriched with delicate veining, rests on a walnut veneer base, creating a harmonious contrast between sophistication and organic warmth.Its soft, rounded lines give it a sculptural presence while remaining understated and versatile.At Pole to Pole, we believe in design that balances form and function.The Urban Chique Side Table is compact yet striking, offering a calm aesthetic that integrates seamlessly into different settings—whether as a standalone accent piece or paired with larger tables in a layered arrangement.Its timeless look ensures it will remain a valued part of your interior for years to come.Perfect for placing next to a sofa, armchair, or bed, the Urban Chique Side Table Ceramic Marble / Walnut Veneer brings elegance and functionality to any corner of the home.<br>Breedte: 130cm<br>Hoogte: 72cm<br>Lengte: 130cm<br>Gewicht: 35g<br>kleuren: Wit<br>Materialen: Hout, Keramiek, Steen, Marmeren<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532151<br>SKU: 871974353215",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126511743315",
+     "title": "Default Title",
+     "sku": "871974353215",
+     "price": "699.95",
+     "inventoryQuantity": 10,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278572695891",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/13690a0a-04e5-4b69-a8e4-8fd1b7e833c7_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278572728659",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/23ad935f-2f7f-4405-b77a-a7e6c8f084af_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278572761427",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dac3877a-ea9f-4a1f-8ba5-3878e4115a80_1200x1200_fill.jpg?v=1796031132"
+     }
+    }
+   ]
+  }
+ }
+}

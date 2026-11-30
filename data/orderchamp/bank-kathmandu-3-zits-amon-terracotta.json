@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447093268819",
+  "handle": "bank-kathmandu-3-zits-amon-terracotta",
+  "title": "Bank Kathmandu 3 zits Amon Terracotta",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Banken",
+  "createdAt": "2026-02-23T09:32:52Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm bank die rust brengt in je woonkamer comfortabel, royaal en ontworpen om lang mee te gaan. Het geheel voelt rustig en modern aan, in terracotta tinten met hout. Fijn voor wie houdt van een interieur dat klopt in detail: geïnspireerd door de serene landschappen en het rijke culturele erfgoed van kathmandu, brengt deze bank amon een vleugje exotische elegantie in uw huis.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de terracotta tint en de hoogwaardige afwerking passen bij een modern, luxe interieur. Door de rustige lijnen werkt hij perfect als ankerpunt in de woonkamer.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093215928659",
+     "title": "Default Title",
+     "sku": "871917285956",
+     "price": "1910.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871261364563",
+     "alt": "Bank Kathmandu 3 zits Amon Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/09e0c911-b5dd-4931-b33e-811621622a4b_1200x1200_fill.jpg?v=1771839176"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871261397331",
+     "alt": "Bank Kathmandu 3 zits Amon Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bdfe3e82-d60b-4eca-add3-e3cd7be04471_1200x1200_fill.jpg?v=1771839176"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871261430099",
+     "alt": "Bank Kathmandu 3 zits Amon Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/55ca410e-9b4b-48b0-9860-774c0aaa3671_1200x1200_fill.jpg?v=1771839176"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871261462867",
+     "alt": "Bank Kathmandu 3 zits Amon Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a1f6e24c-6137-4f4c-9d62-3edf5ff5125c_1200x1200_fill.jpg?v=1771839175"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871261495635",
+     "alt": "Bank Kathmandu 3 zits Amon Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a256c09d-21f5-4351-8140-7b67185c3780_1200x1200_fill.jpg?v=1771839175"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871261528403",
+     "alt": "Bank Kathmandu 3 zits Amon Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b1b7937a-70e1-4251-b60b-b67071a20e9c_1200x1200_fill.jpg?v=1771839175"
+     }
+    }
+   ]
+  }
+ }
+}

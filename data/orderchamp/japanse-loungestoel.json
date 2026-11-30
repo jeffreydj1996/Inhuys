@@ -1,0 +1,252 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180335628627",
+  "handle": "japanse-loungestoel",
+  "title": "Japanse loungestoel",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:42Z",
+  "totalInventory": 422,
+  "descriptionHtml": "Voortbouwend op het succes van onze geliefde Japandi Chair, is de Japandi Lounge Chair van Pole to Pole ontworpen voor comfort en rust. Het neemt de kenmerkende mix van Japanse eenvoud en Scandinavische warmte en vertaalt dit in een loungevriendelijke vorm die je uitnodigt om te vertragen en te genieten van de omgeving. Met zijn ontspannen proporties en prachtig uitgebalanceerd silhouet biedt de loungeversie een meer omhullende zitplaats die comfortabel en toch verfijnd aanvoelt. Of u hem nu in uw woonkamer plaatst om 's avonds te ontspannen, in een slaapkamerhoek om rustig te lezen, of rond een lage eettafel voor ontspannen maaltijden, hij past zich moeiteloos aan en voegt een gevoel van rust toe aan uw ruimte. Het ontwerp weerspiegelt Pole to Pole's ethos van inspiratie halen uit wereldwijde verkenning. De vredige esthetiek weerspiegelt de rustige interieurs die in verschillende culturen te vinden zijn, waar doordacht design en het dagelijks leven samenkomen. De strakke lijnen en ingetogen vorm maken het tot een veelzijdig meubelstuk dat past bij verschillende interieurstijlen zonder deze te domineren. Comfort vormt de kern van de Japandi Lounge Chair. De uitnodigende zitting en ondersteunende rugleuning moedigen je aan om langer te blijven hangen en bevorderen momenten van verbinding, rust of eenvoudige contemplatie. Deze stoel is meer dan een zitplaats: het is een ruimte om te ontspannen, na te denken en te genieten van de rustigere momenten van het leven. Breng de geest van mondiaal design in uw huis met de Japandi Lounge Chair van Pole to Pole, waar minimalisme en comfort in perfecte harmonie naast elkaar bestaan.<br>kleuren: Bruin<br>merk: Pole To Pole<br><br>Kleur: Oatly:<br>Breedte: 54cm<br>Hoogte: 65cm<br>Lengte: 65cm<br>Gewicht: 7200g<br>EAN/streepjescode: 8721606520076<br>SKU: 872160652007<br><br>Kleur: Okura:<br>Breedte: 54cm<br>Hoogte: 65cm<br>Lengte: 65cm<br>Gewicht: 7200g<br>EAN/streepjescode: 8719743533141<br>SKU: 871974353314<br><br>Kleur: Bruinen:<br>Breedte: 54cm<br>Hoogte: 65cm<br>Lengte: 65cm<br>Gewicht: 7200g<br>EAN/streepjescode: 8719743533165<br>SKU: 871974353316<br><br>Kleur: Omber:<br>Breedte: 54cm<br>Hoogte: 65cm<br>Lengte: 65cm<br>Gewicht: 7200g<br>EAN/streepjescode: 8719743533158<br>SKU: 871974353315",
+  "options": [
+   {
+    "name": "Kleur",
+    "optionValues": [
+     {
+      "name": "Oatly"
+     },
+     {
+      "name": "Okura"
+     },
+     {
+      "name": "Bruinen"
+     },
+     {
+      "name": "Omber"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126498079059",
+     "title": "Oatly",
+     "sku": "872160652007",
+     "price": "279.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Oatly"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126498111827",
+     "title": "Okura",
+     "sku": "871974353314",
+     "price": "279.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Okura"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126498144595",
+     "title": "Bruinen",
+     "sku": "871974353316",
+     "price": "279.95",
+     "inventoryQuantity": 122,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Bruinen"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126498177363",
+     "title": "Omber",
+     "sku": "871974353315",
+     "price": "279.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Omber"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278550413651",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f42ce122-d5fb-4d61-8b75-eb4ed4ccd0df_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550446419",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/34d38cbc-78b3-451d-a241-ceda933a54ee_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550479187",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3a776ef6-6d8c-424e-86fa-5d5197be2d1c_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550511955",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ae7adbb4-cf43-4822-b588-59b16c7495d0_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550544723",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/46a6d392-c02a-4722-8d38-912a6ec97b19_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550577491",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ade784e9-d2a7-41ec-be4f-db6ceb84a8f9_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550610259",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/706f57cf-cfd0-4145-82cb-357b14c75942_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550643027",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c00210c5-1a2a-4409-9b98-65d8c4729582_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550675795",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f670ebbd-b002-4828-9545-fbd45d75563e_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550708563",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8aa3d225-2985-436d-95d2-b37a023d08da_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550741331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ef8949c2-aaa4-4027-a448-8a94733ad8c7_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550774099",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/414aa5d8-4d31-49b8-b9ba-bd1fceb35bc3_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550806867",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/25989635-0e50-4fe9-9ff0-07cc78efe6a2_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550839635",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a18b1343-636d-42e3-bca9-69c079b2adb2_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550872403",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fda355a6-df4d-4dd4-b7e2-4d25cf3218d5_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550905171",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6b292159-883a-40fe-ae81-a3041055e191_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550937939",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cb1bd479-ca01-438b-a63c-e79b7c1deca0_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550970707",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/df7a8dd3-6380-4212-a4a6-dd8fe5143e37_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551003475",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/26691bc4-31ec-41c0-bb19-5ab223d6f585_1200x1200_fill.jpg?v=1796031043"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551036243",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bc9bf8cb-ba71-49a6-a8e1-f40a34c9400a_1200x1200_fill.jpg?v=1796031043"
+     }
+    }
+   ]
+  }
+ }
+}

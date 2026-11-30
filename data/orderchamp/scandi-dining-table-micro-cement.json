@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180330189139",
+  "handle": "scandi-dining-table-micro-cement",
+  "title": "Scandi Dining Table Micro Cement",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:49Z",
+  "totalInventory": 7,
+  "descriptionHtml": "The Scandi Dining Table Micro Cement is made for interiors that embrace natural forms and timeless design.Its flowing silhouette and smooth micro cement finish create a clean, organic look that works beautifully in modern dining rooms and open living spaces.Whether styled with sleek chairs or paired with warm, textured pieces, this table becomes a welcoming centerpiece in your home.At Pole to Pole, we believe in design that balances form and function.The Scandi Dining Table adds presence without dominating the room, offering a calm aesthetic that adapts easily to different styles—from minimalist and modern to more layered and organic interiors.Its open form keeps the piece visually light, making it ideal for creating an inviting and relaxed atmosphere.This table reflects our philosophy of combining global inspiration with responsible choices.It’s designed for those who value both style and substance, and who want their dining space to reflect a conscious and well-curated lifestyle.Whether used for everyday family meals or as the central element of larger gatherings, the Scandi Dining Table Micro Cement provides both beauty and functionality.Pair it with natural textures, comfortable chairs, and soft lighting to create a dining space that feels complete, warm, and harmonious.<br>Breedte: 220cm<br>Hoogte: 76cm<br>Lengte: 220cm<br>Gewicht: 108g<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532120<br>SKU: 871974353212",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126490083667",
+     "title": "Default Title",
+     "sku": "871974353212",
+     "price": "1989.95",
+     "inventoryQuantity": 7,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278534553939",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1d2683ba-c85f-4efb-9e0e-3f2777ad9f29_1200x1200_fill.jpg?v=1796030991"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278534586707",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2bb208d3-051d-4688-b4b4-e23bf588c6e9_1200x1200_fill.jpg?v=1796030990"
+     }
+    }
+   ]
+  }
+ }
+}

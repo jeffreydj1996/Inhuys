@@ -1,0 +1,100 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180337070419",
+  "handle": "small-hay-bundle",
+  "title": "Small Hay Bundle",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:51Z",
+  "totalInventory": 1917,
+  "descriptionHtml": "This decoration by Pole to Pole is a testament to the brand's dedication to blending global craftsmanship with timeless design. Handcrafted by skilled artisans in Indonesia, this decorative piece embodies the essence of natural beauty and traditional artistry. Each plume is meticulously made, ensuring that no two are exactly alike, adding a unique touch to your home.​Designed to enhance various interior styles, this decoration brings an earthy elegance to any room. Its natural materials and handcrafted details create a warm, inviting atmosphere, making it a perfect addition to living rooms, bedrooms, or entryways. Whether used alone or as part of a curated display, this piece adds depth and character to your space.​Beyond its aesthetic appeal, this decoration reflects Pole to Pole's commitment to sustainability and ethical craftsmanship. By supporting artisans in Indonesia, the brand helps preserve traditional techniques and promotes fair trade practices. This commitment ensures that each piece is not only a beautiful addition to your home but also a meaningful one.​Its lightweight design allows for easy placement and repositioning, giving you the flexibility to style your space as desired.​Incorporate this decoration into your home and experience the fusion of artistry, sustainability, and timeless design. Let it illuminate your space with its natural beauty and handcrafted charm, creating an ambiance that is both inviting and sophisticated.<br>kleuren: Zwart<br>Materialen: Gras<br>merk: Pole To Pole<br><br>color: Natural:<br>Breedte: 3cm<br>Hoogte: 120cm<br>Lengte: 3cm<br>Gewicht: 80g<br>EAN/streepjescode: 8719743538030<br>SKU: 871974353803<br><br>color: Black:<br>Breedte: 3cm<br>Hoogte: 120cm<br>Lengte: 3cm<br>Gewicht: 80g<br>EAN/streepjescode: 8719743538047<br>SKU: 871974353804<br><br>color: Copper:<br>Breedte: 3cm<br>Hoogte: 120cm<br>Lengte: 3cm<br>Gewicht: 80g<br>EAN/streepjescode: 8719743538054<br>SKU: 871974353805",
+  "options": [
+   {
+    "name": "color",
+    "optionValues": [
+     {
+      "name": "Natural"
+     },
+     {
+      "name": "Black"
+     },
+     {
+      "name": "Copper"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126499619155",
+     "title": "Natural",
+     "sku": "871974353803",
+     "price": "9.95",
+     "inventoryQuantity": 591,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Natural"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126499651923",
+     "title": "Black",
+     "sku": "871974353804",
+     "price": "9.95",
+     "inventoryQuantity": 890,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Black"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126499684691",
+     "title": "Copper",
+     "sku": "871974353805",
+     "price": "9.95",
+     "inventoryQuantity": 436,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Copper"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278553231699",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/38bfc15c-ff92-4152-bcc2-5032c10ad371_1200x1200_fill.jpg?v=1796031053"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278553264467",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/747f18ed-9fe6-45f7-b00e-62b775c783ed_1200x1200_fill.jpg?v=1796031053"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278553297235",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/810b39c1-c8d6-4d9c-8851-71534b64fabd_1200x1200_fill.jpg?v=1796031053"
+     }
+    }
+   ]
+  }
+ }
+}

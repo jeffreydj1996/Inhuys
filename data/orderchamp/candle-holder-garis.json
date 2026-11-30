@@ -1,0 +1,84 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180341166419",
+  "handle": "candle-holder-garis",
+  "title": "Candle Holder Garis",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:34Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Introducing this ceramic candle holder by Pole to Pole, a harmonious blend of traditional craftsmanship and contemporary design. Handcrafted by skilled artisans in Indonesia, this candle holder reflects the brand's dedication to sourcing unique, ethically crafted items from around the world. Each piece is meticulously created using age-old techniques, ensuring that every holder is a testament to the rich cultural heritage and artistry of its makers.This candle holder is more than just a functional accessory; it's a versatile addition to any interior. Its organic form and minimalist design create a calming, earthy aesthetic, making it suitable for various decor styles. Whether placed in the living room, bedroom, or hallway, it brings both functionality and style to your space.Embracing the philosophy of Pole to Pole, this candle holder reflects a blend of traditional craftsmanship and contemporary design. The brand's journey from Rotterdam to various corners of the globe has led to the discovery of such unique pieces, each telling its own story. By incorporating this candle holder into your home, you're not just adding a decorative item; you're bringing a piece of global artistry into your living space.<br>merk: Pole To Pole<br><br>size: M:<br>Breedte: 11cm<br>Hoogte: 23cm<br>Lengte: 11cm<br>Gewicht: 1960g<br>EAN/streepjescode: 8719743534735<br>SKU: 871974353473<br><br>size: S:<br>Breedte: 11cm<br>Hoogte: 23cm<br>Lengte: 11cm<br>Gewicht: 1520g<br>EAN/streepjescode: 8719743534742<br>SKU: 871974353474",
+  "options": [
+   {
+    "name": "size",
+    "optionValues": [
+     {
+      "name": "M"
+     },
+     {
+      "name": "S"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126504730963",
+     "title": "M",
+     "sku": "871974353473",
+     "price": "29.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "M"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126504763731",
+     "title": "S",
+     "sku": "871974353474",
+     "price": "19.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "S"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278564307283",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f1276796-9d09-48d9-b696-beef93cc9f56_1200x1200_fill.jpg?v=1796031096"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278564340051",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7c2b1c45-61be-4c33-84f6-38cc7b4e6190_1200x1200_fill.jpg?v=1796031096"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278564372819",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/db145f8b-28cf-4eb9-b3e2-abab655dda37_1200x1200_fill.jpg?v=1796031096"
+     }
+    }
+   ]
+  }
+ }
+}

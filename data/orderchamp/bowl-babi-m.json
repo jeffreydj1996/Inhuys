@@ -1,0 +1,84 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447094251859",
+  "handle": "bowl-babi-m",
+  "title": "Bowl Babi M",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Accessoires",
+  "createdAt": "2026-02-23T09:33:52Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Fijn voor wie houdt van een interieur dat klopt in detail: de bowl babi m is een gegoten aluminium schaal met een organische vorm.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch die overal mooi tot z’n recht komt.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093220417875",
+     "title": "Default Title",
+     "sku": "871917285393",
+     "price": "43.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871274733907",
+     "alt": "Bowl Babi M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ee6b883e-552a-4244-8824-0bb3e6c1faa6_1200x1200_fill.jpg?v=1771839235"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871274766675",
+     "alt": "Bowl Babi M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8dd8414d-3cac-4815-9c41-4c88ff499cea_1200x1200_fill.jpg?v=1771839236"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871274799443",
+     "alt": "Bowl Babi M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e1acf72e-5460-4a5a-91f1-55db35dd69c8_1200x1200_fill.jpg?v=1771839235"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871274832211",
+     "alt": "Bowl Babi M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e5aa1187-7449-4591-b997-2814be96a9b5_1200x1200_fill.jpg?v=1771839234"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871274864979",
+     "alt": "Bowl Babi M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/85523024-330c-42db-a3a2-462e11c1b31b_1200x1200_fill.jpg?v=1771839235"
+     }
+    }
+   ]
+  }
+ }
+}

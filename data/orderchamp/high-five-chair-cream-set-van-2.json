@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447101329747",
+  "handle": "high-five-chair-cream-set-van-2",
+  "title": "High Five Chair Cream (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:41:27Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de high five eetstoel is vernoemd naar de surroundback gemaakt van vijf vingers. dit zeer stijlvolle ontwerp is ook uiterst comfortabel en een geweldige aanvull…</p><p><strong>Details</strong></p><ul><li>Gewicht: 0,01 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093254136147",
+     "title": "Default Title",
+     "sku": "871974353135",
+     "price": "399.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871377264979",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/99070026-96aa-4f23-8369-331a42bff2fa_1200x1200_fill.jpg?v=1771839690"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871377297747",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/17a5b85d-6727-498f-9889-ab0ed2591bc7_1200x1200_fill.jpg?v=1771839690"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871377330515",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fe6226e7-8f70-4487-b781-a239483dd3c6_1200x1200_fill.jpg?v=1771839690"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871377363283",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dbae5491-0a54-4f88-acb8-343cdcaac4b5_1200x1200_fill.jpg?v=1771839690"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871377396051",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e1e66c4c-71c8-410d-875f-82a021cdca4b_1200x1200_fill.jpg?v=1771839690"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871377428819",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/54c4da1c-a75e-49b6-af25-0b531e01a377_1200x1200_fill.jpg?v=1771839690"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871377461587",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9a811a88-9118-48ff-a015-4a0c709ad430_1200x1200_fill.jpg?v=1771839690"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871377494355",
+     "alt": "High Five Chair Cream (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/854f3cc2-d9b9-4ca7-ba4b-ff96fc0fe89a_1200x1200_fill.jpg?v=1771839690"
+     }
+    }
+   ]
+  }
+ }
+}

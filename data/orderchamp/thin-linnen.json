@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180334285139",
+  "handle": "thin-linnen",
+  "title": "Thin Linnen",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:30Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Crafted with care in Indonesia, this linen blanket combines the natural beauty of linen with exceptional craftsmanship. Lightweight and breathable, it offers a soft texture that is perfect for draping over a sofa, bed or as a stylish throw. The minimalist design and fine weave make it a versatile addition to any room.<br>Breedte: 200cm<br>Hoogte: 1cm<br>Lengte: 140cm<br>Gewicht: 920g<br>kleuren: Beige<br>Materialen: Linnen<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532762<br>SKU: 871974353276",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126496997715",
+     "title": "Default Title",
+     "sku": "871974353276",
+     "price": "149.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278547333459",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4a5c6ed3-a77d-431d-91f1-8caf8e80108f_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547366227",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/15684f63-b7d2-49f7-92be-b1111f0cba26_1200x1200_fill.jpg?v=1796031033"
+     }
+    }
+   ]
+  }
+ }
+}

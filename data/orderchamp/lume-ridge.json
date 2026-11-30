@@ -1,0 +1,196 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180341068115",
+  "handle": "lume-ridge",
+  "title": "Lume Ridge",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:34Z",
+  "totalInventory": 149,
+  "descriptionHtml": "De Lume Ridge Lamp S is een verfijnde tafellamp die textuur, elegantie en een zachte, natuurlijke esthetiek combineert. Deze lamp heeft een keramische voet met een subtiel geribbeld oppervlak, gecombineerd met een stoffen lampenkap die warmte toevoegt en het licht zachtjes verspreidt. De harmonieuze combinatie van materialen en texturen zorgt voor een rustige en uitnodigende sfeer in elk interieur.<br><br>Met zijn formaat van 26 x 26 x 42 cm is de Lume Ridge Lamp S ideaal om op een dressoir, nachtkastje, console of plank te plaatsen. De neutrale tinten en het tactiele ontwerp maken hem gemakkelijk te integreren in moderne, Scandinavische en tijdloze interieurs. De keramische voet zorgt voor stabiliteit en visuele diepte, terwijl de lampenkap een warme en comfortabele gloed uitstraalt.<br><br>Of u hem nu gebruikt als functionele verlichting of als decoratief accent, de Lume Ridge Lamp S voegt zachtheid, textuur en ingetogen elegantie toe aan uw huis. Een perfecte keuze voor wie sfeerverlichting met een verfijnde en eigentijdse uitstraling waardeert.<br>kleuren: Beige<br>Materialen: Keramiek<br>merk: Pole To Pole<br><br>Maat: S:<br>Breedte: 26cm<br>Hoogte: 42cm<br>Lengte: 26cm<br>Gewicht: 3500g<br>EAN/streepjescode: 8719743533622<br>SKU: 871974353362<br><br>Maat: L:<br>Breedte: 26cm<br>Hoogte: 42cm<br>Lengte: 26cm<br>Gewicht: 1300g<br>EAN/streepjescode: 8719743533639<br>SKU: 871974353363<br><br>Maat: XL:<br>Breedte: 26cm<br>Hoogte: 42cm<br>Lengte: 26cm<br>Gewicht: 5000g<br>EAN/streepjescode: 8719743533646<br>SKU: 871974353364",
+  "options": [
+   {
+    "name": "Maat",
+    "optionValues": [
+     {
+      "name": "S"
+     },
+     {
+      "name": "L"
+     },
+     {
+      "name": "XL"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126504796499",
+     "title": "S",
+     "sku": "871974353362",
+     "price": "89.95",
+     "inventoryQuantity": 63,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "S"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126504829267",
+     "title": "L",
+     "sku": "871974353363",
+     "price": "109.95",
+     "inventoryQuantity": 53,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "L"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126504862035",
+     "title": "XL",
+     "sku": "871974353364",
+     "price": "279.95",
+     "inventoryQuantity": 33,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "XL"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278562799955",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/341b0bfd-d5ae-4395-a55a-490476f24cf2_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278562832723",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5a2bff2d-7331-4920-b13e-736264e9101d_1200x1200_fill.jpg?v=1796031099"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278562865491",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2bb53dc1-9355-4a10-9058-33109c4ef00e_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278562898259",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/64d1fc1a-7629-4072-b218-2e3fd29c2f14_1200x1200_fill.jpg?v=1796031099"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278562931027",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4ee5f42d-18b7-40cb-8cf9-83bc63b76217_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278562963795",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b41c342c-c378-4494-a9b4-7a2463f11a17_1200x1200_fill.jpg?v=1796031098"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278562996563",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9f442dbb-33dd-4565-9533-e7a14fa074e7_1200x1200_fill.jpg?v=1796031098"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563029331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b7e2c893-561e-486c-9d8d-db2a41ab771d_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563062099",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/52747609-3c8f-4d2c-9ba8-464d0f19bfaf_1200x1200_fill.jpg?v=1796031098"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563094867",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/02c4d469-50d6-4a20-a3e0-e568ec646ed6_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563127635",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9e788e3f-3b6d-4db1-a067-8b38b32928f4_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563160403",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f2b294e8-3979-4d21-80d7-8f7dd577e1cd_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563193171",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7df789d5-10da-404b-8b10-14f9c2a6dc00_1200x1200_fill.jpg?v=1796031097"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563225939",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/72043261-7144-400c-8f48-25eeffea6425_1200x1200_fill.jpg?v=1796031098"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278563258707",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9ef360e3-95d8-4993-888b-37a66a9c4aa1_1200x1200_fill.jpg?v=1796031098"
+     }
+    }
+   ]
+  }
+ }
+}

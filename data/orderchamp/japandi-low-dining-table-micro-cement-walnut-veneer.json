@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180341199187",
+  "handle": "japandi-low-dining-table-micro-cement-walnut-veneer",
+  "title": "Japandi Low Dining Table Micro Cement / Walnut Veneer",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:34Z",
+  "totalInventory": 20,
+  "descriptionHtml": "The Japandi Low Dining Table Micro Cement / Walnut Veneer is designed for interiors that celebrate calm, balanced living.Drawing on Japandi principles — a harmonious fusion of Scandinavian simplicity and Japanese minimalism — this table combines a sleek micro cement surface with the richness of walnut veneer, bringing natural materials into everyday life.Unlike traditional dining tables, the low profile of this table invites a more relaxed way of gathering, encouraging slower moments and shared experiences around meals or conversation.It works beautifully with Japandi Lounge Chairs, making meals feel more intimate and creating a space that’s equally suited to dining, reading, or lingering with friends. The soft lines and earthy textures reflect the Japandi focus on simplicity, tranquility, and connection to nature.At Pole to Pole, we believe furniture should serve both form and function.This table’s minimalist yet warm aesthetic integrates seamlessly into modern, layered, or organic interiors, providing a serene focal point without overwhelming the room. Whether placed in a dining nook, open-plan space, or framed by natural textiles and plants, the Japandi Low Dining Table helps create a balanced, inviting setting that feels both intentional and at ease.<br>Breedte: 140cm<br>Hoogte: 65cm<br>Lengte: 140cm<br>Gewicht: 49g<br>Materialen: Hout<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743533202<br>SKU: 871974353320",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126505091411",
+     "title": "Default Title",
+     "sku": "871974353320",
+     "price": "1359.95",
+     "inventoryQuantity": 20,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278564405587",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4395b1a7-c82b-4492-865f-b7465d1641f6_1200x1200_fill.jpg?v=1796031096"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278564438355",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/92cb07be-20f4-48c6-8512-4de29c615ba5_1200x1200_fill.jpg?v=1796031096"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278564471123",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/71a54bd4-c26a-496b-9ca8-b215aed6c952_1200x1200_fill.jpg?v=1796031096"
+     }
+    }
+   ]
+  }
+ }
+}

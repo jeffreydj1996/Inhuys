@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180331401555",
+  "handle": "kom-shanghai-l",
+  "title": "Kom Shanghai L",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:02Z",
+  "totalInventory": 49,
+  "descriptionHtml": "De Bowl Shanghai weerspiegelt de balans tussen moderne stijl en traditioneel vakmanschap. Elke kom is handgemaakt met toewijding en vertelt een verhaal over kunstenaarschap, cultuur en verbinding. De subtiele rondingen en getextureerde afwerking geven het een uitstraling die elke ruimte naar een hoger niveau tilt, of het nu wordt gebruikt als displayobject, om te serveren of als interieurstyling. Bij Pole to Pole geloven we dat doordacht ontwerp begint met de handen die creëren. Deze schaal is het resultaat van een bewust proces waarbij erfgoed en hedendaags leven samenkomen. Het biedt meer dan esthetiek, het nodigt uit om te vertragen en de schoonheid van betekenisvolle, handgemaakte voorwerpen te waarderen. Plaats het op een eettafel, plank of console en laat het voor zichzelf spreken. De rustige elegantie past moeiteloos in een verscheidenheid aan stijlen, waardoor het een tijdloze toevoeging is aan elke kamer.<br>Breedte: 45cm<br>Hoogte: 10cm<br>Lengte: 45cm<br>Gewicht: 520g<br>Materialen: Rotan<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172856330<br>SKU: 871917285633",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126492836179",
+     "title": "Default Title",
+     "sku": "871917285633",
+     "price": "49.95",
+     "inventoryQuantity": 49,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278537765203",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/223897a6-c612-41eb-8c71-3a3e141e665c_1200x1200_fill.jpg?v=1796031007"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278537797971",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/355034b4-ea80-4f56-8f7d-1f542914770a_1200x1200_fill.jpg?v=1796031007"
+     }
+    }
+   ]
+  }
+ }
+}

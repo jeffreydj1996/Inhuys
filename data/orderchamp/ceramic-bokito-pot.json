@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180337496403",
+  "handle": "ceramic-bokito-pot",
+  "title": "Ceramic Bokito Pot",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:55Z",
+  "totalInventory": 10,
+  "descriptionHtml": "Discover the perfect fusion of global artistry and timeless design with this handcrafted pot by Pole to Pole.Created by skilled artisans in Indonesia, it reflects our mission to bring you ethically made, one of a kind pieces from around the world.Each pot is shaped and finished using traditional techniques, making it a unique expression of cultural heritage and craftsmanship.This pot is more than just a decorative piece, it's a subtle statement of style.Its organic form and refined texture offer a warm, natural presence that complements a wide range of interior styles, from minimalist to eclectic.Ideal for the living room, hallway, or bedroom, it stands beautifully on its own or alongside other collected treasures.True to Pole to Pole’s philosophy, this piece is the result of a journey, both physical and creative.Our travels from Rotterdam to remote corners of the globe have led us to discover artisans whose work tells a story.By choosing this pot, you bring home not just a design object, but a piece of that story, carefully crafted, globally inspired, and made to be treasured.<br>Breedte: 38cm<br>Hoogte: 34cm<br>Lengte: 38cm<br>Gewicht: 9020g<br>kleuren: Zwart, Zwart<br>Materialen: Keramiek, Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743534698<br>SKU: 871974353469",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126500241747",
+     "title": "Default Title",
+     "sku": "871974353469",
+     "price": "119.95",
+     "inventoryQuantity": 10,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278554313043",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/519ce734-cd6b-4e40-ba28-9ae32c9f2ed5_1200x1200_fill.jpg?v=1796031057"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278554345811",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1d168081-439c-45ed-beca-dbc412b37a29_1200x1200_fill.jpg?v=1796031057"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278554378579",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6b0aedda-ebc5-4459-83c7-32c8a2518933_1200x1200_fill.jpg?v=1796031058"
+     }
+    }
+   ]
+  }
+ }
+}

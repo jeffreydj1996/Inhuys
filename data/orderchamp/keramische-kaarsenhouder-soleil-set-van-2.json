@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447101067603",
+  "handle": "keramische-kaarsenhouder-soleil-set-van-2",
+  "title": "Keramische kaarsenhouder Soleil (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Accessoires",
+  "createdAt": "2026-02-23T09:41:01Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met keramiek. Fijn voor wie houdt van een interieur dat klopt in detail: de keramische kaarsenhouder soleil is een kaarsenhouder met een organische vorm.</p><p><strong>Details</strong></p><ul><li>Gewicht: 1,0 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch die overal mooi tot z’n recht komt.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093252989267",
+     "title": "Default Title",
+     "sku": "871917285360",
+     "price": "63.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871372874067",
+     "alt": "Keramische kaarsenhouder Soleil (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/eadab86a-865c-4216-abe2-0234a67036e7_1200x1200_fill.jpg?v=1771839664"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871372906835",
+     "alt": "Keramische kaarsenhouder Soleil (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b4b90399-efd7-4017-aec8-965bf5fbc97e_1200x1200_fill.jpg?v=1771839664"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871372939603",
+     "alt": "Keramische kaarsenhouder Soleil (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4f4f6ccf-294d-449e-85d7-a7a130f4d37f_1200x1200_fill.jpg?v=1771839664"
+     }
+    }
+   ]
+  }
+ }
+}

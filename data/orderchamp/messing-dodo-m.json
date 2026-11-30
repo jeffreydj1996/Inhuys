@@ -1,0 +1,100 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447095857491",
+  "handle": "messing-dodo-m",
+  "title": "Messing Dodo M",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Accessoires",
+  "createdAt": "2026-02-23T09:35:14Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met staal. Fijn voor wie houdt van een interieur dat klopt in detail: de brass dodo m is een handgemaakte bronzen dodo die zeer decoratief is.</p><p><strong>Details</strong></p><ul><li>Gewicht: 2,5 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch die overal mooi tot z’n recht komt.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093225464147",
+     "title": "Default Title",
+     "sku": "871917285322",
+     "price": "219.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871294886227",
+     "alt": "Messing Dodo M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/eb2659e1-41d7-4bfe-aeb3-4305fb490d22_1200x1200_fill.jpg?v=1771839318"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871294918995",
+     "alt": "Messing Dodo M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ab515fd6-4bfa-4435-8e8c-156ce41342ad_1200x1200_fill.jpg?v=1771839317"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871294951763",
+     "alt": "Messing Dodo M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e58f8fd3-2019-41de-9085-65f7223fb478_1200x1200_fill.jpg?v=1771839318"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871294984531",
+     "alt": "Messing Dodo M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3974a7f0-32e3-448a-a5ec-c4552bc09be6_1200x1200_fill.jpg?v=1771839317"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871295017299",
+     "alt": "Messing Dodo M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4fef4250-7e80-4456-9a33-ec0153f4850f_1200x1200_fill.jpg?v=1771839318"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871295050067",
+     "alt": "Messing Dodo M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e753fd19-ee41-411d-b582-226468a87748_1200x1200_fill.jpg?v=1771839318"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871295082835",
+     "alt": "Messing Dodo M InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f1cc2354-a13d-49ab-ab58-8761dbf69a23_1200x1200_fill.jpg?v=1771839318"
+     }
+    }
+   ]
+  }
+ }
+}

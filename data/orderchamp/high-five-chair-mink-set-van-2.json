@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447099232595",
+  "handle": "high-five-chair-mink-set-van-2",
+  "title": "High Five Chair Mink (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:39:24Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in mink tinten met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de high five eetstoel is vernoemd naar de surroundback gemaakt van vijf vingers. dit zeer stijlvolle ontwerp is ook uiterst comfortabel en een geweldige aanvull…</p><p><strong>Details</strong></p><ul><li>Gewicht: 0,01 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de minkkleurige tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093249941843",
+     "title": "Default Title",
+     "sku": "871974353126",
+     "price": "399.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871349674323",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/39882f75-4ad7-41ff-9602-50caaf099731_1200x1200_fill.jpg?v=1771839568"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871349707091",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2d01b535-cd4f-4ad0-ac9a-eb7d88ffefef_1200x1200_fill.jpg?v=1771839568"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871349739859",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d88b4166-1cea-41e8-89fd-41bf364c92c1_1200x1200_fill.jpg?v=1771839568"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871349772627",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f54d8c3c-c44e-4474-9858-44b573b55350_1200x1200_fill.jpg?v=1771839568"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871349805395",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9626f744-93dd-4faa-bcba-4b569ea7f3e6_1200x1200_fill.jpg?v=1771839568"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871349838163",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/13caacc1-af51-4c3b-977d-c80882269afc_1200x1200_fill.jpg?v=1771839568"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871349870931",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5057ec71-cfdf-4fd0-b2ff-4b8835ea4d48_1200x1200_fill.jpg?v=1771839568"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871349903699",
+     "alt": "High Five Chair Mink (set van 2) mink InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d5f61d71-5b62-435a-b1b0-8d1c073905b0_1200x1200_fill.jpg?v=1771839568"
+     }
+    }
+   ]
+  }
+ }
+}

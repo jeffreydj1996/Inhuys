@@ -1,0 +1,100 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180324454739",
+  "handle": "zonder-been",
+  "title": "Zonder been",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:57Z",
+  "totalInventory": 100,
+  "descriptionHtml": "Het Plancha One Seater Element van Pole to Pole vertegenwoordigt een nieuwe evolutie van onze originele Plancha Lounge Chair, waarbij het kenmerkende comfort zonder botten behouden blijft en tegelijkertijd volledige modulaire vrijheid wordt geïntroduceerd. De structuur is ontworpen zonder een stijf intern frame en past zich op natuurlijke wijze aan het lichaam aan, waardoor een ontspannen en ondersteunende zitervaring ontstaat die moeiteloos en intuïtief aanvoelt.<br><br>Wat het Plancha-systeem echt uniek maakt, is de innovatieve constructie zonder bot en de gecomprimeerde levering. Elk element wordt plat en vacuümgecomprimeerd in een compacte doos geleverd, waardoor het opmerkelijk eenvoudig is om trappen op te dragen, door smalle gangen of naar ruimtes waar traditionele zitbanken simpelweg niet bij kunnen. Eenmaal uitgepakt vereist het element geen montage, geen pompen en geen gereedschap. Open het eenvoudig, vouw het uit en laat het uitzetten. Binnen enkele ogenblikken krijgt de structuur zijn volledige vorm terug en verandert hij in een royaal lounge-element.<br><br>Het one-seater-element kan worden gebruikt als vrijstaande loungestoel of worden gecombineerd met andere Plancha-elementen om een ​​volledig modulaire bank te bouwen. Dankzij deze flexibiliteit kunt u uw zitopstelling vormgeven volgens uw ruimte en levensstijl, terwijl u de zachte, sculpturale identiteit van het oorspronkelijke ontwerp behoudt.<br><br>Geïnspireerd door ontspannen woonomgevingen die door reizen zijn ontdekt, weerspiegelt de Plancha-collectie een nieuwe generatie zitmeubelen. Lichtgewicht, aanpasbaar en moeiteloos comfortabel, het brengt vrijheid en eenvoud in moderne huizen.<br>Breedte: 95cm<br>Hoogte: 81cm<br>Lengte: 90cm<br>Gewicht: 11500.00g<br>kleuren: Beige<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532892<br>SKU: 871974353289",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126481236307",
+     "title": "Default Title",
+     "sku": "871974353289",
+     "price": "349.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278522102099",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a00e894b-268b-4d17-81d1-1c0de607b160_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278522134867",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/728a2497-6f4a-40d9-b6ae-942eaabf93e2_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278522167635",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/242e9da5-d1c7-439a-a5b8-f9efa4a0f99e_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278522200403",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b4877adc-37ff-4f0f-b299-0b974be32491_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278522233171",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bf4921b2-90da-4830-88f6-035847d4e6b0_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278522265939",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b91ecb7a-bffc-4aec-b078-b197fb44c7c5_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278522298707",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/256b436a-f686-4e2a-a554-d52220a61719_1200x1200_fill.jpg?v=1796030939"
+     }
+    }
+   ]
+  }
+ }
+}

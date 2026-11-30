@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180329566547",
+  "handle": "j83-shell-tower-on-stand",
+  "title": "J83 Shell Tower On Stand",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:41Z",
+  "totalInventory": 17,
+  "descriptionHtml": "This shell tower from Pole to Pole is more than just décor, it's a celebration of craftsmanship, travel, and timeless design. Rooted in our love for culture and connection, this piece brings the soul of faraway places into the comfort of your home.Each tower is carefully handcrafted using traditional techniques passed down through generations. The composition reflects our passion for blending nature’s finest materials with the unique artistry of makers from around the world. The result is a striking piece that adds warmth, depth, and meaning to your interior.The shell tower draws the eye and sparks curiosity. It's an invitation to slow down, reflect, and enjoy the beauty of handcrafted design.At Pole to Pole, we create pieces that tell a story, yours, ours, and the world's. The shell tower is a signature example: simple yet significant, global yet grounded. It’s design with purpose, made to inspire.<br>Breedte: 10cm<br>Hoogte: 52cm<br>Lengte: 9cm<br>Gewicht: 940g<br>kleuren: Wit, Wit<br>Materialen: Jute, Schelp<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172858105<br>SKU: 871917285810",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126489330003",
+     "title": "Default Title",
+     "sku": "871917285810",
+     "price": "49.95",
+     "inventoryQuantity": 17,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278533341523",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/68c6c01a-d2da-464e-b86e-077ba9bca368_1200x1200_fill.jpg?v=1796030984"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278533374291",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cb95924f-ed1c-4007-916e-17b06d260196_1200x1200_fill.jpg?v=1796030984"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278533407059",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/726f435b-44ad-43fc-8b88-30898490eb8b_1200x1200_fill.jpg?v=1796030984"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180327534931",
+  "handle": "ceramic-wall-decoration-star",
+  "title": "Ceramic Wall Decoration Star",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:23Z",
+  "totalInventory": 10,
+  "descriptionHtml": "Created by skilled artisans in Indonesia, this ceramic wall decoration from Pole to Pole reflects our mission to bring ethically made, one-of-a-kind pieces from around the world into your home. Each piece is shaped and finished using traditional techniques, making it a unique expression of cultural heritage and masterful craftsmanship.<br>More than just a wall accent, this decoration is a subtle statement of style. Its organic form and textured surface add depth and a calming presence, complementing interiors from minimalist to eclectic. Hang it in the living room, hallway, or bedroom alone or as part of a curated arrangement to create a striking, handcrafted focal point.<br>True to Pole to Pole’s philosophy, this piece represents a journey both physical and creative. From Rotterdam to remote corners of the globe, we seek out artisans whose work tells a story. By choosing this wall decoration, you’re not just bringing home a design object you’re welcoming a carefully crafted, globally inspired story to be treasured for years to come.<br>Breedte: 22cm<br>Hoogte: 22cm<br>Lengte: 4cm<br>Gewicht: 820g<br>Materialen: Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531420<br>SKU: 871974353142",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126486151507",
+     "title": "Default Title",
+     "sku": "871974353142",
+     "price": "29.95",
+     "inventoryQuantity": 10,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278530195795",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4072877a-b6ac-41e6-b5e8-da1eba8ac279_1200x1200_fill.jpg?v=1796030965"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530228563",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/15917bb1-9fbb-4a50-a2e0-fc7336784616_1200x1200_fill.jpg?v=1796030965"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530261331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cb368c9c-4ae9-426c-b183-e8698035d40a_1200x1200_fill.jpg?v=1796030965"
+     }
+    }
+   ]
+  }
+ }
+}

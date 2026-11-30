@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180329337171",
+  "handle": "beige",
+  "title": "Beige",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:40Z",
+  "totalInventory": 100,
+  "descriptionHtml": "The Dubrovnik Dining Table Ceramic Travertine is designed to bring refined style and everyday functionality to the heart of your home. Featuring a ceramic travertine tabletop and tableg, it captures the natural character and elegance of stone while providing a durable, low-maintenance surface suitable for daily use.<br>At Pole to Pole, we value furniture that balances aesthetics with practicality. The Dubrovnik Dining Table reflects this philosophy through its clean lines, carefully considered proportions, and premium material selection. The ceramic surface is resistant to everyday wear and easy to maintain, making it ideal for both family dining and entertaining guests.<br>Its contemporary design allows the table to integrate effortlessly into a variety of interior styles, from modern and minimalist spaces to warmer, more natural settings. The travertine-inspired finish adds texture and visual depth, creating a welcoming atmosphere without overwhelming the room.<br>Pair the Dubrovnik Dining Table Ceramic Travertine with your favorite Pole to Pole dining chairs to create a cohesive dining environment that combines comfort, durability, and timeless appeal. Designed to be enjoyed for years to come, it serves as a stylish gathering place for everyday moments and special occasions alike.<br>Breedte: 220cm<br>Hoogte: 76cm<br>Lengte: 100cm<br>Gewicht: 109100.00g<br>kleuren: Beige, Beige<br>Materialen: Keramiek, Steen<br>merk: Pole To Pole<br>EAN/streepjescode: 8721606520359<br>SKU: 872160652035",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126488969555",
+     "title": "Default Title",
+     "sku": "872160652035",
+     "price": "2495.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278532850003",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4a020832-98a5-4027-a0c9-0f6d34570205_1200x1200_fill.jpg?v=1796030981"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532882771",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e5f1b702-61b9-4c64-9fb7-5bc6fda00444_1200x1200_fill.jpg?v=1796030981"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532915539",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/444c26a4-f5b3-4116-a002-d3e3e0b3ce48_1200x1200_fill.jpg?v=1796030981"
+     }
+    }
+   ]
+  }
+ }
+}

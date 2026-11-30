@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447091794259",
+  "handle": "fjord-stoel-coco-set-van-2",
+  "title": "Fjord Stoel Coco (Set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:31:41Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in coco tinten met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de fjord chair is een stijlvolle en eigentijdse zitoptie die comfort, functionaliteit en een strak design combineert.</p><p><strong>Details</strong></p><ul><li>Gewicht: 0,01 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de coco kleurige tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093205311827",
+     "title": "Default Title",
+     "sku": "871917285721",
+     "price": "379.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871234953555",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8a478d13-b43d-4661-b18d-08ba586abe14_1200x1200_fill.jpg?v=1771839106"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871234986323",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4a907157-8041-45e4-a3e5-9641a1bcdf0a_1200x1200_fill.jpg?v=1771839104"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235019091",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/20c2c9ac-bdad-43d2-9cfb-b9a1c364af41_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235051859",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3c1e247a-1bb0-41c1-bf1e-6084efae9b4d_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235084627",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/949d9af8-86c3-4af1-9836-293f2c65891e_1200x1200_fill.jpg?v=1771839104"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235117395",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8ae0efaf-c498-447a-9f5e-c030c20c2de1_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235150163",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/21c34244-cd8b-44be-a0e9-115eba687f5b_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235182931",
+     "alt": "Fjord Stoel Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/af001573-d064-4f23-a0c6-d7d239f8972b_1200x1200_fill.jpg?v=1771839106"
+     }
+    }
+   ]
+  }
+ }
+}

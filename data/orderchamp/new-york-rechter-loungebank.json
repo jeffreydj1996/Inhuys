@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180344672595",
+  "handle": "new-york-rechter-loungebank",
+  "title": "New York rechter loungebank",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:32:11Z",
+  "totalInventory": 200,
+  "descriptionHtml": "De New York Right Lounge Sofa is ontworpen om zich aan u aan te passen. Of u nu de voorkeur geeft aan een compacte opstelling of een grotere opstelling, hiermee kunt u een bank samenstellen die past bij uw persoonlijke stijl en ruimte. Elk onderdeel sluit moeiteloos aan op andere onderdelen, waardoor u volledige controle heeft over de indeling. Het is een ideale oplossing voor flexibel wonen waarbij comfort en maatwerk hand in hand gaan.<br>kleuren: Beige<br>merk: Pole To Pole<br><br>Kleur: Beige:<br>Breedte: 102cm<br>Hoogte: 67cm<br>Lengte: 172cm<br>Gewicht: 38000.00g<br>EAN/streepjescode: 8719172858976<br>SKU: 871917285897<br><br>Kleur: Kokos:<br>Breedte: 102cm<br>Hoogte: 67cm<br>Lengte: 172cm<br>Gewicht: 38000.00g<br>EAN/streepjescode: 8719172858938<br>SKU: 871917285893",
+  "options": [
+   {
+    "name": "Kleur",
+    "optionValues": [
+     {
+      "name": "Beige"
+     },
+     {
+      "name": "Kokos"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126511907155",
+     "title": "Beige",
+     "sku": "871917285897",
+     "price": "1619.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Beige"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126511939923",
+     "title": "Kokos",
+     "sku": "871917285893",
+     "price": "1749.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Kokos"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278573121875",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5f95b760-88a0-4d11-b435-4b406fe4895d_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573154643",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fdbd71ed-25cb-45fb-8fa3-c5c53f5b89dd_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573187411",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7e95b7c1-4268-4bfe-9618-269b1cc261a2_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573220179",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/638aa4c2-567f-4ca6-99b2-6cceaaace20f_1200x1200_fill.jpg?v=1796031132"
+     }
+    }
+   ]
+  }
+ }
+}

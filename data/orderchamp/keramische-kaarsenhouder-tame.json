@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180324749651",
+  "handle": "keramische-kaarsenhouder-tame",
+  "title": "Keramische kaarsenhouder Tame",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:59Z",
+  "totalInventory": 80,
+  "descriptionHtml": "Maak kennis met deze keramische kandelaar van Pole to Pole, een harmonieuze mix van traditioneel vakmanschap en eigentijds design. Deze kandelaar is handgemaakt door bekwame ambachtslieden in Indonesië en weerspiegelt de toewijding van het merk aan het inkopen van unieke, ethisch vervaardigde items van over de hele wereld. Elk stuk is zorgvuldig gemaakt met behulp van eeuwenoude technieken, zodat elke houder een bewijs is van het rijke culturele erfgoed en de kunstzinnigheid van de makers. Deze kandelaar is meer dan alleen een functioneel accessoire; het is een veelzijdige toevoeging aan elk interieur. De organische vorm en het minimalistische ontwerp creëren een rustgevende, aardse esthetiek, waardoor hij geschikt is voor verschillende decorstijlen. Of hij nu in de woonkamer, slaapkamer of gang wordt geplaatst, hij brengt zowel functionaliteit als stijl in uw ruimte. Deze kandelaar omarmt de filosofie van Pole to Pole en weerspiegelt een mix van traditioneel vakmanschap en eigentijds design. De reis van het merk van Rotterdam naar verschillende uithoeken van de wereld heeft geleid tot de ontdekking van zulke unieke stukken, die elk hun eigen verhaal vertellen. Door deze kandelaar in uw huis te integreren, voegt u niet alleen een decoratief item toe; je brengt een stukje mondiaal kunstenaarschap in je woonruimte.<br>Breedte: 10cm<br>Hoogte: 23cm<br>Lengte: 10cm<br>Gewicht: 1040g<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172853568<br>SKU: 871917285356",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126481793363",
+     "title": "Default Title",
+     "sku": "871917285356",
+     "price": "29.95",
+     "inventoryQuantity": 80,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278523674963",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7b09ff83-8477-45b5-af28-9f697e961be5_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523707731",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/feab1804-ad9b-47a4-bd24-fe03842373f8_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523740499",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/210efd4e-02fe-457c-bbec-c2840e945b93_1200x1200_fill.jpg?v=1796030940"
+     }
+    }
+   ]
+  }
+ }
+}

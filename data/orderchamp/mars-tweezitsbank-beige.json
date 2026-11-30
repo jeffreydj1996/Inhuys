@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447092253011",
+  "handle": "mars-tweezitsbank-beige",
+  "title": "Mars tweezitsbank beige",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Banken",
+  "createdAt": "2026-02-23T09:31:57Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm bank die rust brengt in je woonkamer comfortabel, royaal en ontworpen om lang mee te gaan. Het geheel voelt rustig en modern aan, in beige tinten met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de tweezitsbank mars biedt een uitzonderlijk comfort dankzij de royaal gecapitonneerde zitting en rugleuning.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de beige tint en de hoogwaardige afwerking passen bij een modern, luxe interieur. Door de rustige lijnen werkt hij perfect als ankerpunt in de woonkamer.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093213274451",
+     "title": "Default Title",
+     "sku": "871917285523",
+     "price": "639.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871247503699",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5ba40a25-7b6b-44ac-9020-d3abcbdb704b_1200x1200_fill.jpg?v=1771839120"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871247536467",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7b15293a-98c5-48f0-ab99-d16ba9cfa51f_1200x1200_fill.jpg?v=1771839120"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871247569235",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6fe36dec-449c-4f96-a031-381cd27e2cc1_1200x1200_fill.jpg?v=1771839120"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871247602003",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4c38224b-97c2-4411-b46e-a8af08e69007_1200x1200_fill.jpg?v=1771839120"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871247634771",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c2c22491-d01a-4380-9158-766fe9bba904_1200x1200_fill.jpg?v=1771839121"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871247667539",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e8b4a25f-db2b-45a3-932a-4de55243e2ab_1200x1200_fill.jpg?v=1771839120"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871247700307",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ca88e6a4-8dcf-4a1f-869b-aeec20255555_1200x1200_fill.jpg?v=1771839121"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871247733075",
+     "alt": "Mars tweezitsbank beige beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e30df2f8-071e-40d4-b75d-1368de0c455e_1200x1200_fill.jpg?v=1771839120"
+     }
+    }
+   ]
+  }
+ }
+}

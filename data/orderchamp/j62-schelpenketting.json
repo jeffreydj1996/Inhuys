@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447103295827",
+  "handle": "j62-schelpenketting",
+  "title": "J62 schelpenketting",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Decoratie",
+  "createdAt": "2026-02-23T09:42:58Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met metaal. Fijn voor wie houdt van een interieur dat klopt in detail: omarm de essentie van indonesië met onze handgemaakte schaalketting, elegant weergegeven op een unieke metalen standaard.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: Natuurlijke vormen en de hoogwaardige afwerking geven een subtiele, luxe beach touch zonder ‘druk’ te worden.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093259510099",
+     "title": "Default Title",
+     "sku": "871917285690",
+     "price": "39.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871404265811",
+     "alt": "J62 schelpenketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/441cd7ae-7707-4624-b050-a0af005d0714_1200x1200_fill.jpg?v=1771839782"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871404298579",
+     "alt": "J62 schelpenketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ad998262-9456-4418-b3ea-feee9ae4b8e0_1200x1200_fill.jpg?v=1771839781"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871404331347",
+     "alt": "J62 schelpenketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4b4ea9f3-26f5-464d-bded-67ffc34eb168_1200x1200_fill.jpg?v=1771839782"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447101165907",
+  "handle": "oorfauteuil-coco-set-van-2",
+  "title": "Oorfauteuil Coco (Set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:41:09Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in coco tinten met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de wing stoel staat voor comfort. vernoemd naar de ondersteunende armleuningen.</p><p><strong>Details</strong></p><ul><li>Gewicht: 6,6 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de coco kleurige tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093253087571",
+     "title": "Default Title",
+     "sku": "871917285728",
+     "price": "439.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871374283091",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b47d0c96-c9b5-4ca7-8091-e41e983884d9_1200x1200_fill.jpg?v=1771839676"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871374315859",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/17dd8ab8-a6d0-4dd8-a056-86d62871a2f2_1200x1200_fill.jpg?v=1771839676"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871374348627",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fc29ae95-950b-46b9-82b8-f74bfc7ecf09_1200x1200_fill.jpg?v=1771839674"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871374381395",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/0de2228d-6e9b-4104-a764-b6bb8737c371_1200x1200_fill.jpg?v=1771839675"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871374414163",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e8c59f01-b5e3-4b9f-bc5a-344bf936a039_1200x1200_fill.jpg?v=1771839673"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871374446931",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1c372d48-079a-4b77-92e4-4a7f2c6726c8_1200x1200_fill.jpg?v=1771839676"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871374479699",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d411c32d-59f8-4619-b028-f8a9f4eda882_1200x1200_fill.jpg?v=1771839673"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871374512467",
+     "alt": "Oorfauteuil Coco (Set van 2) coco InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f3b1c542-3175-4a2c-961e-991f30183a0b_1200x1200_fill.jpg?v=1771839675"
+     }
+    }
+   ]
+  }
+ }
+}

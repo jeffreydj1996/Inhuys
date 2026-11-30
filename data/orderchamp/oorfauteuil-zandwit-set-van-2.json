@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447091925331",
+  "handle": "oorfauteuil-zandwit-set-van-2",
+  "title": "Oorfauteuil zandwit (Set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:31:46Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, met bouclé, hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de wing stoel staat voor comfort. vernoemd naar de ondersteunende armleuningen.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093205442899",
+     "title": "Default Title",
+     "sku": "871917285224",
+     "price": "359.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871236329811",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/48e09b8a-423d-4af6-a597-6ffc0b541313_1200x1200_fill.jpg?v=1771839109"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871236362579",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7d5b8936-1630-45e9-9416-ed35da560718_1200x1200_fill.jpg?v=1771839109"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871236395347",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/01ec0c69-88ba-40ea-af59-7bca6709b2d1_1200x1200_fill.jpg?v=1771839110"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871236428115",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/912a750c-4e93-4488-8052-634ec5591bd2_1200x1200_fill.jpg?v=1771839109"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871236460883",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/afcb51b9-8097-4e20-aad9-8c9f06f4e3dc_1200x1200_fill.jpg?v=1771839109"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871236493651",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2872f9cc-03ac-4141-8511-ff6a352c97c4_1200x1200_fill.jpg?v=1771839109"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871236526419",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a483c11a-21f7-4327-b749-90f50bedcce0_1200x1200_fill.jpg?v=1771839109"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871236559187",
+     "alt": "Oorfauteuil zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a0031f62-8950-4b63-813f-f133b30cea70_1200x1200_fill.jpg?v=1771839109"
+     }
+    }
+   ]
+  }
+ }
+}

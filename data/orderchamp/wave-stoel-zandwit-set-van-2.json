@@ -1,0 +1,100 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447091761491",
+  "handle": "wave-stoel-zandwit-set-van-2",
+  "title": "Wave stoel zandwit (Set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:31:41Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, met hout. Fijn voor wie houdt van een interieur dat klopt in detail: de wave stoel is vernoemd naar het prachtige weefpatroon in de omringende rugleuning.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093205279059",
+     "title": "Default Title",
+     "sku": "871974353838",
+     "price": "359.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871234724179",
+     "alt": "Wave stoel zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2c0dd536-7c89-4109-8a3f-bbb149350c8f_1200x1200_fill.jpg?v=1771839104"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871234756947",
+     "alt": "Wave stoel zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fa42a285-bada-42ab-8228-9489c9914212_1200x1200_fill.jpg?v=1771839104"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871234789715",
+     "alt": "Wave stoel zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ade700d3-1287-45dc-9879-c4eb57ca11f4_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871234822483",
+     "alt": "Wave stoel zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/59b944db-b661-46f7-8c8f-72614b1252fa_1200x1200_fill.jpg?v=1771839104"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871234855251",
+     "alt": "Wave stoel zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cabe6a5d-8171-469a-a225-bebb7046f369_1200x1200_fill.jpg?v=1771839104"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871234888019",
+     "alt": "Wave stoel zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6902af1d-4d11-4a8b-8698-9716eaac5a0b_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871234920787",
+     "alt": "Wave stoel zandwit (Set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a84020e4-daf6-4a67-9917-31b12ca86de7_1200x1200_fill.jpg?v=1771839104"
+     }
+    }
+   ]
+  }
+ }
+}

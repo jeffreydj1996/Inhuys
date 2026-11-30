@@ -1,0 +1,76 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180338774355",
+  "handle": "ceramic-vase-vuasu-b",
+  "title": "Ceramic Vase Vuasu B",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:07Z",
+  "totalInventory": 37,
+  "descriptionHtml": "The Ceramic Vase Vuasu is a bold sculptural piece that brings texture, movement, and artistic character to your interior. Crafted from ceramic, this vase features a layered, rippled surface inspired by natural formations, creating a dynamic and tactile appearance. Its expressive design makes it a striking decorative object, even when displayed without flowers.<br><br>With its size of 34.5 x 27.5 x 37 cm, the Vuasu vase is ideal for placing on a sideboard, console, or as a focal point on a table. The sculptural form adds depth and visual interest, while the ceramic finish gives it a refined yet earthy look. It blends effortlessly into modern, eclectic, and nature-inspired interiors, and creates a strong accent in minimalist spaces.<br><br>Whether styled with branches or displayed purely as a decorative object, the Ceramic Vase Vuasu adds texture, personality, and artistic expression to your home. A perfect choice for those who appreciate sculptural design with a contemporary and distinctive feel.<br>Breedte: 34.5cm<br>Hoogte: 37cm<br>Lengte: 34.5cm<br>Gewicht: 4g<br>kleuren: Beige, Beige<br>Materialen: Keramiek, Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743533370<br>SKU: 871974353337",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126502764883",
+     "title": "Default Title",
+     "sku": "871974353337",
+     "price": "199.95",
+     "inventoryQuantity": 37,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278557065555",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d3c96aa5-ea97-4c98-9698-9ec8ed1488e5_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278557098323",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/92329bb5-d977-465d-ba15-6f21f0f3a45c_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278557131091",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3790c0ef-3931-4165-8d04-320e577b5665_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278557163859",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/32ef851a-c7fa-4cd2-9e85-bf68b4d0bf91_1200x1200_fill.jpg?v=1796031069"
+     }
+    }
+   ]
+  }
+ }
+}

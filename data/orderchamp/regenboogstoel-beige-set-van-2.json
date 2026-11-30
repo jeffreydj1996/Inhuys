@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447090614611",
+  "handle": "regenboogstoel-beige-set-van-2",
+  "title": "Regenboogstoel Beige (Set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:31:06Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in beige tinten met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de rainbow stoel is ontworpen met zowel comfort als esthetiek in gedachten. de rainbow chair heeft een uniek en opvallend, op de regenboog geïnspireerd ontwerp.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de beige tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093202166099",
+     "title": "Default Title",
+     "sku": "871917285663",
+     "price": "479.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871222141267",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1a19b6bb-066e-4568-9f2e-189d8f29d3ac_1200x1200_fill.jpg?v=1771839069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871222174035",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/37a31dec-7d54-4f59-8a67-e1a1aa7915d6_1200x1200_fill.jpg?v=1771839069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871222206803",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dc653fd2-d666-4bed-9b0b-ca80894d4aa5_1200x1200_fill.jpg?v=1771839069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871222239571",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fc51874f-771d-4ac1-9029-b374bd6f55ee_1200x1200_fill.jpg?v=1771839070"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871222272339",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/149177e3-6b97-4038-b9da-4dca80750872_1200x1200_fill.jpg?v=1771839070"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871222305107",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f9cd45e6-42bc-4d98-b084-785f8c758876_1200x1200_fill.jpg?v=1771839069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871222337875",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/26c50abc-0406-4c25-95b8-2deb47511ed9_1200x1200_fill.jpg?v=1771839069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871222370643",
+     "alt": "Regenboogstoel Beige (Set van 2) beige InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/27b2d8ac-faef-42a2-85e7-70fe9b60cd69_1200x1200_fill.jpg?v=1771839070"
+     }
+    }
+   ]
+  }
+ }
+}

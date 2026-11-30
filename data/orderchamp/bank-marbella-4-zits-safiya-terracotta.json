@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447092941139",
+  "handle": "bank-marbella-4-zits-safiya-terracotta",
+  "title": "Bank Marbella 4 zits Safiya Terracotta",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Banken",
+  "createdAt": "2026-02-23T09:32:43Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm bank die rust brengt in je woonkamer comfortabel, royaal en ontworpen om lang mee te gaan. Het geheel voelt rustig en modern aan, in terracotta tinten met hout. Fijn voor wie houdt van een interieur dat klopt in detail: introductie van de marbella 4 zits een perfecte mix van elegantie en functionaliteit.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de terracotta tint en de hoogwaardige afwerking passen bij een modern, luxe interieur. Door de rustige lijnen werkt hij perfect als ankerpunt in de woonkamer.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093214355795",
+     "title": "Default Title",
+     "sku": "871917285976",
+     "price": "2390.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871258448211",
+     "alt": "Bank Marbella 4 zits Safiya Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a39f6b9a-2d87-43e6-844d-f9c721570abf_1200x1200_fill.jpg?v=1771839167"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871258480979",
+     "alt": "Bank Marbella 4 zits Safiya Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/37c4d9a3-f5a6-4aa3-8e4a-f958461e736e_1200x1200_fill.jpg?v=1771839166"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871258513747",
+     "alt": "Bank Marbella 4 zits Safiya Terracotta terracotta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f8e40455-50c5-4285-80ce-413ee82a15e3_1200x1200_fill.jpg?v=1771839166"
+     }
+    }
+   ]
+  }
+ }
+}

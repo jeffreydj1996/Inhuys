@@ -1,0 +1,76 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180327666003",
+  "handle": "mosaic-body",
+  "title": "Mosaic Body",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:24Z",
+  "totalInventory": 5,
+  "descriptionHtml": "The Glass Mosaic Body is a decorative object full of personality and craftsmanship. Carefully made with a detailed mosaic of glass pieces, this sculpture comes alive with vibrant color and movement. Each small tile catches the light differently, creating a playful surface that changes with your angle and lighting.Whether placed on a console, shelf or windowsill, the Glass Mosaic Body brings warmth and originality to your interior. It is more than decoration — it is a piece that invites attention and reflects creativity. The handmade quality is visible in every curve and in the precise placing of each piece of glass.At Pole to Pole we value objects that feel personal and well made. This sculpture fits that idea perfectly. It adds a spark to neutral interiors, pairs beautifully with wood, metal or stone, and makes an ideal gift for those who love original design and rich detail<br>Breedte: 38cm<br>Hoogte: 54cm<br>Lengte: 17cm<br>Gewicht: 2280g<br>kleuren: Meerkleurig<br>Materialen: Glas, Hout, Massief goud, Steen<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531956<br>SKU: 871974353195",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126486282579",
+     "title": "Default Title",
+     "sku": "871974353195",
+     "price": "99.95",
+     "inventoryQuantity": 5,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278530523475",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f732f5b6-4c3c-4fc3-a4f9-9da0ee679d08_1200x1200_fill.jpg?v=1796030966"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530556243",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/09421f8c-f0a1-47d8-ac97-ad836a1bd9b0_1200x1200_fill.jpg?v=1796030966"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530589011",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3f96375d-f426-4d65-b128-293c15ab6a10_1200x1200_fill.jpg?v=1796030966"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530621779",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e199f2a6-8cb0-4d01-bf88-6ea1fff9eeaf_1200x1200_fill.jpg?v=1796030966"
+     }
+    }
+   ]
+  }
+ }
+}

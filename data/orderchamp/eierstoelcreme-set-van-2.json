@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447099101523",
+  "handle": "eierstoelcreme-set-van-2",
+  "title": "Eierstoelcrème (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:39:19Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, met staal. Fijn voor wie houdt van een interieur dat klopt in detail: ontdek de perfecte balans tussen innovatief ontwerp en tijdloze elegantie met de eierstoel.</p><p><strong>Details</strong></p><ul><li>Gewicht: 6,0 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093249810771",
+     "title": "Default Title",
+     "sku": "871974353103",
+     "price": "319.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871348461907",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f85035b3-1d8b-4692-8446-925cbaa54f97_1200x1200_fill.jpg?v=1771839563"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871348494675",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/daf490fe-ecc5-4fa4-a45b-f4fca08e9644_1200x1200_fill.jpg?v=1771839563"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871348527443",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6ddb06b8-4dab-4012-b132-ae0743fd5659_1200x1200_fill.jpg?v=1771839563"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871348560211",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/69597b23-8322-4fad-84f9-ee64703a9d8d_1200x1200_fill.jpg?v=1771839563"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871348592979",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4dc09d5b-e2d6-44b0-9621-1dbf3372b3d3_1200x1200_fill.jpg?v=1771839563"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871348625747",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d8dafafa-b104-4cf3-901c-6dc86501151d_1200x1200_fill.jpg?v=1771839563"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871348658515",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d37cc0b1-fe84-4e02-a421-7be5c7b88890_1200x1200_fill.jpg?v=1771839563"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871348691283",
+     "alt": "Eierstoelcrème (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e72ab734-d997-4d5d-8774-1f26b7d50596_1200x1200_fill.jpg?v=1771839563"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447091827027",
+  "handle": "wave-stoel-zwart-set-van-2",
+  "title": "Wave stoel zwart (Set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:31:42Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in zwart tinten met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: de wave stoel is vernoemd naar het prachtige weefpatroon in de omringende rugleuning.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de zwarte tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093205344595",
+     "title": "Default Title",
+     "sku": "871974353839",
+     "price": "359.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871235248467",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b0d68356-a748-4323-b86e-2f47842e8ad9_1200x1200_fill.jpg?v=1771839106"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235281235",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f9f2d01d-b581-4ef5-b3b7-ef323d22b58c_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235314003",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e8c7b4a6-4fe5-463d-a67c-a04f2ab43790_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235346771",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e36ab1a8-3cb1-4c53-8562-99156e3d8f14_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235379539",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/61b0fc02-beb1-429d-8c94-b4d6c641638a_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235412307",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e49d9035-424f-4be8-9395-d3f531831ef8_1200x1200_fill.jpg?v=1771839107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235445075",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/24a3e9c7-1071-4bf6-b1c4-2c0cc838f389_1200x1200_fill.jpg?v=1771839107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235477843",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7a8ac35e-c236-4ba1-8743-a0310cce57ee_1200x1200_fill.jpg?v=1771839106"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235510611",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9faf788a-41a0-48f9-b791-00f6f9086f2f_1200x1200_fill.jpg?v=1771839105"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871235543379",
+     "alt": "Wave stoel zwart (Set van 2) zwart InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/224d745f-ef4b-4207-a2a0-1094c54b00e8_1200x1200_fill.jpg?v=1771839106"
+     }
+    }
+   ]
+  }
+ }
+}

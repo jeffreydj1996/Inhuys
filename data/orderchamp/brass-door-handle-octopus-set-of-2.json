@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180328616275",
+  "handle": "brass-door-handle-octopus-set-of-2",
+  "title": "Brass Door Handle Octopus Set of 2",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:33Z",
+  "totalInventory": 6,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 38cm<br>Hoogte: 25cm<br>Lengte: 4cm<br>Gewicht: 1760g<br>kleuren: Goud<br>Materialen: Messing, Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532045<br>SKU: 871974353204",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126488314195",
+     "title": "Default Title",
+     "sku": "871974353204",
+     "price": "349.95",
+     "inventoryQuantity": 6,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278532292947",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d99c0ce8-f9dc-40c3-a472-dcc52a1e595f_1200x1200_fill.jpg?v=1796030975"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532325715",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dc61b10d-f3f9-424c-82b6-73b938c38d1f_1200x1200_fill.jpg?v=1796030975"
+     }
+    }
+   ]
+  }
+ }
+}

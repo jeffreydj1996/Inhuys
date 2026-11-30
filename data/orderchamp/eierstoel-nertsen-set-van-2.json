@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11031555440979",
+  "handle": "eierstoel-nertsen-set-van-2",
+  "title": "Eierstoel nertsen (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-10-27T07:49:47Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Ontdek de perfecte balans tussen innovatief ontwerp en tijdloze elegantie met de eierstoel. De stoel is gemaakt van 3D-geprinte plastic voor precieze vorming en duurzaamheid en vervolgens zorgvuldig bekleed in premium stof voor een verfijnde afwerking.<br><br>Met bijpassende poedercoate stalen benen en ergonomische contouren is deze stoel ideaal voor woonkamers, kantoren of lounges. Verhoog uw ruimte met een zitervaring die geavanceerde technologie en klassieke stijl combineert.<br><br>Beschikbare kleuren:<br> Crème, karamel, nertsen en goud<br><br>Productgrootte:<br> Breedte: 45,5 cm<br> Diepte: 54,5 cm<br> Hoogte: 80 cm<br> Stoelhoogte: 47 cm<br> Stoelgewicht: 6 kg<br><br>Belangrijkste informatie:<br> Geschikt voor drop -verzending<br> Box -maat (2 stks): 69 x 44 x 54 cm<br> Doosgewicht (2 stks): 14,5 kg<br> Montage vereist<br> Originele verpakking 2 pc's / 1 dozen<br> Niet brandweer<br><br>Productmaterialen:<br> Stoel: plastic / schuim / stof<br> Benen: poedercoat Q195 staal<br>Breedte: 45.5cm<br>Hoogte: 80cm<br>Lengte: 54.5cm<br>Gewicht: 6000g<br>kleuren: Grijs<br>Materialen: Plastic, Schuim, Staal<br>merk: Pole To Pole<br>EAN/streepjescode: 871974353105<br>SKU: 8719743531055",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/55627542659411",
+     "title": "Default Title",
+     "sku": "8719743531055",
+     "price": "319.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/63330859876691",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d127aaf0-9d74-4f0b-8f4c-81261c8eb3de_1200x1200_fill.jpg?v=1793087390"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859909459",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8ff78294-38bb-49d7-a0af-5e8e501237f9_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859942227",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/931064c5-56f5-4fee-b49b-6a25ce4b101f_1200x1200_fill.jpg?v=1793087390"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859974995",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f277ad18-2f21-47c8-a036-1afa21e234b0_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330860007763",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3fbd7870-9423-4afb-b01b-66385f2cbc14_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330860040531",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/454ae729-3e63-4509-ab9a-6506b756faec_1200x1200_fill.jpg?v=1793087390"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330860073299",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/822d401b-ad1a-4a13-af7d-95bae4be8065_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330860106067",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c72ba22e-873b-4613-9f20-f67865c81614_1200x1200_fill.jpg?v=1793087389"
+     }
+    }
+   ]
+  }
+ }
+}

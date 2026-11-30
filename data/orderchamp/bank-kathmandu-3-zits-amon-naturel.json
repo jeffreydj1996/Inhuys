@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447093203283",
+  "handle": "bank-kathmandu-3-zits-amon-naturel",
+  "title": "Bank Kathmandu 3 zits Amon Naturel",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Banken",
+  "createdAt": "2026-02-23T09:32:50Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm bank die rust brengt in je woonkamer comfortabel, royaal en ontworpen om lang mee te gaan. Het geheel voelt rustig en modern aan, in naturel tinten met hout. Fijn voor wie houdt van een interieur dat klopt in detail: geïnspireerd door de serene landschappen en het rijke culturele erfgoed van kathmandu, brengt deze bank amon een vleugje exotische elegantie in uw huis.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de naturel tint en de hoogwaardige afwerking passen bij een modern, luxe interieur. Door de rustige lijnen werkt hij perfect als ankerpunt in de woonkamer.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093215732051",
+     "title": "Default Title",
+     "sku": "871917285955",
+     "price": "1910.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871260676435",
+     "alt": "Bank Kathmandu 3 zits Amon Naturel naturel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/69dfa9e6-781b-4f18-8331-b0e4545560c9_1200x1200_fill.jpg?v=1771839174"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871260709203",
+     "alt": "Bank Kathmandu 3 zits Amon Naturel naturel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/24d563ef-b20c-498a-bc4a-ad3a991e034d_1200x1200_fill.jpg?v=1771839173"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871260741971",
+     "alt": "Bank Kathmandu 3 zits Amon Naturel naturel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e4222850-3ddd-4a0f-9eee-383f7b21eb99_1200x1200_fill.jpg?v=1771839173"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871260774739",
+     "alt": "Bank Kathmandu 3 zits Amon Naturel naturel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/67ebbd2f-9424-4f9f-be89-b9341eba3675_1200x1200_fill.jpg?v=1771839174"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871260807507",
+     "alt": "Bank Kathmandu 3 zits Amon Naturel naturel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c1cecc24-f39e-4ed6-8bb0-c58204a71014_1200x1200_fill.jpg?v=1771839174"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871260840275",
+     "alt": "Bank Kathmandu 3 zits Amon Naturel naturel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/30ac317c-7899-4624-be0b-27912880a5ff_1200x1200_fill.jpg?v=1771839174"
+     }
+    }
+   ]
+  }
+ }
+}

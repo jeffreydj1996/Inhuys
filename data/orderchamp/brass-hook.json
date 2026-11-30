@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180322128211",
+  "handle": "brass-hook",
+  "title": "Brass Hook",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:32Z",
+  "totalInventory": 46,
+  "descriptionHtml": "Our brass collection is an ode to tradition, craftsmanship and connectedness.Each piece is handmade in Indonesia, where knowledge and technology have been passed down for generations.At Pole to Pole, we believe that design should tell the story of the maker and you can feel that in every detail of this collection.The collection was created out of respect for people, craftsmanship and the environment.Each item exudes authenticity, with visible handmade details and a warm appearance.From decorative accents to practical objects: each piece brings character and worldly charm into your home.The natural finish and unique design make each object special. This collection invites you to slow down, admire and connect with the story behind each piece and with your own living space.The brass collection is Pole to Pole in its purest form: thoughtful designs, honest production, worldly inspiration.<br>kleuren: Bruin, Goud<br>Materialen: Messing, Messing<br>merk: Pole To Pole<br><br>color: Pineapple:<br>Breedte: 6cm<br>Hoogte: 19cm<br>Lengte: 3cm<br>Gewicht: 120g<br>EAN/streepjescode: 8719172853186<br>SKU: 871917285318<br><br>color: Nautilus:<br>Breedte: 6cm<br>Hoogte: 19cm<br>Lengte: 3cm<br>Gewicht: 130g<br>EAN/streepjescode: 8719172853162<br>SKU: 871917285316",
+  "options": [
+   {
+    "name": "color",
+    "optionValues": [
+     {
+      "name": "Pineapple"
+     },
+     {
+      "name": "Nautilus"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126477205843",
+     "title": "Pineapple",
+     "sku": "871917285318",
+     "price": "29.95",
+     "inventoryQuantity": 35,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Pineapple"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126477238611",
+     "title": "Nautilus",
+     "sku": "871917285316",
+     "price": "29.95",
+     "inventoryQuantity": 11,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Nautilus"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278517154131",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4958db7f-0fa9-4d56-8226-11179b26f386_1200x1200_fill.jpg?v=1796030917"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517186899",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f8bd6d79-ac31-4e7a-b47d-29bc49a8ba58_1200x1200_fill.jpg?v=1796030917"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517219667",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8ec650fd-6e6c-4ec4-9afe-8958624e37aa_1200x1200_fill.jpg?v=1796030918"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517252435",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ae3350c5-0c52-40f7-9001-c67fc5cdcbbe_1200x1200_fill.jpg?v=1796030918"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180359975251",
+  "handle": "mosaic-panda",
+  "title": "Mosaic Panda",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:35:14Z",
+  "totalInventory": 0,
+  "descriptionHtml": "The Glass Mosaic Panda is a decorative object full of personality and craftsmanship. Carefully made with a detailed mosaic of glass pieces, this panda comes alive with vibrant color and movement. Each small tile catches the light differently, creating a playful surface that changes with your angle and lighting.Whether placed on a console, shelf or windowsill, the Glass Mosaic Panda brings warmth and originality to your interior. It is more than decoration — it is a piece that invites attention and reflects creativity. The handmade quality is visible in every curve and in the precise placing of each piece of glass.At Pole to Pole we value objects that feel personal and well made. This panda fits that idea perfectly. It adds a spark to neutral interiors, pairs beautifully with wood, metal or stone, and makes an ideal gift for those who love original design and rich detail.<br>Breedte: 28cm<br>Hoogte: 39cm<br>Lengte: 25cm<br>Gewicht: 1820g<br>kleuren: Meerkleurig<br>Materialen: Glas, Hout, Steen, Metaal<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531949<br>SKU: 871974353194",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126530322771",
+     "title": "Default Title",
+     "sku": "871974353194",
+     "price": "79.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278604513619",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7b30a2ff-66ae-45f6-9c00-a03a592de205_1200x1200_fill.jpg?v=1796031316"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278604546387",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cc1e0c54-a955-4ea2-a688-c7f892efc56e_1200x1200_fill.jpg?v=1796031316"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278604579155",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f4d3f2fd-326b-460f-95ab-4b9e5b03c478_1200x1200_fill.jpg?v=1796031316"
+     }
+    }
+   ]
+  }
+ }
+}

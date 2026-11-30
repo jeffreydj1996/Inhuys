@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447092089171",
+  "handle": "olifant-stoel-steen",
+  "title": "Olifant Stoel Steen",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:31:51Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, met metaal. Fijn voor wie houdt van een interieur dat klopt in detail: introductie van de elephant chair van pole to pole een opmerkelijke mix van elegantie, comfort en duurzaamheid.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Mooi aan een eettafel of als statement in een werkhoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093205606739",
+     "title": "Default Title",
+     "sku": "871917285542",
+     "price": "179.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871238295891",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5c0fbf26-56bb-434a-8a4a-10a75dcd090a_1200x1200_fill.jpg?v=1771839114"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871238328659",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4e9a88b4-79aa-4460-8511-0d472be6d08c_1200x1200_fill.jpg?v=1771839114"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871238361427",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fa7ec333-989d-44c8-bf19-c55525a28175_1200x1200_fill.jpg?v=1771839114"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871238394195",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c418cd84-de85-4b6c-acff-c48bd4a320ce_1200x1200_fill.jpg?v=1771839114"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871238426963",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8bbf0db7-239e-4377-8c69-8e895c8a4872_1200x1200_fill.jpg?v=1771839114"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871238459731",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ea26f9b6-4b51-4b02-a90c-da00f500e9a0_1200x1200_fill.jpg?v=1771839114"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871238492499",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/37fed0ff-92bf-4e2e-9030-64ed24498a1b_1200x1200_fill.jpg?v=1771839114"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871238525267",
+     "alt": "Olifant Stoel Steen InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/24bfd250-7e0a-4058-a5dd-1d331904e45d_1200x1200_fill.jpg?v=1771839114"
+     }
+    }
+   ]
+  }
+ }
+}

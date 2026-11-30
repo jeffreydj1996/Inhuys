@@ -1,0 +1,116 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180322554195",
+  "handle": "glazen-vaas-kristal",
+  "title": "Glazen vaas kristal",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:37Z",
+  "totalInventory": 136,
+  "descriptionHtml": "Introductie van deze glazen vaas van Pole to Pole, een harmonieuze samensmelting van traditioneel vakmanschap en modern design. Deze vaas is handgemaakt door bekwame ambachtslieden in India en belichaamt de toewijding van het merk om unieke, ethisch vervaardigde items van over de hele wereld te kopen. Elk stuk is zorgvuldig gemaakt met behulp van eeuwenoude technieken, waardoor elke vaas een bewijs is van het rijke culturele erfgoed en de kunstzinnigheid van de makers. Deze glazen vaas is meer dan alleen een decoratief accessoire; het is een veelzijdige toevoeging aan elk interieur. Dankzij het elegante ontwerp past het bij verschillende stijlen, van minimalistisch tot eclectisch. Of hij nu op een consoletafel wordt geplaatst, op een plank wordt tentoongesteld of als middelpunt wordt gebruikt, hij brengt een vleugje verfijning en tijdloze schoonheid in uw ruimte. Deze vaas omarmt de filosofie van Pole to Pole en weerspiegelt een mix van traditioneel vakmanschap en eigentijds design. De reis van het merk van Rotterdam naar verschillende uithoeken van de wereld heeft geleid tot de ontdekking van zulke unieke stukken, die elk hun eigen verhaal vertellen. Door deze glazen vaas in je huis te integreren, voeg je niet alleen een decoratief item toe; je brengt een stukje mondiaal kunstenaarschap in je woonruimte.<br>kleuren: Wit, Wit<br>Materialen: Glas, Glas<br>merk: Pole To Pole<br><br>Maat: S:<br>Breedte: 8cm<br>Hoogte: 16cm<br>Lengte: 8cm<br>Gewicht: 460g<br>EAN/streepjescode: 8719172853445<br>SKU: 871917285344<br><br>Maat: M:<br>Breedte: 8cm<br>Hoogte: 16cm<br>Lengte: 8cm<br>Gewicht: 1260g<br>EAN/streepjescode: 8719172853438<br>SKU: 871917285343<br><br>Maat: L:<br>Breedte: 8cm<br>Hoogte: 16cm<br>Lengte: 8cm<br>Gewicht: 1200g<br>EAN/streepjescode: 8719172853452<br>SKU: 871917285345",
+  "options": [
+   {
+    "name": "Maat",
+    "optionValues": [
+     {
+      "name": "S"
+     },
+     {
+      "name": "M"
+     },
+     {
+      "name": "L"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126477828435",
+     "title": "S",
+     "sku": "871917285344",
+     "price": "29.95",
+     "inventoryQuantity": 48,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "S"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126477861203",
+     "title": "M",
+     "sku": "871917285343",
+     "price": "39.95",
+     "inventoryQuantity": 72,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "M"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126477893971",
+     "title": "L",
+     "sku": "871917285345",
+     "price": "39.95",
+     "inventoryQuantity": 16,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "L"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278517973331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/27466135-db91-45cf-90be-ddf898791d6a_1200x1200_fill.jpg?v=1796030919"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278518006099",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5ae2d3ca-ae9c-4e3b-a507-5ed7dd0be1ce_1200x1200_fill.jpg?v=1796030920"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278518038867",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/06693e5c-4961-460b-87d0-45ba1405e409_1200x1200_fill.jpg?v=1796030920"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278518071635",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/81889270-70fb-44de-8134-6f4ed777b1b2_1200x1200_fill.jpg?v=1796030920"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278518104403",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c25c1469-d8df-4b01-9fe9-b958b570d3fc_1200x1200_fill.jpg?v=1796030920"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180342116691",
+  "handle": "brass-dog-xl",
+  "title": "Brass Dog XL",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:45Z",
+  "totalInventory": 1,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 34cm<br>Hoogte: 69cm<br>Lengte: 88cm<br>Gewicht: 11880.00g<br>kleuren: Goud, Goud<br>Materialen: Messing, Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532014<br>SKU: 871974353201",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126508368211",
+     "title": "Default Title",
+     "sku": "871974353201",
+     "price": "1999.95",
+     "inventoryQuantity": 1,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278567289171",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3a09d85c-9033-4fb2-a51a-3cc216e6476b_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567321939",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/03be6fda-272d-4511-84c8-a87fd4bc316f_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567354707",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5f1af312-b55e-44bc-a3c8-12c6334330dd_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567387475",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f9cd835f-edf5-4618-871c-e297797c08c0_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567420243",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2dd91db9-335f-4b50-86a4-dd9cf6f62711_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567453011",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ea752bd2-e217-4f53-8d44-d4e5936f61ef_1200x1200_fill.jpg?v=1796031107"
+     }
+    }
+   ]
+  }
+ }
+}

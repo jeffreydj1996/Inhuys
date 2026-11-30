@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180343296339",
+  "handle": "ceramic-lobi-pot",
+  "title": "Ceramic Lobi Pot",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:56Z",
+  "totalInventory": 78,
+  "descriptionHtml": "Discover the perfect fusion of global artistry and timeless design with this handcrafted pot by Pole to Pole.Created by skilled artisans in Indonesia, it reflects our mission to bring you ethically made, one of a kind pieces from around the world.Each pot is shaped and finished using traditional techniques, making it a unique expression of cultural heritage and craftsmanship.This pot is more than just a decorative piece, it's a subtle statement of style.Its organic form and refined texture offer a warm, natural presence that complements a wide range of interior styles, from minimalist to eclectic.Ideal for the living room, hallway, or bedroom, it stands beautifully on its own or alongside other collected treasures.True to Pole to Pole’s philosophy, this piece is the result of a journey, both physical and creative.Our travels from Rotterdam to remote corners of the globe have led us to discover artisans whose work tells a story.By choosing this pot, you bring home not just a design object, but a piece of that story, carefully crafted, globally inspired, and made to be treasured.<br>Breedte: 20cm<br>Hoogte: 25cm<br>Lengte: 20cm<br>Gewicht: 2560g<br>kleuren: Wit, Wit<br>Materialen: Keramiek, Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743534674<br>SKU: 871974353467",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126509482323",
+     "title": "Default Title",
+     "sku": "871974353467",
+     "price": "69.95",
+     "inventoryQuantity": 78,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278569648467",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/447086f3-adca-4b69-b599-838f2d6421a3_1200x1200_fill.jpg?v=1796031119"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278569681235",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7603461f-ede7-4d33-90b8-3ea131fca068_1200x1200_fill.jpg?v=1796031119"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278569714003",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8aea3d2c-bf3e-40a2-9886-fd87c0323f70_1200x1200_fill.jpg?v=1796031119"
+     }
+    }
+   ]
+  }
+ }
+}

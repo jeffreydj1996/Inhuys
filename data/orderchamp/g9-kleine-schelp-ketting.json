@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447102050643",
+  "handle": "g9-kleine-schelp-ketting",
+  "title": "G9 kleine schelp ketting",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Decoratie",
+  "createdAt": "2026-02-23T09:42:09Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met metaal. Fijn voor wie houdt van een interieur dat klopt in detail: omarm de essentie van indonesië met onze handgemaakte schaalketting, elegant weergegeven op een unieke metalen standaard.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: Natuurlijke vormen en de hoogwaardige afwerking geven een subtiele, luxe beach touch zonder ‘druk’ te worden.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093255840083",
+     "title": "Default Title",
+     "sku": "871974353495",
+     "price": "35.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871387849043",
+     "alt": "G9 kleine schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dbee3b61-06f9-4021-a172-4fe9d187d08b_1200x1200_fill.jpg?v=1771839733"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871387881811",
+     "alt": "G9 kleine schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c846eef7-9725-4370-b016-633c4e5981aa_1200x1200_fill.jpg?v=1771839733"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871387914579",
+     "alt": "G9 kleine schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a005514b-f2f4-4b70-9c94-2ee677990c0a_1200x1200_fill.jpg?v=1771839733"
+     }
+    }
+   ]
+  }
+ }
+}

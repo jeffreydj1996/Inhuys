@@ -1,0 +1,124 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180335661395",
+  "handle": "ceramic-kawdera-candle-holder",
+  "title": "Ceramic Kawdera Candle Holder",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:42Z",
+  "totalInventory": 25,
+  "descriptionHtml": "The Ceramic Kawdera Candle Holder S is a sculptural decorative piece that adds artistic character and refined texture to your interior. Crafted from ceramic, this candle holder features an expressive stacked design with organic shapes, creating a bold yet balanced appearance. Its glossy finish highlights the sculptural details and makes it an eye-catching object, even without a candle.<br>With its height of 24.5 cm and compact base of 10.5 x 10.5 cm, the Kawdera candle holder is perfect for styling on a dining table, sideboard, console, or shelf. Its smaller size makes it easy to combine with other decorative objects or to pair with the larger Kawdera candle holder for a cohesive look. It complements both minimalist and eclectic interiors with ease.<br>Whether used with a candle or displayed purely as a decorative object, the Ceramic Kawdera Candle Holder S adds atmosphere and personality to your home. An ideal choice for those who appreciate sculptural accessories with a contemporary and artistic feel.<br>merk: Pole To Pole<br><br>size: S:<br>Breedte: 11cm<br>Hoogte: 25cm<br>Lengte: 11cm<br>Gewicht: 650g<br>EAN/streepjescode: 8719743533264<br>SKU: 871974353326<br><br>size: L:<br>Breedte: 11cm<br>Hoogte: 25cm<br>Lengte: 11cm<br>Gewicht: 900g<br>EAN/streepjescode: 8719743533257<br>SKU: 871974353325",
+  "options": [
+   {
+    "name": "size",
+    "optionValues": [
+     {
+      "name": "S"
+     },
+     {
+      "name": "L"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126498013523",
+     "title": "S",
+     "sku": "871974353326",
+     "price": "49.95",
+     "inventoryQuantity": 12,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "S"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126498046291",
+     "title": "L",
+     "sku": "871974353325",
+     "price": "59.95",
+     "inventoryQuantity": 13,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "L"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278550151507",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/92f7c3d8-f41a-4976-99c7-98bfe3c4c499_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550184275",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/08bfde66-9c54-4371-be03-a2291fcea44e_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550217043",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/219fe5e8-68d2-4100-82df-080d2b2f9ec4_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550249811",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e5589012-40f2-4313-8147-e68a24d40480_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550282579",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a962ff67-eae8-4fcf-b131-817d43edfea7_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550315347",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ca59449f-ad78-4cc8-8809-745f4747cb17_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550348115",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1da0f3ff-06e0-41b9-ae36-9e28a9af7f1f_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278550380883",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b02118d3-6801-4118-9ae3-aa03b0b9a85b_1200x1200_fill.jpg?v=1796031044"
+     }
+    }
+   ]
+  }
+ }
+}

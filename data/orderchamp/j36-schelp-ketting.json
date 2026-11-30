@@ -1,0 +1,76 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447103230291",
+  "handle": "j36-schelp-ketting",
+  "title": "J36 schelp ketting",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Decoratie",
+  "createdAt": "2026-02-23T09:42:47Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met metaal. Fijn voor wie houdt van een interieur dat klopt in detail: omarm de essentie van indonesië met onze handgemaakte schaalketting, elegant weergegeven op een unieke metalen standaard.</p><p><strong>Details</strong></p><ul><li>Gewicht: 1,2 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: Natuurlijke vormen en de hoogwaardige afwerking geven een subtiele, luxe beach touch zonder ‘druk’ te worden.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093259411795",
+     "title": "Default Title",
+     "sku": "871974353991",
+     "price": "79.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871402070355",
+     "alt": "J36 schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bf4cec72-bb48-4ff0-b163-c1ad1bfa4f48_1200x1200_fill.jpg?v=1771839770"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871402103123",
+     "alt": "J36 schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/23410676-8aa9-4f6e-9c4f-c92282838e59_1200x1200_fill.jpg?v=1771839771"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871402135891",
+     "alt": "J36 schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c66c4c78-646e-4532-bfb8-e6c0561c585d_1200x1200_fill.jpg?v=1771839770"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871402168659",
+     "alt": "J36 schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3a446bb7-dafb-4e4d-834a-0d307643c153_1200x1200_fill.jpg?v=1771839770"
+     }
+    }
+   ]
+  }
+ }
+}

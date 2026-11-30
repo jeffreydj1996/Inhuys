@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180323111251",
+  "handle": "ceramic-bowl-sheru",
+  "title": "Ceramic Bowl Sheru",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:42Z",
+  "totalInventory": 51,
+  "descriptionHtml": "The Ceramic Bowl Sheru S is a sculptural decorative piece that adds organic texture and artistic character to your interior. Crafted from ceramic, this bowl features a flowing, irregular shape with detailed edges inspired by natural forms, giving it a dynamic and tactile appearance. Its expressive design makes it a beautiful accent, both functional and decorative.<br>With its size of 31 x 26.5 x 10.5 cm, the Sheru S bowl is ideal for styling on a coffee table, sideboard, or dining table. The sculptural contours and ceramic finish add depth and visual interest, while the compact size makes it easy to combine with other decorative objects or with the larger Sheru bowl. It blends effortlessly into modern, eclectic, and nature-inspired interiors.<br>Whether used to display fruit, decorative items, or showcased on its own, the Ceramic Bowl Sheru S adds texture, movement, and personality to your home. A perfect choice for those who appreciate sculptural design with a contemporary and distinctive look.<br>Breedte: 31cm<br>Hoogte: 11cm<br>Lengte: 27cm<br>Gewicht: 1700g<br>kleuren: Beige<br>Materialen: Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743533394<br>SKU: 871974353339",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126478582099",
+     "title": "Default Title",
+     "sku": "871974353339",
+     "price": "89.95",
+     "inventoryQuantity": 51,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278519775571",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/80fb98a1-88b9-492a-80ef-6819d021a0bd_1200x1200_fill.jpg?v=1796030925"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278519808339",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5e109edf-f55f-4c41-8301-3d754599c563_1200x1200_fill.jpg?v=1796030925"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278519841107",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/22fdaf8a-10a3-4dbe-bb2a-6b2dfde5ba14_1200x1200_fill.jpg?v=1796030925"
+     }
+    }
+   ]
+  }
+ }
+}

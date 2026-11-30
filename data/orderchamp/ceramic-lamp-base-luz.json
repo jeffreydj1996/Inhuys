@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180332777811",
+  "handle": "ceramic-lamp-base-luz",
+  "title": "Ceramic Lamp Base Luz",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:16Z",
+  "totalInventory": 98,
+  "descriptionHtml": "Introducing this ceramic lamp base by Pole to Pole a stunning example of traditional craftsmanship combined with modern design.Handcrafted by skilled artisans in Indonesia, this lamp base celebrates the heritage of centuries-old techniques passed down through generations.Reflecting the brand’s commitment to ethically sourced, handmade items from around the world, this ceramic lamp base is a beautiful addition to any home.Each piece is carefully crafted, ensuring that every lamp base is unique and carries the mark of the artisan’s skill.This lamp base is not just a functional lighting solution but an integral part of your home’s decor.The minimalist, organic design creates a calming, elegant ambiance that complements a wide range of interior styles, from contemporary to more traditional settings.Whether you're looking to enhance your living room, bedroom, or hallway, this ceramic lamp base offers the perfect foundation for your favorite lampshade, turning your space into a welcoming haven of style.True to the philosophy of Pole to Pole, this ceramic lamp base reflects the brand’s journey of discovering craftsmanship and artistry from all over the globe.From Rotterdam to distant corners of the world, each item in the Pole to Pole collection tells a story, crafted with passion and precision by artisans who take great pride in their work.By adding this lamp base to your home, you’re not just bringing in a piece of furniture you’re welcoming a part of the world’s cultural artistry.This lamp base offers more than just lighting—it is a statement piece that adds an authentic, global touch to your home.Ideal for those seeking to infuse their spaces with unique, ethically made decor, this ceramic lamp base brings an effortless charm and timeless elegance to your interiors.<br>Breedte: 20cm<br>Hoogte: 42cm<br>Lengte: 20cm<br>Gewicht: 4100g<br>kleuren: Wit<br>Materialen: Keramiek, Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172858587<br>SKU: 871917285858",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126494671187",
+     "title": "Default Title",
+     "sku": "871917285858",
+     "price": "99.95",
+     "inventoryQuantity": 98,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278541697363",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8d63faf6-c730-420b-b9d3-d20a75280e36_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541730131",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d668891f-3cb0-4ecf-80fd-808c83b84b3e_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541762899",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4e0f68c2-e7af-433e-86d7-e485abd784d3_1200x1200_fill.jpg?v=1796031018"
+     }
+    }
+   ]
+  }
+ }
+}

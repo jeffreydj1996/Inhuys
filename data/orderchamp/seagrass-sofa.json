@@ -1,0 +1,84 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180328517971",
+  "handle": "seagrass-sofa",
+  "title": "Seagrass Sofa",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:33Z",
+  "totalInventory": 4,
+  "descriptionHtml": "The Small Sofa in Seagrass Weaving is a compact and versatile piece that adds both style and function to your home. With its natural look and sturdy build, it fits effortlessly into small spaces where seating is needed without taking up too much room.This piece is ideal for your entryway, offering a spot to sit while putting on shoes. It also works well at the foot of a bed or placed on a small balcony for relaxed outdoor seating. Its handwoven seagrass surface adds warmth and texture to your interior, while the frame ensures everyday usability.At Pole to Pole we believe in practical furniture that feels personal and blends naturally with the atmosphere of your home. The Small Sofa in Seagrass Weaving is lightweight, easy to move and blends well with wood, linen or neutral tones. Whether your style is natural, coastal or minimal, this bench brings harmony to your space.<br>Breedte: 120cm<br>Hoogte: 50cm<br>Lengte: 120cm<br>Gewicht: 11g<br>Materialen: Hout, Linnen, Zeegras, Wicker<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531444<br>SKU: 871974353144",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126488281427",
+     "title": "Default Title",
+     "sku": "871974353144",
+     "price": "199.95",
+     "inventoryQuantity": 4,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278532063571",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/75085630-fad5-461b-a686-146d239923ac_1200x1200_fill.jpg?v=1796030974"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532096339",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/10a7c427-35f7-4d77-90e6-007fff016399_1200x1200_fill.jpg?v=1796030974"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532129107",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d76ec585-ecd0-4c47-aafb-5dfdf3bc610b_1200x1200_fill.jpg?v=1796030974"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532161875",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f4dd88e8-2fca-4c98-8036-c7f56cbc113d_1200x1200_fill.jpg?v=1796030974"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532194643",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a5ed793e-5a37-4d90-9427-2061a57db18b_1200x1200_fill.jpg?v=1796030974"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180324553043",
+  "handle": "olive-tree",
+  "title": "Olive Tree",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:57Z",
+  "totalInventory": 93,
+  "descriptionHtml": "Bring the timeless beauty of the Mediterranean into your home with the Olive Tree 150 cm Artificial Plant. Featuring slender branches, realistic olive leaves and lifelike olives, this elegant artificial tree perfectly captures the charm of a mature olive tree. The detailed foliage, natural colour variations and authentic trunk create a remarkably realistic appearance that enhances any interior.<br>Standing at 150 cm tall, this artificial olive tree is the perfect decorative accent for living rooms, dining areas, offices, hotels, restaurants and reception spaces. Its refined silhouette complements modern, Scandinavian, rustic and Mediterranean interiors while adding a warm and natural atmosphere.<br>Unlike a real olive tree, this artificial plant requires no watering, pruning or sunlight. It remains beautifully green and full throughout the year without any maintenance. Crafted from premium-quality materials, it offers lasting durability while maintaining its realistic appearance for years to come.<br>The Olive Tree is supplied in a sturdy nursery pot and can easily be placed inside a decorative planter to suit your personal style. Whether displayed as a standalone statement piece or combined with other artificial plants, it brings elegance, tranquillity and Mediterranean charm to every space.<br>kleuren: Groen<br>Materialen: Plastic<br>merk: Pole To Pole<br><br>size: 150 cm:<br>Hoogte: 150cm<br>Gewicht: 3100g<br>EAN/streepjescode: 8719743533868<br>SKU: 871974353386<br><br>size: 180 cm:<br>Hoogte: 150cm<br>Gewicht: 4000g<br>EAN/streepjescode: 8719743533875<br>SKU: 871974353387<br><br>size: 240 cm:<br>Hoogte: 150cm<br>Gewicht: 11800.00g<br>EAN/streepjescode: 8719743533905<br>SKU: 871974353390",
+  "options": [
+   {
+    "name": "size",
+    "optionValues": [
+     {
+      "name": "150 cm"
+     },
+     {
+      "name": "180 cm"
+     },
+     {
+      "name": "240 cm"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126481465683",
+     "title": "150 cm",
+     "sku": "871974353386",
+     "price": "99.95",
+     "inventoryQuantity": 60,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "150 cm"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126481498451",
+     "title": "180 cm",
+     "sku": "871974353387",
+     "price": "149.95",
+     "inventoryQuantity": 27,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "180 cm"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126481531219",
+     "title": "240 cm",
+     "sku": "871974353390",
+     "price": "599.95",
+     "inventoryQuantity": 6,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "240 cm"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278522954067",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/69a78b5a-5184-4d30-88cf-12bbd232c3e3_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278522986835",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d0e49967-2aca-4ace-bd58-f8ca0ac3a81e_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523019603",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e4f1eb8b-538f-40c4-80b1-6fbe9c1056e2_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523052371",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/46360371-2807-448a-b445-9059e3943198_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523085139",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d9c8fa4b-05b4-40aa-8ede-a83732af8b72_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523117907",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/47f27b25-d2a3-4bae-91f0-607e0402f2d8_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523150675",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f27c6916-770c-480d-8d6a-273f0b54bc8d_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523183443",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e227128e-2ec3-4971-9d7f-501e6d656ae6_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523216211",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/61a01bec-d7a7-4a90-8dbd-3ff32bacf87f_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523248979",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6addffcf-c29b-4b4f-8c65-58288e91852c_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523281747",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a670fbd0-ce2f-47b1-a396-1b50424b7f59_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523314515",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c2736fbf-59d9-463e-a648-a88b7e742e7d_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523347283",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c8a720a2-8173-444c-a5c0-4d1f3fda5abb_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523380051",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/01e5a5f5-b8af-46d8-bb02-fe8bc4bf9c0c_1200x1200_fill.jpg?v=1796030940"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523412819",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6a029040-5c9b-401d-8869-5f2f2a9a9340_1200x1200_fill.jpg?v=1796030939"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278523445587",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3766f03b-663f-4ef5-b74b-85b63614b48c_1200x1200_fill.jpg?v=1796030940"
+     }
+    }
+   ]
+  }
+ }
+}

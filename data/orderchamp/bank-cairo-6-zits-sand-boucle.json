@@ -1,0 +1,76 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447092842835",
+  "handle": "bank-cairo-6-zits-sand-boucle",
+  "title": "Bank Cairo 6 zits Sand Boucle",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Banken",
+  "createdAt": "2026-02-23T09:32:41Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm bank die rust brengt in je woonkamer comfortabel, royaal en ontworpen om lang mee te gaan. Het geheel voelt rustig en modern aan, met hout. Fijn voor wie houdt van een interieur dat klopt in detail: betreed een wereld van tijdloze elegantie en majestueus comfort met de cairo 6 zitsbank van zandboucle, een meesterwerk geïnspireerd op de grootsheid van de egy…</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de zandkleurige tint en bouclé textuur en de hoogwaardige afwerking passen bij een modern, luxe interieur. Door de rustige lijnen werkt hij perfect als ankerpunt in de woonkamer.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093214257491",
+     "title": "Default Title",
+     "sku": "871917285953",
+     "price": "4980.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871257727315",
+     "alt": "Bank Cairo 6 zits Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/510cf5e6-b0f2-40f0-8d73-40a6c5eff608_1200x1200_fill.jpg?v=1771839164"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871257760083",
+     "alt": "Bank Cairo 6 zits Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6989696b-ec7a-460b-a2b2-8efdbdb8e2fc_1200x1200_fill.jpg?v=1771839164"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871257792851",
+     "alt": "Bank Cairo 6 zits Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9723ce68-dead-4151-874f-a9fcd1307fda_1200x1200_fill.jpg?v=1771839164"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871257825619",
+     "alt": "Bank Cairo 6 zits Sand Boucle zand InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9f1c31de-af0d-48cf-aa6f-bcc9241ddab0_1200x1200_fill.jpg?v=1771839164"
+     }
+    }
+   ]
+  }
+ }
+}

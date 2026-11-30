@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180337660243",
+  "handle": "j77-shell-tower-on-stand",
+  "title": "J77 Shell Tower On Stand",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:55Z",
+  "totalInventory": 9,
+  "descriptionHtml": "This shell tower from Pole to Pole is more than just décor, it's a celebration of craftsmanship, travel, and timeless design. Rooted in our love for culture and connection, this piece brings the soul of faraway places into the comfort of your home.Each tower is carefully handcrafted using traditional techniques passed down through generations. The composition reflects our passion for blending nature’s finest materials with the unique artistry of makers from around the world. The result is a striking piece that adds warmth, depth, and meaning to your interior.The shell tower draws the eye and sparks curiosity. It's an invitation to slow down, reflect, and enjoy the beauty of handcrafted design.At Pole to Pole, we create pieces that tell a story, yours, ours, and the world's. The shell tower is a signature example: simple yet significant, global yet grounded. It’s design with purpose, made to inspire.<br>Breedte: 10cm<br>Hoogte: 52cm<br>Lengte: 9cm<br>Gewicht: 840g<br>kleuren: Roze<br>Materialen: Jute, Schelp<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172858150<br>SKU: 871917285815",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126500438355",
+     "title": "Default Title",
+     "sku": "871917285815",
+     "price": "49.95",
+     "inventoryQuantity": 9,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278554968403",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3d3570b8-36c4-4094-b5ec-ba995e8c18c1_1200x1200_fill.jpg?v=1796031059"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278555001171",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c8626d34-61af-4c95-bab7-bfe2090234c3_1200x1200_fill.jpg?v=1796031059"
+     }
+    }
+   ]
+  }
+ }
+}

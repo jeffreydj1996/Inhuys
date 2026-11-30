@@ -1,0 +1,76 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180337627475",
+  "handle": "stuco-pillow",
+  "title": "Stuco Pillow",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:55Z",
+  "totalInventory": 54,
+  "descriptionHtml": "The Stuco Pillow is designed to offer both comfort and understated style. Its minimalist design allows it to blend seamlessly into various interior settings, from modern to traditional. The pillow's soft texture provides a cozy feel, making it an ideal companion for relaxation.At Pole to Pole, we focus on creating pieces that are both functional and aesthetically pleasing. The Stuco Pillow embodies this philosophy by combining simplicity with comfort. Its versatile design means it can be used in multiple settings, whether you're looking to enhance your living room, bedroom, or office space.The pillow's dimensions make it suitable for layering with other cushions or using it as a standalone accent piece. Its subtle presence adds depth to your decor without drawing too much attention, allowing other elements in the room to shine.Whether you're updating your home or adding the finishing touches to a new space, the Stuco Pillow offers a practical and stylish solution. It's a small detail that can make a significant impact, contributing to a cohesive and inviting atmosphere.<br>Breedte: 45cm<br>Hoogte: 30cm<br>Lengte: 3cm<br>Gewicht: 300g<br>kleuren: Roze<br>Materialen: Linnen<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172852684<br>SKU: 871917285268",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126500405587",
+     "title": "Default Title",
+     "sku": "871917285268",
+     "price": "19.95",
+     "inventoryQuantity": 54,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278554837331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c87706c4-01a0-4646-bdd3-ad44c964ec23_1200x1200_fill.jpg?v=1796031058"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278554870099",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4b58a675-f903-4a21-a5ea-06a02c0b544d_1200x1200_fill.jpg?v=1796031058"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278554902867",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cd2ced11-5799-4fb8-962e-d54b7598e47a_1200x1200_fill.jpg?v=1796031058"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278554935635",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/00337f22-e10e-4b47-a82b-244cbafa4ef7_1200x1200_fill.jpg?v=1796031058"
+     }
+    }
+   ]
+  }
+ }
+}

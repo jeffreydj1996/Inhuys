@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447095628115",
+  "handle": "keramische-kaarsenhouder-atlas-set-van-2",
+  "title": "Keramische kaarsenhouder Atlas (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Accessoires",
+  "createdAt": "2026-02-23T09:34:57Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met keramiek. Fijn voor wie houdt van een interieur dat klopt in detail: de keramische kaarsenhouder atlas is een kaarsenhouder met een organische vorm.</p><p><strong>Details</strong></p><ul><li>Gewicht: 1,0 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch die overal mooi tot z’n recht komt.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093225169235",
+     "title": "Default Title",
+     "sku": "871917285361",
+     "price": "67.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871292297555",
+     "alt": "Keramische kaarsenhouder Atlas (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7adfe717-34c0-408f-882c-3a5eaf3f1ecd_1200x1200_fill.jpg?v=1771839300"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871292330323",
+     "alt": "Keramische kaarsenhouder Atlas (set van 2) InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f3e26a73-1696-4d88-8684-dcb6514fe951_1200x1200_fill.jpg?v=1771839300"
+     }
+    }
+   ]
+  }
+ }
+}

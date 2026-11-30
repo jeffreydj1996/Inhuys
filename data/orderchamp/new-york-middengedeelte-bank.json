@@ -1,0 +1,124 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180339822931",
+  "handle": "new-york-middengedeelte-bank",
+  "title": "New York middengedeelte bank",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:20Z",
+  "totalInventory": 300,
+  "descriptionHtml": "De New York middenzitbank is ontworpen om zich aan jou aan te passen. Of u nu de voorkeur geeft aan een compacte opstelling of een grotere opstelling, hiermee kunt u een bank samenstellen die past bij uw persoonlijke stijl en ruimte. Elk onderdeel sluit moeiteloos aan op andere onderdelen, waardoor u volledige controle heeft over de indeling. Het is een ideale oplossing voor flexibel wonen waarbij comfort en maatwerk hand in hand gaan.<br>kleuren: Beige<br>merk: Pole To Pole<br><br>Kleur: Beige:<br>Breedte: 90cm<br>Hoogte: 67cm<br>Lengte: 100cm<br>Gewicht: 24000.00g<br>EAN/streepjescode: 8719172858983<br>SKU: 871917285898<br><br>Kleur: Sand Bouclé:<br>Breedte: 90cm<br>Hoogte: 67cm<br>Lengte: 100cm<br>Gewicht: 24000.00g<br>EAN/streepjescode: 8719172858884<br>SKU: 871917285888<br><br>Kleur: Kokos:<br>Breedte: 90cm<br>Hoogte: 67cm<br>Lengte: 100cm<br>Gewicht: 24000.00g<br>EAN/streepjescode: 8719172858945<br>SKU: 871917285894",
+  "options": [
+   {
+    "name": "Kleur",
+    "optionValues": [
+     {
+      "name": "Beige"
+     },
+     {
+      "name": "Sand Bouclé"
+     },
+     {
+      "name": "Kokos"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126503551315",
+     "title": "Beige",
+     "sku": "871917285898",
+     "price": "999.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Beige"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126503584083",
+     "title": "Sand Bouclé",
+     "sku": "871917285888",
+     "price": "999.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Sand Bouclé"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126503616851",
+     "title": "Kokos",
+     "sku": "871917285894",
+     "price": "999.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Kokos"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278558966099",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/89b84e33-5d45-4a1e-aaaa-60003dbd2ce2_1200x1200_fill.jpg?v=1796031081"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278558998867",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/43410939-7ad1-42d3-b35a-f3be397d0feb_1200x1200_fill.jpg?v=1796031081"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278559031635",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b526cbe4-2792-42a0-a618-47f184a9a981_1200x1200_fill.jpg?v=1796031081"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278559064403",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d1bde338-0d92-4b81-a532-bbeb56a395f1_1200x1200_fill.jpg?v=1796031081"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278559097171",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/51652b87-bb0c-46b8-a86a-c2ff2f036990_1200x1200_fill.jpg?v=1796031081"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278559129939",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fef6d491-830c-4fb1-aced-09b52b80d6e0_1200x1200_fill.jpg?v=1796031081"
+     }
+    }
+   ]
+  }
+ }
+}

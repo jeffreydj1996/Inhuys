@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447103164755",
+  "handle": "k32-zwarte-tijger-octo-ketting-s",
+  "title": "K32 zwarte tijger octo ketting s",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Decoratie",
+  "createdAt": "2026-02-23T09:42:45Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met hout, metaal. Fijn voor wie houdt van een interieur dat klopt in detail: omarm de essentie van indonesië met onze handgemaakte schaalketting, elegant weergegeven op een unieke metalen standaard.</p><p><strong>Details</strong></p><ul><li>Gewicht: 1,6 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch die overal mooi tot z’n recht komt.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093259346259",
+     "title": "Default Title",
+     "sku": "871974353698",
+     "price": "39.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871401513299",
+     "alt": "K32 zwarte tijger octo ketting s InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5e270896-5cf3-475b-933a-3b0ef7d346b0_1200x1200_fill.jpg?v=1771839768"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871401546067",
+     "alt": "K32 zwarte tijger octo ketting s InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ad03144f-39c0-440a-9a53-ace3d5d7b11d_1200x1200_fill.jpg?v=1771839768"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871401578835",
+     "alt": "K32 zwarte tijger octo ketting s InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/40bd76a8-911b-4d4b-ad73-ad1c8627d46c_1200x1200_fill.jpg?v=1771839768"
+     }
+    }
+   ]
+  }
+ }
+}

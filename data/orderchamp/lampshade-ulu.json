@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180339757395",
+  "handle": "lampshade-ulu",
+  "title": "Lampshade Ulu",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:20Z",
+  "totalInventory": 0,
+  "descriptionHtml": "The Lampshade Ulu is a handmade decorative piece that brings natural beauty and calming light into your home. Woven by skilled artisans in Indonesia from sustainable fibers it creates a warm inviting glow. Its versatile design suits living rooms hallways bedrooms or any corner that needs a soft touch.<br>At Pole to Pole we appreciate designs that feel effortless and timeless. The Lampshade Ulu embodies that philosophy. It complements modern coastal or boho interiors and blends naturally with wood linen and neutral tones. The interplay of light and texture creates a gentle pattern on walls adding depth without overwhelming your space.<br>This lampshade works particularly well above a dining table where it provides inviting ambient light. It also suits reading corners or bedside tables providing just enough warmth and style. Lightweight flexible and easy to install it is made for everyday living.<br>Every Lampshade Ulu is unique with small variations showing the care of handcraft. These details enhance its personality and authenticity. It is more than a lighting accessory — it is a piece of craft that adds atmosphere and comfort to your daily life.<br>Breedte: 50cm<br>Hoogte: 60cm<br>Lengte: 50cm<br>Gewicht: 680g<br>Materialen: Hout, Linnen, Stro<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531550<br>SKU: 871974353155",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126503518547",
+     "title": "Default Title",
+     "sku": "871974353155",
+     "price": "79.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278558867795",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/72f10131-4c4d-420a-b504-a83635950693_1200x1200_fill.jpg?v=1796031082"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278558900563",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/de2272c8-c36b-49a1-9d77-750400a3fd58_1200x1200_fill.jpg?v=1796031082"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278558933331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/724305da-dd98-4b87-83f0-22fbbd963fbf_1200x1200_fill.jpg?v=1796031082"
+     }
+    }
+   ]
+  }
+ }
+}

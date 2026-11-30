@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180342313299",
+  "handle": "amsterdamse-ottomaanse",
+  "title": "Amsterdamse Ottomaanse",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:45Z",
+  "totalInventory": 200,
+  "descriptionHtml": "De Amsterdam Ottoman is ontworpen om zich aan jou aan te passen. Of u nu de voorkeur geeft aan een compacte opstelling of een grotere opstelling, hiermee kunt u een bank samenstellen die past bij uw persoonlijke stijl en ruimte. Elk onderdeel sluit moeiteloos aan op andere onderdelen, waardoor u volledige controle heeft over de indeling. Het is een ideale oplossing voor flexibel wonen waarbij comfort en maatwerk hand in hand gaan.<br>kleuren: Wit<br>merk: Pole To Pole<br><br>Kleur: LATTE:<br>Breedte: 102cm<br>Hoogte: 42cm<br>Lengte: 102cm<br>Gewicht: 34000.00g<br>EAN/streepjescode: 8719172859928<br>SKU: 871917285992<br><br>Kleur: Witte symbolen:<br>Breedte: 102cm<br>Hoogte: 42cm<br>Lengte: 102cm<br>Gewicht: 34000.00g<br>EAN/streepjescode: 8719172859874<br>SKU: 871917285987",
+  "options": [
+   {
+    "name": "Kleur",
+    "optionValues": [
+     {
+      "name": "LATTE"
+     },
+     {
+      "name": "Witte symbolen"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126508532051",
+     "title": "LATTE",
+     "sku": "871917285992",
+     "price": "749.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "LATTE"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126508564819",
+     "title": "Witte symbolen",
+     "sku": "871917285987",
+     "price": "749.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Witte symbolen"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278568042835",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ba7aa93b-4288-42c4-b7f0-6d28da204356_1200x1200_fill.jpg?v=1796031108"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278568075603",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/86c02036-6c33-49aa-a824-36066e6ff36d_1200x1200_fill.jpg?v=1796031108"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278568108371",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/65cf2126-e01d-4381-b7fa-2783c8f3577a_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278568141139",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/22178f90-3e1f-4f31-9bb0-5e83ff245d48_1200x1200_fill.jpg?v=1796031107"
+     }
+    }
+   ]
+  }
+ }
+}

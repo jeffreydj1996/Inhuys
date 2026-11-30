@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180331467091",
+  "handle": "j29-hooi-wanddecoratie",
+  "title": "J29 Hooi-wanddecoratie",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:02Z",
+  "totalInventory": 49,
+  "descriptionHtml": "Deze wanddecoratie van Pole to Pole is een eerbetoon aan tijdloos design gevormd door wereldwijde inspiratie. Elk stuk is handgemaakt door bekwame ambachtslieden in Indonesië en weerspiegelt de natuurlijke schoonheid van grondstoffen en de precisie van traditionele technieken. Elk element is individueel vervaardigd, waardoor elke decoratie echt uniek en rijk aan karakter is. Dit stuk is ontworpen als aanvulling op een verscheidenheid aan interieurstijlen en introduceert warmte en diepte in uw muren. De natuurlijke texturen en organische patronen creëren een rustgevende, aardse aanwezigheid, of je hem nu boven een bank hangt, langs een fotowand of als solo-statement in een gang of slaapkamer. Het is subtiel en toch indrukwekkend en voegt een vleugje verfijnd kunstenaarschap toe aan elke omgeving. Dit wandstuk spreekt ook tot de diepere waarden van Pole to Pole: het ondersteunen van eerlijke handel, het versterken van ambachtslieden en het behouden van eeuwenoud vakmanschap. Door voor deze decoratie te kiezen, verfraai je niet alleen je ruimte, je ondersteunt ook een verhaal dat geworteld is in respect voor mens en planeet. Dankzij de lichtgewicht constructie is hij gemakkelijk op te hangen en te verplaatsen, wat veelzijdigheid biedt voor degenen die graag hun interieur willen vernieuwen. Het past naadloos in samengestelde ruimtes of minimalistische arrangementen en geeft authenticiteit en een mondiaal karakter, waar het ook wordt geplaatst. Nodig een stukje van de wereld uit in uw huis met deze handgemaakte wanddecoratie. Laat het rustige verfijning en ambachtelijke charme in uw interieur brengen, waardoor een sfeer ontstaat die zowel geaard als inspirerend aanvoelt.<br>Breedte: 100cm<br>Hoogte: 50cm<br>Lengte: 100cm<br>Gewicht: 0g<br>kleuren: Beige<br>Materialen: Bamboe, Metaal, Stro<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743538788<br>SKU: 871974353878",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126492868947",
+     "title": "Default Title",
+     "sku": "871974353878",
+     "price": "29.95",
+     "inventoryQuantity": 49,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278537830739",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/665cdeda-b8d4-467d-b32d-f8ff16a54f06_1200x1200_fill.jpg?v=1796031007"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278537863507",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/757b23da-36ba-4e7a-8471-f37e8bd4d7cf_1200x1200_fill.jpg?v=1796031007"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278537896275",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9cba839a-f2c5-4e87-bbd1-08bbe9ba50bd_1200x1200_fill.jpg?v=1796031007"
+     }
+    }
+   ]
+  }
+ }
+}

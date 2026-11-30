@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180322423123",
+  "handle": "candle-holder-cairn",
+  "title": "Candle Holder Cairn",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:36Z",
+  "totalInventory": 42,
+  "descriptionHtml": "Introduce a refined touch to your interior with our artisan made aluminium candle holder, a distinctive part of the Pole to Pole collection.Created in collaboration with skilled craftspeople in India, this candle holder celebrates the beauty of traditional metalworking techniques interpreted through a modern lens.Each holder is shaped and finished by hand, making every piece unique and filled with the story of its maker.At Pole to Pole, we seek out objects that are more than just beautiful they must carry meaning, heritage, and a sense of global artistry.These candle holders embody that philosophy. Their organic shapes and clean design lines make them suitable for any space, from minimal modern interiors to more eclectic and traditional homes.They can be used to create a warm, welcoming ambiance whether placed on a dining table, shelf, or windowsill.More than just a functional accessory, these holders are decorative pieces in their own right. Their subtle texture and craftsmanship catch the eye without overpowering the space, offering just the right blend of elegance and restraint.Whether displayed individually or grouped for impact, they elevate the mood of your room while telling a story of skill, passion, and cultural heritage.True to the spirit of Pole to Pole, these pieces reflect our mission to connect worlds combining global traditions with contemporary aesthetics, all sourced with care and integrity.By choosing these candle holders, you're not only enhancing your home’s atmosphere, you're supporting handmade artistry and keeping craft traditions alive.These are ideal for anyone looking to add meaningful, ethically sourced pieces to their interior.They make thoughtful gifts and timeless additions to your own collection versatile enough to be styled year-round and elegant enough to be remembered.<br>Breedte: 6cm<br>Hoogte: 11cm<br>Lengte: 6cm<br>Gewicht: 0g<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172853735<br>SKU: 871917285373",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126477664595",
+     "title": "Default Title",
+     "sku": "871917285373",
+     "price": "19.95",
+     "inventoryQuantity": 42,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278517711187",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fb625aa5-efca-47cc-b90e-780d69c2a5f9_1200x1200_fill.jpg?v=1796030919"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517743955",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cedcb937-9a23-41fe-b4d5-8287dcba8b24_1200x1200_fill.jpg?v=1796030918"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517776723",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8596bfd2-e30d-4bdf-828c-bad673356e30_1200x1200_fill.jpg?v=1796030918"
+     }
+    }
+   ]
+  }
+ }
+}

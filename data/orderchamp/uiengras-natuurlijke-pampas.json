@@ -1,0 +1,124 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180326093139",
+  "handle": "uiengras-natuurlijke-pampas",
+  "title": "Uiengras Natuurlijke Pampa's",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:11Z",
+  "totalInventory": 41,
+  "descriptionHtml": "Voeg natuurlijke elegantie en indrukwekkende hoogte toe aan je interieur met de Uiengras Natuurlijke Pampas 210 cm Kunstplant. Dit luxueuze kunstarrangement combineert sierlijk uiengras met hoge, realistische pampagluimen, waardoor een verfijnd botanisch statement ontstaat. De zachte beige- en taupetinten, delicate grassen en gevederde texturen zorgen voor een warme, organische uitstraling geïnspireerd op een hedendaags interieurontwerp. Met een indrukwekkende hoogte van 210 cm is dit kunstmatige pampa-arrangement ideaal voor ruime woonkamers, entreehallen, kantoren, hotels, restaurants, showrooms en horeca-interieurs. De royale hoogte en het luchtige silhouet creëren een visuele impact met behoud van een lichte en verfijnde uitstraling. Perfect voor Scandinavische, Japanse, Boheemse, rustieke en moderne interieurs. In tegenstelling tot natuurlijk pampasgras vereist dit kunstmatige arrangement geen water geven, trimmen of speciale zorg. Het behoudt het hele jaar door zijn mooie vorm en zachte uitstraling zonder te verkleuren of te vervagen. De Uiengras Natuurlijke Pampas is vervaardigd uit materialen van topkwaliteit en biedt een uitzonderlijke duurzaamheid met behoud van een zeer realistische afwerking. De Uiengras Natuurlijke Pampa's worden geleverd in een stevige kwekerspot en kunnen eenvoudig in een decoratieve plantenbak worden geplaatst als aanvulling op uw interieur. Of het nu op zichzelf staat of in combinatie met andere kunstplanten, het creëert een warme, luxueuze en rustgevende sfeer.<br>kleuren: Beige<br>Materialen: Plastic<br>merk: Pole To Pole<br><br>Maat: 120 cm:<br>Hoogte: 120cm<br>Gewicht: 1280g<br>EAN/streepjescode: 8719743534018<br>SKU: 871974353401<br><br>Maat: 210 cm:<br>Hoogte: 120cm<br>Gewicht: 4600g<br>EAN/streepjescode: 8719743534025<br>SKU: 871974353402",
+  "options": [
+   {
+    "name": "Maat",
+    "optionValues": [
+     {
+      "name": "120 cm"
+     },
+     {
+      "name": "210 cm"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126484840787",
+     "title": "120 cm",
+     "sku": "871974353401",
+     "price": "99.95",
+     "inventoryQuantity": 39,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "120 cm"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126484873555",
+     "title": "210 cm",
+     "sku": "871974353402",
+     "price": "324.95",
+     "inventoryQuantity": 2,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "210 cm"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278527738195",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dbae7f08-b565-4898-9cf8-b997e4c4df32_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527770963",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/19b0a380-a095-406b-b315-cb2a231fca81_1200x1200_fill.jpg?v=1796030954"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527803731",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/25409d6b-a26b-43cf-9eaa-eea6e2e5a197_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527836499",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e32e9445-0071-4ef4-9984-41a58d7d498d_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527869267",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/874be8f1-ceee-40a4-a298-4423fa5a61ef_1200x1200_fill.jpg?v=1796030954"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527902035",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/42037395-e90e-41b4-b578-d8fb05cc6004_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527934803",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/49c5cf77-9bd1-4736-be50-e87411f13d55_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278527967571",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/353d81d6-7b56-49eb-aa76-f96163e8dae0_1200x1200_fill.jpg?v=1796030953"
+     }
+    }
+   ]
+  }
+ }
+}

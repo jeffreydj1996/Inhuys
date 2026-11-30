@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180332712275",
+  "handle": "ceramic-lamp-base-white-sand",
+  "title": "Ceramic Lamp Base White Sand",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:15Z",
+  "totalInventory": 118,
+  "descriptionHtml": "Introducing this ceramic lamp base by Pole to Pole a stunning example of traditional craftsmanship combined with modern design.Handcrafted by skilled artisans in Indonesia, this lamp base celebrates the heritage of centuries-old techniques passed down through generations.Reflecting the brand’s commitment to ethically sourced, handmade items from around the world, this ceramic lamp base is a beautiful addition to any home.Each piece is carefully crafted, ensuring that every lamp base is unique and carries the mark of the artisan’s skill.This lamp base is not just a functional lighting solution but an integral part of your home’s decor.The minimalist, organic design creates a calming, elegant ambiance that complements a wide range of interior styles, from contemporary to more traditional settings.Whether you're looking to enhance your living room, bedroom, or hallway, this ceramic lamp base offers the perfect foundation for your favorite lampshade, turning your space into a welcoming haven of style.True to the philosophy of Pole to Pole, this ceramic lamp base reflects the brand’s journey of discovering craftsmanship and artistry from all over the globe.From Rotterdam to distant corners of the world, each item in the Pole to Pole collection tells a story, crafted with passion and precision by artisans who take great pride in their work.By adding this lamp base to your home, you’re not just bringing in a piece of furniture you’re welcoming a part of the world’s cultural artistry.This lamp base offers more than just lighting—it is a statement piece that adds an authentic, global touch to your home.Ideal for those seeking to infuse their spaces with unique, ethically made decor, this ceramic lamp base brings an effortless charm and timeless elegance to your interiors.<br>Breedte: 19cm<br>Hoogte: 43cm<br>Lengte: 19cm<br>Gewicht: 2800g<br>kleuren: Wit, Wit<br>Materialen: Keramiek, Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531185<br>SKU: 871974353118",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126494605651",
+     "title": "Default Title",
+     "sku": "871974353118",
+     "price": "99.95",
+     "inventoryQuantity": 118,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278541467987",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3a261c36-0d37-4ffd-a0e4-3a6909f1014c_1200x1200_fill.jpg?v=1796031018"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541500755",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b76bccbc-8f1b-423a-ad3d-65d806562663_1200x1200_fill.jpg?v=1796031017"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541533523",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/627e4dcd-e7cd-4e7e-8b81-d722d4705368_1200x1200_fill.jpg?v=1796031017"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180327403859",
+  "handle": "cushion-sunset-60x40",
+  "title": "Cushion Sunset 60x40",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:22Z",
+  "totalInventory": 17,
+  "descriptionHtml": "The Cushion Sunset 60×40 offers refined comfort in a minimalist design. Handwoven from fine linen it feels soft and cool to the touch. Its understated texture brings a relaxed elegance to your sofa, armchair or bed without dominating the space.At Pole to Pole we believe in pieces that feel natural and timeless. The Cushion Sunset 60×40 reflects that philosophy. Its light weight and breathable fabric make it ideal for all seasons. Use it solo or pair it with linen or cotton cushions for a layered look.Each cushion may display slight variations and natural irregularities. These are signs of artisan quality and add character to your home. If you value perfection you might prefer machine woven items. But if you appreciate texture and authenticity this cushion is a natural choice.Whether your interior is clean and minimal, cozy and natural or coastal inspired the Cushion Sunset 60×40 enhances your space. Easy to care for using a damp cloth and enough surface softness for everyday comfort it is made to be lived with.<br>Breedte: 60cm<br>Hoogte: 15cm<br>Lengte: 40cm<br>Gewicht: 590g<br>kleuren: Wit<br>Materialen: Katoen, Katoen<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531840<br>SKU: 871974353184",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126486020435",
+     "title": "Default Title",
+     "sku": "871974353184",
+     "price": "49.95",
+     "inventoryQuantity": 17,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278529999187",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/efa20e07-eb25-4a74-b9ec-7fa40f559997_1200x1200_fill.jpg?v=1796030964"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530031955",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fd760d3d-4e5f-4065-b227-c9f37b5cc419_1200x1200_fill.jpg?v=1796030964"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530064723",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/140a4172-6f87-4ebf-8eea-2032f0e21858_1200x1200_fill.jpg?v=1796030964"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180338741587",
+  "handle": "ceramic-vase-pulpo",
+  "title": "Ceramic Vase Pulpo",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:07Z",
+  "totalInventory": 52,
+  "descriptionHtml": "The Ceramic Vase Pulpo is a distinctive decorative piece that brings character and artistic expression to any interior. Crafted from ceramic, this vase features an elegant octopus motif that adds a playful yet sophisticated touch. Its sculptural design makes it a striking object, whether used with flowers or displayed as a standalone decorative piece.<br><br>With its size of 17 x 17 x 25 cm, the Pulpo vase is ideal for styling on a sideboard, coffee table, shelving unit, or console. The ceramic finish gives it a refined, high-quality appearance, while the detailed design adds depth and visual interest. It fits beautifully into modern, eclectic, and coastal-inspired interiors, and creates a subtle statement in more minimalist spaces.<br><br>Whether used as a functional vase or purely as a decorative accent, the Ceramic Vase Pulpo adds personality and a creative flair to your home. A perfect choice for those who appreciate unique accessories with an artistic design.<br>Breedte: 17cm<br>Hoogte: 25cm<br>Lengte: 17cm<br>Gewicht: 1g<br>kleuren: Blauw<br>Materialen: Keramiek, Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743533424<br>SKU: 871974353342",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126502732115",
+     "title": "Default Title",
+     "sku": "871974353342",
+     "price": "57.95",
+     "inventoryQuantity": 52,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278556934483",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/884295d4-e6d8-4168-b2a4-4db6a3779e09_1200x1200_fill.jpg?v=1796031070"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278556967251",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/25da39a3-a789-4a58-ae1f-6a686145ae80_1200x1200_fill.jpg?v=1796031070"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278557000019",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4f1da6db-2f21-4a60-8f6d-c8764e9e41d5_1200x1200_fill.jpg?v=1796031070"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278557032787",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8f19a457-33d4-4d30-b9da-fbc6f75ed3af_1200x1200_fill.jpg?v=1796031070"
+     }
+    }
+   ]
+  }
+ }
+}

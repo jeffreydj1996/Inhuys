@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180327698771",
+  "handle": "brass-dragon-head-on-stand-small",
+  "title": "Brass Dragon Head On Stand Small",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:24Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 17cm<br>Hoogte: 47cm<br>Lengte: 42cm<br>Gewicht: 3540g<br>kleuren: Goud, Goud<br>Materialen: Massief goud, Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532380<br>SKU: 871974353238",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126486315347",
+     "title": "Default Title",
+     "sku": "871974353238",
+     "price": "499.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278530654547",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f0a99f74-26f2-45d8-8d65-41c03ce7acbf_1200x1200_fill.jpg?v=1796030966"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530687315",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d2fc03f3-3f15-4af3-a312-d38c8e41da8a_1200x1200_fill.jpg?v=1796030966"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530720083",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/397f313d-764d-4578-a4eb-8c6815f93877_1200x1200_fill.jpg?v=1796030966"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530752851",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/65928a68-2332-458f-a1a0-b2ae4cc5a7c8_1200x1200_fill.jpg?v=1796030966"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530785619",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/975d7ef4-2e09-48ba-96e3-5ca1460bf19c_1200x1200_fill.jpg?v=1796030967"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278530818387",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/726564e7-188c-4da2-bce0-989ff2acc8a0_1200x1200_fill.jpg?v=1796030966"
+     }
+    }
+   ]
+  }
+ }
+}

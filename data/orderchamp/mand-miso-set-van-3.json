@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447101264211",
+  "handle": "mand-miso-set-van-3",
+  "title": "Mand Miso set van 3",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Accessoires",
+  "createdAt": "2026-02-23T09:41:19Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Fijn voor wie houdt van een interieur dat klopt in detail: mand miso set van 3 is handgemaakt. breedte: 40cm hoogte: 50cm lengte: 40cm kleuren: zwart merk: pole to pole ean/streepjescode: 8719172856156 sku: 871917285615.</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch die overal mooi tot z’n recht komt.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093253775699",
+     "title": "Default Title",
+     "sku": "871917285615",
+     "price": "85.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871376314707",
+     "alt": "Mand Miso set van 3 InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/799e13d9-5455-4a18-a1bb-ade1b3964771_1200x1200_fill.jpg?v=1771839683"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871376347475",
+     "alt": "Mand Miso set van 3 InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/99da524d-b41e-4ea2-8eb7-5d5213a1a2c3_1200x1200_fill.jpg?v=1771839683"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871376380243",
+     "alt": "Mand Miso set van 3 InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9b756397-137a-4d0c-a009-a6bf1d534809_1200x1200_fill.jpg?v=1771839683"
+     }
+    }
+   ]
+  }
+ }
+}

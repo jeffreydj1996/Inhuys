@@ -1,0 +1,100 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180342247763",
+  "handle": "brass-ostrich-bird",
+  "title": "Brass Ostrich Bird",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:45Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 8cm<br>Hoogte: 22cm<br>Lengte: 10cm<br>Gewicht: 760g<br>kleuren: Goud, Goud<br>Materialen: Messing, Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532106<br>SKU: 871974353210",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126508466515",
+     "title": "Default Title",
+     "sku": "871974353210",
+     "price": "79.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278567780691",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b9b09b01-60ff-4d04-9335-8d4e45982ecd_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567813459",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1de10e43-ab81-42fa-9651-9aba0cd37735_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567846227",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f9d54c60-03b2-4059-9258-1facab6e9f75_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567878995",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9caf6337-cdea-4c66-822c-7deae56ef486_1200x1200_fill.jpg?v=1796031108"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567911763",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6388e78a-5061-41df-b9be-c8ca239ed934_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567944531",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a54b62d3-bab0-42b0-9163-0cdd002083ad_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567977299",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d5ee61cf-ce2c-4a6d-8bb9-61f04df563e7_1200x1200_fill.jpg?v=1796031107"
+     }
+    }
+   ]
+  }
+ }
+}

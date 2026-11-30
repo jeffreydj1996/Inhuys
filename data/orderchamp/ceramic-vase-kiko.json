@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180332876115",
+  "handle": "ceramic-vase-kiko",
+  "title": "Ceramic Vase Kiko",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:16Z",
+  "totalInventory": 39,
+  "descriptionHtml": "The Ceramic Vase Kiko S is a bold decorative piece that brings texture, depth, and artisanal character to your interior. Crafted from ceramic, this vase features a richly textured surface with an organic, hand-finished look that adds warmth and visual interest. Its rounded silhouette and detailed finish make it a striking accent, even when displayed without flowers.<br>With its size of 34.5 x 34.5 x 44 cm, the Kiko S vase is ideal for placing on the floor, next to a sideboard, or as a statement piece in a spacious interior. The sculptural form adds volume and presence, while the ceramic finish gives it a refined yet earthy appearance. It blends effortlessly into modern, eclectic, and natural interiors, and creates a strong focal point in minimalist spaces.<br>Whether styled with tall branches or displayed purely as a decorative object, the Ceramic Vase Kiko S adds character, texture, and a sense of craftsmanship to your home. A perfect choice for those who appreciate expressive design pieces with a raw yet refined aesthetic.<br>kleuren: Beige<br>Materialen: Keramiek<br>merk: Pole To Pole<br><br>size: S:<br>Breedte: 35cm<br>Hoogte: 44cm<br>Lengte: 35cm<br>Gewicht: 6000g<br>EAN/streepjescode: 8719743533363<br>SKU: 871974353336<br><br>size: L:<br>Breedte: 35cm<br>Hoogte: 44cm<br>Lengte: 35cm<br>Gewicht: 6300g<br>EAN/streepjescode: 8719743533356<br>SKU: 871974353335",
+  "options": [
+   {
+    "name": "size",
+    "optionValues": [
+     {
+      "name": "S"
+     },
+     {
+      "name": "L"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126494736723",
+     "title": "S",
+     "sku": "871974353336",
+     "price": "249.95",
+     "inventoryQuantity": 20,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "S"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126494769491",
+     "title": "L",
+     "sku": "871974353335",
+     "price": "299.95",
+     "inventoryQuantity": 19,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "L"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278541828435",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f3931daa-6238-46ee-a4b4-8c02f6021d01_1200x1200_fill.jpg?v=1796031021"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541861203",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/01a726c4-c7b5-468b-a10a-1b74a657b9c3_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541893971",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3dd0481c-ea1f-4e77-864c-85c9fa28b1a0_1200x1200_fill.jpg?v=1796031020"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541926739",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e5cc8be8-9b51-4d9f-8a5f-020a678bb622_1200x1200_fill.jpg?v=1796031020"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541959507",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9287d695-0246-4e98-801c-481084085367_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278541992275",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3168c0c5-3807-422e-a424-33e6c077c938_1200x1200_fill.jpg?v=1796031020"
+     }
+    }
+   ]
+  }
+ }
+}

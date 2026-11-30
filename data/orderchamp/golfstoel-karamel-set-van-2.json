@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447098347859",
+  "handle": "golfstoel-karamel-set-van-2",
+  "title": "Golfstoel karamel (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:37:46Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in karamel tinten met hout, metaal, staal. Fijn voor wie houdt van een interieur dat klopt in detail: de golfstoel is vernoemd naar het prachtige weefpatroon in de omliggende omliggende rugleuning.</p><p><strong>Details</strong></p><ul><li>Gewicht: 8,5 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de karamelkleurige tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093247025491",
+     "title": "Default Title",
+     "sku": "871974353102",
+     "price": "439.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871329063251",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b43226a0-a964-418b-83b3-ff5a83e8ccad_1200x1200_fill.jpg?v=1771839471"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871329096019",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9fc4443b-eef9-4819-a591-9e8234489b2f_1200x1200_fill.jpg?v=1771839470"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871329128787",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a123a112-1402-47f7-9f71-b1684d3e95e4_1200x1200_fill.jpg?v=1771839470"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871329161555",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4b34c93e-7275-4d1d-992e-1cb7d30dff6b_1200x1200_fill.jpg?v=1771839471"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871329194323",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/243196b1-79c8-4b79-b1aa-734889e80656_1200x1200_fill.jpg?v=1771839469"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871329227091",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/86510f1b-fbf8-4f01-b0c5-342708786e72_1200x1200_fill.jpg?v=1771839470"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871329259859",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/3cb0e802-9732-430f-ae72-2dcf195a7f38_1200x1200_fill.jpg?v=1771839470"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871329292627",
+     "alt": "Golfstoel karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f84514aa-02c4-4c89-b33c-716f88161f2f_1200x1200_fill.jpg?v=1771839470"
+     }
+    }
+   ]
+  }
+ }
+}

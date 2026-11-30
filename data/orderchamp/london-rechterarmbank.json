@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180346179923",
+  "handle": "london-rechterarmbank",
+  "title": "London rechterarmbank",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:32:31Z",
+  "totalInventory": 200,
+  "descriptionHtml": "De London Sofa is geïnspireerd op een van de meest trendsettende steden ter wereld. Ontworpen om zich aan te passen aan uw levensstijl, combineert hij een ontspannen esthetiek met echte flexibiliteit. De London Sofa bestaat uit afzonderlijke, losse elementen en kan worden aangepast aan uw woonruimte. Of je nu een compacte tweezitter of een ruime hoekopstelling wilt, door het modulaire ontwerp kun je eenvoudig secties toevoegen of verwijderen. Elk element sluit naadloos op elkaar aan voor een samenhangend en comfortabel geheel. Comfort vormt de kern van de London Sofa. De zitting is voorzien van ingebouwde pocketveren voor extra ondersteuning, terwijl de dikke schuimrugleuning zacht, gestructureerd comfort biedt. Het is een bank ontworpen voor lange avonden, informeel loungen of het ontvangen van vrienden en familie. De strakke lijnen en tijdloze uitstraling maken het tot een veelzijdig meubelstuk dat past in een breed scala aan interieurstijlen, van modern tot klassiek. Bij Pole to Pole geloven we in meubels die met je leven meegaan. De London Sofa is flexibel, functioneel en wereldwijd geïnspireerd: een slimme en stijlvolle keuze voor elk huis.<br>kleuren: Beige<br>merk: Pole To Pole<br><br>Kleur: Omber:<br>Breedte: 141cm<br>Hoogte: 67cm<br>Lengte: 106cm<br>Gewicht: 45000.00g<br>EAN/streepjescode: 8719743531321<br>SKU: 871974353132<br><br>Kleur: Bruinen:<br>Breedte: 141cm<br>Hoogte: 67cm<br>Lengte: 106cm<br>Gewicht: 45000.00g<br>EAN/streepjescode: 8719743531284<br>SKU: 871974353128",
+  "options": [
+   {
+    "name": "Kleur",
+    "optionValues": [
+     {
+      "name": "Omber"
+     },
+     {
+      "name": "Bruinen"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126513611091",
+     "title": "Omber",
+     "sku": "871974353132",
+     "price": "1749.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Omber"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126513643859",
+     "title": "Bruinen",
+     "sku": "871974353128",
+     "price": "1749.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Bruinen"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278576365907",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/0bff20f8-37be-41ce-92f7-7b3a727042eb_1200x1200_fill.jpg?v=1796031152"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278576398675",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bce71348-3382-4bb9-8442-50bd30c6eaa9_1200x1200_fill.jpg?v=1796031152"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278576431443",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9ccbb825-eaed-4e03-90a5-139a57013b5e_1200x1200_fill.jpg?v=1796031152"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278576464211",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fe5c2f73-5996-45a7-975f-20c320c70c1d_1200x1200_fill.jpg?v=1796031152"
+     }
+    }
+   ]
+  }
+ }
+}

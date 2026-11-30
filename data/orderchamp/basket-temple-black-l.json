@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180329599315",
+  "handle": "basket-temple-black-l",
+  "title": "Basket Temple Black L",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:41Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Introducing this basket by Pole to Pole a harmonious blend of traditional craftsmanship and contemporary design. Handmade by skilled artisans in Indonesia, this basket embodies the brand's commitment to sourcing unique, ethically crafted items from around the world. Each piece is meticulously created using age-old techniques, ensuring that every basket is a testament to the rich cultural heritage and artistry of its makers.This basket is more than just a storage solution; it's a versatile addition to any interior. It is ideal for organizing but can also be used as simple decoration. Whether placed in the living room, bedroom, or children's play area, it brings both functionality and style to your space.Embracing the philosophy of Pole to Pole, this basket reflects a blend of traditional craftsmanship and contemporary design. The brand's journey from Rotterdam to various corners of the globe has led to the discovery of such unique pieces, each telling its own story. By incorporating this basket, you're not just adding a decorative item; you're bringing a piece of global artistry into your living space or store.<br>Breedte: 40cm<br>Hoogte: 50cm<br>Lengte: 40cm<br>Gewicht: 2000g<br>kleuren: Zwart, Zwart<br>Materialen: Rotan<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743536197<br>SKU: 871974353619",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126489395539",
+     "title": "Default Title",
+     "sku": "871974353619",
+     "price": "139.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278533472595",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4205ca66-5213-4e8f-801c-a7c8cf086672_1200x1200_fill.jpg?v=1796030984"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278533505363",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4a67762e-3690-4895-b3c5-890a7d37ed08_1200x1200_fill.jpg?v=1796030984"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278533538131",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a0d27012-0e1f-4cf1-9ce2-49ffea434cbb_1200x1200_fill.jpg?v=1796030984"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180332908883",
+  "handle": "lamp-raffia-resort",
+  "title": "Lamp Raffia Resort",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:16Z",
+  "totalInventory": 17,
+  "descriptionHtml": "This raffia lamp is more than just a light source. It is a carefully handcrafted piece that combines organic material with artisanal skill to create a warm, inviting atmosphere in your home. Each lamp is woven by hand in Indonesia using traditional techniques passed down through generations.The natural texture of raffia softens the light and adds depth to any room. Whether hung above a dining table, in a cozy corner, or as a centerpiece in your living area, this lamp brings character and calm to the space.At Pole to Pole, we believe in the power of handmade objects to transform interiors. This lamp is not only functional but also a reflection of mindful design. It connects you to the hands that made it and the culture that inspired it.Let this raffia lamp be a symbol of balance, simplicity, and the beauty of nature brought into everyday living.<br>Materialen: Raffia<br>merk: Pole To Pole<br><br>size: S:<br>Breedte: 30cm<br>Hoogte: 42cm<br>Lengte: 30cm<br>Gewicht: 360g<br>EAN/streepjescode: 8719743531673<br>SKU: 871974353167<br><br>size: L:<br>Breedte: 30cm<br>Hoogte: 42cm<br>Lengte: 30cm<br>Gewicht: 620g<br>EAN/streepjescode: 8719743531680<br>SKU: 871974353168",
+  "options": [
+   {
+    "name": "size",
+    "optionValues": [
+     {
+      "name": "S"
+     },
+     {
+      "name": "L"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126494802259",
+     "title": "S",
+     "sku": "871974353167",
+     "price": "49.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "S"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126494835027",
+     "title": "L",
+     "sku": "871974353168",
+     "price": "69.95",
+     "inventoryQuantity": 17,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "L"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278542025043",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/28578289-d609-4e1a-b857-ef7d8cf59c9c_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278542057811",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/39e391c0-522d-4a68-bd2d-7d356b508835_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278542090579",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/31d1308e-6bde-4171-8638-ddf678f90dab_1200x1200_fill.jpg?v=1796031019"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278542123347",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1829b8b9-3eaf-480d-8bd6-401e67543bba_1200x1200_fill.jpg?v=1796031020"
+     }
+    }
+   ]
+  }
+ }
+}

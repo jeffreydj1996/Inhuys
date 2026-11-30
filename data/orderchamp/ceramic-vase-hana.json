@@ -1,0 +1,172 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180334317907",
+  "handle": "ceramic-vase-hana",
+  "title": "Ceramic Vase Hana",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:30Z",
+  "totalInventory": 46,
+  "descriptionHtml": "The Ceramic Vase Hana L is an elegant statement piece that brings artistic refinement and height to any interior. Crafted from ceramic, this tall vase features a delicate floral-inspired design that adds a soft yet expressive accent to your space. Its graceful silhouette and decorative detailing make it a striking object, whether styled with long branches or displayed as a standalone piece.<br>With its generous size of 26 x 26 x 50 cm, the Hana L vase is ideal for placing on the floor, next to a sideboard, or as a focal point in a spacious room. The ceramic finish gives it a high-quality, refined appearance, while the detailed design adds depth and visual interest. It fits effortlessly into modern, eclectic, and timeless interiors, and creates an elegant contrast in more minimalist settings.<br>Whether used as a functional vase or as a decorative object, the Ceramic Vase Hana L adds sophistication and character to your interior. A perfect choice for those who appreciate decorative pieces with a refined and artistic presence.<br>kleuren: Bruin<br>Materialen: Keramiek<br>merk: Pole To Pole<br><br>size: L:<br>Breedte: 26cm<br>Hoogte: 50cm<br>Lengte: 26cm<br>Gewicht: 3600g<br>EAN/streepjescode: 8719743533431<br>SKU: 871974353343<br><br>size: M:<br>Breedte: 26cm<br>Hoogte: 50cm<br>Lengte: 26cm<br>Gewicht: 2500g<br>EAN/streepjescode: 8719743533455<br>SKU: 871974353345<br><br>size: S:<br>Breedte: 26cm<br>Hoogte: 50cm<br>Lengte: 26cm<br>Gewicht: 1100g<br>EAN/streepjescode: 8719743533448<br>SKU: 871974353344",
+  "options": [
+   {
+    "name": "size",
+    "optionValues": [
+     {
+      "name": "L"
+     },
+     {
+      "name": "M"
+     },
+     {
+      "name": "S"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126497030483",
+     "title": "L",
+     "sku": "871974353343",
+     "price": "149.95",
+     "inventoryQuantity": 9,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "L"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126497063251",
+     "title": "M",
+     "sku": "871974353345",
+     "price": "99.95",
+     "inventoryQuantity": 30,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "M"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126497096019",
+     "title": "S",
+     "sku": "871974353344",
+     "price": "49.95",
+     "inventoryQuantity": 7,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "S"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278547398995",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f9d13e58-a685-4ed2-a488-6289a514aea9_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547431763",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c810adde-92f7-46e9-a537-5e0438763301_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547464531",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c5959ac9-b0a9-4274-8d12-293f1b554ba0_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547497299",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/141936b6-d68c-4f2a-8eed-be89ec48f8b5_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547530067",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c8530e41-83ff-4043-b490-0d6aa83d275e_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547562835",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6500dec2-af20-4588-ae32-7faa3654bf71_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547595603",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/40058d36-afb0-4c02-a826-8d253531620d_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547628371",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/74c86ea7-fb3c-4fe2-a620-b1ac35662c78_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547661139",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fabe6594-8cae-43aa-b2e4-6919e3abb413_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547693907",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d84391e5-2421-434f-9d38-6eb4dd64da23_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547726675",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7e7236c5-e21b-4b4a-b2da-3dcd121ea618_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278547759443",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/76fab22c-f426-4025-b59b-8a48694af463_1200x1200_fill.jpg?v=1796031033"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180334088531",
+  "handle": "amsterdamse-middendeel-bank",
+  "title": "Amsterdamse middendeel bank",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:30Z",
+  "totalInventory": 200,
+  "descriptionHtml": "De Amsterdam Middle Part Sofa is ontworpen om zich aan jou aan te passen. Of u nu de voorkeur geeft aan een compacte opstelling of een grotere opstelling, hiermee kunt u een bank samenstellen die past bij uw persoonlijke stijl en ruimte. Elk onderdeel sluit moeiteloos aan op andere onderdelen, waardoor u volledige controle heeft over de indeling. Het is een ideale oplossing voor flexibel wonen waarbij comfort en maatwerk hand in hand gaan.<br>kleuren: Wit<br>merk: Pole To Pole<br><br>Kleur: LATTE:<br>Breedte: 95cm<br>Hoogte: 73cm<br>Lengte: 102cm<br>Gewicht: 34000.00g<br>EAN/streepjescode: 8719172859911<br>SKU: 871917285991<br><br>Kleur: Witte symbolen:<br>Breedte: 95cm<br>Hoogte: 73cm<br>Lengte: 102cm<br>Gewicht: 34000.00g<br>EAN/streepjescode: 8719172859867<br>SKU: 871917285986",
+  "options": [
+   {
+    "name": "Kleur",
+    "optionValues": [
+     {
+      "name": "LATTE"
+     },
+     {
+      "name": "Witte symbolen"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126496637267",
+     "title": "LATTE",
+     "sku": "871917285991",
+     "price": "999.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "LATTE"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126496670035",
+     "title": "Witte symbolen",
+     "sku": "871917285986",
+     "price": "999.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Kleur",
+       "value": "Witte symbolen"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278546252115",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/21ec2b76-9f52-4b8a-801e-d387be37ca1a_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546284883",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d488941e-1fd0-46a4-9572-ea72ae142550_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546317651",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b0acf57a-02cf-4f49-807d-874ad86a852e_1200x1200_fill.jpg?v=1796031032"
+     }
+    }
+   ]
+  }
+ }
+}

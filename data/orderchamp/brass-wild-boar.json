@@ -1,0 +1,84 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180338676051",
+  "handle": "brass-wild-boar",
+  "title": "Brass Wild Boar",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:07Z",
+  "totalInventory": 7,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 32cm<br>Hoogte: 20cm<br>Lengte: 11cm<br>Gewicht: 1400g<br>kleuren: Goud, Goud<br>Materialen: Messing, Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532038<br>SKU: 871974353203",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126502666579",
+     "title": "Default Title",
+     "sku": "871974353203",
+     "price": "199.95",
+     "inventoryQuantity": 7,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278556672339",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4f22ffb8-a34c-42ee-8dae-0d119f138f74_1200x1200_fill.jpg?v=1796031070"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278556705107",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2c288cc8-2c1f-4689-a975-06be3c4734a0_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278556737875",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d5039190-1868-45a1-a912-7c6cc8b04e6c_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278556770643",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/04b912b6-4eb3-4325-ba26-71a5ad38955e_1200x1200_fill.jpg?v=1796031069"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278556803411",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/58ab3a83-3e36-4bd1-9665-ee436bc2bb44_1200x1200_fill.jpg?v=1796031069"
+     }
+    }
+   ]
+  }
+ }
+}

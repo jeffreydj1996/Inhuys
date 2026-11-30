@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180334219603",
+  "handle": "keramische-vaas-sorano",
+  "title": "Keramische vaas Sorano",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:30Z",
+  "totalInventory": 55,
+  "descriptionHtml": "De Keramische Vaas Sorano S is een sculpturaal decoratiestuk dat artistiek karakter en subtiele elegantie toevoegt aan elk interieur. Deze vaas is gemaakt van keramiek en heeft een organische, holle vorm met vloeiende rondingen en gestructureerde details, waardoor een verfijnde balans ontstaat tussen solide vorm en open ruimte. Door zijn opvallende silhouet is hij een opvallend accent, ook als hij zonder bloemen wordt tentoongesteld.<br><br>Met zijn compacte formaat van 21 x 10 x 19,5 cm is de Sorano S vaas ideaal om te stylen op een dressoir, plank, console of salontafel. Het sculpturale ontwerp voegt diepte en visuele interesse toe, terwijl de keramische afwerking het een verfijnde maar toch aardse uitstraling geeft. Het past moeiteloos in moderne, eclectische en artistieke interieurs en voegt een subtiel statement toe aan minimalistische ruimtes.<br><br>Of je hem nu met gedroogde bloemen combineert of puur als decoratief object gebruikt, de Keramische Vaas Sorano S brengt textuur, persoonlijkheid en artistieke expressie in je huis. Een perfecte keuze voor wie sculpturaal design met een eigentijdse en verfijnde uitstraling waardeert.<br>Materialen: Keramiek<br>merk: Pole To Pole<br><br>Maat: S:<br>Breedte: 21cm<br>Hoogte: 20cm<br>Lengte: 10cm<br>Gewicht: 1000g<br>EAN/streepjescode: 8719743533325<br>SKU: 871974353332<br><br>Maat: L:<br>Breedte: 21cm<br>Hoogte: 20cm<br>Lengte: 10cm<br>Gewicht: 4900g<br>EAN/streepjescode: 8719743533318<br>SKU: 871974353331",
+  "options": [
+   {
+    "name": "Maat",
+    "optionValues": [
+     {
+      "name": "S"
+     },
+     {
+      "name": "L"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126496801107",
+     "title": "S",
+     "sku": "871974353332",
+     "price": "49.95",
+     "inventoryQuantity": 31,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "S"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126496833875",
+     "title": "L",
+     "sku": "871974353331",
+     "price": "159.95",
+     "inventoryQuantity": 24,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "L"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278546579795",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/35e9aa84-ffac-4efd-95c6-001433950aad_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546612563",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c29b12cb-a4ae-44a2-b9e1-45acda19ad17_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546645331",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7330f86a-859b-430f-aec6-18953741ab06_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546678099",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fce1e261-537a-4cef-815d-37fa2d8161f2_1200x1200_fill.jpg?v=1796031033"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546710867",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a4e9be35-e4d6-461f-ac5f-9ecc0ab7f91e_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546743635",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bd034481-8a7e-4012-ab73-81d25ee6f589_1200x1200_fill.jpg?v=1796031032"
+     }
+    }
+   ]
+  }
+ }
+}

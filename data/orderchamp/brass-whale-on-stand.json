@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180335759699",
+  "handle": "brass-whale-on-stand",
+  "title": "Brass Whale On Stand",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:42Z",
+  "totalInventory": 1,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 21cm<br>Hoogte: 44cm<br>Lengte: 38cm<br>Gewicht: 2300g<br>kleuren: Goud<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532397<br>SKU: 871974353239",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126498373971",
+     "title": "Default Title",
+     "sku": "871974353239",
+     "price": "379.95",
+     "inventoryQuantity": 1,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278551822675",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dd50302a-614a-4654-a25d-08aa0e927ab2_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551855443",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a4047ea0-727d-45ba-a5b1-2ff33ea1531e_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551888211",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5e9b63e3-ee1c-48c5-abf2-81a3408d8b62_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551920979",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7526150e-43d9-46cd-ba29-d38dbb87b041_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551953747",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7f895033-4c73-4b42-90ac-f9ab734a3022_1200x1200_fill.jpg?v=1796031044"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278551986515",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a53eb959-4912-45f7-b757-b7f8b4093859_1200x1200_fill.jpg?v=1796031044"
+     }
+    }
+   ]
+  }
+ }
+}

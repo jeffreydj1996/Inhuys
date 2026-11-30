@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447096185171",
+  "handle": "juju-rasta",
+  "title": "Juju Rasta",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Accessoires",
+  "createdAt": "2026-02-23T09:36:08Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Fijn voor wie houdt van een interieur dat klopt in detail: juju rasta is een mooie decoratieve wanddecoratie. breedte: 60cm hoogte: 60cm lengte: 4.5cm merk: pole to pole ean/streepjescode: 8719172857474 sku: 87191728574…</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch die overal mooi tot z’n recht komt.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093226381651",
+     "title": "Default Title",
+     "sku": "871917285747",
+     "price": "39.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871305208147",
+     "alt": "Juju Rasta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6b8be74c-a321-4b67-a77e-20a469b0f9a3_1200x1200_fill.jpg?v=1771839372"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871305240915",
+     "alt": "Juju Rasta InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b57666be-d52f-447d-8449-4899c8543696_1200x1200_fill.jpg?v=1771839373"
+     }
+    }
+   ]
+  }
+ }
+}

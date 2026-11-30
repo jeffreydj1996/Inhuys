@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180334186835",
+  "handle": "danish-dining-table",
+  "title": "Danish Dining Table",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:30Z",
+  "totalInventory": 200,
+  "descriptionHtml": "The Danish Dining Table Ceramic Onyx / Walnut Veneer is crafted with a focus on natural aesthetics and exceptional craftsmanship.Its smooth ceramic onyx surface rests upon a rich walnut veneer base, bringing together contemporary elegance and organic warmth.The clean lines and soft form create a sense of balance and harmony, making this table an inviting centerpiece in any dining space.<br>At Pole to Pole, we believe in design that unites form and function.The Danish Dining Table makes an impression without overwhelming the room, offering a calm and versatile aesthetic that adapts easily to different interior styles—from modern minimalism to more layered, organic settings.Its timeless design ensures it will remain a cherished part of your home for years.<br>Whether hosting family dinners or entertaining friends, the Danish Dining Table Ceramic Onyx / Walnut Veneer provides both style and practicality.Pair it with upholstered chairs, warm lighting, and natural accents to create a dining space that feels complete, welcoming, and harmonious.<br>kleuren: Beige<br>merk: Pole To Pole<br><br>color: Onyx:<br>Breedte: 220cm<br>Hoogte: 76cm<br>Lengte: 100cm<br>Gewicht: 109100.00g<br>EAN/streepjescode: 8719743531796<br>SKU: 871974353179<br><br>color: Travertine:<br>Breedte: 220cm<br>Hoogte: 76cm<br>Lengte: 100cm<br>Gewicht: 109100.00g<br>EAN/streepjescode: 8721606520250<br>SKU: 872160652025",
+  "options": [
+   {
+    "name": "color",
+    "optionValues": [
+     {
+      "name": "Onyx"
+     },
+     {
+      "name": "Travertine"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126496735571",
+     "title": "Onyx",
+     "sku": "871974353179",
+     "price": "2989.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Onyx"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126496768339",
+     "title": "Travertine",
+     "sku": "872160652025",
+     "price": "2239.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Travertine"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278546448723",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fc3af928-09a4-4bce-91a1-6aeb1d44a8c5_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546481491",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/12769507-0310-45f1-8d6d-2efe840476ed_1200x1200_fill.jpg?v=1796031031"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546514259",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2d79a7b0-01ff-4fbd-ad40-2e9c32d8d216_1200x1200_fill.jpg?v=1796031032"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278546547027",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/609b272d-19cf-4ad8-baa3-ae725353d4cb_1200x1200_fill.jpg?v=1796031032"
+     }
+    }
+   ]
+  }
+ }
+}

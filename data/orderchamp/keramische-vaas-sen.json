@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180326191443",
+  "handle": "keramische-vaas-sen",
+  "title": "Keramische vaas Sen",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:11Z",
+  "totalInventory": 10,
+  "descriptionHtml": "De Keramische Vaas Sen S is een sculpturaal decoratief stuk dat artistieke expressie en organische elegantie in uw interieur brengt. Deze vaas is gemaakt van keramiek en heeft een vloeiende, op de natuur geïnspireerde vorm met een rijke textuur en een handgemaakte uitstraling. Door het expressieve silhouet is het een onderscheidend accent, zelfs als het zonder bloemen wordt tentoongesteld.<br><br>Met zijn formaat van 25 x 24 x 32 cm is de Sen S vaas ideaal om te stylen op een dressoir, console, plank of salontafel. De sculpturale contouren voegen beweging en visuele diepte toe, terwijl de keramische afwerking het een verfijnd en toch aards karakter geeft. Het past moeiteloos in moderne, eclectische en artistieke interieurs en voegt een gedurfd tintje toe aan minimalistische ruimtes.<br><br>Of je hem nu met takken combineert of puur als decoratief object neerzet, de Ceramic Vase Sen S voegt textuur, individualiteit en artistieke flair toe aan je huis. Een perfecte keuze voor wie sculpturale designstukken met een eigentijdse en expressieve uitstraling waardeert.<br>Breedte: 37cm<br>Hoogte: 42cm<br>Lengte: 32cm<br>Gewicht: 4700g<br>kleuren: Beige<br>Materialen: Keramiek<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743533332<br>SKU: 871974353333",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126484808019",
+     "title": "Default Title",
+     "sku": "871974353333",
+     "price": "229.95",
+     "inventoryQuantity": 10,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278528000339",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2a69dfc1-5da5-4743-9e2e-1b35cef7b041_1200x1200_fill.jpg?v=1796030954"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278528033107",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bee56294-85c8-4c2b-89ef-52e7b2e63d31_1200x1200_fill.jpg?v=1796030953"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278528065875",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/21408af2-9f67-4842-9653-4fb3e6b10804_1200x1200_fill.jpg?v=1796030953"
+     }
+    }
+   ]
+  }
+ }
+}

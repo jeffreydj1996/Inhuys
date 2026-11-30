@@ -1,0 +1,84 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447094546771",
+  "handle": "eettafel-sycomore-l",
+  "title": "Eettafel Sycomore L",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Tafels",
+  "createdAt": "2026-02-23T09:34:17Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm tafel met een rustige belijning en een luxe uitstraling gemaakt om de ruimte in balans te brengen. Fijn voor wie houdt van een interieur dat klopt in detail: eettafel sycomore l is geïnspireerd op natuurlijke vormen. breedte: 79cm hoogte: 78cm lengte: 79cm merk: pole to pole ean/streepjescode: 8719172856507 sku: 8719…</p><p><strong>Details</strong></p><ul><li>Tijdloos ontwerp dat gemakkelijk combineert met verschillende stijlen.</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de neutrale basis en de hoogwaardige afwerking maken dit een tijdloos statement dat rust brengt in de ruimte.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093220909395",
+     "title": "Default Title",
+     "sku": "871917285650",
+     "price": "599.90",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871279288659",
+     "alt": "Eettafel Sycomore L InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/6e25960f-9c17-440c-9116-29b513ef1c01_1200x1200_fill.jpg?v=1771839260"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871279321427",
+     "alt": "Eettafel Sycomore L InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/03b356b3-eba6-4944-82d6-ea8cc7ac4443_1200x1200_fill.jpg?v=1771839260"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871279354195",
+     "alt": "Eettafel Sycomore L InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/91051507-9a11-4e77-9d60-e3a955521416_1200x1200_fill.jpg?v=1771839259"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871279386963",
+     "alt": "Eettafel Sycomore L InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/541ee71d-56ff-45bb-9071-2a3e0bff54b7_1200x1200_fill.jpg?v=1771839260"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871279419731",
+     "alt": "Eettafel Sycomore L InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/91b03ead-3ecb-47e0-8ddf-668345651788_1200x1200_fill.jpg?v=1771839260"
+     }
+    }
+   ]
+  }
+ }
+}

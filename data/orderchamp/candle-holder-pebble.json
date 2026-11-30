@@ -1,0 +1,116 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180321898835",
+  "handle": "candle-holder-pebble",
+  "title": "Candle Holder Pebble",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:32Z",
+  "totalInventory": 360,
+  "descriptionHtml": "Introduce a refined touch to your interior with our artisan made aluminium candle holder, a distinctive part of the Pole to Pole collection.Created in collaboration with skilled craftspeople in India, this candle holder celebrates the beauty of traditional metalworking techniques interpreted through a modern lens.Each holder is shaped and finished by hand, making every piece unique and filled with the story of its maker.At Pole to Pole, we seek out objects that are more than just beautiful they must carry meaning, heritage, and a sense of global artistry.These candle holders embody that philosophy. Their organic shapes and clean design lines make them suitable for any space, from minimal modern interiors to more eclectic and traditional homes.They can be used to create a warm, welcoming ambiance whether placed on a dining table, shelf, or windowsill.More than just a functional accessory, these holders are decorative pieces in their own right. Their subtle texture and craftsmanship catch the eye without overpowering the space, offering just the right blend of elegance and restraint.Whether displayed individually or grouped for impact, they elevate the mood of your room while telling a story of skill, passion, and cultural heritage.True to the spirit of Pole to Pole, these pieces reflect our mission to connect worlds combining global traditions with contemporary aesthetics, all sourced with care and integrity.By choosing these candle holders, you're not only enhancing your home’s atmosphere, you're supporting handmade artistry and keeping craft traditions alive.These are ideal for anyone looking to add meaningful, ethically sourced pieces to their interior.They make thoughtful gifts and timeless additions to your own collection versatile enough to be styled year-round and elegant enough to be remembered.<br>merk: Pole To Pole<br><br>size: M:<br>Breedte: 8cm<br>Hoogte: 5cm<br>Lengte: 11cm<br>Gewicht: 320g<br>EAN/streepjescode: 8719172853629<br>SKU: 871917285362<br><br>size: L:<br>Breedte: 8cm<br>Hoogte: 5cm<br>Lengte: 11cm<br>Gewicht: 280g<br>EAN/streepjescode: 8719172853636<br>SKU: 871917285363<br><br>size: S:<br>Breedte: 8cm<br>Hoogte: 5cm<br>Lengte: 11cm<br>Gewicht: 160g<br>EAN/streepjescode: 8719172853643<br>SKU: 871917285364",
+  "options": [
+   {
+    "name": "size",
+    "optionValues": [
+     {
+      "name": "M"
+     },
+     {
+      "name": "L"
+     },
+     {
+      "name": "S"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126476616019",
+     "title": "M",
+     "sku": "871917285362",
+     "price": "19.95",
+     "inventoryQuantity": 134,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "M"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126476648787",
+     "title": "L",
+     "sku": "871917285363",
+     "price": "19.95",
+     "inventoryQuantity": 109,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "L"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126476681555",
+     "title": "S",
+     "sku": "871917285364",
+     "price": "19.95",
+     "inventoryQuantity": 117,
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "S"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278515941715",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f1336c88-dfa4-403f-92fa-2d356b44085e_1200x1200_fill.jpg?v=1796030913"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278515974483",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dfae3899-57f2-4452-a874-4f72b1b7e666_1200x1200_fill.jpg?v=1796030915"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278516007251",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7083a640-cc59-4de2-bd66-33781d5218a2_1200x1200_fill.jpg?v=1796030914"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278516040019",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5bc6866b-9565-4da0-8d23-56593891740c_1200x1200_fill.jpg?v=1796030915"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278516072787",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5b4fa9d7-fec2-4e38-b978-1153e4668843_1200x1200_fill.jpg?v=1796030917"
+     }
+    }
+   ]
+  }
+ }
+}

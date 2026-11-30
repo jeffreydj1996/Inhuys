@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180328649043",
+  "handle": "white",
+  "title": "White",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:29:33Z",
+  "totalInventory": 100,
+  "descriptionHtml": "The Urban Chique Bureau Ceramic Marble is designed for interiors where work and living blend seamlessly.Its ceramic marble tabletop offers a refined, stone-inspired appearance while remaining practical for everyday use, making it ideal for home offices and creative spaces.The clean lines and balanced proportions give the bureau a calm, organised presence without feeling heavy.<br>At Pole to Pole, we believe that functional furniture should also enhance the space around it.The Urban Chique Bureau adds structure and clarity to a room, whether placed in a dedicated office, a living area, or an open-plan interior.Its minimalist design allows it to combine easily with different styles, from modern and industrial to warmer, layered interiors.<br>Designed for daily use, this bureau offers a comfortable and uncluttered work surface.Pair it with a comfortable chair and subtle accessories to create a workspace that feels both focused and inviting.<br>Breedte: 167cm<br>Hoogte: 80cm<br>Lengte: 70cm<br>Gewicht: 118000.00g<br>kleuren: Wit<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743533219<br>SKU: 871974353321",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126488379731",
+     "title": "Default Title",
+     "sku": "871974353321",
+     "price": "1999.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278532358483",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f3c9dba2-207d-4447-885e-8094495fc411_1200x1200_fill.jpg?v=1796030974"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532391251",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c4e63093-652a-46d5-8c23-f6181c99be8e_1200x1200_fill.jpg?v=1796030974"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278532424019",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/40d84f19-67c3-47b6-becb-0240ee393695_1200x1200_fill.jpg?v=1796030974"
+     }
+    }
+   ]
+  }
+ }
+}

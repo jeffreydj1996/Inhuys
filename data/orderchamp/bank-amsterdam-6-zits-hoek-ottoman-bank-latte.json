@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11031554818387",
+  "handle": "bank-amsterdam-6-zits-hoek-ottoman-bank-latte",
+  "title": "Bank Amsterdam 6 Zits Hoek + Ottoman Bank Latte",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-10-27T07:49:33Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Eenvoud ontmoet comfort met onze Amsterdam Sofa. Met zijn strakke lijnen en uitnodigende proporties biedt deze bank de perfecte balans tussen eigentijds design en alledaagse luxe. De zachte bekleding zorgt voor een warme, neutrale tint die past bij een verscheidenheid aan interieurstijlen, terwijl de zachte kussens zorgen voor een comfortabele zitervaring voor zowel ontspanning als gesprek.<br><br>De tijdloze esthetiek en het hoogwaardige vakmanschap maken het tot een meubelstuk dat uw huis jarenlang naar een hoger niveau zal tillen.<br><br>Beschikbare kleuren<br> Latte of witte glyphs<br><br>Productgrootte:<br> Breedte: 304,5 CM<br> Diepte: 304,5 CM<br> Hoogte: 73 CM<br> Zithoogte: 45 CM<br> Zitdiepte: 66 CM<br><br>Afmeting Poef: 102 x 102 x 45 CM<br><br>Belangrijke informatie:<br> Creëer je eigen bank door losse elementen te kopen<br> Behalve verbindingselementen is er geen montage nodig<br> Geschikt voor dropshipment (tot voordeur)<br> Niet brandvertragend<br><br>Productmaterialen:<br> Multiplex en beukenhout / schuim 38 kg/m3 / stof<br>Breedte: 304.5cm<br>Hoogte: 73cm<br>Lengte: 304.5cm<br>kleuren: Beige<br>Materialen: Hout, Schuim<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531123<br>SKU: 871974353112",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/55627541872979",
+     "title": "Default Title",
+     "sku": "871974353112",
+     "price": "7000.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/63330854863187",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/df650526-317d-4abf-a66b-57291367c8e4_1200x1200_fill.jpg?v=1793087375"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330854895955",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/aa88d777-e547-46c9-98b8-bbb59fa45367_1200x1200_fill.jpg?v=1793087376"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330854928723",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/b9ee581f-463a-4ee3-bfae-34db7412f494_1200x1200_fill.jpg?v=1793087375"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330854961491",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/34b0ad31-d40b-41b4-aa03-5078560f78f5_1200x1200_fill.jpg?v=1793087376"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330854994259",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4823a8f5-93a2-4165-a4aa-cd9123290eef_1200x1200_fill.jpg?v=1793087375"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330855027027",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4a4e652f-1a97-4120-a117-2634cb137a57_1200x1200_fill.jpg?v=1793087376"
+     }
+    }
+   ]
+  }
+ }
+}

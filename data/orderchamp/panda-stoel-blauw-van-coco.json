@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180344639827",
+  "handle": "panda-stoel-blauw-van-coco",
+  "title": "Panda Stoel Blauw van Coco",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:32:11Z",
+  "totalInventory": 100,
+  "descriptionHtml": "De Panda Chair van Pole to Pole is een waarheidsgetrouwe weergave van de toewijding van het merk om uniek design te combineren met wereldwijde inspiratie. Deze stoel, vernoemd naar de panda vanwege zijn dikke, ronde vorm, biedt een uitnodigende, coconachtige rugleuning die uitzonderlijk comfort biedt, net zoals de warme omhelzing van het speelse dier waarnaar hij vernoemd is. De organische, ronde vorm creëert niet alleen een opvallend silhouet, maar biedt ook ergonomische ondersteuning voor urenlang comfortabel zitten. Geïnspireerd door de reizen van het merk over de hele wereld, weerspiegelt de Panda Chair de toewijding van Pole to Pole om wereldwijd geïnspireerde ontwerpen aan te bieden waarbij comfort en functionaliteit voorop staan. Of u nu geniet van een maaltijd, werkt of ontspant, de Panda Chair voegt een vleugje avontuur en comfort toe aan uw ruimte en brengt een gevoel van reislust naar elke kamer. De Panda Chair is gebouwd met een stevig metalen frame en is ontworpen voor duurzaamheid, waardoor stabiliteit en langdurig gebruik worden gegarandeerd. De zachte, luxueuze bekleding versterkt de uitstraling en past moeiteloos in een verscheidenheid aan interieurstijlen, van moderne eetkamers tot ontspannen loungeruimtes. Deze stoel is ideaal voor moderne ruimtes en brengt een gedurfde, maar uitnodigende aanwezigheid in uw huis, of u hem nu rond de eettafel, op kantoor of als statement-stuk in de woonkamer plaatst. Dankzij het tijdloze design en comfort past hij perfect in elk huis en voegt hij een element van plezier en ontspanning toe aan uw interieur. De Panda Chair van Pole to Pole is meer dan alleen een meubelstuk; het is een ervaring die de geest van mondiale verkenning oproept en tegelijkertijd het comfort en de duurzaamheid biedt die nodig zijn voor het dagelijks leven.<br>Breedte: 57cm<br>Hoogte: 79cm<br>Lengte: 60cm<br>Gewicht: 6600g<br>kleuren: Beige<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172857955<br>SKU: 871917285795",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126511874387",
+     "title": "Default Title",
+     "sku": "871917285795",
+     "price": "229.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278572925267",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/223de90e-6185-4f14-bb58-14b5371ba319_1200x1200_fill.jpg?v=1796031135"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278572958035",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/13929b97-b714-41f9-9e40-5e92f18e451f_1200x1200_fill.jpg?v=1796031134"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278572990803",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bd40b439-efb8-4994-9815-d23bf24b8d15_1200x1200_fill.jpg?v=1796031135"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573023571",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/655979c7-cf94-4405-bda2-f8813cf1ec95_1200x1200_fill.jpg?v=1796031135"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573056339",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4b9c225e-c86a-42c7-bd89-e2cf11833cb9_1200x1200_fill.jpg?v=1796031135"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573089107",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4fa9cd37-e2b5-40bb-9885-564bca2f5646_1200x1200_fill.jpg?v=1796031133"
+     }
+    }
+   ]
+  }
+ }
+}

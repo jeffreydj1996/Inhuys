@@ -1,0 +1,52 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180342280531",
+  "handle": "stoelpoot-vloerbeschermer-zwart-14-21mm",
+  "title": "Stoelpoot Vloerbeschermer Zwart 14-21mm",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:45Z",
+  "totalInventory": 999,
+  "descriptionHtml": "Bescherm uw vloer in stijl met Pole to Pole stoelpootbeschermers. Dankzij het slimme en flexibele ontwerp zijn deze beschermers geschikt voor zowel rechte als licht schuine stoelpoten. De duurzame rubberen beschermers passen nauwsluitend om de stoelpoten en zijn voorzien van een zachte vilten onderkant. Dit helpt krassen en beschadigingen aan uw vloer te voorkomen en zorgt ervoor dat stoelen soepel kunnen glijden. De zwarte afwerking zorgt voor een subtiele uitstraling die past bij een breed scala aan stoelontwerpen. Specificaties: Kleur: Zwart Materiaal: Rubber met vilten basis Geschikt voor: Ronde stoelpoten Diameter stoelpoot: 14–21 mm Geschikt voor rechte en schuine poten tot 15 ° Slijtvast en duurzaam Beschermt vloeren tegen krassen en beschadigingen<br>Breedte: 2.8cm<br>Hoogte: 3.5cm<br>Lengte: 2.8cm<br>Gewicht: 0g<br>kleuren: Zwart<br>merk: Pole To Pole<br>EAN/streepjescode: 8721606520403<br>SKU: 872160652040",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126508597587",
+     "title": "Default Title",
+     "sku": "872160652040",
+     "price": "0.99",
+     "inventoryQuantity": 999,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278568173907",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f9441982-5022-48ed-bbdf-e48025a320f7_1200x1200_fill.png?v=1796031109"
+     }
+    }
+   ]
+  }
+ }
+}

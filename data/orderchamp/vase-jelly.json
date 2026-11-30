@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180344607059",
+  "handle": "vase-jelly",
+  "title": "Vase Jelly",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:32:11Z",
+  "totalInventory": 151,
+  "descriptionHtml": "Discover the perfect fusion of global artistry and timeless design with this handcrafted aluminium vase by Pole to Pole. Created by skilled artisans in India, it embodies our commitment to ethically made, one of a kind pieces that bring authenticity and craftsmanship into your home. Each vase is shaped and finished using traditional metalworking techniques, making every piece a distinctive reflection of cultural heritage.This vase is more than just a decorative object it’s a quiet, confident statement. Its sculptural form and subtly textured finish add refined character to any space. Whether displayed on its own or as part of a curated setting, it introduces a grounded, timeless presence that works across a wide range of interior styles, from minimalist to eclectic.Staying true to Pole to Pole’s philosophy, this piece is part of a broader journey one that spans continents and cultures. From our base in Rotterdam to the artisanal communities of India, we collaborate with makers whose work tells a story. By bringing this vase into your home, you’re welcoming a piece of that journey. A story of craftsmanship, connection, and thoughtful design globally inspired, responsibly made, and meant to be treasured.<br>Breedte: 13cm<br>Hoogte: 11cm<br>Lengte: 13cm<br>Gewicht: 1g<br>Materialen: Aluminium<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172853919<br>SKU: 871917285391",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126511841619",
+     "title": "Default Title",
+     "sku": "871917285391",
+     "price": "39.95",
+     "inventoryQuantity": 151,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278572826963",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d429c94f-0873-470a-9870-6e8a5ab53643_1200x1200_fill.jpg?v=1796031134"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278572859731",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/5c14d718-e200-44d4-8739-e3ac6ce747ef_1200x1200_fill.jpg?v=1796031134"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278572892499",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/7a76d5dc-ae6b-474c-a132-64db09bd5688_1200x1200_fill.jpg?v=1796031134"
+     }
+    }
+   ]
+  }
+ }
+}

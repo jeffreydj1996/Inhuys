@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180342182227",
+  "handle": "brass-sea-turtle-on-stand",
+  "title": "Brass Sea Turtle On Stand",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:45Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Our brass collection tells a story of tradition, artistry, and global connection. Each piece is carefully handmade in Indonesia, where generations of skillful craftsmanship come to life in unique and enduring forms. At Pole to Pole, we believe that design should reflect the soul of the maker and the richness of culture and this collection captures just that.Sourced and shaped with respect for both people and planet, these items embody more than just function. They are a tribute to time honored techniques passed down through families of artisans, now brought into modern spaces with a refined, worldly character. From sculptural accents to practical decor, each item is designed to add a warm, authentic touch to your home.The natural texture and hand-finished details make every piece a one of a kind addition. Whether you're styling a serene corner or curating a collected home, our brass collection invites you to celebrate the beauty of imperfection, the strength of handmade design, and the connection between craftsmanship and community.With roots in tradition and an eye for timeless style, this collection reflects everything Pole to Pole stands for: global inspiration, ethical production, and thoughtful design that brings stories to life.<br>Breedte: 11cm<br>Hoogte: 19cm<br>Lengte: 17cm<br>Gewicht: 940g<br>kleuren: Goud, Goud<br>Materialen: Massief goud, Messing<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532076<br>SKU: 871974353207",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126508433747",
+     "title": "Default Title",
+     "sku": "871974353207",
+     "price": "99.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278567584083",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f5149de8-80f2-4f1d-ad71-eed355626000_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567616851",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/98dd4030-b642-4d5b-a36f-ef3c9c22a4e5_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567649619",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4d194ef2-fb42-474e-aa1c-084b19aabce9_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567682387",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c8bcdbad-f8b9-4e3d-b520-291fd55dc47a_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567715155",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/13f9aa0d-0f47-46e2-ab09-f79579fac44b_1200x1200_fill.jpg?v=1796031107"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278567747923",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2bc5cdd0-884a-468b-86e8-66e8b9158162_1200x1200_fill.jpg?v=1796031107"
+     }
+    }
+   ]
+  }
+ }
+}

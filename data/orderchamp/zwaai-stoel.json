@@ -1,0 +1,156 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11031555539283",
+  "handle": "zwaai-stoel",
+  "title": "Zwaai stoel",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-10-27T07:49:53Z",
+  "totalInventory": 0,
+  "descriptionHtml": "Een tijdloos. Iconisch. Zijn tijd ver vooruit. De Wave Chair is een symbool van verfijnd comfort en gedurfd design. Geïntroduceerd door Pole to Pole lang voordat het een basisproduct werd in hedendaagse interieurs, zette het de standaard voor stoelen die functionaliteit combineren met een statement-making-vorm. Vanaf het begin herkenden we het unieke potentieel van het geweven silhouet en speelden we een rol bij het brengen van dit nu iconische ontwerp in huizen die zowel vakmanschap als karakter waarderen. Geïnspireerd door de natuurlijke stroom van golven, biedt de zacht gebogen rugleuning van de stoel, met een subtiel geweven textuur, sculpturale elegantie zonder in te boeten aan ondersteuning. De met stof omwikkelde stoel voegt een zachte, rustige uitstraling toe aan elke kamer en past moeiteloos in zowel minimalistische als eclectische ruimtes. Stevige, gepoedercoate poten zorgen voor contrast en kracht, terwijl de gevoerde zitting comfort biedt voor dagelijks gebruik. Of het nu rond een eettafel zit of als zelfstandig meubelstuk is vormgegeven, de Wave Chair zorgt voor een zorgvuldig samengesteld, modern tintje. Door wereldwijde inspiratie en een doordacht ontwerp te omarmen, blijft Pole to Pole het interieur vormgeven met stukken die net zo lang meegaan als de Wave Chair. Een echte pionierskeuze, gemaakt voor woningen die een verhaal vertellen.<br>Breedte: 60cm<br>Hoogte: 78.5cm<br>Lengte: 60cm<br>Gewicht: 8g<br>kleuren: Beige<br>Materialen: Hout, Metaal, Schuim, Staal<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743531017<br>SKU: 871974353101",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/55627542790483",
+     "title": "Default Title",
+     "sku": "871974353101",
+     "price": "249.95",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/63330861023571",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/40f007c6-28b9-4813-af76-130a7340e64f_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861056339",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/edc10009-cf68-42cf-8205-55e5f78aca02_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861089107",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e655ffe0-34d2-42c4-9c4d-7e07e71cf21c_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861121875",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/9aed31b4-f8c6-4db2-9b44-ff5e3be34079_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861154643",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/fb448e5d-90bc-43ff-9c6c-491bf8e34901_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861187411",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/816e52ae-f1b0-4f3f-adfe-fe85eb5b8e96_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861220179",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4ca666d3-b9cc-4571-b3c3-6b8edee37d8e_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861252947",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/25009790-b94b-4cfc-88d7-008523dc4a45_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861285715",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/da06c44e-a437-4054-afb0-63aa5cd82d94_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861318483",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/15ee564c-f7db-4230-bcca-685c4def0fc3_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861351251",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4b6a4f30-1d9b-4b52-ae39-c5f4030c52d4_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861384019",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/0d3d519c-00ad-4227-b00f-fef6d23d9b12_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861416787",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/37cdf2f8-8d9f-4983-a810-3d68a8a6e7dc_1200x1200_fill.jpg?v=1793087395"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330861449555",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4a6fae33-92c1-473e-b1db-2db7de91567a_1200x1200_fill.jpg?v=1793087395"
+     }
+    }
+   ]
+  }
+ }
+}

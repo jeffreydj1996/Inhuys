@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180337561939",
+  "handle": "scandi-coffee-table-micro-cement",
+  "title": "Scandi Coffee Table Micro Cement",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:30:55Z",
+  "totalInventory": 34,
+  "descriptionHtml": "The Scandi Coffee Table Micro Cement is designed for interiors that embrace natural forms and timeless simplicity.Its soft curves and smooth micro cement finish give it a clean, organic look that blends effortlessly into modern living spaces.Whether placed on its own or styled with other natural textures, this table becomes a subtle yet striking centerpiece.At Pole to Pole, we believe in creating design that balances form and function.The Scandi Coffee Table Micro Cement adds presence without overwhelming the room, offering a calm aesthetic that works across many styles: from minimalist and modern to more layered, organic interiors.The open silhouette keeps the piece visually light, making it ideal for relaxed and inviting atmospheres.This table reflects our broader philosophy of combining global inspiration with responsible choices.It’s made for those who value both style and substance, and who want their interiors to reflect a conscious and well-curated lifestyle.Use the Scandi Coffee Table Micro Cement as the focal point in a spacious living room or as part of a cozy lounge setup.It pairs beautifully with a soft rug, a comfortable sofa, and accent chairs, creating a space that feels complete, warm, and harmonious.<br>Breedte: 70cm<br>Hoogte: 40cm<br>Lengte: 70cm<br>Gewicht: 33g<br>kleuren: Beige<br>Materialen: Koffie<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743532137<br>SKU: 871974353213",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126500340051",
+     "title": "Default Title",
+     "sku": "871974353213",
+     "price": "499.95",
+     "inventoryQuantity": 34,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278554542419",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dd990dec-a2e2-4e87-8aff-5c426f563a9e_1200x1200_fill.jpg?v=1796031057"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278554575187",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/06838bea-60ab-4a0f-b876-3d6be7ae5104_1200x1200_fill.jpg?v=1796031057"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278554607955",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/c445e775-3562-433a-9b5c-fef57e0e5bf5_1200x1200_fill.jpg?v=1796031057"
+     }
+    }
+   ]
+  }
+ }
+}

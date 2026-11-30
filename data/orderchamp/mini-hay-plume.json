@@ -1,0 +1,76 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180321931603",
+  "handle": "mini-hay-plume",
+  "title": "Mini Hay Plume",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:32Z",
+  "totalInventory": 1425,
+  "descriptionHtml": "This decoration by Pole to Pole is a testament to the brand's dedication to blending global craftsmanship with timeless design. Handcrafted by skilled artisans in Indonesia, this decorative piece embodies the essence of natural beauty and traditional artistry. Each plume is meticulously made, ensuring that no two are exactly alike, adding a unique touch to your home.​Designed to enhance various interior styles, this decoration brings an earthy elegance to any room. Its natural materials and handcrafted details create a warm, inviting atmosphere, making it a perfect addition to living rooms, bedrooms, or entryways. Whether used alone or as part of a curated display, this piece adds depth and character to your space.​Beyond its aesthetic appeal, this decoration reflects Pole to Pole's commitment to sustainability and ethical craftsmanship. By supporting artisans in Indonesia, the brand helps preserve traditional techniques and promotes fair trade practices. This commitment ensures that each piece is not only a beautiful addition to your home but also a meaningful one.​Its lightweight design allows for easy placement and repositioning, giving you the flexibility to style your space as desired.​Incorporate this decoration into your home and experience the fusion of artistry, sustainability, and timeless design. Let it illuminate your space with its natural beauty and handcrafted charm, creating an ambiance that is both inviting and sophisticated.<br>kleuren: Zwart<br>Materialen: Bamboe<br>merk: Pole To Pole<br><br>color: Natural:<br>Breedte: 30cm<br>Hoogte: 115cm<br>Lengte: 2cm<br>Gewicht: 80g<br>EAN/streepjescode: 8719743538733<br>SKU: 871974353873<br><br>color: Black:<br>Breedte: 30cm<br>Hoogte: 115cm<br>Lengte: 2cm<br>Gewicht: 80g<br>EAN/streepjescode: 8719743538740<br>SKU: 871974353874",
+  "options": [
+   {
+    "name": "color",
+    "optionValues": [
+     {
+      "name": "Natural"
+     },
+     {
+      "name": "Black"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126476484947",
+     "title": "Natural",
+     "sku": "871974353873",
+     "price": "9.95",
+     "inventoryQuantity": 709,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Natural"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126476517715",
+     "title": "Black",
+     "sku": "871974353874",
+     "price": "9.95",
+     "inventoryQuantity": 716,
+     "selectedOptions": [
+      {
+       "name": "color",
+       "value": "Black"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278515745107",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1b9f4a3f-1137-4de1-a7e9-9c8e867b9ca9_1200x1200_fill.jpg?v=1796030918"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278515777875",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/8813db47-7076-4656-94bb-8fd9bc0a2a0f_1200x1200_fill.jpg?v=1796030916"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447102083411",
+  "handle": "i22-schelp-ketting",
+  "title": "I22 schelp ketting",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Decoratie",
+  "createdAt": "2026-02-23T09:42:10Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm item met een luxe, rustige uitstraling ontworpen om je interieur net dat beetje extra te geven. Het geheel voelt rustig en modern aan, met metaal. Fijn voor wie houdt van een interieur dat klopt in detail: omarm de essentie van indonesië met onze handgemaakte schaalketting, elegant weergegeven op een unieke metalen standaard.</p><p><strong>Details</strong></p><ul><li>Gewicht: 2,5 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: Natuurlijke vormen en de hoogwaardige afwerking geven een subtiele, luxe beach touch zonder ‘druk’ te worden.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093255872851",
+     "title": "Default Title",
+     "sku": "871974353635",
+     "price": "78.00",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871387980115",
+     "alt": "I22 schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/51671a51-fc30-4085-935a-70e54215be51_1200x1200_fill.jpg?v=1771839734"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871388012883",
+     "alt": "I22 schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/03d95f18-46c0-45f1-b3bc-2a74ffcc4e88_1200x1200_fill.jpg?v=1771839734"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871388045651",
+     "alt": "I22 schelp ketting InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/01fc9db9-a2e5-4856-bc3b-2aa49025fe52_1200x1200_fill.jpg?v=1771839734"
+     }
+    }
+   ]
+  }
+ }
+}

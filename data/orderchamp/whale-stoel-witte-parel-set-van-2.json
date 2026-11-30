@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11031555408211",
+  "handle": "whale-stoel-witte-parel-set-van-2",
+  "title": "Whale Stoel Witte Parel (Set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-10-27T07:49:47Z",
+  "totalInventory": 0,
+  "descriptionHtml": "De Whale Chair heeft een uniek en opvallend ontwerp dat lijkt op de sierlijke rondingen van een walvis. De opvallende vorm en vloeiende lijnen creëren een visueel aantrekkelijk silhouet dat opvalt in elke kamer. Deze stoel is vervaardigd met nauwgezette aandacht voor detail en is niet alleen functioneel, maar dient ook als een statement meubelstuk. De gebruikte stof voelt luxueus aan, maar is ook bestand tegen slijtage, waardoor de stoel zijn elegantie ook in de loop van de tijd behoudt. Om het comfort te vergroten, is de Whale Chair Coco voorzien van vulling, inclusief de zitting, rugleuning en armleuningen. Dit zorgt voor optimale ondersteuning en ontspanning, waardoor u langere tijd comfortabel kunt zitten. De brede en diepe zitting van kunststof zorgt voor een knus en uitnodigend gevoel, waardoor het een ideale eetkamerstoel is. Beschikbare kleuren: Coco, White Pearl, Beige of Taupe Productafmetingen: Breedte: 61 CM Diepte: 53 CM Hoogte: 81 CM Zithoogte: 48 CM Karton: 86,5 x 64,5 x 53,5 CM Belangrijke informatie: Geschikt voor dropshipment Montage vereist Originele verpakking 2 stuks / 1 dozen Niet brandvertragend Productmaterialen: Zitting: Plastic / Schuim / Stof Poten: Zwart gepoedercoat ijzer.<br>Breedte: 61cm<br>Hoogte: 81cm<br>Lengte: 53cm<br>kleuren: Wit, Beige, Zwart, Wit<br>Materialen: Metaal, Plastic, Plastic, Schuim<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172856712<br>SKU: 871917285671",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/55627542626643",
+     "title": "Default Title",
+     "sku": "871917285671",
+     "price": "479.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/63330859614547",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d31fddd4-0340-4c53-9ac9-bcdc3ef463ec_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859647315",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/a9392820-4b20-4323-af7e-0cbcc8d020b8_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859680083",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/85522666-f62c-4bd8-9e88-42b08c25868d_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859712851",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/0d7aa791-cf17-485b-aa2b-650e32319ba2_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859745619",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/2b23bca6-3710-49fc-b676-3b3dede642fa_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859778387",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/f3d21b75-8195-49dd-8675-87b98b0fedd5_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859811155",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dbbbbe7a-99c1-46e6-bf06-aa926be48f6d_1200x1200_fill.jpg?v=1793087389"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/63330859843923",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/1d863658-566c-4d7b-807b-2c2c56d0775a_1200x1200_fill.jpg?v=1793087389"
+     }
+    }
+   ]
+  }
+ }
+}

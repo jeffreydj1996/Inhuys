@@ -1,0 +1,108 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/10447098970451",
+  "handle": "eierstoel-karamel-set-van-2",
+  "title": "Eierstoel Karamel (set van 2)",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "Stoelen",
+  "createdAt": "2026-02-23T09:39:17Z",
+  "totalInventory": 0,
+  "descriptionHtml": "<p>Een ambachtelijk en warm designstoel die je eethoek (of werkplek) direct verfijnt, met comfort dat je elke dag merkt. Het geheel voelt rustig en modern aan, in karamel tinten met staal. Fijn voor wie houdt van een interieur dat klopt in detail: ontdek de perfecte balans tussen innovatief ontwerp en tijdloze elegantie met de eierstoel.</p><p><strong>Details</strong></p><ul><li>Gewicht: 6,0 kg</li></ul><p><strong>Specificaties</strong></p><ul>\n<li>Merk: Pole To Pole</li>\n<li>Levering: verzonden via een zorgvuldig geselecteerde partner; levertijd kan per item verschillen.</li>\n<li>Retour: standaard retourvoorwaarden gelden; maatwerk/maatproducten zijn uitgezonderd.</li>\n</ul><p><strong>InHuys selectie</strong>: de karamelkleurige tint en de hoogwaardige afwerking zorgen voor een verfijnde look die makkelijk combineert. Als set van 2 geef je direct samenhang aan je eethoek.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/53093249745235",
+     "title": "Default Title",
+     "sku": "871974353104",
+     "price": "319.80",
+     "inventoryQuantity": 0,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/58871347216723",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/86907e30-cace-4307-b5e2-e2aa61fc082d_1200x1200_fill.jpg?v=1771839561"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871347249491",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/28c42814-89a4-4755-aa04-79d2160ef1a9_1200x1200_fill.jpg?v=1771839561"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871347282259",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/59091af4-cf91-4c56-ba90-60e15ae1f612_1200x1200_fill.jpg?v=1771839561"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871347315027",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/bbf91807-20d1-4786-8633-271323c18589_1200x1200_fill.jpg?v=1771839561"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871347347795",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/df10c1a5-ee72-4bc1-a677-4ed46dc52591_1200x1200_fill.jpg?v=1771839561"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871347380563",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/eb13631f-2006-4460-955e-751f1c26bfc8_1200x1200_fill.jpg?v=1771839561"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871347413331",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/db2a951e-6a08-4e5b-968e-516e8511ba6f_1200x1200_fill.jpg?v=1771839562"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/58871347446099",
+     "alt": "Eierstoel Karamel (set van 2) karamel InHuys",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/e28f156c-283f-49e8-9da7-ded181b65811_1200x1200_fill.jpg?v=1771839561"
+     }
+    }
+   ]
+  }
+ }
+}

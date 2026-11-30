@@ -1,0 +1,60 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180340052307",
+  "handle": "amsterdam-linksarmbank-latte",
+  "title": "Amsterdam Linksarmbank Latte",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:31:21Z",
+  "totalInventory": 100,
+  "descriptionHtml": "De Amsterdam Linkerarmbank is ontworpen om zich aan jou aan te passen. Of u nu de voorkeur geeft aan een compacte opstelling of een grotere opstelling, hiermee kunt u een bank samenstellen die past bij uw persoonlijke stijl en ruimte. Elk onderdeel sluit moeiteloos aan op andere onderdelen, waardoor u volledige controle heeft over de indeling. Het is een ideale oplossing voor flexibel wonen waarbij comfort en maatwerk hand in hand gaan.<br>Breedte: 108cm<br>Hoogte: 73cm<br>Lengte: 102cm<br>Gewicht: 38000.00g<br>kleuren: Beige<br>merk: Pole To Pole<br>EAN/streepjescode: 8719172859881<br>SKU: 871917285988",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126503911763",
+     "title": "Default Title",
+     "sku": "871917285988",
+     "price": "1499.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278560014675",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/699f1ddf-898a-4fc3-9aa8-583f0a9781a4_1200x1200_fill.jpg?v=1796031082"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278560047443",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d079a5a5-fc2d-48dd-9908-777a5a4a62e8_1200x1200_fill.jpg?v=1796031082"
+     }
+    }
+   ]
+  }
+ }
+}

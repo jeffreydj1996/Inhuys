@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180344770899",
+  "handle": "amsterdam-2-5-zits-met-ottoman-bank-latte",
+  "title": "Amsterdam 2,5 Zits Met Ottoman Bank Latte",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:32:11Z",
+  "totalInventory": 100,
+  "descriptionHtml": "De Amsterdam 2,5-zitsbank met Ottoman past perfect in interieurs waar comfort en rust centraal staan. De lage, ronde vorm geeft het een zachte aanwezigheid, terwijl de open indeling ervoor zorgt dat de ruimte licht en ontspannen aanvoelt. De geïntegreerde voetenbank voegt flexibiliteit toe, waardoor u de manier waarop u de bank gebruikt gedurende de dag kunt veranderen. Of u nu liever rechtop zit, zich uitstrekt of gewoon uw voeten laat rusten, de voetenbank ondersteunt de manier waarop u wilt ontspannen. De verhoudingen voelen genereus maar nooit oversized aan, waardoor de bank gemakkelijk in verschillende soorten kamers te plaatsen is. Het brengt een gevoel van gemak zonder in het middelpunt van de belangstelling te staan. Bij Pole to Pole ontwerpen we meubels die passen bij het echte leven. Met dat in gedachten is de Amsterdam With Ottoman Sofa gebouwd. Hij is tijdloos van vorm, subtiel van detail en past goed in zowel rustige als expressieve interieurs. Deze bank is gemakkelijk te combineren met natuurlijke stoffen, structuurkleden of strakke accessoires. De kracht ervan ligt in de manier waarop het moeiteloos in jouw dagelijkse ritme past. Of hij nu centraal of tegen een muur wordt geplaatst, hij brengt comfort en structuur zonder de kamer te verzwaren.<br>Breedte: 215cm<br>Hoogte: 73cm<br>Lengte: 168cm<br>Gewicht: 110000.00g<br>kleuren: Beige<br>merk: Pole To Pole<br>EAN/streepjescode: 8719743530393<br>SKU: 871974353039",
+  "options": [
+   {
+    "name": "Title",
+    "optionValues": [
+     {
+      "name": "Default Title"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126512038227",
+     "title": "Default Title",
+     "sku": "871974353039",
+     "price": "3739.95",
+     "inventoryQuantity": 100,
+     "selectedOptions": [
+      {
+       "name": "Title",
+       "value": "Default Title"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278573416787",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/ed1e82fa-b703-4fdf-a0a9-45f25b2fa3b9_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573449555",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/cf2ee701-ea55-44ba-baa4-d8e0d01d16dc_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573482323",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/60b888d3-9293-4d52-8466-112f02891248_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573515091",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/78f957c0-9a2f-4e47-9edb-aa961e59027f_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573547859",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/df9fd135-aef6-4834-a0f5-0804776f637a_1200x1200_fill.jpg?v=1796031132"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278573580627",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dbf88318-d44a-4006-9cf8-678608523476_1200x1200_fill.jpg?v=1796031132"
+     }
+    }
+   ]
+  }
+ }
+}

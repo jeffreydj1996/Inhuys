@@ -1,0 +1,92 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/11180322521427",
+  "handle": "glazen-vaas-mars",
+  "title": "Glazen vaas Mars",
+  "status": "DRAFT",
+  "vendor": "Pole To Pole",
+  "productType": "",
+  "createdAt": "2026-11-30T09:28:37Z",
+  "totalInventory": 95,
+  "descriptionHtml": "Introductie van deze glazen vaas van Pole to Pole, een harmonieuze samensmelting van traditioneel vakmanschap en modern design. Deze vaas is handgemaakt door bekwame ambachtslieden in India en belichaamt de toewijding van het merk om unieke, ethisch vervaardigde items van over de hele wereld te kopen. Elk stuk is zorgvuldig gemaakt met behulp van eeuwenoude technieken, waardoor elke vaas een bewijs is van het rijke culturele erfgoed en de kunstzinnigheid van de makers. Deze glazen vaas is meer dan alleen een decoratief accessoire; het is een veelzijdige toevoeging aan elk interieur. Dankzij het elegante ontwerp past het bij verschillende stijlen, van minimalistisch tot eclectisch. Of hij nu op een consoletafel wordt geplaatst, op een plank wordt tentoongesteld of als middelpunt wordt gebruikt, hij brengt een vleugje verfijning en tijdloze schoonheid in uw ruimte. Deze vaas omarmt de filosofie van Pole to Pole en weerspiegelt een mix van traditioneel vakmanschap en eigentijds design. De reis van het merk van Rotterdam naar verschillende uithoeken van de wereld heeft geleid tot de ontdekking van zulke unieke stukken, die elk hun eigen verhaal vertellen. Door deze glazen vaas in je huis te integreren, voeg je niet alleen een decoratief item toe; je brengt een stukje mondiaal kunstenaarschap in je woonruimte.<br>kleuren: Beige<br>Materialen: Glas, Glas<br>merk: Pole To Pole<br><br>Maat: M:<br>Breedte: 9cm<br>Hoogte: 21cm<br>Lengte: 9cm<br>Gewicht: 460g<br>EAN/streepjescode: 8719743539495<br>SKU: 871974353949<br><br>Maat: L:<br>Breedte: 9cm<br>Hoogte: 21cm<br>Lengte: 9cm<br>Gewicht: 560g<br>EAN/streepjescode: 8719743539471<br>SKU: 871974353947",
+  "options": [
+   {
+    "name": "Maat",
+    "optionValues": [
+     {
+      "name": "M"
+     },
+     {
+      "name": "L"
+     }
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/56126477730131",
+     "title": "M",
+     "sku": "871974353949",
+     "price": "19.95",
+     "inventoryQuantity": 7,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "M"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/56126477762899",
+     "title": "L",
+     "sku": "871974353947",
+     "price": "29.95",
+     "inventoryQuantity": 88,
+     "selectedOptions": [
+      {
+       "name": "Maat",
+       "value": "L"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/64278517809491",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/16026230-3782-4c37-8b59-7dc80d61fa34_1200x1200_fill.jpg?v=1796030919"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517842259",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/dc48be0c-186c-4187-ac6e-5be6d9d650df_1200x1200_fill.jpg?v=1796030918"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517875027",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/58ed5464-4f87-420b-8a5b-c2a3daaa3302_1200x1200_fill.jpg?v=1796030919"
+     }
+    },
+    {
+     "id": "gid://shopify/MediaImage/64278517907795",
+     "alt": "",
+     "mediaContentType": "IMAGE",
+     "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/files/4f103f29-76fa-4d93-98d0-8e2fb00b6edb_1200x1200_fill.jpg?v=1796030918"
+     }
+    }
+   ]
+  }
+ }
+}
