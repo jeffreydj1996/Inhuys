@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3
 Collecties: gid://shopify/Collection/704710705491
 
 Meta-titel (49): Kandelaar Lumiére van aluminium in brons · InHuys  
-Meta-description (136): Kandelaar Lumiére van handgemaakt aluminium in brons, uit India. Maat S is 10 cm hoog, maat L 15,5 cm; voor tafel, plank of vensterbank.
+Meta-description (137): Kandelaar Lumiére van handgemaakt aluminium in brons, uit India. Je kiest uit twee maten, voor een kaars op tafel, plank of vensterbank.
 
 **Zin onder de titel:** Een handgemaakte kandelaar van aluminium in brons, die op tafel, een plank of in de vensterbank een warm metalen accent zet.
 

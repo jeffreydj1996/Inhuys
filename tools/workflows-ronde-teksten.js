@@ -78,4 +78,4 @@ const uit = await pipeline(
 )
 const klaar = uit.filter(Boolean)
 log(`${klaar.length} van ${modellen.length} modellen door de keten`)
-return { batch: args.batch, modellen: modellen.map((m, i) => uit[i] ? { model: m, vol: uit[i].plan ? uit[i].plan.aantal_vol : null, kort: uit[i].plan ? uit[i].plan.aantal_kort : null, geen: uit[i].plan ? uit[i].plan.aantal_geen : null, controle: uit[i].controle || (uit[i].tekst === false ? 'geen tekst nodig' : 'onvolledig'), opmerking: uit[i].plan ? uit[i].plan.opmerking.slice(0, 200) : '' } : { model: m, controle: 'mislukt' }) }
+return { batch: args.batch, modellen: modellen.map((m, i) => uit[i] ? { model: m, vol: uit[i].plan ? uit[i].plan.aantal_vol : null, kort: uit[i].plan ? uit[i].plan.aantal_kort : null, geen: uit[i].plan ? uit[i].plan.aantal_geen : null, controle: uit[i].controle || (uit[i].tekst === false ? 'geen tekst nodig' : 'onvolledig'), opmerking: uit[i].plan ? uit[i].plan.opmerking.slice(0, 50) : '' } : { model: m, controle: 'mislukt' }) }
