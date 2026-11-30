@@ -1112,7 +1112,18 @@
     "lamp-lume-ridge": "lume-ridge"
   },
   "live_naar_concept": [],
-  "naar_live": [],
+  "naar_live": [
+    "gid://shopify/Product/11180337070419",
+    "gid://shopify/Product/11180321931603",
+    "gid://shopify/Product/11180342280531",
+    "gid://shopify/Product/11180321898835",
+    "gid://shopify/Product/11180338643283",
+    "gid://shopify/Product/11180330156371",
+    "gid://shopify/Product/11180332974419",
+    "gid://shopify/Product/11180331565395",
+    "gid://shopify/Product/11180344607059",
+    "gid://shopify/Product/11180341068115"
+  ],
   "collectie_bronnen": {
     "banken": "gid://shopify/CollectionConditionsSource/52031914323",
     "stoelen": "gid://shopify/CollectionConditionsSource/52031947091",
