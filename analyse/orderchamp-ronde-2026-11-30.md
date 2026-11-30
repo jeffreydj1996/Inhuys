@@ -261,3 +261,30 @@ Uitlezing: `data/orderchamp/media-2026-11-30.json` (331 producten, 77 actief). R
 - Gewijzigd door Orderchamp en bijgewerkt: `salontafel-craft` (S en L): tekst en foto per maat, geverifieerd.
 - Nieuwe imports: 158 producten in 120 modellen (`data/orderchamp/ronde-2026-11-30-modellen.json`): 15 meubelmodellen met voorraad, 62 overige met voorraad, 43 zonder voorraad; 22 modellen zijn nieuwe varianten van een bestaand model.
 - `naar_live` en `media_varianten` zijn leeg; `live_actief` telt 80.
+
+## Batch 1 nieuwe modellen · 30 november 2026
+
+Keten: uitlezing concept, onderzoeker, schrijver (5 volledige teksten, 5 korte varianten), controleur (6 teksten één revisieronde), uitvoerder, verificatie byte-voor-byte (`data/orderchamp/verificatie/verschillen-ronde-2026-11-30-batch1.txt`, 0 afwijkingen), foto per variant en alt-teksten (101 beelden, alle eigen bestanden).
+
+| Onze handle | Orderchamp-concept | Soort | Stand |
+|---|---|---|---|
+| `eetkamerstoel-ritz` | `ritz-chair` | volledig | live, 3 kleuren met eigen foto |
+| `eetkamerstoel-ritz-met-armleuningen` | `ritz-fauteuil` | kort | live, 3 kleuren met eigen foto |
+| `eetkamerstoel-art-deco` | `art-deco-chair` | volledig | live, 4 kleuren met eigen foto |
+| `bistrotafel-rond` | `round-bistro-dining` | volledig | live |
+| `bistrotafel-rond-bar` | `round-bistro-bar` | kort | live |
+| `bistrotafel-rond-keuken` | `round-bistro-kitchen` | kort | live |
+| `bistrotafel-vierkant` | `square-bistro-dining-table-ceramic` | volledig | live |
+| `bistrotafel-vierkant-bar` | `square-bistro-bar` | kort | live |
+| `bistrotafel-vierkant-keuken` | `square-bistro-kitchen` | kort | live |
+| `eetkamerstoel-oak` | `oak-chair` | volledig | concept: tekst staat erop, niet live |
+
+Live gezet onder regel 2g (voorraad, tekst gelijk, geen gedeelde SKU, `check_tekst.py` goed); status ACTIVE, 5 kanalen, op de winkel gecontroleerd (9 van 9 beschikbaar, elke variant een eigen beeld). `live_actief` telt 89; `naar_live` en `media_varianten` zijn leeg.
+
+Voor de eigenaar:
+- Oak stoel blijft concept: de beelden tonen drie stoffen (gemêleerd, crème, cognac) die niet te koppelen zijn aan Oatly en Umber; Umber komt in geen beeld voor. Orderchamp noemt linnen, de fabrikant 100% polyester.
+- Art Deco: 10 van de 31 beelden tonen bordeaux en groen, kleuren die niet als variant bestaan. Beelden blijven van Orderchamp; weghalen kan alleen daar.
+- Ritz, Art Deco en Oak: fabrikant noemt doosinhoud 2, Orderchamp één prijs per variant. Prijs per stuk of per twee?
+- Art Deco: Orderchamp noemt een verchroomd frame, de fabrikant gepoedercoat staal.
+- Vierkante bistrotafel op eethoogte: Orderchamp-gewicht "26g" (fabrikant 26,2 kg) en kleurveld "Wit" voor beide bladen.
+- Checkout en e-mails tonen de Orderchamp-namen Ivory en ESPRESSO; de werkversie vertaalt ze.

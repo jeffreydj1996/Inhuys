@@ -752,18 +752,7 @@
     "mutaties": [],
     "live_thema_bestanden": []
   },
-  "media_varianten": [
-    "gid://shopify/Product/11180334252371",
-    "gid://shopify/Product/11180341133651",
-    "gid://shopify/Product/11180332941651",
-    "gid://shopify/Product/11180341100883",
-    "gid://shopify/Product/11180324487507",
-    "gid://shopify/Product/11180326060371",
-    "gid://shopify/Product/11180325994835",
-    "gid://shopify/Product/11180325962067",
-    "gid://shopify/Product/11180335595859",
-    "gid://shopify/Product/11180326158675"
-  ],
+  "media_varianten": [],
   "live_actief": [
     "gid://shopify/Product/10388933312851",
     "gid://shopify/Product/10388933345619",
@@ -844,7 +833,16 @@
     "gid://shopify/Product/11031555014995",
     "gid://shopify/Product/11031555047763",
     "gid://shopify/Product/11031555080531",
-    "gid://shopify/Product/11031555244371"
+    "gid://shopify/Product/11031555244371",
+    "gid://shopify/Product/11180324487507",
+    "gid://shopify/Product/11180325962067",
+    "gid://shopify/Product/11180325994835",
+    "gid://shopify/Product/11180326060371",
+    "gid://shopify/Product/11180326158675",
+    "gid://shopify/Product/11180332941651",
+    "gid://shopify/Product/11180334252371",
+    "gid://shopify/Product/11180335595859",
+    "gid://shopify/Product/11180341133651"
   ],
   "menu_items": [
     "gid://shopify/MenuItem/866914926931",
