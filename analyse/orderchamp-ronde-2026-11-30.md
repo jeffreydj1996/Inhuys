@@ -253,3 +253,11 @@ Uitlezing: `data/orderchamp/media-2026-11-30.json` (331 producten, 77 actief). R
 | `artboard` | ACTIVE | 0 | 2 |  | https://admin.shopify.com/store/in-huys/products/10388935672147 |
 | `cloud-stoel-karamel-set-van-2` | ACTIVE | 0 | 1 |  | https://admin.shopify.com/store/in-huys/products/10447089598803 |
 
+
+## Uitgevoerd op 30 november 2026
+
+- Live gezet (regel 2g: voorraad, tekst byte-voor-byte gelijk, geen SKU gedeeld met een live product, `check_tekst.py` goed), status ACTIVE en 5 publicaties geverifieerd: `bank-londen` (voorraad 100), `keukenbarkruk-japandi-set-van-2` (100), `keukenbarkruk-japandi-umber-set-van-2` (191). Verificatie: `data/tmp/nodes-kand.json`, 0 afwijkingen.
+- Niet live: `krab-l` en `krab-messing` delen een SKU met elkaar; de eigenaar kiest welke blijft.
+- Gewijzigd door Orderchamp en bijgewerkt: `salontafel-craft` (S en L): tekst en foto per maat, geverifieerd.
+- Nieuwe imports: 158 producten in 120 modellen (`data/orderchamp/ronde-2026-11-30-modellen.json`): 15 meubelmodellen met voorraad, 62 overige met voorraad, 43 zonder voorraad; 22 modellen zijn nieuwe varianten van een bestaand model.
+- `naar_live` en `media_varianten` zijn leeg; `live_actief` telt 80.
