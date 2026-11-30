@@ -7,32 +7,37 @@ Gebruik: python3 -I tools/winkel_controle.py data/orderchamp/media-<datum>.json 
 Met --thema <id> (alleen lezen, Playwright): opent de voorvertoning ?preview_theme_id=<id> (eerst de homepage, zodat de cookie staat; Shopify.theme.id moet kloppen),
 haalt de productpagina's op van de actieve producten met machinenamen (uit de .js-controle) en meldt elke sleutel uit kleurnamen.json die in de zichtbare tekst
 (document.body.innerText, inclusief opties van selecteerlijsten) staat als optienaam of -waarde: een regel die de sleutel is, begint met 'sleutel:', of de sleutel
-tussen ' / ' of voor ' - €' heeft. Elke treffer daar is een fout van het thema. Eén seconde tussen pagina's.
+tussen ' / ' of voor ' - €' heeft. Elke treffer daar is een fout van het thema. Twee seconden tussen pagina's; bij status 429 wacht het script
+en probeert het opnieuw (hoogstens vier pogingen); lukt het dan nog niet, dan telt de pagina als 'niet getoetst', niet als fout.
 Uitzonderingen (bekend, geen fout): data/orderchamp/winkel-uitzonderingen.json {handle: [varianttitel, ...]}"""
 import json, os, re, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def thema_controle(thema, handles, sleutels):
-    """Zichtbare tekst van de voorvertoning per productpagina; geeft (regels, aantal fouten, aantal pagina's)."""
+    """Zichtbare tekst van de voorvertoning per productpagina; geeft (regels, aantal fouten, aantal getoetste pagina's, aantal niet getoetst)."""
     from playwright.sync_api import sync_playwright
     chrome = "/usr/bin/google-chrome"
-    regels, fout, n = [], 0, 0
+    regels, fout, n, niet = [], 0, 0, 0
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=chrome if os.path.exists(chrome) else None, args=["--no-sandbox"])
         pg = b.new_context(viewport={"width": 1280, "height": 900}).new_page()
         pg.goto(f"https://www.in-huys.nl/?preview_theme_id={thema}", wait_until="load")
         tid = str(pg.evaluate("Shopify.theme.id"))
-        if tid != str(thema): b.close(); return [f"voorvertoning toont thema {tid} in plaats van {thema}"], 1, 0
+        if tid != str(thema): b.close(); return [f"voorvertoning toont thema {tid} in plaats van {thema}"], 1, 0, 0
         for h in handles:
-            time.sleep(1)
-            r = pg.goto(f"https://www.in-huys.nl/products/{h}", wait_until="load"); time.sleep(1)
-            if r is None or r.status != 200 or str(pg.evaluate("Shopify.theme.id")) != str(thema): regels.append(f"{h}: pagina niet op thema {thema} (status {getattr(r, 'status', None)})"); fout += 1; continue
+            r = None
+            for poging in range(4):                                   # bij 429 (te snelle aanvragen) wachten en opnieuw: 2, 10, 30, 60 seconden
+                time.sleep((2, 10, 30, 60)[poging])
+                r = pg.goto(f"https://www.in-huys.nl/products/{h}", wait_until="load"); time.sleep(1)
+                if r is not None and r.status != 429: break
+            if r is None or r.status == 429: regels.append(f"{h}: niet getoetst (winkel remt aanvragen af, status 429)"); niet += 1; continue
+            if r.status != 200 or str(pg.evaluate("Shopify.theme.id")) != str(thema): regels.append(f"{h}: pagina niet op thema {thema} (status {r.status})"); fout += 1; continue
             n += 1
             tekst = pg.evaluate("""() => document.body.innerText + '\\n' + [...document.querySelectorAll('select option')].map(o => o.textContent.trim()).join('\\n')""")
             gevonden = [k for k in sleutels if re.search(r"(?:^|: |\s/\s)" + re.escape(k) + r"(?::)?(?:$| / | - €)", tekst, re.M)]
             if gevonden: regels.append(f"{h}: machinenamen in zichtbare tekst van het thema {gevonden}"); fout += 1
         b.close()
-    return regels, fout, n
+    return regels, fout, n, niet
 
 def main():
     thema = None
@@ -66,8 +71,8 @@ def main():
             tel["fotos_fout"] += 1
             regels.append(f"{h}: " + (f"zonder foto {leeg} " if leeg else "") + ("zelfde foto bij meerdere varianten " + str([(v['title'], f[:24]) for v, f in zip(vs, fi)]) if dubbel else ""))
     if thema:
-        r2, f2, n2 = thema_controle(thema, met_namen, sorted(slecht_w | slecht_o))
-        regels += [f"[thema {thema}] " + x for x in r2]; tel["thema_paginas"] = n2; tel["thema_fout"] = f2
+        r2, f2, n2, niet2 = thema_controle(thema, met_namen, sorted(slecht_w | slecht_o))
+        regels += [f"[thema {thema}] " + x for x in r2]; tel["thema_paginas"] = n2; tel["thema_fout"] = f2; tel["thema_niet_getoetst"] = niet2
     tekst = "\n".join(regels + ["", "Totalen: " + ", ".join(f"{k} {v}" for k, v in tel.items())]) + "\n"
     if len(sys.argv) > 2: open(sys.argv[2], "w", encoding="utf-8").write(tekst)
     print(tekst[-2000:])

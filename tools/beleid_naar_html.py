@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Zet een beleidstekst uit content/beleid/<naam>.md om naar HTML voor shopPolicyUpdate (alleen het deel na de eerste '---').
-Kopjes (##, ###), alinea's, genummerde en gewone lijsten, **vet**, [links](url) en tabellen. Regels met [AANVULLEN] worden weggelaten.
+Kopjes (##, ###), alinea's, genummerde en gewone lijsten, **vet**, [links](url) en tabellen.
+Staat er nog een open veld [AANVULLEN] in de tekst, dan meldt het script elke regel en stopt het met foutcode 1 zonder HTML: onvolledig beleid wordt nooit gemaakt.
 Gebruik: python3 -I tools/beleid_naar_html.py content/beleid/<naam>.md > data/out/beleid-<naam>.html"""
 import html, re, sys
 
@@ -12,6 +13,10 @@ def inline(t):
 def main():
     s = open(sys.argv[1], encoding="utf-8").read()
     s = s.split("\n---\n", 1)[1] if "\n---\n" in s else s
+    open_velden = [(i, r.strip()) for i, r in enumerate(s.split("\n"), 1) if "[AANVULLEN" in r]
+    if open_velden:
+        sys.stderr.write(f"{sys.argv[1]}: {len(open_velden)} open veld(en), geen HTML gemaakt:\n" + "".join(f"  - {r[:160]}\n" for _, r in open_velden))
+        sys.exit(1)
     uit, lijst, alinea, tabel = [], None, [], []
     def sluit():
         nonlocal lijst, alinea, tabel
@@ -24,7 +29,6 @@ def main():
             tabel = []
     for r in s.split("\n"):
         r = r.rstrip()
-        if "[AANVULLEN" in r: continue
         if not r: sluit(); continue
         if r.startswith("|"):
             if alinea or lijst: sluit()

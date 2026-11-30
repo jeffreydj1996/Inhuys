@@ -3,7 +3,7 @@
 Handle: `/pages/herroepen` · Status: concept (niet gepubliceerd) · Nieuwe pagina; de eigenaar koppelt er een formulier of app aan en plaatst de knop "Herroepen" in de footer en in de orderbevestiging.
 
 Meta-titel (31): Bestelling herroepen · InHuys  
-Meta-description (122): Maak je bestelling ongedaan binnen 14 dagen na ontvangst. Vul het formulier in; je krijgt direct een bevestiging.
+Meta-description (158): Maak je bestelling binnen 14 dagen na ontvangst ongedaan, zonder opgave van reden en zonder account. Vul het formulier in en je krijgt direct een bevestiging.
 
 ---
 

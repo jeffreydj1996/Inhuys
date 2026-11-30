@@ -495,7 +495,8 @@
     "eetkamerstoel-boog-creme-set-van-2": "gid://shopify/Product/10447098413395",
     "eetkamerstoel-boog-karamel-set-van-2": "gid://shopify/Product/10447098380627",
     "eetkamerstoel-whale-beige-set-van-2": "gid://shopify/Product/10447089762643",
-    "barkruk-cloud-barkruk-creme": "gid://shopify/Product/10447096447315"
+    "barkruk-cloud-barkruk-creme": "gid://shopify/Product/10447096447315",
+    "salontafel-craft": "gid://shopify/Product/10447097102675"
   },
   "orderchamp_handles": {
     "fauteuil-cairo": "cairo-loungestoel-beige",
@@ -627,7 +628,9 @@
     "mutaties": [],
     "live_thema_bestanden": []
   },
-  "media_varianten": [],
+  "media_varianten": [
+    "gid://shopify/Product/10447097102675"
+  ],
   "live_actief": [
     "gid://shopify/Product/10388933312851",
     "gid://shopify/Product/10388933345619",

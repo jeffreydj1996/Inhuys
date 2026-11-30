@@ -3,7 +3,7 @@
 Handle: `/policies/shipping-policy` · Status: concept (niet gepubliceerd) · Concepttekst voor het Shopify-beleid "Verzendbeleid"; de eigenaar zet hem live. Niet invullen voordat `data/feiten/verzending-levertijd.md` bestaat.
 
 Meta-titel (31): Verzending en levering · InHuys  
-Meta-description (114): Waar InHuys bezorgt, wat verzenden kost en hoe lang het duurt, per merk. Zo krijg je bericht over je bestelling.
+Meta-description (152): Waar InHuys bezorgt, wat verzenden kost en hoe lang het duurt, per merk. Wij bezorgen in Nederland voor € 4,95 per bestelling en houden je op de hoogte.
 
 ---
 

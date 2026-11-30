@@ -25,7 +25,7 @@ Meta-description (153): Waxinelichthouder van massief marmer, Ø 6 cm, in drie h
 Kaarslicht op steen is zachter dan op glas. Deze waxinelichthouders zijn kleine cilinders van massief marmer, in drie hoogtes van 4, 7 en 10 cm. Eén exemplaar op een nachtkastje is genoeg; een groep van drie in verschillende hoogtes op de eettafel maakt een avond af zonder dat het druk wordt.
 
 ### Materiaal en maakwijze
-Elke houder is gedraaid uit een blok marmer, met de aders die bij dat blok horen. De diameter is 6 cm bij alle maten. Marmer is gevoelig voor zuren; zet er geen citroen of wijn naast en veeg gemorste was weg zodra die hard is.
+Elke houder is gedraaid uit een blok marmer, met de aders die bij dat blok horen. Omdat elke hoogte op een doorsnede van 6 cm staat, vormen de drie maten samen een rustige groep met één doorlopende lijn. Marmer is gevoelig voor zuren; zet er geen citroen of wijn naast en veeg gemorste was weg zodra die hard is.
 
 ### Combineren
 Zet de drie maten naast elkaar op een schaal of een plank van hout, of combineer één hoge houder met de Agano-vaas op een dressoir. Bij een tafel in keramiek met marmerlook kies je liever een andere kleur steen, zodat de houders niet wegvallen.

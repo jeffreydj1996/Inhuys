@@ -1,0 +1,4073 @@
+{
+ "nieuw": [
+  {
+   "gid": "gid://shopify/Product/11180344770899",
+   "handle": "amsterdam-2-5-zits-met-ottoman-bank-latte",
+   "titel": "Amsterdam 2,5 Zits Met Ottoman Bank Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353039",
+     "3739.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180346114387",
+   "handle": "amsterdam-4-zits-met-ottoman-bank-latte",
+   "titel": "Amsterdam 4 Zits Met Ottoman Bank Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353041",
+     "4739.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180340052307",
+   "handle": "amsterdam-linksarmbank-latte",
+   "titel": "Amsterdam Linksarmbank Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285988",
+     "1499.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180346147155",
+   "handle": "amsterdam-rechtsarmbank-latte",
+   "titel": "Amsterdam Rechtsarmbank Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285989",
+     "1499.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334088531",
+   "handle": "amsterdamse-middendeel-bank",
+   "titel": "Amsterdamse middendeel bank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "LATTE",
+     "871917285991",
+     "999.95",
+     100
+    ],
+    [
+     "Witte symbolen",
+     "871917285986",
+     "999.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180342313299",
+   "handle": "amsterdamse-ottomaanse",
+   "titel": "Amsterdamse Ottomaanse",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "LATTE",
+     "871917285992",
+     "749.95",
+     100
+    ],
+    [
+     "Witte symbolen",
+     "871917285987",
+     "749.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180332941651",
+   "handle": "art-deco-chair",
+   "titel": "Art Deco Chair",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 833,
+   "varianten": [
+    [
+     "Ivory",
+     "872160652000",
+     "249.95",
+     294
+    ],
+    [
+     "Espresso",
+     "872160652001",
+     "249.95",
+     133
+    ],
+    [
+     "Maze Beige",
+     "872160652002",
+     "249.95",
+     320
+    ],
+    [
+     "Maze Brown",
+     "872160652003",
+     "249.95",
+     86
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180335694163",
+   "handle": "atlas-rotating-chair",
+   "titel": "Atlas Rotating Chair",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 400,
+   "varianten": [
+    [
+     "Maze Beige",
+     "872160652014",
+     "449.95",
+     100
+    ],
+    [
+     "Maze Brown",
+     "872160652015",
+     "449.95",
+     100
+    ],
+    [
+     "Tan",
+     "872160652012",
+     "449.95",
+     100
+    ],
+    [
+     "Umber",
+     "872160652013",
+     "449.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180326125907",
+   "handle": "bananenboom",
+   "titel": "Bananenboom",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 133,
+   "varianten": [
+    [
+     "120 cm",
+     "871974353379",
+     "119.95",
+     92
+    ],
+    [
+     "180 cm",
+     "871974353380",
+     "224.95",
+     32
+    ],
+    [
+     "240 cm",
+     "871974353381",
+     "449.95",
+     9
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180327862611",
+   "handle": "bank-amsterdam-2-5-zits-latte",
+   "titel": "Bank Amsterdam 2,5 Zits Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353038",
+     "2989.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11031554916691",
+   "handle": "bank-amsterdam-4-zits-ottoman-latte",
+   "titel": "Bank Amsterdam 4 Zits + Ottoman Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "8719743530416",
+     "4700.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11031554883923",
+   "handle": "bank-amsterdam-5-delige-hoekbank-latte",
+   "titel": "Bank Amsterdam 5 Delige Hoekbank Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "8719743530423",
+     "6000.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11031554818387",
+   "handle": "bank-amsterdam-6-zits-hoek-ottoman-bank-latte",
+   "titel": "Bank Amsterdam 6 Zits Hoek + Ottoman Bank Latte",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353112",
+     "7000.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092842835",
+   "handle": "bank-cairo-6-zits-sand-boucle",
+   "titel": "Bank Cairo 6 zits Sand Boucle",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285953",
+     "4980.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447093203283",
+   "handle": "bank-kathmandu-3-zits-amon-naturel",
+   "titel": "Bank Kathmandu 3 zits Amon Naturel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285955",
+     "1910.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447093268819",
+   "handle": "bank-kathmandu-3-zits-amon-terracotta",
+   "titel": "Bank Kathmandu 3 zits Amon Terracotta",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285956",
+     "1910.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092875603",
+   "handle": "bank-marbella-4-zits-safiya-naturel",
+   "titel": "Bank Marbella 4 zits Safiya Naturel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285959",
+     "2390.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092941139",
+   "handle": "bank-marbella-4-zits-safiya-terracotta",
+   "titel": "Bank Marbella 4 zits Safiya Terracotta",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285976",
+     "2390.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101559123",
+   "handle": "bank-new-york-4-zits-rechter-lounge-sand-boucle",
+   "titel": "Bank New York 4 zits (Rechter Lounge) Sand Boucle",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "71917285932",
+     "3740.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180329599315",
+   "handle": "basket-temple-black-l",
+   "titel": "Basket Temple Black L",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353619",
+     "139.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180329337171",
+   "handle": "beige",
+   "titel": "Beige",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "872160652035",
+     "2495.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180329304403",
+   "handle": "blanket-dune-145x200",
+   "titel": "Blanket Dune 145x200",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 36,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353182",
+     "119.95",
+     36
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447094251859",
+   "handle": "bowl-babi-m",
+   "titel": "Bowl Babi M",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285393",
+     "43.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180341264723",
+   "handle": "brass-bull-xxl",
+   "titel": "Brass Bull XXL",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353205",
+     "4239.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180342116691",
+   "handle": "brass-dog-xl",
+   "titel": "Brass Dog XL",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 1,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353201",
+     "1999.95",
+     1
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180343198035",
+   "handle": "brass-door-handle-crocodile-set-of-2",
+   "titel": "Brass Door Handle Crocodile Set of 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353209",
+     "379.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180328616275",
+   "handle": "brass-door-handle-octopus-set-of-2",
+   "titel": "Brass Door Handle Octopus Set of 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 6,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353204",
+     "349.95",
+     6
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180327698771",
+   "handle": "brass-dragon-head-on-stand-small",
+   "titel": "Brass Dragon Head On Stand Small",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353238",
+     "499.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334154067",
+   "handle": "brass-hammer-shark-on-stand",
+   "titel": "Brass Hammer Shark On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353240",
+     "1249.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334350675",
+   "handle": "brass-hanging-fatima-hand-xl",
+   "titel": "Brass Hanging Fatima Hand XL",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 8,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285775",
+     "179.95",
+     8
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180322128211",
+   "handle": "brass-hook",
+   "titel": "Brass Hook",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 46,
+   "varianten": [
+    [
+     "Pineapple",
+     "871917285318",
+     "29.95",
+     35
+    ],
+    [
+     "Nautilus",
+     "871917285316",
+     "29.95",
+     11
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180338708819",
+   "handle": "brass-opium-pipe-on-stand",
+   "titel": "Brass Opium Pipe On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 1,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353206",
+     "349.95",
+     1
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180342247763",
+   "handle": "brass-ostrich-bird",
+   "titel": "Brass Ostrich Bird",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353210",
+     "79.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180342182227",
+   "handle": "brass-sea-turtle-on-stand",
+   "titel": "Brass Sea Turtle On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353207",
+     "99.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180327764307",
+   "handle": "brass-tortoise-s",
+   "titel": "Brass Tortoise S",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353241",
+     "129.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180338839891",
+   "handle": "brass-walking-dragon",
+   "titel": "Brass Walking Dragon",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285968",
+     "179.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180335759699",
+   "handle": "brass-whale-on-stand",
+   "titel": "Brass Whale On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 1,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353239",
+     "379.95",
+     1
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180338676051",
+   "handle": "brass-wild-boar",
+   "titel": "Brass Wild Boar",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 7,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353203",
+     "199.95",
+     7
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180322423123",
+   "handle": "candle-holder-cairn",
+   "titel": "Candle Holder Cairn",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 42,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285373",
+     "19.95",
+     42
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180341166419",
+   "handle": "candle-holder-garis",
+   "titel": "Candle Holder Garis",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "M",
+     "871974353473",
+     "29.95",
+     0
+    ],
+    [
+     "S",
+     "871974353474",
+     "19.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180321964371",
+   "handle": "candle-holder-lumiere",
+   "titel": "Candle Holder Lumiére",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 39,
+   "varianten": [
+    [
+     "S",
+     "871917285372",
+     "19.95",
+     8
+    ],
+    [
+     "L",
+     "871917285371",
+     "29.95",
+     31
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180321898835",
+   "handle": "candle-holder-pebble",
+   "titel": "Candle Holder Pebble",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 360,
+   "varianten": [
+    [
+     "M",
+     "871917285362",
+     "19.95",
+     134
+    ],
+    [
+     "L",
+     "871917285363",
+     "19.95",
+     109
+    ],
+    [
+     "S",
+     "871917285364",
+     "19.95",
+     117
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180337496403",
+   "handle": "ceramic-bokito-pot",
+   "titel": "Ceramic Bokito Pot",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 10,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353469",
+     "119.95",
+     10
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180323275091",
+   "handle": "ceramic-bowl-sharu",
+   "titel": "Ceramic Bowl Sharu",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 12,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353330",
+     "99.95",
+     12
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180323111251",
+   "handle": "ceramic-bowl-sheru",
+   "titel": "Ceramic Bowl Sheru",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 51,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353339",
+     "89.95",
+     51
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180335661395",
+   "handle": "ceramic-kawdera-candle-holder",
+   "titel": "Ceramic Kawdera Candle Holder",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 25,
+   "varianten": [
+    [
+     "S",
+     "871974353326",
+     "49.95",
+     12
+    ],
+    [
+     "L",
+     "871974353325",
+     "59.95",
+     13
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180332777811",
+   "handle": "ceramic-lamp-base-luz",
+   "titel": "Ceramic Lamp Base Luz",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 98,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285858",
+     "99.95",
+     98
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180332712275",
+   "handle": "ceramic-lamp-base-white-sand",
+   "titel": "Ceramic Lamp Base White Sand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 118,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353118",
+     "99.95",
+     118
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180343296339",
+   "handle": "ceramic-lobi-pot",
+   "titel": "Ceramic Lobi Pot",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 78,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353467",
+     "69.95",
+     78
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180344803667",
+   "handle": "ceramic-vase-anyar",
+   "titel": "Ceramic Vase Anyar",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 67,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353116",
+     "49.95",
+     67
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180341297491",
+   "handle": "ceramic-vase-athens",
+   "titel": "Ceramic Vase Athens",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 15,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353140",
+     "49.95",
+     15
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334317907",
+   "handle": "ceramic-vase-hana",
+   "titel": "Ceramic Vase Hana",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 46,
+   "varianten": [
+    [
+     "L",
+     "871974353343",
+     "149.95",
+     9
+    ],
+    [
+     "M",
+     "871974353345",
+     "99.95",
+     30
+    ],
+    [
+     "S",
+     "871974353344",
+     "49.95",
+     7
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180332876115",
+   "handle": "ceramic-vase-kiko",
+   "titel": "Ceramic Vase Kiko",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 39,
+   "varianten": [
+    [
+     "S",
+     "871974353336",
+     "249.95",
+     20
+    ],
+    [
+     "L",
+     "871974353335",
+     "299.95",
+     19
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180338741587",
+   "handle": "ceramic-vase-pulpo",
+   "titel": "Ceramic Vase Pulpo",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 52,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353342",
+     "57.95",
+     52
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180328583507",
+   "handle": "ceramic-vase-rome",
+   "titel": "Ceramic Vase Rome",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 9,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353138",
+     "399.95",
+     9
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180343099731",
+   "handle": "ceramic-vase-sagres",
+   "titel": "Ceramic Vase Sagres",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 84,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285857",
+     "69.95",
+     84
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180337594707",
+   "handle": "ceramic-vase-santorini",
+   "titel": "Ceramic Vase Santorini",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 9,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353139",
+     "399.95",
+     9
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180342149459",
+   "handle": "ceramic-vase-trotol-alus-nangka",
+   "titel": "Ceramic Vase Trotol Alus Nangka",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 79,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353117",
+     "79.95",
+     79
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180338774355",
+   "handle": "ceramic-vase-vuasu-b",
+   "titel": "Ceramic Vase Vuasu B",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 37,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353337",
+     "199.95",
+     37
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180337529171",
+   "handle": "ceramic-wall-decoration-dots",
+   "titel": "Ceramic Wall Decoration Dots",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 17,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353141",
+     "29.95",
+     17
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180327534931",
+   "handle": "ceramic-wall-decoration-star",
+   "titel": "Ceramic Wall Decoration Star",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 10,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353142",
+     "29.95",
+     10
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180339790163",
+   "handle": "coffee-table-natural-bamboo",
+   "titel": "Coffee Table Natural Bamboo",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285273",
+     "89.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180339724627",
+   "handle": "cushion-luuma-60x40",
+   "titel": "Cushion Luuma 60x40",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353185",
+     "49.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180327403859",
+   "handle": "cushion-sunset-60x40",
+   "titel": "Cushion Sunset 60x40",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 17,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353184",
+     "49.95",
+     17
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334186835",
+   "handle": "danish-dining-table",
+   "titel": "Danish Dining Table",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Onyx",
+     "871974353179",
+     "2989.95",
+     100
+    ],
+    [
+     "Travertine",
+     "872160652025",
+     "2239.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447094546771",
+   "handle": "eettafel-sycomore-l",
+   "titel": "Eettafel Sycomore L",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285650",
+     "599.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447098970451",
+   "handle": "eierstoel-karamel-set-van-2",
+   "titel": "Eierstoel Karamel (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353104",
+     "319.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555440979",
+   "handle": "eierstoel-nertsen-set-van-2",
+   "titel": "Eierstoel nertsen (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "8719743531055",
+     "319.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099101523",
+   "handle": "eierstoelcreme-set-van-2",
+   "titel": "Eierstoelcrème (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353103",
+     "319.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447091794259",
+   "handle": "fjord-stoel-coco-set-van-2",
+   "titel": "Fjord Stoel Coco (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285721",
+     "379.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447102050643",
+   "handle": "g9-kleine-schelp-ketting",
+   "titel": "G9 kleine schelp ketting",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353495",
+     "35.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180322554195",
+   "handle": "glazen-vaas-kristal",
+   "titel": "Glazen vaas kristal",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 136,
+   "varianten": [
+    [
+     "S",
+     "871917285344",
+     "29.95",
+     48
+    ],
+    [
+     "M",
+     "871917285343",
+     "39.95",
+     72
+    ],
+    [
+     "L",
+     "871917285345",
+     "39.95",
+     16
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180322521427",
+   "handle": "glazen-vaas-mars",
+   "titel": "Glazen vaas Mars",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 95,
+   "varianten": [
+    [
+     "M",
+     "871974353949",
+     "19.95",
+     7
+    ],
+    [
+     "L",
+     "871974353947",
+     "29.95",
+     88
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447098347859",
+   "handle": "golfstoel-karamel-set-van-2",
+   "titel": "Golfstoel karamel (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353102",
+     "439.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447095333203",
+   "handle": "h109-shell-ketting",
+   "titel": "H109 Shell ketting",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353588",
+     "90.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101428051",
+   "handle": "high-five-chair-caramel-set-van-2",
+   "titel": "High Five Chair Caramel (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353136",
+     "399.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101329747",
+   "handle": "high-five-chair-cream-set-van-2",
+   "titel": "High Five Chair Cream (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353135",
+     "399.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099232595",
+   "handle": "high-five-chair-mink-set-van-2",
+   "titel": "High Five Chair Mink (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353126",
+     "399.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447102083411",
+   "handle": "i22-schelp-ketting",
+   "titel": "I22 schelp ketting",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353635",
+     "78.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180331467091",
+   "handle": "j29-hooi-wanddecoratie",
+   "titel": "J29 Hooi-wanddecoratie",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 49,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353878",
+     "29.95",
+     49
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447103230291",
+   "handle": "j36-schelp-ketting",
+   "titel": "J36 schelp ketting",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353991",
+     "79.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447103295827",
+   "handle": "j62-schelpenketting",
+   "titel": "J62 schelpenketting",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285690",
+     "39.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180343263571",
+   "handle": "j71-small-shell-and-feather-necklace",
+   "titel": "J71 Small Shell and Feather Necklace",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 15,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285763",
+     "19.95",
+     15
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180337660243",
+   "handle": "j77-shell-tower-on-stand",
+   "titel": "J77 Shell Tower On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 9,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285815",
+     "49.95",
+     9
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180344738131",
+   "handle": "j78-shell-necklace-on-stand",
+   "titel": "J78 Shell Necklace On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 104,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285805",
+     "49.95",
+     104
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180344541523",
+   "handle": "j80-shell-necklace-on-stand",
+   "titel": "J80 Shell Necklace On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285807",
+     "49.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180331073875",
+   "handle": "j81-small-shell-necklace-on-stand",
+   "titel": "J81 Small Shell Necklace On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 39,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285808",
+     "39.95",
+     39
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180329566547",
+   "handle": "j83-shell-tower-on-stand",
+   "titel": "J83 Shell Tower On Stand",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 17,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285810",
+     "49.95",
+     17
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180330090835",
+   "handle": "j87-small-shell-necklace",
+   "titel": "J87 Small Shell Necklace",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353178",
+     "39.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180330156371",
+   "handle": "j89-small-shell-necklace",
+   "titel": "J89 Small Shell Necklace",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 206,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353181",
+     "49.95",
+     206
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180341199187",
+   "handle": "japandi-low-dining-table-micro-cement-walnut-veneer",
+   "titel": "Japandi Low Dining Table Micro Cement / Walnut Veneer",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 20,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353320",
+     "1359.95",
+     20
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180335628627",
+   "handle": "japanse-loungestoel",
+   "titel": "Japanse loungestoel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 422,
+   "varianten": [
+    [
+     "Oatly",
+     "872160652007",
+     "279.95",
+     100
+    ],
+    [
+     "Okura",
+     "871974353314",
+     "279.95",
+     100
+    ],
+    [
+     "Bruinen",
+     "871974353316",
+     "279.95",
+     122
+    ],
+    [
+     "Omber",
+     "871974353315",
+     "279.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447096185171",
+   "handle": "juju-rasta",
+   "titel": "Juju Rasta",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285747",
+     "39.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447103164755",
+   "handle": "k32-zwarte-tijger-octo-ketting-s",
+   "titel": "K32 zwarte tijger octo ketting s",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353698",
+     "39.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447103131987",
+   "handle": "k33-zwart-wit-octo-ketting-l",
+   "titel": "K33 zwart wit octo ketting l",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353699",
+     "59.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447095628115",
+   "handle": "keramische-kaarsenhouder-atlas-set-van-2",
+   "titel": "Keramische kaarsenhouder Atlas (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285361",
+     "67.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101067603",
+   "handle": "keramische-kaarsenhouder-soleil-set-van-2",
+   "titel": "Keramische kaarsenhouder Soleil (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285360",
+     "63.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180324749651",
+   "handle": "keramische-kaarsenhouder-tame",
+   "titel": "Keramische kaarsenhouder Tame",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 80,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285356",
+     "29.95",
+     80
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180326191443",
+   "handle": "keramische-vaas-sen",
+   "titel": "Keramische vaas Sen",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 10,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353333",
+     "229.95",
+     10
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334219603",
+   "handle": "keramische-vaas-sorano",
+   "titel": "Keramische vaas Sorano",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 55,
+   "varianten": [
+    [
+     "S",
+     "871974353332",
+     "49.95",
+     31
+    ],
+    [
+     "L",
+     "871974353331",
+     "159.95",
+     24
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180331401555",
+   "handle": "kom-shanghai-l",
+   "titel": "Kom Shanghai L",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 49,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285633",
+     "49.95",
+     49
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180332908883",
+   "handle": "lamp-raffia-resort",
+   "titel": "Lamp Raffia Resort",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 17,
+   "varianten": [
+    [
+     "S",
+     "871974353167",
+     "49.95",
+     0
+    ],
+    [
+     "L",
+     "871974353168",
+     "69.95",
+     17
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180339757395",
+   "handle": "lampshade-ulu",
+   "titel": "Lampshade Ulu",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353155",
+     "79.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180339921235",
+   "handle": "londense-ottomaanse",
+   "titel": "Londense Ottomaanse",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Omber",
+     "871974353134",
+     "999.95",
+     100
+    ],
+    [
+     "Bruinen",
+     "871974353130",
+     "999.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180339954003",
+   "handle": "london-linkerarmbank",
+   "titel": "London linkerarmbank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Omber",
+     "871974353131",
+     "1749.95",
+     100
+    ],
+    [
+     "Bruinen",
+     "871974353127",
+     "1749.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180346081619",
+   "handle": "london-middendeel-bank",
+   "titel": "London middendeel bank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Omber",
+     "871974353133",
+     "1249.95",
+     100
+    ],
+    [
+     "Bruinen",
+     "871974353129",
+     "1249.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180346179923",
+   "handle": "london-rechterarmbank",
+   "titel": "London rechterarmbank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Omber",
+     "871974353132",
+     "1749.95",
+     100
+    ],
+    [
+     "Bruinen",
+     "871974353128",
+     "1749.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447097233747",
+   "handle": "loterijen-lantaarn-m",
+   "titel": "Loterijen Lantaarn M",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285786",
+     "109.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180341068115",
+   "handle": "lume-ridge",
+   "titel": "Lume Ridge",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 149,
+   "varianten": [
+    [
+     "S",
+     "871974353362",
+     "89.95",
+     63
+    ],
+    [
+     "L",
+     "871974353363",
+     "109.95",
+     53
+    ],
+    [
+     "XL",
+     "871974353364",
+     "279.95",
+     33
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555572051",
+   "handle": "luna-chair-gold-set-van-2",
+   "titel": "Luna Chair Gold (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "8719743531116",
+     "419.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101264211",
+   "handle": "mand-miso-set-van-3",
+   "titel": "Mand Miso set van 3",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285615",
+     "85.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092253011",
+   "handle": "mars-tweezitsbank-beige",
+   "titel": "Mars tweezitsbank beige",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285523",
+     "639.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447095857491",
+   "handle": "messing-dodo-m",
+   "titel": "Messing Dodo M",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285322",
+     "219.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447100543315",
+   "handle": "messing-dodo-s",
+   "titel": "Messing Dodo S",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285321",
+     "129.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180321931603",
+   "handle": "mini-hay-plume",
+   "titel": "Mini Hay Plume",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 1425,
+   "varianten": [
+    [
+     "Natural",
+     "871974353873",
+     "9.95",
+     709
+    ],
+    [
+     "Black",
+     "871974353874",
+     "9.95",
+     716
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180327666003",
+   "handle": "mosaic-body",
+   "titel": "Mosaic Body",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 5,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353195",
+     "99.95",
+     5
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180359975251",
+   "handle": "mosaic-panda",
+   "titel": "Mosaic Panda",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353194",
+     "79.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447095693651",
+   "handle": "n1-kleine-schelp-ketting",
+   "titel": "N1 kleine schelp ketting",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353825",
+     "35.00",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180346048851",
+   "handle": "natural-bamboo-lamp",
+   "titel": "Natural Bamboo Lamp",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 13,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285270",
+     "69.95",
+     13
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180339986771",
+   "handle": "new-york-linkerarmbank",
+   "titel": "New York linkerarmbank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Beige",
+     "871917285899",
+     "1119.95",
+     100
+    ],
+    [
+     "Kokos",
+     "871917285895",
+     "1249.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180339822931",
+   "handle": "new-york-middengedeelte-bank",
+   "titel": "New York middengedeelte bank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 300,
+   "varianten": [
+    [
+     "Beige",
+     "871917285898",
+     "999.95",
+     100
+    ],
+    [
+     "Sand Bouclé",
+     "871917285888",
+     "999.95",
+     100
+    ],
+    [
+     "Kokos",
+     "871917285894",
+     "999.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180344672595",
+   "handle": "new-york-rechter-loungebank",
+   "titel": "New York rechter loungebank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Beige",
+     "871917285897",
+     "1619.95",
+     100
+    ],
+    [
+     "Kokos",
+     "871917285893",
+     "1749.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180341100883",
+   "handle": "oak-chair",
+   "titel": "Oak Chair",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 464,
+   "varianten": [
+    [
+     "Oatly",
+     "872160652016",
+     "249.95",
+     136
+    ],
+    [
+     "Tan",
+     "872160652017",
+     "249.95",
+     165
+    ],
+    [
+     "Umber",
+     "872160652018",
+     "249.95",
+     163
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092089171",
+   "handle": "olifant-stoel-steen",
+   "titel": "Olifant Stoel Steen",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285542",
+     "179.90",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180324553043",
+   "handle": "olive-tree",
+   "titel": "Olive Tree",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 93,
+   "varianten": [
+    [
+     "150 cm",
+     "871974353386",
+     "99.95",
+     60
+    ],
+    [
+     "180 cm",
+     "871974353387",
+     "149.95",
+     27
+    ],
+    [
+     "240 cm",
+     "871974353390",
+     "599.95",
+     6
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101165907",
+   "handle": "oorfauteuil-coco-set-van-2",
+   "titel": "Oorfauteuil Coco (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285728",
+     "439.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447091925331",
+   "handle": "oorfauteuil-zandwit-set-van-2",
+   "titel": "Oorfauteuil zandwit (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285224",
+     "359.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180344639827",
+   "handle": "panda-stoel-blauw-van-coco",
+   "titel": "Panda Stoel Blauw van Coco",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285795",
+     "229.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090614611",
+   "handle": "regenboogstoel-beige-set-van-2",
+   "titel": "Regenboogstoel Beige (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285663",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180332974419",
+   "handle": "reizigers-palmboom",
+   "titel": "Reizigers palmboom",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 174,
+   "varianten": [
+    [
+     "90 cm",
+     "871974353383",
+     "69.95",
+     120
+    ],
+    [
+     "150 cm",
+     "871974353384",
+     "164.95",
+     28
+    ],
+    [
+     "180 cm",
+     "871974353385",
+     "299.95",
+     26
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334252371",
+   "handle": "ritz-chair",
+   "titel": "Ritz Chair",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 734,
+   "varianten": [
+    [
+     "Oatly",
+     "872160652021",
+     "249.95",
+     251
+    ],
+    [
+     "Ivory",
+     "872160652019",
+     "249.95",
+     269
+    ],
+    [
+     "Espresso",
+     "872160652020",
+     "249.95",
+     214
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180341133651",
+   "handle": "ritz-fauteuil",
+   "titel": "Ritz fauteuil",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 387,
+   "varianten": [
+    [
+     "Oatly",
+     "872160652024",
+     "279.95",
+     145
+    ],
+    [
+     "Ivoor",
+     "872160652022",
+     "279.95",
+     142
+    ],
+    [
+     "ESPRESSO",
+     "872160652023",
+     "279.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180326060371",
+   "handle": "round-bistro-bar",
+   "titel": "Round Bistro Bar",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Marble",
+     "872160652026",
+     "429.95",
+     100
+    ],
+    [
+     "Travertine",
+     "872160652034",
+     "429.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180324487507",
+   "handle": "round-bistro-dining",
+   "titel": "Round Bistro Dining",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Marble",
+     "871974353317",
+     "329.95",
+     100
+    ],
+    [
+     "Travertine",
+     "872160652032",
+     "329.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180325994835",
+   "handle": "round-bistro-kitchen",
+   "titel": "Round Bistro Kitchen",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Marble",
+     "871974353319",
+     "379.95",
+     100
+    ],
+    [
+     "Travertine",
+     "872160652033",
+     "379.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180331565395",
+   "handle": "sahara-loom",
+   "titel": "Sahara Loom",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 151,
+   "varianten": [
+    [
+     "S",
+     "871974353356",
+     "59.95",
+     65
+    ],
+    [
+     "L",
+     "871974353357",
+     "99.95",
+     47
+    ],
+    [
+     "XL",
+     "871974353358",
+     "249.95",
+     39
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180337561939",
+   "handle": "scandi-coffee-table-micro-cement",
+   "titel": "Scandi Coffee Table Micro Cement",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 34,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353213",
+     "499.95",
+     34
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180330189139",
+   "handle": "scandi-dining-table-micro-cement",
+   "titel": "Scandi Dining Table Micro Cement",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 7,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353212",
+     "1989.95",
+     7
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180328517971",
+   "handle": "seagrass-sofa",
+   "titel": "Seagrass Sofa",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 4,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353144",
+     "199.95",
+     4
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180337070419",
+   "handle": "small-hay-bundle",
+   "titel": "Small Hay Bundle",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 1917,
+   "varianten": [
+    [
+     "Natural",
+     "871974353803",
+     "9.95",
+     591
+    ],
+    [
+     "Black",
+     "871974353804",
+     "9.95",
+     890
+    ],
+    [
+     "Copper",
+     "871974353805",
+     "9.95",
+     436
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180335595859",
+   "handle": "square-bistro-bar",
+   "titel": "Square Bistro Bar",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Marble",
+     "872160652028",
+     "429.95",
+     100
+    ],
+    [
+     "Travertine",
+     "872160652031",
+     "429.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180325962067",
+   "handle": "square-bistro-dining-table-ceramic",
+   "titel": "Square Bistro Dining Table Ceramic",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 95,
+   "varianten": [
+    [
+     "Travertine",
+     "872160652029",
+     "329.95",
+     72
+    ],
+    [
+     "Marble",
+     "871974353318",
+     "329.95",
+     23
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180326158675",
+   "handle": "square-bistro-kitchen",
+   "titel": "Square Bistro Kitchen",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Marble",
+     "872160652027",
+     "379.95",
+     100
+    ],
+    [
+     "Travertine",
+     "872160652030",
+     "379.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180342280531",
+   "handle": "stoelpoot-vloerbeschermer-zwart-14-21mm",
+   "titel": "Stoelpoot Vloerbeschermer Zwart 14-21mm",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 999,
+   "varianten": [
+    [
+     "Default Title",
+     "872160652040",
+     "0.99",
+     999
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180337627475",
+   "handle": "stuco-pillow",
+   "titel": "Stuco Pillow",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 54,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285268",
+     "19.95",
+     54
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180334285139",
+   "handle": "thin-linnen",
+   "titel": "Thin Linnen",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353276",
+     "149.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180324585811",
+   "handle": "tierra-gloed",
+   "titel": "Tierra Gloed",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 144,
+   "varianten": [
+    [
+     "S",
+     "871974353360",
+     "79.95",
+     70
+    ],
+    [
+     "L",
+     "871974353359",
+     "99.95",
+     49
+    ],
+    [
+     "XL",
+     "871974353361",
+     "249.95",
+     25
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180326093139",
+   "handle": "uiengras-natuurlijke-pampas",
+   "titel": "Uiengras Natuurlijke Pampa's",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 41,
+   "varianten": [
+    [
+     "120 cm",
+     "871974353401",
+     "99.95",
+     39
+    ],
+    [
+     "210 cm",
+     "871974353402",
+     "324.95",
+     2
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180343230803",
+   "handle": "urban-chique-coffee-table-ceramic-marble-walnut-veneer",
+   "titel": "Urban Chique Coffee Table Ceramic Marble / Walnut Veneer",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353214",
+     "629.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180344574291",
+   "handle": "urban-chique-side-table-ceramic-marble-walnut-veneer",
+   "titel": "Urban Chique Side Table Ceramic Marble / Walnut Veneer",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 10,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353215",
+     "699.95",
+     10
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180344607059",
+   "handle": "vase-jelly",
+   "titel": "Vase Jelly",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 151,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285391",
+     "39.95",
+     151
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447091761491",
+   "handle": "wave-stoel-zandwit-set-van-2",
+   "titel": "Wave stoel zandwit (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353838",
+     "359.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/10447091827027",
+   "handle": "wave-stoel-zwart-set-van-2",
+   "titel": "Wave stoel zwart (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353839",
+     "359.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555408211",
+   "handle": "whale-stoel-witte-parel-set-van-2",
+   "titel": "Whale Stoel Witte Parel (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285671",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180328649043",
+   "handle": "white",
+   "titel": "White",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353321",
+     "1999.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180338643283",
+   "handle": "white-1",
+   "titel": "White",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 342,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353324",
+     "199.95",
+     342
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11180324454739",
+   "handle": "zonder-been",
+   "titel": "Zonder been",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353289",
+     "349.95",
+     100
+    ]
+   ],
+   "reden": "met voorraad"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555539283",
+   "handle": "zwaai-stoel",
+   "titel": "Zwaai stoel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353101",
+     "249.95",
+     0
+    ]
+   ],
+   "reden": "zonder voorraad"
+  }
+ ],
+ "nieuw_dubbel": [
+  {
+   "gid": "gid://shopify/Product/10447101034835",
+   "handle": "a6-2-shell-ketting",
+   "titel": "A6.2 Shell ketting",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285819",
+     "98.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij schelpenketting-h1"
+  },
+  {
+   "gid": "gid://shopify/Product/10447096545619",
+   "handle": "bank-amsterdam-2-5-zits-ottoman-wit-glyphs",
+   "titel": "Bank Amsterdam 2,5 Zits + Ottoman Wit Glyphs",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353034",
+     "3700.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-amsterdam-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447096381779",
+   "handle": "bank-amsterdam-4-zits-poef-wit-glyphs",
+   "titel": "Bank Amsterdam 4 Zits + Poef Wit Glyphs",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353036",
+     "4700.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-amsterdam-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447096709459",
+   "handle": "bank-amsterdam-4-zits-wit-glyphs",
+   "titel": "Bank Amsterdam 4 Zits Wit Glyphs",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353035",
+     "4000.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-amsterdam-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447096807763",
+   "handle": "bank-amsterdam-6-zits-hoekbank-ottoman-bank-wit-glyphs",
+   "titel": "Bank Amsterdam 6 Zits Hoekbank + Ottoman Bank Wit Glyphs",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353113",
+     "7000.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-amsterdam-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092220243",
+   "handle": "bank-new-york-2-5-zits-beige",
+   "titel": "Bank New York 2,5 zits Beige",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285937",
+     "2240.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-new-york-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092318547",
+   "handle": "bank-new-york-2-5-zits-coco",
+   "titel": "Bank New York 2,5 zits Coco",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285933",
+     "2480.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-new-york-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092351315",
+   "handle": "bank-new-york-2-5-zits-rechter-lounge-sand-boucle",
+   "titel": "Bank New York 2,5 zits (Rechter Lounge) Sand Boucle",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285930",
+     "2740.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-new-york-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092285779",
+   "handle": "bank-new-york-2-5-zits-sand-boucle",
+   "titel": "Bank New York 2,5 zits Sand Boucle",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285929",
+     "2240.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-new-york-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092482387",
+   "handle": "bank-new-york-4-zits-beige",
+   "titel": "Bank New York 4 zits Beige",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285939",
+     "3200.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-new-york-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092515155",
+   "handle": "bank-new-york-4-zits-coco",
+   "titel": "Bank New York 4 zits Coco",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285935",
+     "3480.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-new-york-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092416851",
+   "handle": "bank-new-york-4-zits-zand-boucle",
+   "titel": "Bank New York 4 zits Zand Boucle",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285931",
+     "3200.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-new-york-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090057555",
+   "handle": "breeze-stoel-beige-set-van-2",
+   "titel": "Breeze Stoel Beige (Set van 2)",
+   "status": "ACTIVE",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Beige",
+     "871974353020",
+     "599.80",
+     0
+    ],
+    [
+     "Pastelroze",
+     "871974353022",
+     "349.95",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-breeze-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090090323",
+   "handle": "breeze-stoel-latte-set-van-2",
+   "titel": "Breeze Stoel Latte (Set van 2)",
+   "status": "ACTIVE",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353021",
+     "599.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-breeze-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090123091",
+   "handle": "breeze-stoel-pastel-roze-set-van-2",
+   "titel": "Breeze Stoel Pastel Roze (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353022",
+     "599.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij breeze-stoel-beige-set-van-2, eetkamerstoel-breeze-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090155859",
+   "handle": "breeze-stoel-pistache-set-van-2",
+   "titel": "Breeze Stoel Pistache (Set van 2)",
+   "status": "ACTIVE",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353025",
+     "599.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-breeze-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092711763",
+   "handle": "cairo-loungestoel-sand-boucle",
+   "titel": "Cairo Loungestoel Sand Boucle",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285902",
+     "1480.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-cairo-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101624659",
+   "handle": "cloud-stoel-safiya-naturel-set-van-2",
+   "titel": "Cloud Stoel Safiya Naturel (Set van 2)",
+   "status": "ACTIVE",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "7FCA77ABFB3DBD7B",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-cloud-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089697107",
+   "handle": "cloud-stoel-safiya-terracotta-set-van-2",
+   "titel": "Cloud Stoel Safiya Terracotta (Set van 2)",
+   "status": "ACTIVE",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285927",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-cloud-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447097200979",
+   "handle": "craft-salontafel-klein-keramiek-travertijn",
+   "titel": "Craft salontafel klein keramiek travertijn",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285995",
+     "219.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij salontafel-craft"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555375443",
+   "handle": "fuji-stoel-2",
+   "titel": "Fuji-stoel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353311",
+     "249.95",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-fuji"
+  },
+  {
+   "gid": "gid://shopify/Product/10447097692499",
+   "handle": "j72-shell-toren-parel-s",
+   "titel": "J72 Shell Toren Parel S",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285767",
+     "25.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij schelpentoren-pearl"
+  },
+  {
+   "gid": "gid://shopify/Product/10447100215635",
+   "handle": "japandi-bar-chair-umber-set-van-2",
+   "titel": "Japandi Bar Chair Umber (set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353232",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij barkruk-japandi-tan-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/11180331532627",
+   "handle": "japandi-keukenbarstoel",
+   "titel": "Japandi keukenbarstoel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 497,
+   "varianten": [
+    [
+     "Oatly",
+     "872160652005",
+     "249.95",
+     100
+    ],
+    [
+     "Okura",
+     "871974353228",
+     "249.95",
+     100
+    ],
+    [
+     "Bruinen",
+     "871974353230",
+     "249.95",
+     106
+    ],
+    [
+     "Omber",
+     "871974353229",
+     "249.95",
+     191
+    ]
+   ],
+   "reden": "SKU ook bij keukenbarkruk-japandi-set-van-2, keukenbarkruk-japandi-umber-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101591891",
+   "handle": "kathmandu-loungestoel-amon-naturel",
+   "titel": "Kathmandu Loungestoel Amon Naturel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285910",
+     "950.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-kathmandu"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092908371",
+   "handle": "kathmandu-loungestoel-amon-terracotta",
+   "titel": "Kathmandu Loungestoel Amon Terracotta",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285911",
+     "950.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-kathmandu"
+  },
+  {
+   "gid": "gid://shopify/Product/11180324421971",
+   "handle": "londen-3-zitsbank",
+   "titel": "Londen 3-zitsbank",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 200,
+   "varianten": [
+    [
+     "Omber",
+     "871974353295",
+     "3489.95",
+     100
+    ],
+    [
+     "Bruinen",
+     "871974353294",
+     "3489.95",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij bank-londen, bank-londen-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101952339",
+   "handle": "londen-6-zitter-ottoman-umber",
+   "titel": "Londen 6 zitter + Ottoman umber",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "8719743533011",
+     "5740.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij bank-londen-eigen"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099167059",
+   "handle": "luna-chair-mink-set-van-2",
+   "titel": "Luna Chair Mink (set van 2)",
+   "status": "ACTIVE",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353110",
+     "419.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-luna-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092121939",
+   "handle": "mars-lounge-chair-beige",
+   "titel": "Mars Lounge Chair Beige",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285522",
+     "359.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-mars"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092154707",
+   "handle": "mars-loungestoel-coco",
+   "titel": "Mars Loungestoel Coco",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285726",
+     "399.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-mars"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089959251",
+   "handle": "panda-fauteuil-beige",
+   "titel": "Panda Fauteuil Beige",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285783",
+     "199.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-panda"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090024787",
+   "handle": "panda-fauteuil-coco",
+   "titel": "Panda fauteuil Coco",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285784",
+     "219.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-panda"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089992019",
+   "handle": "panda-fauteuil-witte-parel",
+   "titel": "Panda Fauteuil Witte Parel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285782",
+     "199.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij fauteuil-panda"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089860947",
+   "handle": "panda-stoel-beige-set-van-2",
+   "titel": "Panda Stoel Beige (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285792",
+     "359.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-panda-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089926483",
+   "handle": "panda-stoel-coco-set-van-2",
+   "titel": "Panda Stoel Coco (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "7CD80A24EEFF06C5",
+     "399.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-panda-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089893715",
+   "handle": "panda-stoel-witte-parel-set-van-2",
+   "titel": "Panda Stoel Witte Parel (Set van 2)",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285791",
+     "359.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-panda-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555342675",
+   "handle": "sake-stoel-2",
+   "titel": "Sake-stoel",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353302",
+     "249.95",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij eetkamerstoel-sake"
+  }
+ ],
+ "gewijzigd": [],
+ "verwijderd": [],
+ "kandidaat_live": [
+  {
+   "gid": "gid://shopify/Product/10447101788499",
+   "handle": "bank-londen",
+   "titel": "Bank Londen, 3-zits in umber",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353295",
+     "3500.00",
+     100
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447099625811",
+   "handle": "keukenbarkruk-japandi-set-van-2",
+   "titel": "Japandi keukenbarkruk in okura, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353228",
+     "439.80",
+     100
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/11031555047763",
+   "handle": "keukenbarkruk-japandi-umber-set-van-2",
+   "titel": "Japandi keukenbarkruk · umber, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 191,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353229",
+     "249.95",
+     191
+    ]
+   ],
+   "reden": ""
+  }
+ ],
+ "kandidaat_onderling_dubbel": [
+  {
+   "gid": "gid://shopify/Product/10447102935379",
+   "handle": "krab-l",
+   "titel": "H19 krab, groot",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 5,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353389",
+     "90.00",
+     5
+    ]
+   ],
+   "reden": "deelt een SKU met een andere kandidaat"
+  },
+  {
+   "gid": "gid://shopify/Product/10447102640467",
+   "handle": "krab-messing",
+   "titel": "H20 krab van messing",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 5,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353389",
+     "38.00",
+     5
+    ]
+   ],
+   "reden": "deelt een SKU met een andere kandidaat"
+  }
+ ],
+ "wacht_op_voorraad": [
+  {
+   "gid": "gid://shopify/Product/10447090352467",
+   "handle": "draaistoel-storm-bruin",
+   "titel": "Storm draaistoel · bruin",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285525",
+     "279.90",
+     0
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447090876755",
+   "handle": "eetkamerstoel-rainbow-taupe-set-van-2",
+   "titel": "Rainbow eetkamerstoel · taupe, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285665",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447091466579",
+   "handle": "eetkamerstoel-tusk-bruin-set-van-2",
+   "titel": "Tusk eetkamerstoel · bruin, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285539",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447091630419",
+   "handle": "eetkamerstoel-tusk-coco-set-van-2",
+   "titel": "Tusk eetkamerstoel · coco, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285729",
+     "519.80",
+     0
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447091335507",
+   "handle": "eetkamerstoel-tusk-set-van-2",
+   "titel": "Tusk eetkamerstoel in beige, brandvertragend, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285538",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447091138899",
+   "handle": "eetkamerstoel-tusk-zandwit-set-van-2",
+   "titel": "Tusk eetkamerstoel · zandwit, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285540",
+     "439.80",
+     0
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447091990867",
+   "handle": "eetkamerstoel-wing-zwart-set-van-2",
+   "titel": "Wing eetkamerstoel · zwart, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285225",
+     "359.80",
+     0
+    ]
+   ],
+   "reden": ""
+  }
+ ],
+ "live_uitverkocht": [
+  {
+   "gid": "gid://shopify/Product/10388935672147",
+   "handle": "artboard",
+   "titel": "Artboard tekenbord van multiplex",
+   "status": "ACTIVE",
+   "merk": "Jupiduu - Designed for Kids",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Multiplex",
+     "Art/Board-1",
+     "99.90",
+     0
+    ],
+    [
+     "Wit",
+     "Art/Board-2",
+     "99.90",
+     0
+    ]
+   ],
+   "reden": ""
+  },
+  {
+   "gid": "gid://shopify/Product/10447089598803",
+   "handle": "cloud-stoel-karamel-set-van-2",
+   "titel": "Cloud eetkamerstoel · karamel, set van 2",
+   "status": "ACTIVE",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285925",
+     "439.80",
+     0
+    ]
+   ],
+   "reden": ""
+  }
+ ],
+ "actief": [
+  "gid://shopify/Product/10388933312851",
+  "gid://shopify/Product/10388933345619",
+  "gid://shopify/Product/10388933476691",
+  "gid://shopify/Product/10388935213395",
+  "gid://shopify/Product/10388935311699",
+  "gid://shopify/Product/10388935377235",
+  "gid://shopify/Product/10388935410003",
+  "gid://shopify/Product/10388935442771",
+  "gid://shopify/Product/10388935541075",
+  "gid://shopify/Product/10388935573843",
+  "gid://shopify/Product/10388935672147",
+  "gid://shopify/Product/10388935770451",
+  "gid://shopify/Product/10388935803219",
+  "gid://shopify/Product/10425596870995",
+  "gid://shopify/Product/10447089566035",
+  "gid://shopify/Product/10447089598803",
+  "gid://shopify/Product/10447089664339",
+  "gid://shopify/Product/10447089697107",
+  "gid://shopify/Product/10447089828179",
+  "gid://shopify/Product/10447090057555",
+  "gid://shopify/Product/10447090090323",
+  "gid://shopify/Product/10447090155859",
+  "gid://shopify/Product/10447090254163",
+  "gid://shopify/Product/10447090286931",
+  "gid://shopify/Product/10447090975059",
+  "gid://shopify/Product/10447091663187",
+  "gid://shopify/Product/10447091892563",
+  "gid://shopify/Product/10447091958099",
+  "gid://shopify/Product/10447092056403",
+  "gid://shopify/Product/10447092547923",
+  "gid://shopify/Product/10447092646227",
+  "gid://shopify/Product/10447094186323",
+  "gid://shopify/Product/10447094219091",
+  "gid://shopify/Product/10447094284627",
+  "gid://shopify/Product/10447094317395",
+  "gid://shopify/Product/10447095398739",
+  "gid://shopify/Product/10447095660883",
+  "gid://shopify/Product/10447095759187",
+  "gid://shopify/Product/10447096316243",
+  "gid://shopify/Product/10447096447315",
+  "gid://shopify/Product/10447096840531",
+  "gid://shopify/Product/10447097037139",
+  "gid://shopify/Product/10447097102675",
+  "gid://shopify/Product/10447097463123",
+  "gid://shopify/Product/10447097725267",
+  "gid://shopify/Product/10447098184019",
+  "gid://shopify/Product/10447098216787",
+  "gid://shopify/Product/10447098282323",
+  "gid://shopify/Product/10447098413395",
+  "gid://shopify/Product/10447099003219",
+  "gid://shopify/Product/10447099068755",
+  "gid://shopify/Product/10447099134291",
+  "gid://shopify/Product/10447099167059",
+  "gid://shopify/Product/10447099265363",
+  "gid://shopify/Product/10447099330899",
+  "gid://shopify/Product/10447099363667",
+  "gid://shopify/Product/10447099560275",
+  "gid://shopify/Product/10447099887955",
+  "gid://shopify/Product/10447099920723",
+  "gid://shopify/Product/10447100019027",
+  "gid://shopify/Product/10447100248403",
+  "gid://shopify/Product/10447100510547",
+  "gid://shopify/Product/10447101395283",
+  "gid://shopify/Product/10447101460819",
+  "gid://shopify/Product/10447101526355",
+  "gid://shopify/Product/10447101624659",
+  "gid://shopify/Product/10447101755731",
+  "gid://shopify/Product/10447101985107",
+  "gid://shopify/Product/10447102017875",
+  "gid://shopify/Product/10447102837075",
+  "gid://shopify/Product/10447103000915",
+  "gid://shopify/Product/10490276741459",
+  "gid://shopify/Product/11031554851155",
+  "gid://shopify/Product/11031554949459",
+  "gid://shopify/Product/11031555014995",
+  "gid://shopify/Product/11031555080531",
+  "gid://shopify/Product/11031555244371"
+ ]
+}
