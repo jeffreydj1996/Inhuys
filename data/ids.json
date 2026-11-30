@@ -192,7 +192,17 @@
     "bureau-urban-chique": "gid://shopify/Product/11180328649043",
     "fauteuil-plancha": "gid://shopify/Product/11180324454739",
     "lampvoet-luz": "gid://shopify/Product/11180332777811",
-    "vaas-mars": "gid://shopify/Product/11180322521427"
+    "vaas-mars": "gid://shopify/Product/11180322521427",
+    "kunstplant-olijfboom": "gid://shopify/Product/11180324553043",
+    "vaas-sagres": "gid://shopify/Product/11180343099731",
+    "kaarsenhouder-tame": "gid://shopify/Product/11180324749651",
+    "vaas-trotol-wit": "gid://shopify/Product/11180342149459",
+    "pot-lobi-keramiek-wit": "gid://shopify/Product/11180343296339",
+    "vaas-anyar": "gid://shopify/Product/11180344803667",
+    "vaas-sorano": "gid://shopify/Product/11180334219603",
+    "kussen-stuco-roze": "gid://shopify/Product/11180337627475",
+    "vaas-pulpo": "gid://shopify/Product/11180338741587",
+    "schaal-sheru": "gid://shopify/Product/11180323111251"
   },
   "artikelen": {
     "boucle-onderhouden-zo-blijft-je-bank-mooi": "gid://shopify/Article/617286107475",
@@ -1218,7 +1228,17 @@
     "bureau-urban-chique": "white",
     "fauteuil-plancha": "zonder-been",
     "lampvoet-luz": "ceramic-lamp-base-luz",
-    "vaas-mars": "glazen-vaas-mars"
+    "vaas-mars": "glazen-vaas-mars",
+    "kunstplant-olijfboom": "olive-tree",
+    "vaas-sagres": "ceramic-vase-sagres",
+    "kaarsenhouder-tame": "keramische-kaarsenhouder-tame",
+    "vaas-trotol-wit": "ceramic-vase-trotol-alus-nangka",
+    "pot-lobi-keramiek-wit": "ceramic-lobi-pot",
+    "vaas-anyar": "ceramic-vase-anyar",
+    "vaas-sorano": "keramische-vaas-sorano",
+    "kussen-stuco-roze": "stuco-pillow",
+    "vaas-pulpo": "ceramic-vase-pulpo",
+    "schaal-sheru": "ceramic-bowl-sheru"
   },
   "live_naar_concept": [],
   "naar_live": [],

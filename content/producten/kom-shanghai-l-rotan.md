@@ -44,7 +44,7 @@ Op een licht eiken blad zakt het naturel van het rotan rustig weg in dezelfde wa
 
 ## Advies van InHuys
 
-Ik zet de Shanghai het liefst leeg midden op een eiken eettafel, omdat de vorm en het handwerk van het rotan dan het meeste spreken. Wil je hem vullen, kies dan één ding tegelijk, en haal hem van tafel zodra het gerecht op is, zodat het midden weer rust krijgt. Op een kleine bijzettafel zet ik hem niet neer, want met zijn breedte neemt hij daar het hele blad in.
+Ik zet de Shanghai het liefst leeg midden op een eiken eettafel, omdat de vorm en het handwerk van het rotan dan het meeste spreken. Gebruik je hem om te serveren, zet hem daarna weer leeg terug, zodat het midden van de tafel zijn rust houdt. Op een kleine bijzettafel zet ik hem niet neer, want met zijn breedte neemt hij daar het hele blad in.
 
 ## Veelgestelde vragen
 
