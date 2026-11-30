@@ -474,7 +474,11 @@
     "gid://shopify/MediaImage/63330858205523",
     "gid://shopify/MediaImage/63330858238291",
     "gid://shopify/MediaImage/63330858271059",
-    "gid://shopify/MediaImage/63330858303827"
+    "gid://shopify/MediaImage/63330858303827",
+    "gid://shopify/MediaImage/64278937600339",
+    "gid://shopify/MediaImage/64278937633107",
+    "gid://shopify/MediaImage/64278937665875",
+    "gid://shopify/MediaImage/64278937698643"
   ],
   "live_tekst": {
     "eetkamerstoel-scandi-set-van-2": "gid://shopify/Product/10447100248403",
@@ -495,8 +499,7 @@
     "eetkamerstoel-boog-creme-set-van-2": "gid://shopify/Product/10447098413395",
     "eetkamerstoel-boog-karamel-set-van-2": "gid://shopify/Product/10447098380627",
     "eetkamerstoel-whale-beige-set-van-2": "gid://shopify/Product/10447089762643",
-    "barkruk-cloud-barkruk-creme": "gid://shopify/Product/10447096447315",
-    "salontafel-craft": "gid://shopify/Product/10447097102675"
+    "barkruk-cloud-barkruk-creme": "gid://shopify/Product/10447096447315"
   },
   "orderchamp_handles": {
     "fauteuil-cairo": "cairo-loungestoel-beige",
@@ -628,9 +631,7 @@
     "mutaties": [],
     "live_thema_bestanden": []
   },
-  "media_varianten": [
-    "gid://shopify/Product/10447097102675"
-  ],
+  "media_varianten": [],
   "live_actief": [
     "gid://shopify/Product/10388933312851",
     "gid://shopify/Product/10388933345619",

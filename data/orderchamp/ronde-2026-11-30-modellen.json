@@ -1,0 +1,2173 @@
+[
+ {
+  "model": "ritz",
+  "naam": "Ritz",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180334252371",
+    "handle": "ritz-chair",
+    "voorraad": 734
+   },
+   {
+    "gid": "gid://shopify/Product/11180341133651",
+    "handle": "ritz-fauteuil",
+    "voorraad": 387
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 1121,
+  "prioriteit": 1
+ },
+ {
+  "model": "bank-amsterdam",
+  "naam": "Amsterdam bank (modulair)",
+  "categorie": "Banken",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180344770899",
+    "handle": "amsterdam-2-5-zits-met-ottoman-bank-latte",
+    "voorraad": 100
+   },
+   {
+    "gid": "gid://shopify/Product/11180346114387",
+    "handle": "amsterdam-4-zits-met-ottoman-bank-latte",
+    "voorraad": 100
+   },
+   {
+    "gid": "gid://shopify/Product/11180340052307",
+    "handle": "amsterdam-linksarmbank-latte",
+    "voorraad": 100
+   },
+   {
+    "gid": "gid://shopify/Product/11180346147155",
+    "handle": "amsterdam-rechtsarmbank-latte",
+    "voorraad": 100
+   },
+   {
+    "gid": "gid://shopify/Product/11180334088531",
+    "handle": "amsterdamse-middendeel-bank",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180342313299",
+    "handle": "amsterdamse-ottomaanse",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180327862611",
+    "handle": "bank-amsterdam-2-5-zits-latte",
+    "voorraad": 100
+   },
+   {
+    "gid": "gid://shopify/Product/11031554916691",
+    "handle": "bank-amsterdam-4-zits-ottoman-latte",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/11031554883923",
+    "handle": "bank-amsterdam-5-delige-hoekbank-latte",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/11031554818387",
+    "handle": "bank-amsterdam-6-zits-hoek-ottoman-bank-latte",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/bank-amsterdam.md",
+   "content/producten/bank-amsterdam.md"
+  ],
+  "voorraad_totaal": 900,
+  "prioriteit": 1
+ },
+ {
+  "model": "art-deco-chair",
+  "naam": "Art Deco Chair",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180332941651",
+    "handle": "art-deco-chair",
+    "voorraad": 833
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 833,
+  "prioriteit": 1
+ },
+ {
+  "model": "bank-londen",
+  "naam": "Londen bank (modulair)",
+  "categorie": "Banken",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180339921235",
+    "handle": "londense-ottomaanse",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180339954003",
+    "handle": "london-linkerarmbank",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180346081619",
+    "handle": "london-middendeel-bank",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180346179923",
+    "handle": "london-rechterarmbank",
+    "voorraad": 200
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/bank-londen.md",
+   "content/producten/bank-londen.md"
+  ],
+  "voorraad_totaal": 800,
+  "prioriteit": 1
+ },
+ {
+  "model": "bank-new-york",
+  "naam": "New York bank (modulair)",
+  "categorie": "Banken",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447101559123",
+    "handle": "bank-new-york-4-zits-rechter-lounge-sand-boucle",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/11180339986771",
+    "handle": "new-york-linkerarmbank",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180339822931",
+    "handle": "new-york-middengedeelte-bank",
+    "voorraad": 300
+   },
+   {
+    "gid": "gid://shopify/Product/11180344672595",
+    "handle": "new-york-rechter-loungebank",
+    "voorraad": 200
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/bank-new-york.md",
+   "content/producten/bank-new-york.md"
+  ],
+  "voorraad_totaal": 700,
+  "prioriteit": 1
+ },
+ {
+  "model": "bistro-tafel-rond",
+  "naam": "Bistrotafel rond",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180326060371",
+    "handle": "round-bistro-bar",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180324487507",
+    "handle": "round-bistro-dining",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180325994835",
+    "handle": "round-bistro-kitchen",
+    "voorraad": 200
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 600,
+  "prioriteit": 1
+ },
+ {
+  "model": "bistro-tafel-vierkant",
+  "naam": "Bistrotafel vierkant",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180335595859",
+    "handle": "square-bistro-bar",
+    "voorraad": 200
+   },
+   {
+    "gid": "gid://shopify/Product/11180325962067",
+    "handle": "square-bistro-dining-table-ceramic",
+    "voorraad": 95
+   },
+   {
+    "gid": "gid://shopify/Product/11180326158675",
+    "handle": "square-bistro-kitchen",
+    "voorraad": 200
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 495,
+  "prioriteit": 1
+ },
+ {
+  "model": "oak-chair",
+  "naam": "Oak Chair",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180341100883",
+    "handle": "oak-chair",
+    "voorraad": 464
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 464,
+  "prioriteit": 1
+ },
+ {
+  "model": "japanse-loungestoel",
+  "naam": "Japanse loungestoel",
+  "categorie": "Fauteuils",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180335628627",
+    "handle": "japanse-loungestoel",
+    "voorraad": 422
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 422,
+  "prioriteit": 1
+ },
+ {
+  "model": "atlas-rotating-chair",
+  "naam": "Atlas Rotating Chair",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180335694163",
+    "handle": "atlas-rotating-chair",
+    "voorraad": 400
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 400,
+  "prioriteit": 1
+ },
+ {
+  "model": "danish-dining-table",
+  "naam": "Danish dining table",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180334186835",
+    "handle": "danish-dining-table",
+    "voorraad": 200
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 200,
+  "prioriteit": 1
+ },
+ {
+  "model": "panda-stoel",
+  "naam": "Panda stoel",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180344639827",
+    "handle": "panda-stoel-blauw-van-coco",
+    "voorraad": 100
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/panda-stoel.md"
+  ],
+  "voorraad_totaal": 100,
+  "prioriteit": 1
+ },
+ {
+  "model": "scandi-microcement-tafels",
+  "naam": "Scandi tafels microcement",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180337561939",
+    "handle": "scandi-coffee-table-micro-cement",
+    "voorraad": 34
+   },
+   {
+    "gid": "gid://shopify/Product/11180330189139",
+    "handle": "scandi-dining-table-micro-cement",
+    "voorraad": 7
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 41,
+  "prioriteit": 1
+ },
+ {
+  "model": "japandi-lage-eettafel",
+  "naam": "Japandi lage eettafel",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180341199187",
+    "handle": "japandi-low-dining-table-micro-cement-walnut-veneer",
+    "voorraad": 20
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 20,
+  "prioriteit": 1
+ },
+ {
+  "model": "urban-chique-bijzettafels",
+  "naam": "Urban Chique salon- en bijzettafel",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180343230803",
+    "handle": "urban-chique-coffee-table-ceramic-marble-walnut-veneer",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/11180344574291",
+    "handle": "urban-chique-side-table-ceramic-marble-walnut-veneer",
+    "voorraad": 10
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/eettafel-urban-chique.md"
+  ],
+  "voorraad_totaal": 10,
+  "prioriteit": 1
+ },
+ {
+  "model": "small-hay-bundle",
+  "naam": "Small Hay Bundle",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180337070419",
+    "handle": "small-hay-bundle",
+    "voorraad": 1917
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 1917,
+  "prioriteit": 2
+ },
+ {
+  "model": "mini-hay-plume",
+  "naam": "Mini Hay Plume",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180321931603",
+    "handle": "mini-hay-plume",
+    "voorraad": 1425
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 1425,
+  "prioriteit": 2
+ },
+ {
+  "model": "stoelpoot-vloerbeschermer-zwart-14-21mm",
+  "naam": "Stoelpoot Vloerbeschermer Zwart 14-21mm",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180342280531",
+    "handle": "stoelpoot-vloerbeschermer-zwart-14-21mm",
+    "voorraad": 999
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 999,
+  "prioriteit": 2
+ },
+ {
+  "model": "candle-holder-pebble",
+  "naam": "Candle Holder Pebble",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180321898835",
+    "handle": "candle-holder-pebble",
+    "voorraad": 360
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 360,
+  "prioriteit": 2
+ },
+ {
+  "model": "white-1",
+  "naam": "White",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180338643283",
+    "handle": "white-1",
+    "voorraad": 342
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 342,
+  "prioriteit": 2
+ },
+ {
+  "model": "kleine-schelpenketting",
+  "naam": "Small shell necklace",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180330090835",
+    "handle": "j87-small-shell-necklace",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/11180330156371",
+    "handle": "j89-small-shell-necklace",
+    "voorraad": 206
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 206,
+  "prioriteit": 2
+ },
+ {
+  "model": "reizigers-palmboom",
+  "naam": "Reizigers palmboom",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180332974419",
+    "handle": "reizigers-palmboom",
+    "voorraad": 174
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 174,
+  "prioriteit": 2
+ },
+ {
+  "model": "sahara-loom",
+  "naam": "Sahara Loom",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180331565395",
+    "handle": "sahara-loom",
+    "voorraad": 151
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 151,
+  "prioriteit": 2
+ },
+ {
+  "model": "vase-jelly",
+  "naam": "Vase Jelly",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180344607059",
+    "handle": "vase-jelly",
+    "voorraad": 151
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 151,
+  "prioriteit": 2
+ },
+ {
+  "model": "lume-ridge",
+  "naam": "Lume Ridge",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180341068115",
+    "handle": "lume-ridge",
+    "voorraad": 149
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 149,
+  "prioriteit": 2
+ },
+ {
+  "model": "tierra-gloed",
+  "naam": "Tierra Gloed",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180324585811",
+    "handle": "tierra-gloed",
+    "voorraad": 144
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 144,
+  "prioriteit": 2
+ },
+ {
+  "model": "glazen-vaas-kristal",
+  "naam": "Glazen vaas kristal",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180322554195",
+    "handle": "glazen-vaas-kristal",
+    "voorraad": 136
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 136,
+  "prioriteit": 2
+ },
+ {
+  "model": "bananenboom",
+  "naam": "Bananenboom",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180326125907",
+    "handle": "bananenboom",
+    "voorraad": 133
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 133,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-lamp-base-white-sand",
+  "naam": "Ceramic Lamp Base White Sand",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180332712275",
+    "handle": "ceramic-lamp-base-white-sand",
+    "voorraad": 118
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 118,
+  "prioriteit": 2
+ },
+ {
+  "model": "schelpenketting-op-standaard",
+  "naam": "Shell necklace on stand",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180344738131",
+    "handle": "j78-shell-necklace-on-stand",
+    "voorraad": 104
+   },
+   {
+    "gid": "gid://shopify/Product/11180344541523",
+    "handle": "j80-shell-necklace-on-stand",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 104,
+  "prioriteit": 2
+ },
+ {
+  "model": "beige",
+  "naam": "Beige",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180329337171",
+    "handle": "beige",
+    "voorraad": 100
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 100,
+  "prioriteit": 2
+ },
+ {
+  "model": "white",
+  "naam": "White",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180328649043",
+    "handle": "white",
+    "voorraad": 100
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 100,
+  "prioriteit": 2
+ },
+ {
+  "model": "zonder-been",
+  "naam": "Zonder been",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180324454739",
+    "handle": "zonder-been",
+    "voorraad": 100
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 100,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-lamp-base-luz",
+  "naam": "Ceramic Lamp Base Luz",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180332777811",
+    "handle": "ceramic-lamp-base-luz",
+    "voorraad": 98
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 98,
+  "prioriteit": 2
+ },
+ {
+  "model": "glazen-vaas-mars",
+  "naam": "Glazen vaas Mars",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180322521427",
+    "handle": "glazen-vaas-mars",
+    "voorraad": 95
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 95,
+  "prioriteit": 2
+ },
+ {
+  "model": "olive-tree",
+  "naam": "Olive Tree",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180324553043",
+    "handle": "olive-tree",
+    "voorraad": 93
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 93,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-sagres",
+  "naam": "Ceramic Vase Sagres",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180343099731",
+    "handle": "ceramic-vase-sagres",
+    "voorraad": 84
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 84,
+  "prioriteit": 2
+ },
+ {
+  "model": "keramische-kaarsenhouder-tame",
+  "naam": "Keramische kaarsenhouder Tame",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180324749651",
+    "handle": "keramische-kaarsenhouder-tame",
+    "voorraad": 80
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 80,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-trotol-alus-nangka",
+  "naam": "Ceramic Vase Trotol Alus Nangka",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180342149459",
+    "handle": "ceramic-vase-trotol-alus-nangka",
+    "voorraad": 79
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 79,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-lobi-pot",
+  "naam": "Ceramic Lobi Pot",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180343296339",
+    "handle": "ceramic-lobi-pot",
+    "voorraad": 78
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 78,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-anyar",
+  "naam": "Ceramic Vase Anyar",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180344803667",
+    "handle": "ceramic-vase-anyar",
+    "voorraad": 67
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 67,
+  "prioriteit": 2
+ },
+ {
+  "model": "keramische-vaas-sorano",
+  "naam": "Keramische vaas Sorano",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180334219603",
+    "handle": "keramische-vaas-sorano",
+    "voorraad": 55
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 55,
+  "prioriteit": 2
+ },
+ {
+  "model": "stuco-pillow",
+  "naam": "Stuco Pillow",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180337627475",
+    "handle": "stuco-pillow",
+    "voorraad": 54
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 54,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-pulpo",
+  "naam": "Ceramic Vase Pulpo",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180338741587",
+    "handle": "ceramic-vase-pulpo",
+    "voorraad": 52
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 52,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-bowl-sheru",
+  "naam": "Ceramic Bowl Sheru",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180323111251",
+    "handle": "ceramic-bowl-sheru",
+    "voorraad": 51
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 51,
+  "prioriteit": 2
+ },
+ {
+  "model": "j29-hooi-wanddecoratie",
+  "naam": "J29 Hooi-wanddecoratie",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180331467091",
+    "handle": "j29-hooi-wanddecoratie",
+    "voorraad": 49
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 49,
+  "prioriteit": 2
+ },
+ {
+  "model": "kom-shanghai-l",
+  "naam": "Kom Shanghai L",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180331401555",
+    "handle": "kom-shanghai-l",
+    "voorraad": 49
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 49,
+  "prioriteit": 2
+ },
+ {
+  "model": "brass-hook",
+  "naam": "Brass Hook",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180322128211",
+    "handle": "brass-hook",
+    "voorraad": 46
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 46,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-hana",
+  "naam": "Ceramic Vase Hana",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180334317907",
+    "handle": "ceramic-vase-hana",
+    "voorraad": 46
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 46,
+  "prioriteit": 2
+ },
+ {
+  "model": "candle-holder-cairn",
+  "naam": "Candle Holder Cairn",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180322423123",
+    "handle": "candle-holder-cairn",
+    "voorraad": 42
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 42,
+  "prioriteit": 2
+ },
+ {
+  "model": "uiengras-natuurlijke-pampas",
+  "naam": "Uiengras Natuurlijke Pampa's",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180326093139",
+    "handle": "uiengras-natuurlijke-pampas",
+    "voorraad": 41
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 41,
+  "prioriteit": 2
+ },
+ {
+  "model": "candle-holder-lumiere",
+  "naam": "Candle Holder Lumiére",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180321964371",
+    "handle": "candle-holder-lumiere",
+    "voorraad": 39
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 39,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-kiko",
+  "naam": "Ceramic Vase Kiko",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180332876115",
+    "handle": "ceramic-vase-kiko",
+    "voorraad": 39
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 39,
+  "prioriteit": 2
+ },
+ {
+  "model": "j81-small-shell-necklace-on-stand",
+  "naam": "J81 Small Shell Necklace On Stand",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180331073875",
+    "handle": "j81-small-shell-necklace-on-stand",
+    "voorraad": 39
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 39,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-vuasu-b",
+  "naam": "Ceramic Vase Vuasu B",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180338774355",
+    "handle": "ceramic-vase-vuasu-b",
+    "voorraad": 37
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 37,
+  "prioriteit": 2
+ },
+ {
+  "model": "blanket-dune-145x200",
+  "naam": "Blanket Dune 145x200",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180329304403",
+    "handle": "blanket-dune-145x200",
+    "voorraad": 36
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 36,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-wall-decoration",
+  "naam": "Ceramic wall decoration",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180337529171",
+    "handle": "ceramic-wall-decoration-dots",
+    "voorraad": 17
+   },
+   {
+    "gid": "gid://shopify/Product/11180327534931",
+    "handle": "ceramic-wall-decoration-star",
+    "voorraad": 10
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 27,
+  "prioriteit": 2
+ },
+ {
+  "model": "schelpentoren",
+  "naam": "Shell tower on stand",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180337660243",
+    "handle": "j77-shell-tower-on-stand",
+    "voorraad": 9
+   },
+   {
+    "gid": "gid://shopify/Product/11180329566547",
+    "handle": "j83-shell-tower-on-stand",
+    "voorraad": 17
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/schelpdecoratie.md"
+  ],
+  "voorraad_totaal": 26,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-kawdera-candle-holder",
+  "naam": "Ceramic Kawdera Candle Holder",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180335661395",
+    "handle": "ceramic-kawdera-candle-holder",
+    "voorraad": 25
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 25,
+  "prioriteit": 2
+ },
+ {
+  "model": "cushion-sunset-60x40",
+  "naam": "Cushion Sunset 60x40",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180327403859",
+    "handle": "cushion-sunset-60x40",
+    "voorraad": 17
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 17,
+  "prioriteit": 2
+ },
+ {
+  "model": "lamp-raffia-resort",
+  "naam": "Lamp Raffia Resort",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180332908883",
+    "handle": "lamp-raffia-resort",
+    "voorraad": 17
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 17,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-athens",
+  "naam": "Ceramic Vase Athens",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180341297491",
+    "handle": "ceramic-vase-athens",
+    "voorraad": 15
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 15,
+  "prioriteit": 2
+ },
+ {
+  "model": "j71-small-shell-and-feather-necklace",
+  "naam": "J71 Small Shell and Feather Necklace",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180343263571",
+    "handle": "j71-small-shell-and-feather-necklace",
+    "voorraad": 15
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 15,
+  "prioriteit": 2
+ },
+ {
+  "model": "natural-bamboo-lamp",
+  "naam": "Natural Bamboo Lamp",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180346048851",
+    "handle": "natural-bamboo-lamp",
+    "voorraad": 13
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 13,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-bowl-sharu",
+  "naam": "Ceramic Bowl Sharu",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180323275091",
+    "handle": "ceramic-bowl-sharu",
+    "voorraad": 12
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 12,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-bokito-pot",
+  "naam": "Ceramic Bokito Pot",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180337496403",
+    "handle": "ceramic-bokito-pot",
+    "voorraad": 10
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 10,
+  "prioriteit": 2
+ },
+ {
+  "model": "keramische-vaas-sen",
+  "naam": "Keramische vaas Sen",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180326191443",
+    "handle": "keramische-vaas-sen",
+    "voorraad": 10
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 10,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-rome",
+  "naam": "Ceramic Vase Rome",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180328583507",
+    "handle": "ceramic-vase-rome",
+    "voorraad": 9
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 9,
+  "prioriteit": 2
+ },
+ {
+  "model": "ceramic-vase-santorini",
+  "naam": "Ceramic Vase Santorini",
+  "categorie": "Vazen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180337594707",
+    "handle": "ceramic-vase-santorini",
+    "voorraad": 9
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 9,
+  "prioriteit": 2
+ },
+ {
+  "model": "brass-hanging-fatima-hand-xl",
+  "naam": "Brass Hanging Fatima Hand XL",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180334350675",
+    "handle": "brass-hanging-fatima-hand-xl",
+    "voorraad": 8
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 8,
+  "prioriteit": 2
+ },
+ {
+  "model": "brass-wild-boar",
+  "naam": "Brass Wild Boar",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180338676051",
+    "handle": "brass-wild-boar",
+    "voorraad": 7
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 7,
+  "prioriteit": 2
+ },
+ {
+  "model": "brass-door-handle-octopus-set-of-2",
+  "naam": "Brass Door Handle Octopus Set of 2",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180328616275",
+    "handle": "brass-door-handle-octopus-set-of-2",
+    "voorraad": 6
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 6,
+  "prioriteit": 2
+ },
+ {
+  "model": "mosaic-body",
+  "naam": "Mosaic Body",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180327666003",
+    "handle": "mosaic-body",
+    "voorraad": 5
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 5,
+  "prioriteit": 2
+ },
+ {
+  "model": "seagrass-sofa",
+  "naam": "Seagrass Sofa",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180328517971",
+    "handle": "seagrass-sofa",
+    "voorraad": 4
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 4,
+  "prioriteit": 2
+ },
+ {
+  "model": "brass-dog-xl",
+  "naam": "Brass Dog XL",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180342116691",
+    "handle": "brass-dog-xl",
+    "voorraad": 1
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 1,
+  "prioriteit": 2
+ },
+ {
+  "model": "brass-opium-pipe-on-stand",
+  "naam": "Brass Opium Pipe On Stand",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180338708819",
+    "handle": "brass-opium-pipe-on-stand",
+    "voorraad": 1
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 1,
+  "prioriteit": 2
+ },
+ {
+  "model": "brass-whale-on-stand",
+  "naam": "Brass Whale On Stand",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180335759699",
+    "handle": "brass-whale-on-stand",
+    "voorraad": 1
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 1,
+  "prioriteit": 2
+ },
+ {
+  "model": "cairo",
+  "naam": "Cairo",
+  "categorie": "Banken",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447092842835",
+    "handle": "bank-cairo-6-zits-sand-boucle",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/cairo-loungestoel.md",
+   "content/producten/fauteuil-cairo.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "kathmandu",
+  "naam": "Kathmandu",
+  "categorie": "Banken",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447093203283",
+    "handle": "bank-kathmandu-3-zits-amon-naturel",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447093268819",
+    "handle": "bank-kathmandu-3-zits-amon-terracotta",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/kathmandu-loungestoel.md",
+   "content/producten/fauteuil-kathmandu.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "bank-marbella",
+  "naam": "Marbella bank",
+  "categorie": "Banken",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447092875603",
+    "handle": "bank-marbella-4-zits-safiya-naturel",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447092941139",
+    "handle": "bank-marbella-4-zits-safiya-terracotta",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "basket-temple-black-l",
+  "naam": "Basket Temple Black L",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180329599315",
+    "handle": "basket-temple-black-l",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "schaal-babi",
+  "naam": "Babi schaal",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447094251859",
+    "handle": "bowl-babi-m",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/vazen.md",
+   "content/producten/schaal-babi.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-bull-xxl",
+  "naam": "Brass Bull XXL",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180341264723",
+    "handle": "brass-bull-xxl",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-door-handle-crocodile-set-of-2",
+  "naam": "Brass Door Handle Crocodile Set of 2",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180343198035",
+    "handle": "brass-door-handle-crocodile-set-of-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-dragon-head-on-stand-small",
+  "naam": "Brass Dragon Head On Stand Small",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180327698771",
+    "handle": "brass-dragon-head-on-stand-small",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-hammer-shark-on-stand",
+  "naam": "Brass Hammer Shark On Stand",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180334154067",
+    "handle": "brass-hammer-shark-on-stand",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-ostrich-bird",
+  "naam": "Brass Ostrich Bird",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180342247763",
+    "handle": "brass-ostrich-bird",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-sea-turtle-on-stand",
+  "naam": "Brass Sea Turtle On Stand",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180342182227",
+    "handle": "brass-sea-turtle-on-stand",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-tortoise-s",
+  "naam": "Brass Tortoise S",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180327764307",
+    "handle": "brass-tortoise-s",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "brass-walking-dragon",
+  "naam": "Brass Walking Dragon",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180338839891",
+    "handle": "brass-walking-dragon",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "candle-holder-garis",
+  "naam": "Candle Holder Garis",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180341166419",
+    "handle": "candle-holder-garis",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "salontafel-bamboe",
+  "naam": "Salontafel natural bamboo",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180339790163",
+    "handle": "coffee-table-natural-bamboo",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "cushion-luuma-60x40",
+  "naam": "Cushion Luuma 60x40",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180339724627",
+    "handle": "cushion-luuma-60x40",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "sycomore",
+  "naam": "Sycomore eettafel",
+  "categorie": "Tafels",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447094546771",
+    "handle": "eettafel-sycomore-l",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/eettafel-sycomore.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "egg",
+  "naam": "Egg",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447098970451",
+    "handle": "eierstoel-karamel-set-van-2",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/11031555440979",
+    "handle": "eierstoel-nertsen-set-van-2",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447099101523",
+    "handle": "eierstoelcreme-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/egg.md",
+   "content/producten/eetkamerstoel-egg-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "fjord",
+  "naam": "Fjord",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447091794259",
+    "handle": "fjord-stoel-coco-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/fjord.md",
+   "content/producten/eetkamerstoel-fjord-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "kleine-schelp-ketting-g9-n1",
+  "naam": "Kleine schelp ketting",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447102050643",
+    "handle": "g9-kleine-schelp-ketting",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447095693651",
+    "handle": "n1-kleine-schelp-ketting",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "wave",
+  "naam": "Wave",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447098347859",
+    "handle": "golfstoel-karamel-set-van-2",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447091761491",
+    "handle": "wave-stoel-zandwit-set-van-2",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447091827027",
+    "handle": "wave-stoel-zwart-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/wave.md",
+   "content/producten/eetkamerstoel-wave-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "h109-shell-ketting",
+  "naam": "H109 Shell ketting",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447095333203",
+    "handle": "h109-shell-ketting",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "high-five",
+  "naam": "High Five",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447101428051",
+    "handle": "high-five-chair-caramel-set-van-2",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447101329747",
+    "handle": "high-five-chair-cream-set-van-2",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447099232595",
+    "handle": "high-five-chair-mink-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/high-five.md",
+   "content/producten/eetkamerstoel-high-five-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "i22-schelp-ketting",
+  "naam": "I22 schelp ketting",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447102083411",
+    "handle": "i22-schelp-ketting",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "j36-schelp-ketting",
+  "naam": "J36 schelp ketting",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447103230291",
+    "handle": "j36-schelp-ketting",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "j62-schelpenketting",
+  "naam": "J62 schelpenketting",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447103295827",
+    "handle": "j62-schelpenketting",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "juju-rasta",
+  "naam": "Juju Rasta",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447096185171",
+    "handle": "juju-rasta",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "octo",
+  "naam": "Octo ketting",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447103164755",
+    "handle": "k32-zwarte-tijger-octo-ketting-s",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447103131987",
+    "handle": "k33-zwart-wit-octo-ketting-l",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/octo.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "keramische-kaarsenhouder-atlas-set-van-2",
+  "naam": "Keramische kaarsenhouder Atlas (set van 2)",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447095628115",
+    "handle": "keramische-kaarsenhouder-atlas-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "keramische-kaarsenhouder-soleil-set-van-2",
+  "naam": "Keramische kaarsenhouder Soleil (set van 2)",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447101067603",
+    "handle": "keramische-kaarsenhouder-soleil-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "lampshade-ulu",
+  "naam": "Lampshade Ulu",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180339757395",
+    "handle": "lampshade-ulu",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "lantaarn-raffles",
+  "naam": "Raffles lantaarn",
+  "categorie": "Windlichten en kaarsenhouders",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447097233747",
+    "handle": "loterijen-lantaarn-m",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/lantaarns.md",
+   "content/producten/lantaarn-raffles.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "luna",
+  "naam": "Luna",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11031555572051",
+    "handle": "luna-chair-gold-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/luna.md",
+   "content/producten/eetkamerstoel-luna-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "mand-miso-set-van-3",
+  "naam": "Mand Miso set van 3",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447101264211",
+    "handle": "mand-miso-set-van-3",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "mars",
+  "naam": "Mars",
+  "categorie": "Banken",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447092253011",
+    "handle": "mars-tweezitsbank-beige",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/mars-loungestoel.md",
+   "content/producten/fauteuil-mars.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "messing-dodo",
+  "naam": "Messing dodo",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447095857491",
+    "handle": "messing-dodo-m",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447100543315",
+    "handle": "messing-dodo-s",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "mosaic-panda",
+  "naam": "Mosaic Panda",
+  "categorie": "Decoratie",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180359975251",
+    "handle": "mosaic-panda",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "olifant-stoel",
+  "naam": "Olifant stoel",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447092089171",
+    "handle": "olifant-stoel-steen",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "wing",
+  "naam": "Wing (oorfauteuil)",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447101165907",
+    "handle": "oorfauteuil-coco-set-van-2",
+    "voorraad": 0
+   },
+   {
+    "gid": "gid://shopify/Product/10447091925331",
+    "handle": "oorfauteuil-zandwit-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/wing.md",
+   "content/producten/eetkamerstoel-wing-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "rainbow",
+  "naam": "Rainbow",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/10447090614611",
+    "handle": "regenboogstoel-beige-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/rainbow.md",
+   "content/producten/eetkamerstoel-rainbow-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "thin-linnen",
+  "naam": "Thin Linnen",
+  "categorie": "Overig",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11180334285139",
+    "handle": "thin-linnen",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": false,
+  "bestaand_pad": [],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "whale",
+  "naam": "Whale",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11031555408211",
+    "handle": "whale-stoel-witte-parel-set-van-2",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/whale.md",
+   "content/producten/eetkamerstoel-whale-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ },
+ {
+  "model": "rock",
+  "naam": "Rock (schommelstoel)",
+  "categorie": "Stoelen",
+  "producten": [
+   {
+    "gid": "gid://shopify/Product/11031555539283",
+    "handle": "zwaai-stoel",
+    "voorraad": 0
+   }
+  ],
+  "bestaand": true,
+  "bestaand_pad": [
+   "data/feiten/schommelstoel.md",
+   "content/producten/eetkamerstoel-rock-set-van-2.md"
+  ],
+  "voorraad_totaal": 0,
+  "prioriteit": 3
+ }
+]
