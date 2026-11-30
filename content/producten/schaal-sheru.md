@@ -52,7 +52,7 @@ Ik zet de Sheru het liefst alleen op een blad, met een lege strook eromheen, wan
 Ja, je kunt hem vullen met fruit of met decoratieve objecten, of hem leeg neerzetten als accent. Over de vaatwasser geeft de leverancier geen informatie, dus neem hem af met een vochtige doek.
 
 **Hoeveel ruimte neemt de schaal in?**  
-Op je salontafel of dressoir beslaat hij 31 bij 26,5 cm. Met zijn 10,5 cm hoogte blijft hij laag in het beeld.
+Met een breedte van 31 cm past hij op een salontafel of dressoir zonder het blad te vullen. De diepte van 26,5 cm laat aan de voorkant nog plek voor een kaars of een boek. Met zijn 10,5 cm hoogte blijft hij laag in het beeld.
 
 **Hoe maak ik de schaal schoon?**  
 Neem hem af met een vochtige, niet natte doek. Laat hem niet weken en gebruik geen agressieve schoonmaakmiddelen.
