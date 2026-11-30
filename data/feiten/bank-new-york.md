@@ -67,3 +67,52 @@ Opstelling A = 2,5-zits lounge rechts. Opstelling B = 4-zits lounge rechts. Alle
 - data/bron-teksten/bank-new-york.txt · Orderchamp-import-tekst per handle (kop `· 2026-11-05`), alleen voor levertijd en retour · 2026-11-05
 - poletopole.nl zoekfunctie (`zoek new-york`, `zoek york`) · overzicht van New York-URL's, geen feiten · 2026-11-05
 - Dealer (gigameubel.nl, huismerken.nl, homka-living.de): niet geraadpleegd; alle vier SKU's staan op poletopole.nl.
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Ontwerp: alle vier concepten zijn dezelfde modulaire New York-bank (onderdelen die op elkaar aansluiten; verschil is alleen onderdeel, kleur en opstelling). Drie zijn losse modules (linkerarmbank, middengedeelte, rechter loungebank); het vierde is de complete 4-zits opstelling met rechter lounge in Sand Bouclé (al in het bestaande model aanwezig als Beige/Coco-variant). Het gewicht in de Orderchamp-uitlezing staat in grammen (bijv. 28000.00g = 28 kg): bruikbaar na omrekening, fabrikant geeft kg en komt overeen.
+
+### Bronproducten (Orderchamp-uitlezing, geraadpleegd 2026-11-30)
+| handle | titel | status | variant | prijs | SKU | voorraad |
+|---|---|---|---|---|---|---|
+| `bank-new-york-4-zits-rechter-lounge-sand-boucle` | Bank New York 4 zits (Rechter Lounge) Sand Boucle | DRAFT | Default Title | € 3740,00 | 71917285932 | 0 |
+| `new-york-linkerarmbank` | New York linkerarmbank | DRAFT | Beige | € 1119,95 | 871917285899 | 100 |
+| `new-york-linkerarmbank` | | | Kokos | € 1249,95 | 871917285895 | 100 |
+| `new-york-middengedeelte-bank` | New York middengedeelte bank | DRAFT | Beige | € 999,95 | 871917285898 | 100 |
+| `new-york-middengedeelte-bank` | | | Sand Bouclé | € 999,95 | 871917285888 | 100 |
+| `new-york-middengedeelte-bank` | | | Kokos | € 999,95 | 871917285894 | 100 |
+| `new-york-rechter-loungebank` | New York rechter loungebank | DRAFT | Beige | € 1619,95 | 871917285897 | 100 |
+| `new-york-rechter-loungebank` | | | Kokos | € 1749,95 | 871917285893 | 100 |
+
+### Feiten per concept
+Orderchamp = data/orderchamp/<handle>.json (importtekst). Fabrikant = poletopole.nl, geraadpleegd 2026-11-30.
+
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| linkerarmbank: b × d × h | 102 × 100 × 67 cm (Orderchamp: breedte 102, lengte 100, hoogte 67; fabrikant gelijk) | data/orderchamp/new-york-linkerarmbank.json; https://poletopole.nl/en/product/871917285895/new-york-left-arm-sofa-coco/ | 2026-11-30 |
+| linkerarmbank: gewicht | 28 kg (Orderchamp "28000.00g", onbruikbaar als grammen-notatie; fabrikant 28 kg) | idem; https://poletopole.nl/en/product/871917285899/new-york-left-arm-sofa-beige/ | 2026-11-30 |
+| linkerarmbank: zithoogte / zitdiepte / zitbreedte | 37 cm / 70 cm / 46 cm (alleen fabrikant; Orderchamp zwijgt) | https://poletopole.nl/en/product/871917285895/new-york-left-arm-sofa-coco/ | 2026-11-30 |
+| linkerarmbank: armleuning- en rugleuninghoogte, armleuningbreedte | 65 cm, 33 cm, 28 cm (alleen fabrikant) | idem | 2026-11-30 |
+| middengedeelte: b × d × h | 90 × 100 × 67 cm (Orderchamp en fabrikant gelijk) | data/orderchamp/new-york-middengedeelte-bank.json; https://poletopole.nl/en/product/871917285894/new-york-middle-part-sofa-coco/ | 2026-11-30 |
+| middengedeelte: gewicht | 24 kg (Orderchamp "24000.00g", onbruikbaar als grammen-notatie; fabrikant 24 kg) | idem; https://poletopole.nl/en/product/871917285898/new-york-middle-part-sofa-beige/ | 2026-11-30 |
+| middengedeelte: zithoogte / zitdiepte / zitbreedte | 37 cm / 70 cm / 90 cm (alleen fabrikant, Coco/Beige); rugleuninghoogte 33 cm | https://poletopole.nl/en/product/871917285894/new-york-middle-part-sofa-coco/ | 2026-11-30 |
+| middengedeelte Sand Bouclé (SKU 871917285888): maten uit eigen bron | 90 × 100 × 67 cm; 26 kg (dealer, doosgewicht-achtig; fabrikant noemt 24 kg voor Beige/Coco: wijkt af) ; zitdiepte 68 cm, zithoogte 41 cm (dealer; fabrikant Coco/Beige 70 cm en 37 cm: wijkt af) | https://www.gigameubel.nl/pole-to-pole-bank-new-york-element-midden-zand-boucle | 2026-11-30 |
+| rechter loungebank: b × d × h | 102 × 172 × 67 cm (Orderchamp: breedte 102, lengte 172, hoogte 67; fabrikant gelijk) | data/orderchamp/new-york-rechter-loungebank.json; https://poletopole.nl/en/product/871917285893/new-york-right-lounge-sofa-coco/ | 2026-11-30 |
+| rechter loungebank: gewicht | 38 kg (Orderchamp "38000.00g", onbruikbaar als grammen-notatie; fabrikant 38 kg) | idem; https://poletopole.nl/en/product/871917285897/new-york-right-lounge-sofa-beige/ | 2026-11-30 |
+| rechter loungebank: zithoogte / zitdiepte / zitbreedte | 37 cm / 142 cm / 46 cm; armleuning 65 cm, rugleuning 33 cm, armleuningbreedte 28 cm (alleen fabrikant) | https://poletopole.nl/en/product/871917285893/new-york-right-lounge-sofa-coco/ | 2026-11-30 |
+| materiaal frame (modules) | Multiplex (ply wood) en beukenhout; schuim 38 kg/m³ (fabrikant; Orderchamp zwijgt) | https://poletopole.nl/en/product/871917285893/new-york-right-lounge-sofa-coco/ | 2026-11-30 |
+| materiaal bekleding (modules) | Coco/Kokos: 93% polyester, 7% viscose; Beige: 96% polyester, 4% acryl (fabrikant). Sand Bouclé: bouclé, samenstelling niet gevonden | https://poletopole.nl/en/product/871917285895/new-york-left-arm-sofa-coco/; https://poletopole.nl/en/product/871917285899/new-york-left-arm-sofa-beige/ | 2026-11-30 |
+| kleuren | Orderchamp: Beige, Kokos, Sand Bouclé (alleen middengedeelte); fabrikantnaam voor Kokos is Coco | data/orderchamp/*.json; poletopole.nl | 2026-11-30 |
+| set-inhoud | 1 element per SKU (doosinhoud 1); modulair, onderdelen sluiten op elkaar aan (Orderchamp) | https://poletopole.nl/en/product/871917285893/new-york-right-lounge-sofa-coco/ | 2026-11-30 |
+| verpakking | links: 104×102×65 cm, 30 kg; midden: 92×102×65 cm, 26 kg; rechts lounge: 104×174×65 cm, 40 kg (Coco) | poletopole.nl, SKU's 871917285895, 871917285894, 871917285893 | 2026-11-30 |
+| onderhoud | Afnemen met vochtige (niet natte) doek; geen agressieve middelen, niet laten weken (eigen woorden) | https://poletopole.nl/en/product/871917285893/new-york-right-lounge-sofa-coco/ | 2026-11-30 |
+| brandvertragend | Nee (fabrikant, Coco en Beige) | idem | 2026-11-30 |
+| land van herkomst | China | idem | 2026-11-30 |
+| 4-zits rechter lounge Sand Bouclé (SKU 71917285932): maten, gewicht, materiaal | niet gevonden (Orderchamp-importtekst bevat geen maten; SKU niet op poletopole.nl; maten van de Beige-variant staan in het bestaande model hierboven, niet afgeleid). Dealerpagina 4-zits zand bouclé (niet lounge): 294 × 100 × 67 cm, beukenhout, bouclé | https://www.gigameubel.nl/pole-to-pole-bank-new-york-4-zits-zand-boucle | 2026-11-30 |
+| 4-zits Sand Bouclé: SKU | Orderchamp 71917285932 (11 cijfers); bestaande opmerking: te verifiëren | data/orderchamp/bank-new-york-4-zits-rechter-lounge-sand-boucle.json | 2026-11-30 |
+| levertijd / garantie | niet gevonden (Orderchamp: levertijd verschilt per item) | - | - |
+
+### Bronnen (nieuwe concepten)
+- data/orderchamp/bank-new-york-4-zits-rechter-lounge-sand-boucle.json, new-york-linkerarmbank.json, new-york-middengedeelte-bank.json, new-york-rechter-loungebank.json · importtekst, varianten, prijs, voorraad · 2026-11-30
+- https://poletopole.nl/en/product/871917285893/ (coco rechts), .../871917285897/ (beige rechts), .../871917285895/ (coco links), .../871917285899/ (beige links), .../871917285894/ (coco midden), .../871917285898/ (beige midden) · maten, gewicht, materiaal, stof, onderhoud · 2026-11-30
+- https://www.gigameubel.nl/pole-to-pole-bank-new-york-element-midden-zand-boucle en .../pole-to-pole-bank-new-york-4-zits-zand-boucle · dealerfeiten Sand Bouclé · 2026-11-30
+- SKU 871917285888 en 71917285932: niet op poletopole.nl. Geen onbereikbare hosts.

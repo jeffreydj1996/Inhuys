@@ -56,3 +56,55 @@ Opmerking: `londen-6-zitter-ottoman-umber` (SKU 8719743533011, 13 cijfers) staat
 - data/bron-teksten/bank-londen.txt · letterlijke bronteksten (script) en Orderchamp-importteksten per handle · 2026-11-05
 - data/orderchamp/london-6-seater-ottoman-tan.json en overige data/orderchamp/londen-*.json · Orderchamp-uitlezingen (variantnamen, prijzen, importtekst) · 2026-11-05
 - zoek london / zoek londen (poletopole.nl) · zoekresultaten, niet als feit gebruikt · 2026-11-05
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Ontwerp: één modulair ontwerp (London Sofa), vier losse elementen met dezelfde importtekst: ottomaan, linkerarmbank, middendeel, rechterarmbank. Alleen element en kleur verschillen (Omber = Umber bij fabrikant, Bruinen = Tan). Het zijn aparte producten met eigen SKU's, geen variant van elkaar en geen set. Pole To Pole-merk. De concepten zijn aanvullend op de oude bronproducten hierboven (andere SKU's).
+
+### Bronproducten (Orderchamp-concepten, alle DRAFT)
+| bronhandle | titel | status | prijs | sku (Omber / Bruinen) | voorraad per variant |
+|---|---|---|---|---|---|
+| `londense-ottomaanse` | Londense Ottomaanse | DRAFT | € 999,95 | 871974353134 / 871974353130 | 100 / 100 |
+| `london-linkerarmbank` | London linkerarmbank | DRAFT | € 1749,95 | 871974353131 / 871974353127 | 100 / 100 |
+| `london-middendeel-bank` | London middendeel bank | DRAFT | € 1249,95 | 871974353133 / 871974353129 | 100 / 100 |
+| `london-rechterarmbank` | London rechterarmbank | DRAFT | € 1749,95 | 871974353132 / 871974353128 | 100 / 100 |
+
+Optie: Kleur (Omber, Bruinen). Importtekst: kleuren "Beige" (productniveau).
+
+### Feiten per element
+Bron O = Orderchamp-uitlezing `data/orderchamp/<handle>.json` (30-11-2026); F = fabrikantpagina poletopole.nl/en/product/<sku>/ (30-11-2026; Omber-pagina's "-umber", Bruinen-pagina's "-tan"): .../871974353134/london-ottoman-umber/, .../871974353130/london-ottoman-tan/, .../871974353131/london-left-arm-sofa-umber/, .../871974353127/london-left-arm-sofa-tan/, .../871974353133/london-middle-part-sofa-umber/, .../871974353129/london-middle-part-sofa-tan/, .../871974353132/london-right-arm-sofa-umber/, .../871974353128/london-right-arm-sofa-tan/.
+
+| feit | ottomaan | linkerarmbank | middendeel | rechterarmbank | bron | datum |
+|---|---|---|---|---|---|---|
+| breedte | 140 cm | 141 cm | 110 cm | 141 cm | O = F | 2026-11-30 |
+| diepte (lengte) | 106 cm | 106 cm | 106 cm | 106 cm | O = F | 2026-11-30 |
+| hoogte | 42 cm | 67 cm | 67 cm | 67 cm | O = F | 2026-11-30 |
+| gewicht | 35 kg (O: "35000.00g", bruikbaar als 35 kg) | 45 kg | 40 kg | 45 kg | O = F | 2026-11-30 |
+| zithoogte | 42 cm | 42 cm | 42 cm | 42 cm | F | 2026-11-30 |
+| zitdiepte | 106 cm | 84 cm | 84 cm | 84 cm | F | 2026-11-30 |
+| zitbreedte | 140 cm | 109 cm | 109 cm | 109 cm | F | 2026-11-30 |
+| armleuninghoogte | niet van toepassing | 56 cm | niet van toepassing | 56 cm | F | 2026-11-30 |
+| armleuningbreedte | niet van toepassing | 32 cm | niet van toepassing | 32 cm | F | 2026-11-30 |
+| rugleuninghoogte | niet gevonden | 40 cm | 67 cm | 40 cm | F | 2026-11-30 |
+| materiaal frame | MDF (F; verdere opbouw niet gevonden) | MDF | MDF | MDF | F | 2026-11-30 |
+| materiaal bekleding | Fabric; samenstelling 100% polyester | idem | idem | idem | F | 2026-11-30 |
+| kleuren / afwerkingen | Omber, Bruinen (O); Umber, Tan (F); O productniveau: Beige | idem | idem | idem | O, F | 2026-11-30 |
+| set-inhoud | 1 stuk per SKU (doosinhoud 1); losse module, combineerbaar | idem | idem | idem | F, O (modulair) | 2026-11-30 |
+| vulling / comfort | Orderchamp-importtekst noemt pocketveren in de zitting en dikke schuimrugleuning (modulaire bank als geheel) | idem | idem | idem | O | 2026-11-30 |
+| onderhoud | Afnemen met vochtige (niet natte) doek; geen agressieve middelen, niet laten weken (eigen woorden) | idem | idem | idem | F | 2026-11-30 |
+| brandvertragend | Nee | Nee | Nee | Nee | F | 2026-11-30 |
+| land van herkomst | China | China | China | China | F | 2026-11-30 |
+| doos (b/d/h, gewicht, volume) | 142×108×44 cm, 39 kg, 0,75 m³ | 143×108×69 cm, 53 kg, 1,2 m³ | 112×108×69 cm, 47 kg, 0,8 m³ | 143×108×69 cm, 53 kg, 1,2 m³ | F | 2026-11-30 |
+| levertijd (leverancier) | niet gevonden | niet gevonden | niet gevonden | niet gevonden | - | - |
+| garantie | niet gevonden | niet gevonden | niet gevonden | niet gevonden | - | - |
+| montage | niet gevonden | niet gevonden | niet gevonden | niet gevonden | - | - |
+
+### Afwijkingen en opmerkingen
+- Kleurnamen: Orderchamp Omber/Bruinen tegenover fabrikant Umber/Tan; Orderchamp-namen gelden (fabrikant wijkt af: Umber, Tan).
+- Fabrikant noemt bij alle acht SKU's als stofsamenstelling "Tan 100% Polyester", ook bij Umber; per kleur niet verifieerbaar (te verifiëren).
+- Orderchamp-gewichten staan in grammen ("35000.00g" enz.); omgerekend naar kg komen ze overeen met de fabrikant, geen tegenspraak.
+- Geen andere tegenspraak tussen Orderchamp en fabrikant. Dealerstap niet nodig.
+- Orderchamp-titel "Londense Ottomaanse" en fabrikanttitel "London Ottoman" zijn dezelfde module.
+
+### Bronnen (nieuwe concepten)
+- data/orderchamp/londense-ottomaanse.json, london-linkerarmbank.json, london-middendeel-bank.json, london-rechterarmbank.json · titel, varianten, prijs, voorraad, importtekst met maten en gewicht · geraadpleegd 2026-11-30
+- De acht poletopole.nl-URL's hierboven · productpagina's per SKU · geraadpleegd 2026-11-30

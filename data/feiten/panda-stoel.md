@@ -58,3 +58,32 @@ Pole To Pole "Panda Chair Blue de Coco" (SKU 871917285795) is één stoel. De ti
 - Zoekopdracht `tools/bron_ophalen.py zoek panda` op poletopole.nl · 1 productpagina met "panda" (SKU 871917285795) · 2026-11-04
 - WebSearch (5 stuks): "site:gigameubel.nl panda stoel", "site:homka-living.de pole to pole panda", "site:huismerken.nl panda", "site:gigameubel.nl pole to pole panda chair", "site:homka-living.de panda stuhl pole to pole" · in de eerste ronde geen productpagina gevonden; de Giga Meubel-pagina's zijn daarna met het script geopend (zie hierboven)
 - Niet gebruikt: een zoekfragment van stil-ambiente.de (Pole To Pole "Panda" armstoel in beige, coco en white pearl, met prijzen) is niet geopend en telt daarom niet als bron. Ander zoekresultaat (Etac x:panda, Gervasoni, Carpanese, Architectmade) is een ander model of merk.
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Ontwerp: hetzelfde ontwerp als de bestaande set-van-2-producten (Panda Chair, Pole To Pole); het nieuwe concept is één kleur (Blue de Coco) per stuk, geen set. Orderchamp en poletopole.nl noemen dezelfde SKU 871917285795.
+
+### Bronproducten (Orderchamp-concept)
+| handle | titel | status | prijs | SKU | voorraad |
+|---|---|---|---|---|---|
+| `panda-stoel-blauw-van-coco` | Panda Stoel Blauw van Coco | DRAFT | € 229,95 | 871917285795 (variant Default Title) | 100 |
+
+### Feiten
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen (h × b × d) | Orderchamp: 79 × 57 × 60 cm (hoogte, breedte, lengte). Fabrikant wijkt af: 78,5 × 57 × 59,5 cm | data/orderchamp/panda-stoel-blauw-van-coco.json; https://poletopole.nl/en/product/871917285795/panda-chair-blue-de-coco/ | 2026-11-30 |
+| zithoogte | 48 cm (Orderchamp zwijgt; fabrikant) | https://poletopole.nl/en/product/871917285795/panda-chair-blue-de-coco/ | 2026-11-30 |
+| zitdiepte | 43,5 cm (Orderchamp zwijgt; fabrikant) | idem | 2026-11-30 |
+| zitbreedte / zitdikte / rugleuninghoogte | 46,5 cm / 11 cm / 30 cm (fabrikant) | idem | 2026-11-30 |
+| gewicht | Orderchamp: "6600g" = 6,6 kg (eenheid grammen, wel bruikbaar). Fabrikant: 6,6 kg, gelijk | data/orderchamp/panda-stoel-blauw-van-coco.json; poletopole-pagina | 2026-11-30 |
+| materiaal frame | Orderchamp: stevig metalen frame. Fabrikant: poedergecoat staal Q195, metaal, multiplex | beide bronnen | 2026-11-30 |
+| materiaal bekleding | Orderchamp: zachte bekleding (stof niet gespecificeerd). Fabrikant: stof 93% polyester / 7% viscose; schuim 25 kg/m³ | beide bronnen | 2026-11-30 |
+| kleuren / afwerkingen | Orderchamp: titel "Blauw van Coco", maar importtekst noemt kleur "Beige". Fabrikant: Blue de Coco. Tegenstrijdig binnen Orderchamp; titel volgt fabrikant | beide bronnen | 2026-11-30 |
+| set-inhoud | Orderchamp: 1 variant, 1 SKU (per stuk, prijs € 229,95). Fabrikant: doosinhoud 2 stoelen (verpakking, niet verkoopeenheid) | beide bronnen | 2026-11-30 |
+| onderhoud | Afnemen met vochtige (niet natte) doek; geen agressieve chemicaliën, niet laten weken (fabrikant) | poletopole-pagina | 2026-11-30 |
+| levertijd (leverancier) | niet gevonden | - | - |
+| garantie | niet gevonden | - | - |
+| bijzonderheden | Montage vereist; niet stapelbaar; max. belasting 120 kg; niet brandvertragend; herkomst China; doos 76 × 60 × 60 cm, 15,6 kg; collectielabel "Discontinued"; EAN 8719172857955 (Orderchamp) | poletopole-pagina; Orderchamp-json | 2026-11-30 |
+
+### Bronnen
+- data/orderchamp/panda-stoel-blauw-van-coco.json · titel, varianten, importtekst · 2026-11-30
+- https://poletopole.nl/en/product/871917285795/panda-chair-blue-de-coco/ · specificaties via `tools/bron_ophalen.py sku` · 2026-11-30
