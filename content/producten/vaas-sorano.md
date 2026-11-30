@@ -1,4 +1,4 @@
-# Sorano keramische vaas in twee maten
+# Sorano vaas van keramiek in twee maten
 
 Handle: `/products/vaas-sorano` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Vazen
 
