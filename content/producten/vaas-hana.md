@@ -28,7 +28,7 @@ Een keramische vaas op de vloer geeft een lege hoek of de plek naast een dressoi
 De Hana is van keramiek, een materiaal dat door zijn eigen gewicht rustig op zijn plek blijft staan. Op de vloer houdt de grootste maat met zijn 3,6 kg zijn plaats, ook als er een paar lange takken in staan. De kleinste weegt 1,1 kg, zodat je hem met één hand optilt wanneer je de vensterbank of de plank afneemt. Stof en vlekken verwijder je met een vochtige doek die niet nat is; agressieve schoonmaakmiddelen en weken in water laat je achterwege. Je hoeft niets in elkaar te zetten, want de vaas komt in één stuk. Hij wordt gemaakt in China en komt via Pole To Pole naar InHuys.
 
 ### Combineren
-Bruine keramiek naast een eiken dressoir of op een eiken vloer blijft in één warme kleurfamilie, terwijl het reliëf zich tegen een witte of kalkkleurige wand juist scherper aftekent. Op een tafel of plank van travertijn vormen steen en keramiek samen een aardse combinatie van twee natuurlijke materialen, waarin het bruin de lichte steen wat meer gewicht geeft. Zet je meerdere maten samen op een dressoir of in een brede vensterbank, plaats de hoogste dan aan de buitenkant of achteraan, zodat de lagere vazen ervoor zichtbaar blijven. Met lange takken in de grootste maat en de kleinere maten leeg ernaast houd je het beeld rustig.
+Bruine keramiek naast een eiken dressoir of op een eiken vloer blijft in één warme kleurfamilie, terwijl het reliëf zich tegen een witte of kalkkleurige wand juist scherper aftekent. Op een tafel of plank van travertijn vormen steen en keramiek samen een aardse combinatie van twee natuurlijke materialen, waarin het bruin de lichte steen wat meer gewicht geeft. Zet je meerdere maten samen op een dressoir of in een brede vensterbank, dan houden hetzelfde bruin en hetzelfde reliëf ze bij elkaar als één groepje. Met lange takken in de grootste maat en de kleinere maten leeg ernaast houd je het beeld rustig.
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -46,7 +46,7 @@ Bruine keramiek naast een eiken dressoir of op een eiken vloer blijft in één w
 
 ## Advies van InHuys
 
-Ik zet de Hana in de grootste maat het liefst op de vloer naast een dressoir of de bank, op een plek die je vanuit de deur al ziet; daar heeft hij geen bos bloemen nodig, omdat het reliëf en het bruin het werk doen. Wil je maten combineren, kies dan twee in plaats van drie, bijvoorbeeld de grootste en de kleinste, want een duidelijk hoogteverschil maakt een groepje rustiger dan een rij van drie. In een kamer met veel koele tinten, zoals grijs beton of wit stucwerk, gebruik ik de Hana om er één warme toon in te brengen.
+Ik zet de Hana in de grootste maat het liefst op de vloer naast een dressoir of de bank, op een plek die je vanuit de deur al ziet; daar heeft hij geen bos bloemen nodig, omdat het reliëf en het bruin het werk doen. Wil je maten combineren, dan zet ik de grootste op de vloer en de kleinste op een plank of vensterbank in dezelfde kamer, zodat hetzelfde reliëf op twee hoogtes terugkomt. In een kamer met veel koele tinten, zoals grijs beton of wit stucwerk, gebruik ik de Hana om er één warme toon in te brengen.
 
 ## Veelgestelde vragen
 
@@ -54,7 +54,7 @@ Ik zet de Hana in de grootste maat het liefst op de vloer naast een dressoir of 
 Van keramiek in bruin, met een bloemvormig reliëf op de buitenkant.
 
 **Welke maat past waar?**  
-De L is 50 cm hoog en staat op de vloer naast een dressoir of bank. De M, met 35,5 cm hoogte, past op een dressoir of sidetable, en de S van 24 cm op een plank, vensterbank of nachtkastje.
+Op de vloer naast een dressoir of de bank zet je de L, die met zijn 50 cm hoogte op eigen kracht een plek vult. Op een dressoir of sidetable komt de M met zijn 35,5 cm hoogte boven een stapel boeken uit. Voor een boekenplank, vensterbank of nachtkastje kies je de S, die met 24 cm hoogte ook op een smalle plek past.
 
 **Hoe maak ik de vaas schoon?**  
 Met een vochtige doek die niet nat is. Gebruik geen agressieve schoonmaakmiddelen en laat de vaas niet in water weken.
