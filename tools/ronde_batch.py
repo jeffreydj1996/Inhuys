@@ -169,12 +169,9 @@ def verifieer(n, uitlezing, logs):
 def naar_live(n):
     L = json.load(open(os.path.join(RD, f"batch-{n}-live.json"), encoding="utf-8"))["live"]; d = ids_lees()
     d["naar_live"] = [k["gid"] for k in L]; ids_schrijf(d)
-    print(f"batch {n}: {len(L)} gids onder naar_live. Mutaties per groep van 5 (status, daarna publiceren op de vijf kanalen):")
-    letters = "abcde"; pub = [{"publicationId": f"gid://shopify/Publication/{k}"} for k in KANALEN]
-    for i in range(0, len(L), 5):
-        g = L[i:i + 5]
-        print("STATUS", json.dumps({letters[j]: {"id": k["gid"], "status": "ACTIVE"} for j, k in enumerate(g)}))
-        print("PUBLICEER", json.dumps({**{letters[j]: k["gid"] for j, k in enumerate(g)}, "in": pub}))
+    lijst = os.path.join(RD, f"batch-{n}-live.txt")
+    open(lijst, "w", encoding="utf-8").write("".join(f"{k['handle']} {k['gid']}\n" for k in L))
+    print(f"batch {n}: {len(L)} gids onder naar_live; lijst voor de uitvoerder (templates/opdracht-golive-producten.md): {os.path.relpath(lijst, ROOT)}")
 
 def afronden(n):
     d = ids_lees(); L = json.load(open(os.path.join(RD, f"batch-{n}-live.json"), encoding="utf-8")); K = json.load(open(os.path.join(RD, f"batch-{n}-klaar.json"), encoding="utf-8"))["klaar"]

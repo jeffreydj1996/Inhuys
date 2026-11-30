@@ -986,7 +986,28 @@
     "bijzettafel-urban-chique": "urban-chique-side-table-ceramic-marble-walnut-veneer"
   },
   "live_naar_concept": [],
-  "naar_live": [],
+  "naar_live": [
+    "gid://shopify/Product/11180344770899",
+    "gid://shopify/Product/11180346114387",
+    "gid://shopify/Product/11180340052307",
+    "gid://shopify/Product/11180346147155",
+    "gid://shopify/Product/11180334088531",
+    "gid://shopify/Product/11180342313299",
+    "gid://shopify/Product/11180327862611",
+    "gid://shopify/Product/11180339921235",
+    "gid://shopify/Product/11180339954003",
+    "gid://shopify/Product/11180346081619",
+    "gid://shopify/Product/11180346179923",
+    "gid://shopify/Product/11180339986771",
+    "gid://shopify/Product/11180339822931",
+    "gid://shopify/Product/11180344672595",
+    "gid://shopify/Product/11180334186835",
+    "gid://shopify/Product/11180344639827",
+    "gid://shopify/Product/11180337561939",
+    "gid://shopify/Product/11180330189139",
+    "gid://shopify/Product/11180341199187",
+    "gid://shopify/Product/11180344574291"
+  ],
   "collectie_bronnen": {
     "banken": "gid://shopify/CollectionConditionsSource/52031914323",
     "stoelen": "gid://shopify/CollectionConditionsSource/52031947091",
@@ -1040,7 +1061,8 @@
     "gid://shopify/Product/11180346081619",
     "gid://shopify/Product/11180346114387",
     "gid://shopify/Product/11180346147155",
-    "gid://shopify/Product/11180346179923"
+    "gid://shopify/Product/11180346179923",
+    "gid://shopify/Product/11180341100883"
   ],
   "live_actief": [
     "gid://shopify/Product/10388933312851",
