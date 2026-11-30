@@ -66,4 +66,4 @@ Zeg "akkoord fase 4". Dan volgt per stap van het draaiboek (collecties, pagina's
 
 ## Loopt vanzelf
 
-Elke maandag 07:44 uur draait de Orderchamp-ronde (regel 2g): nieuwe imports krijgen een productpagina en gaan live als ze voorraad hebben; gewijzigde producten worden bijgewerkt; verwijderde opgeruimd. Je krijgt een kort verslag.
+Elke zondag 07:44 uur draait de Orderchamp-ronde (regel 2g): alle nieuwe imports krijgen een volledige productpagina, in batches van 10 modellen, en gaan live als ze voorraad hebben; gewijzigde producten worden bijgewerkt; verwijderde opgeruimd. Je krijgt een kort verslag.
