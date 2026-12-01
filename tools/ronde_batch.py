@@ -27,7 +27,10 @@ def knopen(paden, sleutel):
     P = {}
     def vind(o):
         if isinstance(o, dict):
-            if str(o.get("id", "")).startswith("gid://shopify/Product/") and sleutel in o: P[o["id"]] = o
+            if str(o.get("id", "")).startswith("gid://shopify/Product/") and sleutel in o:
+                # een uitlezing uit Shopify heeft metafields als {nodes: [...]}; een afgedrukt variabelenbestand (lijst) telt niet en overschrijft nooit een uitlezing
+                echt = isinstance(o.get("metafields"), dict) or "metafields" not in o
+                if echt or o["id"] not in P: P[o["id"]] = o
             for v in o.values(): vind(v)
         elif isinstance(o, list):
             for x in o: vind(x)
@@ -144,7 +147,7 @@ def verifieer(n, uitlezing, logs):
     nodes, uit, niet = {}, [], []
     for k in K:
         nd = N.get(k["gid"])
-        if not nd or "metafields" not in nd: niet.append((k["handle"], "geen uitlezing na het plaatsen")); continue
+        if not nd or not isinstance(nd.get("metafields"), dict): niet.append((k["handle"], "geen uitlezing na het plaatsen")); continue
         nd = dict(nd); ms = nd["metafields"]["nodes"]; x = [y for y in ms if y["namespace"] == "descriptor" and y["key"] == "short_description"]
         if nd.get("handle") != k["handle"]: niet.append((k["handle"], f"handle in Shopify is {nd.get('handle')}")); continue
         if nd.get("status") != "DRAFT": niet.append((k["handle"], f"status {nd.get('status')}")); continue
