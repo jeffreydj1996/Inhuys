@@ -23,7 +23,7 @@ Meta-description (129): Bouclé bank 6 zits: de Cairo in zand, 390 cm breed, op 
 De Cairo is een bouclé bank 6 zits voor een woonkamer waar één groot zitmeubel de kamer mag dragen. Het zandkleurige bouclé geeft het zitvlak een zachte, korrelige textuur, en die textuur maakt de grote vorm minder streng dan een gladde stof zou doen. Met zijn 390 cm breedte vraagt de bank een lange, vrije wand in een woonkamer waar je de vloer voor één royale zithoek kunt inzetten. Naar voren loopt de Cairo 180 cm de kamer in; zet die diepte met plakband op de vloer uit voordat je de plek van de salontafel en de looproute kiest. Doordat de bank tot 70 cm hoogte reikt, blijft hij laag in het beeld en houden een raam of een kunstwerk erboven hun eigen plek.
 
 ### Materiaal en maakwijze
-Onder de bekleding zit een frame van beukenhout, een harde houtsoort die je ook in stoelen en tafels tegenkomt. De zitting is bekleed met bouclé, een stof waarin kleine lusjes garen aan de oppervlakte liggen, zodat je de structuur zowel ziet als voelt. Voor de vulling is schuim gebruikt, en op een zithoogte van 45 cm kom je er zonder moeite uit overeind. Met 67 cm zitdiepte is dit een diepe zitting, waarin je onderuitgezakt zit of je benen optrekt. Wie liever rechtop zit, legt een los kussen in de rug en houdt zo dezelfde bank voor lezen en voor lang napraten. De Cairo komt niet kant-en-klaar binnen en moet na levering nog gemonteerd worden; houd daar bij het plannen van de bezorgdag rekening mee.
+Wat je niet ziet, is het frame van beukenhout onder de bekleding, waarop de zitting over de hele lengte rust. De zitting is bekleed met bouclé, een stof waarin kleine lusjes garen aan de oppervlakte liggen, zodat je de structuur zowel ziet als voelt. Je neemt plaats op een zithoogte van 45 cm, in een zitting met een vulling van schuim. Met 67 cm zitdiepte is dit een diepe zitting, waarin je onderuitgezakt zit of je benen optrekt. Wie liever rechtop zit, legt een los kussen in de rug en houdt zo dezelfde bank voor lezen en voor lang napraten. De Cairo komt niet kant-en-klaar binnen en moet na levering nog gemonteerd worden; houd daar bij het plannen van de bezorgdag rekening mee.
 
 ### Combineren
 Zand bouclé op een eiken vloer geeft één warme kleurfamilie, waarin de textuur van de stof het verschil maakt tussen bank en vloer. Tegen een gebroken witte of warmgrijze wand komt het zand juist naar voren, en krijgt de lange vorm een heldere lijn. Op de salontafel werkt steen goed naast bouclé: een blad of schaal van travertijn of marmer zet een koel, glad vlak tegenover de zachte stof. Een vloerkleed van jute of linnen in een iets donkerder tint houdt de zithoek onder de bank bij elkaar.
@@ -55,7 +55,7 @@ Ik kies de Cairo voor een woonkamer met een lange, rustige wand, waar de bank he
 Langs de wand reken je met 390 cm. Naar voren loopt de bank 180 cm de kamer in, dus houd daarvoor een vrije looproute aan.
 
 **Hoe zit je op de Cairo?**  
-Op een zithoogte van 45 cm kom je makkelijk overeind. Met een zitdiepte van 67 cm zit je diep en onderuit; een los kussen in de rug maakt de zitting minder diep.
+Je neemt plaats op een zithoogte van 45 cm, in een zitting met een vulling van schuim. Met een zitdiepte van 67 cm zit je diep en onderuit; een los kussen in de rug maakt de zitting minder diep.
 
 **Waarvan is de bank gemaakt?**  
 Het frame is van beukenhout, de zitting is bekleed met bouclé en de vulling is van schuim.
