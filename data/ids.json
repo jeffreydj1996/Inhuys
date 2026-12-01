@@ -1458,7 +1458,20 @@
     "beeld-hond-messing-xl": "brass-dog-xl"
   },
   "live_naar_concept": [],
-  "naar_live": [],
+  "naar_live": [
+    "gid://shopify/Product/11180329304403",
+    "gid://shopify/Product/11180337529171",
+    "gid://shopify/Product/11180327534931",
+    "gid://shopify/Product/11180329566547",
+    "gid://shopify/Product/11180337660243",
+    "gid://shopify/Product/11180335661395",
+    "gid://shopify/Product/11180327403859",
+    "gid://shopify/Product/11180332908883",
+    "gid://shopify/Product/11180341297491",
+    "gid://shopify/Product/11180343263571",
+    "gid://shopify/Product/11180346048851",
+    "gid://shopify/Product/11180323275091"
+  ],
   "collectie_bronnen": {
     "banken": "gid://shopify/CollectionConditionsSource/52031914323",
     "stoelen": "gid://shopify/CollectionConditionsSource/52031947091",
