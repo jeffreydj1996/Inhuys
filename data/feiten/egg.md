@@ -42,3 +42,41 @@ Opmerking: de fabrikant noemt de SKU's 871974353106 (Egg Chair Gold) en 87197435
 - https://poletopole.nl/en/product/871974353106/egg-chair-gold/ · productpagina Egg Chair Gold, SKU 871974353106 · geraadpleegd 2026-11-05
 - https://poletopole.nl/en/product/871974353105/egg-chair-mink/ · productpagina Egg Chair Mink, SKU 871974353105 · geraadpleegd 2026-11-05
 - zoekopdracht `bron_ophalen.py zoek egg` · gaf alleen deze twee productpagina's op poletopole.nl · geraadpleegd 2026-11-05
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Datum onderzoek: 2026-12-01
+
+Zelfde ontwerp of verschillend: zelfde ontwerp (Egg-stoel, alleen kleur verschilt: karamel, nertsen/mink, crème; goud staat al in het bestaande model). Alle drie: set van 2, € 319,80, voorraad 0, status DRAFT, geen varianten (Default Title).
+
+### Bronproducten
+| bronhandle | titel | status | prijs | sku | voorraad | bron |
+|---|---|---|---|---|---|---|
+| `eierstoel-karamel-set-van-2` | Eierstoel Karamel (set van 2) | DRAFT | € 319,80 | 871974353104 | 0 | data/orderchamp/eierstoel-karamel-set-van-2.json |
+| `eierstoel-nertsen-set-van-2` | Eierstoel nertsen (set van 2) | DRAFT | € 319,80 | 8719743531055 | 0 | data/orderchamp/eierstoel-nertsen-set-van-2.json |
+| `eierstoelcreme-set-van-2` | Eierstoelcrème (set van 2) | DRAFT | € 319,80 | 871974353103 | 0 | data/orderchamp/eierstoelcreme-set-van-2.json |
+
+### Feiten
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen (h × b × d) | Nertsen (Orderchamp-importtekst): 80 × 45,5 × 54,5 cm. Karamel en crème: Orderchamp zwijgt; fabrikant (mink-pagina, zelfde ontwerp): 80 × 45,5 × 54,5 cm. Fabrikant wijkt af: n.v.t. Dealer: 80 × 45,5 × 55 cm (diepte 55; dealer wijkt af van Orderchamp en fabrikant, Orderchamp-waarde geldt) | data/orderchamp/eierstoel-nertsen-set-van-2.json ; https://poletopole.nl/en/product/871974353105/egg-chair-mink/ ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-karamel | 2026-12-01 |
+| zithoogte | nertsen: 47 cm (Orderchamp, stoelhoogte); karamel en crème: 47 cm (dealer; fabrikant 47 cm voor goud/mink) | data/orderchamp/eierstoel-nertsen-set-van-2.json ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-creme ; https://poletopole.nl/en/product/871974353105/egg-chair-mink/ | 2026-12-01 |
+| zitdiepte | 43,5 cm (alleen fabrikant, goud/mink); voor karamel, nertsen en crème: niet gevonden voor de eigen SKU | https://poletopole.nl/en/product/871974353105/egg-chair-mink/ | 2026-12-01 |
+| gewicht | 6 kg per stoel (Orderchamp nertsen "6 kg" en "6000g" bij Orderchamp-specificatie; karamel en crème: "6,0 kg" in oude beschrijving; dealer 6 kg). Doosgewicht 2 stuks: 14,5 kg (Orderchamp nertsen); dealer 15 kg (dealer wijkt af) | data/orderchamp/eierstoel-nertsen-set-van-2.json ; data/orderchamp/eierstoel-karamel-set-van-2.json ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-mink | 2026-12-01 |
+| materiaal frame | Poten: poedercoat Q195 staal; stoel: plastic (3D-geprint) / schuim (Orderchamp nertsen); dealer: onderstel staal; fabrikant: schaal 3D-geprint kunststof | data/orderchamp/eierstoel-nertsen-set-van-2.json ; https://poletopole.nl/en/product/871974353105/egg-chair-mink/ | 2026-12-01 |
+| materiaal bekleding | Orderchamp nertsen: premium stof (samenstelling niet genoemd); fabrikant mink: 100% polyester, vulling schuim 25 kg/m³; dealer: stof/textiel. Karamel en crème: niet gevonden voor de eigen SKU | data/orderchamp/eierstoel-nertsen-set-van-2.json ; https://poletopole.nl/en/product/871974353105/egg-chair-mink/ | 2026-12-01 |
+| kleuren / afwerkingen | Orderchamp nertsen noemt: crème, karamel, nertsen en goud. Onbruikbaar: veld "kleuren: Grijs" in het nertsen-concept (fabrikant: mink; geen grijs genoemd) | data/orderchamp/eierstoel-nertsen-set-van-2.json | 2026-12-01 |
+| set-inhoud | 2 stoelen (set van 2; Orderchamp: originele verpakking 2 stuks / 1 doos) | data/orderchamp/eierstoel-nertsen-set-van-2.json | 2026-12-01 |
+| doosmaat / doosgewicht | 69 × 44 × 54 cm; 14,5 kg (Orderchamp nertsen); dealer 15 kg | data/orderchamp/eierstoel-nertsen-set-van-2.json ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-creme | 2026-12-01 |
+| montage | Montage vereist | data/orderchamp/eierstoel-nertsen-set-van-2.json ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-mink | 2026-12-01 |
+| brandvertragend | Nee ("niet brandweer" in Orderchamp-tekst); fabrikant: niet brandvertragend | data/orderchamp/eierstoel-nertsen-set-van-2.json | 2026-12-01 |
+| onderhoud | Afnemen met vochtige (niet natte) doek, geen agressieve chemicaliën, stof niet laten weken (fabrikant, mink). Orderchamp zwijgt | https://poletopole.nl/en/product/871974353105/egg-chair-mink/ | 2026-11-05 |
+| levertijd (leverancier) | niet gevonden (Orderchamp-tekst: "levertijd kan per item verschillen") | data/orderchamp/eierstoel-karamel-set-van-2.json | 2026-12-01 |
+| garantie | niet gevonden | - | 2026-12-01 |
+| bijzonderheden | SKU nertsen (8719743531055) is in de fabrikantssitemap niet te vinden; fabrikant kent mink als 871974353105 (= EAN in de Orderchamp-tekst). SKU's karamel (…104) en crème (…103) staan niet op poletopole.nl; alleen dealerpagina's. Fabrikant: collectielabel Discontinued. Orderchamp-tekst karamel/crème bevat alleen oude InHuys-tekst met gewicht 6,0 kg | data/orderchamp/eierstoel-nertsen-set-van-2.json ; https://poletopole.nl/en/product/871974353105/egg-chair-mink/ | 2026-12-01 |
+
+### Bronnen (nieuw)
+- data/orderchamp/eierstoel-karamel-set-van-2.json, eierstoel-nertsen-set-van-2.json, eierstoelcreme-set-van-2.json · Orderchamp-uitlezing · 2026-12-01
+- https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-creme · dealer, 12 feitregels · geraadpleegd 2026-12-01
+- https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-karamel · dealer, zelfde feitregels · geraadpleegd 2026-12-01
+- https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-egg-mink · dealer, zelfde feitregels · geraadpleegd 2026-12-01
+- poletopole.nl: SKU's …104, …103 en 8719743531055 niet gevonden (sitemap); mink-pagina uit bestaande sectie hierboven

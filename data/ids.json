@@ -1558,7 +1558,10 @@
     "beeld-draakkop-messing": "brass-dragon-head-on-stand-small"
   },
   "live_naar_concept": [],
-  "naar_live": [],
+  "naar_live": [
+    "gid://shopify/Product/11180338708819",
+    "gid://shopify/Product/11180335759699"
+  ],
   "collectie_bronnen": {
     "banken": "gid://shopify/CollectionConditionsSource/52031914323",
     "stoelen": "gid://shopify/CollectionConditionsSource/52031947091",
