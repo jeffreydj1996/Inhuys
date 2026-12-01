@@ -52,7 +52,7 @@ Ik hang de ster in een interieur met veel wit en licht hout, waar een warm accen
 Bruin met brons. Omdat elk exemplaar met de hand wordt gemaakt, kan de tint per stuk licht afwijken.
 
 **Hoeveel ruimte neemt de ster op de muur in?**  
-Hij beslaat 22 bij 22 cm muur en komt 4 cm van de wand af. Daardoor hangt hij ook in een gang of boven een nachtkastje zonder in de weg te zitten.
+Op 22 bij 22 cm muur vind je al een plek voor hem, in een gang of boven een nachtkastje. Omdat hij maar 4 cm van de wand af komt, zit hij daar niet in de weg.
 
 **Moet ik iets monteren?**  
 Nee, de ster is klaar om op te hangen. Kies wel een bevestiging die bij je muur en zijn 820 gram past.

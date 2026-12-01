@@ -27,7 +27,7 @@ Een kaarsenhouder met een uitgesproken vorm geeft een eettafel of een dressoir e
 De Kawdera is van keramiek met een glanzende afwerking, die de gestapelde vorm meer reliëf geeft omdat elke laag het licht op een eigen manier vangt. Pole To Pole noemt beige en naturel als kleur, rustige tinten die naast hout, linnen en steen niet om aandacht vragen. Met 650 gram staat maat S stevig op het blad, en maat L geeft met zijn 900 gram nog meer houvast op een plank of console. Monteren hoeft niet, want je pakt de kaarsenhouder uit en zet hem direct neer. Stof en vingerafdrukken neem je af met een vochtige doek die niet nat is; gebruik geen agressieve middelen en laat de keramiek niet weken.
 
 ### Combineren
-Zet maat S en maat L naast elkaar op een eiken dressoir: het hoogteverschil van 8 cm maakt van twee losse stukken één groep. Op een eettafel met een linnen loper komt het glanzende oppervlak goed uit tegen de matte stof, en een lage schaal of een paar takken ernaast maken het geheel af. Tegen een wand in kalkverf of op een blad van travertijn zorgt de beige tint voor rust, terwijl de glans juist contrast geeft met het ruwe materiaal. In een strak ingerichte kamer laat je de Kawdera alleen staan; in een eclectisch interieur groepeer je hem op een plank met boeken, hout en andere keramiek.
+Zet maat S en maat L naast elkaar op een eiken dressoir: door 8 cm hoogteverschil lezen twee losse stukken als één groep. Op een eettafel met een linnen loper komt het glanzende oppervlak goed uit tegen de matte stof, en een lage schaal of een paar takken ernaast maken het geheel af. Tegen een wand in kalkverf of op een blad van travertijn zorgt de beige tint voor rust, terwijl de glans juist contrast geeft met het ruwe materiaal. In een strak ingerichte kamer laat je de Kawdera alleen staan; in een eclectisch interieur groepeer je hem op een plank met boeken, hout en andere keramiek.
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -50,7 +50,7 @@ Ik kies de Kawdera het liefst in beide maten, omdat de gestapelde vorm pas echt 
 ## Veelgestelde vragen
 
 **Wat is het verschil tussen maat S en maat L?**  
-Het ontwerp en de voet van 10,5 bij 10,5 cm zijn gelijk. Maat S past met zijn 24,5 cm hoogte ook op een plank of de eettafel. Maat L geeft met zijn 32,5 cm hoogte meer gewicht op een dressoir of console.
+Beide maten hebben hetzelfde ontwerp en staan op een voet van 10,5 bij 10,5 cm, zodat ze naast elkaar één lijn vormen. Maat S past met zijn 24,5 cm hoogte ook op een plank of de eettafel. Maat L geeft met zijn 32,5 cm hoogte meer gewicht op een dressoir of console.
 
 **Kan ik de Kawdera ook zonder kaars neerzetten?**  
 Ja, door de gestapelde vorm en de glanzende keramiek werkt hij ook als object op een plank, console of dressoir.

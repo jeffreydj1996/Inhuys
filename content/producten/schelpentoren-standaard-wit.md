@@ -49,7 +49,7 @@ Ik zet deze schelpentoren op een plek die je ziet zodra je de kamer binnenkomt, 
 ## Veelgestelde vragen
 
 **Hoe groot is de schelpentoren?**  
-De toren is 52 cm hoog en neemt 10 bij 9 cm in op je kast of plank. Daardoor past hij ook op een smalle wandplank.
+Met zijn 52 cm hoogte geeft de toren een dressoir of open kast een duidelijk hoogste punt. Op een voetafdruk van 10 bij 9 cm zet je hem ook neer op een smalle wandplank of vensterbank.
 
 **Waarvan is de toren gemaakt?**  
 Van jute en schelp, met de hand gemaakt in Indonesië. Kleur en maat kunnen daardoor per exemplaar licht afwijken.

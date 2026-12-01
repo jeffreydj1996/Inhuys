@@ -1,15 +1,15 @@
-# Hanglamp Natural Bamboo van handgeweven bamboe
+# Natural Bamboo hanglamp van handgeweven bamboe
 
 Handle: `/products/hanglamp-bamboe-natural` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Decoratie
 
-Tags: hanglamp, bamboe hanglamp, bamboe, handgeweven, verlichting, pole-to-pole  
+Tags: hanglamp, bamboe, lamp, handgemaakt, pole-to-pole  
 Categorie: gid://shopify/TaxonomyCategory/hg-3  
 Collecties: gid://shopify/Collection/704710738259
 
-Meta-titel (53): Hanglamp Natural Bamboo · handgeweven bamboe · InHuys  
-Meta-description (156): Hanglamp Natural Bamboo van handgeweven bamboe, 40 cm breed: het licht valt gefilterd door het vlechtwerk. Voor de woonkamer, de slaapkamer of een leeshoek.
+Meta-titel (53): Bamboe hanglamp Natural Bamboo · handgeweven · InHuys  
+Meta-description (145): Bamboe hanglamp Natural Bamboo: handgeweven in Indonesië, 40 cm breed, met een spel van licht en schaduw in je woonkamer, slaapkamer of leeshoek.
 
-**Zin onder de titel:** Een bamboe hanglamp die het licht door zijn handgeweven vlechtwerk laat vallen, voor de woonkamer, de slaapkamer of een leeshoek.
+**Zin onder de titel:** Een handgeweven bamboe hanglamp die licht en schaduw door je woonkamer, slaapkamer of leeshoek laat spelen.
 
 ## Varianten en prijzen
 
@@ -20,54 +20,60 @@ Meta-description (156): Hanglamp Natural Bamboo van handgeweven bamboe, 40 cm br
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een hanglamp van gevlochten bamboe verandert vooral wat er rond het licht gebeurt: het open vlechtwerk breekt de lichtbundel, zodat er een tekening van licht en schaduw op het plafond en de muren valt. Daardoor oogt een kamer 's avonds zachter dan onder een gesloten kap van glas of metaal. De Natural Bamboo is gemaakt om te hangen, in de woonkamer, in de slaapkamer of boven een leeshoek waar je 's avonds met een boek zit. Met zijn breedte van 40 cm vult de kap een kleine kamer zonder de ruimte over te nemen, en in een grotere kamer markeert hij één zone, zoals de plek van de leesstoel of de eettafel. Overdag, als de lamp uit is, blijft het vlechtwerk zichtbaar als een stuk textuur onder het plafond, en daarmee werkt hij ook als decoratie.
+Een bamboe hanglamp doet vooral iets met de kamer om zich heen. Het licht valt door het vlechtwerk en legt een spel van licht en schaduw op je plafond en je muren, en dat maakt een ruimte zachter. Dat effect merk je het sterkst in een kamer met veel gladde vlakken, zoals strak stucwerk, glas of gelakte kasten. De Natural Bamboo is bedoeld om te hangen, in de woonkamer, in de slaapkamer of boven een leeshoek. Met zijn 40 cm breedte heeft de lamp genoeg volume om boven een fauteuil of een bijzettafel een eigen plek te markeren, zonder dat hij een kleine kamer vult. Omdat de vorm eenvoudig is, past hij in een ontspannen interieur met invloeden van de kust net zo goed als in een strak en minimalistisch huis.
 
 ### Materiaal en maakwijze
-De kap is in Indonesië met de hand geweven van bamboe, en juist die open structuur bepaalt hoe het licht de kamer in valt. Met een gewicht van 0,96 kg is de lamp licht in de hand, wat het ophangen en later het schoonmaken overzichtelijk houdt. In elkaar zetten hoeft niet, want de lamp komt in zijn geheel uit de doos. Stof neem je af met een vochtige, niet natte doek, waarbij je het bamboe nooit laat weken en agressieve schoonmaakmiddelen achterwege laat.
+De Natural Bamboo is in Indonesië met de hand geweven van bamboe, met traditionele technieken. Dat handwerk zie je terug in het vlechtwerk, en het is ook wat het licht zijn tekening geeft. Met 0,96 kg weegt de lamp weinig, zodat je hem zonder moeite optilt als je hem ophangt of schoonmaakt. Je hoeft de lamp niet in elkaar te zetten voordat je hem ophangt. Stof neem je af met een vochtige doek die niet nat is, zodat het bamboe niet doorweekt raakt. Gebruik geen agressieve schoonmaakmiddelen en laat de lamp nooit weken, ook niet om een vlek los te krijgen.
 
 ### Combineren
-Bamboe sluit aan bij andere natuurlijke materialen in de ruimte: boven een eiken eettafel of naast een bank met een linnen bekleding vormt de lamp één rustige familie van hout en vezel. Tegen een strak gestuukte wand of boven een betonvloer werkt het vlechtwerk juist als tegenwicht, omdat het textuur brengt in een ruimte met veel gladde vlakken. Zet je op een dressoir in dezelfde kamer travertijn of ongeglazuurd keramiek, dan komen dezelfde aardse materialen op verschillende hoogtes terug en gaat de kamer als geheel rustiger ogen. In de slaapkamer past de lamp bij linnen beddengoed en een wollen plaid, zodat het licht en de stoffen dezelfde zachte uitstraling krijgen.
+In een slaapkamer met een lichte eiken vloer en witte muren brengt het vlechtwerk structuur in een verder rustig beeld, zeker als je er linnen beddengoed bij kiest. In een woonkamer met veel metaal en glas, zoals een salontafel met een glazen blad of stoelen op stalen poten, vormt het geweven bamboe juist een tegenwicht van natuurlijk materiaal. Boven een leesstoel met een wollen plaid stapel je zachte texturen op elkaar, zodat de leeshoek een eigen sfeer krijgt binnen de kamer.
 
 ## Specificaties (metavelden `inhuys.*`)
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 40 × 40 × 47 cm (b × h × l, opgave Orderchamp) |
+| afmetingen | 40 × 40 × 47 cm (h × b × d) |
 | gewicht | 0,96 kg |
 | materiaal_frame | Bamboe, met de hand geweven |
-| afwerking | Zwart (opgave Orderchamp, te controleren op de beelden) |
-| set_inhoud | 1 hanglamp (geen montage nodig) |
-| onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; het bamboe niet laten weken |
+| materiaal_bekleding | [AANVULLEN] |
+| afwerking | Zwart |
+| set_inhoud | 1 lamp (geen montage nodig) |
+| onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de lamp niet laten weken |
 | herkomst | Indonesië |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 
 ## Advies van InHuys
 
-Ik hang de Natural Bamboo het liefst op een plek waar je 's avonds echt zit, zoals boven een leeshoek of naast de bank, want daar zie je hoe het vlechtwerk zijn patroon van licht en schaduw over de muur legt. In een kamer die al vol staat met hout en rotan zet ik er liever iets glads tegenover, zoals een stenen of keramische vaas, zodat het bamboe zijn eigen plek houdt in plaats van op te gaan in de rest.
+Ik hang de Natural Bamboo het liefst boven een leeshoek of in een slaapkamer, waar je het patroon van licht en schaduw van dichtbij ziet. In een kamer die al vol staat met rotan, riet en andere gevlochten stukken kies ik hem niet, want dan verliest het vlechtwerk zijn tekening. Hij komt het best uit tegen een rustige wand, met strakke meubels eromheen die het handwerk laten spreken.
 
 ## Veelgestelde vragen
 
-**Is de lamp met de hand gemaakt?**  
-Ja, de kap is in Indonesië met de hand geweven van bamboe.
+**Waar hang ik de Natural Bamboo?**  
+In de woonkamer, in de slaapkamer of boven een leeshoek. Met zijn 40 cm breedte markeert hij een eigen plek zonder een kleine kamer te vullen.
 
-**Waar hang ik de lamp op?**  
-De lamp is gemaakt om te hangen, in de woonkamer, de slaapkamer of boven een leeshoek.
+**Is de lamp met de hand gemaakt?**  
+Ja, hij is in Indonesië met de hand geweven van bamboe, met traditionele technieken.
 
 **Moet ik de lamp in elkaar zetten?**  
-Nee, de lamp komt in zijn geheel uit de doos en hoeft niet gemonteerd te worden.
+Nee, montage is niet nodig.
 
 **Hoe maak ik het bamboe schoon?**  
-Met een vochtige, niet natte doek. Laat het bamboe niet weken en gebruik geen agressieve schoonmaakmiddelen.
+Met een vochtige, niet natte doek. Laat de lamp nooit weken en gebruik geen agressieve schoonmaakmiddelen.
 
 ## Beelden
 
-De 4 beelden (1200 px breed, nu zonder alt-tekst) horen bij het Orderchamp-concept `natural-bamboo-lamp` en blijven van Orderchamp; hun alt-teksten blijven gedeeld en worden niet gewijzigd.
+De 4 beelden (1200 px breed) horen bij het Orderchamp-concept `natural-bamboo-lamp` en blijven van Orderchamp; hun alt-teksten (nu leeg) blijven ongewijzigd.
 
 ## Opmerking
 
-Kleur: Orderchamp noemt "Zwart", terwijl de titel van het Orderchamp-concept en de fabrikant (poletopole.nl, SKU 871917285270, geopend op 30 november 2026) "Natural" geven; de tabel volgt Orderchamp, de lopende tekst noemt geen kleur, en de eigenaar controleert dit op de beelden. Materiaal: Orderchamp noemt alleen bamboe, de fabrikant noemt daarnaast metaal en stof zonder toelichting welk onderdeel waarvan is. Gewicht: Orderchamp geeft "960g", gelijk aan de fabrikantwaarde van 0,96 kg. Afmetingen: Orderchamp geeft breedte 40, hoogte 40 en lengte 47 cm (fabrikant gelijk); wat "lengte" bij een hanglamp betekent, is niet vermeld en daarom niet in de lopende tekst gebruikt. Doosinhoud: de fabrikant noemt een doosinhoud van 4 (doos 48,5 × 36,5 × 42 cm, 4,66 kg) terwijl Orderchamp één prijs per SKU geeft; de tekst noemt daarom geen set, te verifiëren door de eigenaar. Lichtbron, fitting, snoerlengte en wattage zijn niet gevonden en staan niet in de tekst. De fabrikant labelt het model als "Discontinued"; Orderchamp toont voorraad 13. Dit product is het Orderchamp-concept `natural-bamboo-lamp`; varianten, voorraad en beelden blijven van Orderchamp. De prijs van € 69,95 komt ongewijzigd uit het concept.
+Kleur: Orderchamp noemt zwart, de fabrikant en de producttitel noemen Natural; de specificatie volgt Orderchamp, de lopende tekst noemt geen kleur, en de juiste kleur is te controleren op de beelden.
+Materiaal: Orderchamp noemt alleen bamboe; Pole To Pole noemt metaal, bamboe en stof, zonder te vermelden welk onderdeel van metaal of stof is.
+Doosinhoud: Pole To Pole noemt een doosinhoud van 4 (verpakkingseenheid, doos 48,5 × 36,5 × 42 cm, 4,66 kg), terwijl Orderchamp één prijs voor één SKU geeft; de tekst noemt geen set, en of de prijs per lamp geldt, is door de eigenaar te verifiëren.
+Gewicht: Orderchamp noemt "960g"; overgenomen als 0,96 kg, gelijk aan de fabrikant. De Orderchamp-lengte van 47 cm staat als diepte in de afmetingen.
+Ophangen: dat de lamp hangt, komt alleen uit de Orderchamp-importtekst; lichtbron, snoerlengte, fitting en wattage zijn niet gevonden.
+Pole To Pole voert het model onder het collectielabel "Discontinued". Afmetingen, materiaal, kleur, gewicht en SKU komen uit het Orderchamp-concept `natural-bamboo-lamp` (uitgelezen 30 november 2026); onderhoud, herkomst, montage en doos van poletopole.nl (SKU 871917285270, geopend 30 november 2026). Varianten, voorraad en beelden blijven van Orderchamp; de prijs van € 69,95 komt ongewijzigd uit het concept.
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (materiaal_bekleding, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

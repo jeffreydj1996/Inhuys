@@ -49,7 +49,7 @@ Ik hang de Dots op een plek waar je dichtbij komt, zoals in de hal naast de kaps
 ## Veelgestelde vragen
 
 **Hoeveel ruimte neemt de Dots op de muur in?**  
-Hij beslaat 19 bij 19 cm muur en komt 3,5 cm van de wand af. Daardoor past hij ook op een smal stuk muur of in een gang.
+Op 19 bij 19 cm muur vind je al een plek voor hem, ook op een smal stuk muur of in een gang. Omdat hij maar 3,5 cm van de wand af komt, loop je er in een gang gewoon langs.
 
 **Is elk exemplaar hetzelfde?**  
 Niet helemaal. Elke Dots wordt in Indonesië met de hand gemaakt, dus kleur en maat kunnen per exemplaar licht afwijken.

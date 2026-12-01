@@ -15,6 +15,7 @@ Meta-description (155): Raffia hanglamp Resort, met de hand geweven in Indonesi�
 
 | Maat | Prijs | SKU | Bron (oud product) |
 |---|---|---|---|
+| S | € 49,95 | 871974353167 | `lamp-raffia-resort` |
 | L | € 69,95 | 871974353168 | `lamp-raffia-resort` |
 
 ## Beschrijving
@@ -68,7 +69,7 @@ De 4 beelden (1200 px breed, gedeeld tussen de maten S en L) horen bij het Order
 ## Opmerking
 
 Orderchamp geeft voor maat L 30 × 30 × 42 cm, gelijk aan maat S, terwijl Pole To Pole (poletopole.nl, SKU 871974353168, geopend op 30 november 2026) voor L 40 × 40 × 52 cm noemt; de tekst volgt Orderchamp, de juiste maat van L is te verifiëren.
-Maat S (SKU 871974353167, € 49,95, 360 g) heeft geen voorraad en staat daarom niet in de tekst en de variantentabel; voor S is geen fabrikantbron gevonden.
+Maat S (SKU 871974353167, € 49,95, 360 g) heeft geen voorraad en staat daarom niet in de lopende tekst; in de variantentabel staat S wel, gelijk aan de uitlezing. Voor S is geen fabrikantbron gevonden.
 Gewicht (620 g), materiaal raffia, handweefwerk en herkomst Indonesië komen uit de Orderchamp-importtekst; de fabrikant bevestigt het gewicht en vult aan met metaal als materiaal, de kleur naturel ("Natural"), geen montage, het onderhoud en de mogelijke afwijkingen in kleur en maat door handwerk.
 Lichtbron, fitting, snoerlengte en voltage zijn nergens gevonden en staan daarom niet in de tekst.
 Dit product is het Orderchamp-concept `lamp-raffia-resort`; varianten, voorraad en beelden blijven van Orderchamp. De prijs van € 69,95 komt ongewijzigd uit het concept.

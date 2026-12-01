@@ -49,7 +49,7 @@ Ik leg de Dune liever losjes over de armleuning dan strak gevouwen op de zitting
 ## Veelgestelde vragen
 
 **Hoe groot is de Dune plaid?**  
-Op 145 bij 200 cm ligt de plaid ruim over een zitbank of het voeteneind van een bed. Omdat het linnen dun is, blijft hij plat liggen.
+Met zijn 200 cm lengte ligt de plaid ruim over een zitbank of het voeteneind van een bed. Over de breedte van 145 cm sla je hem dubbel over een armleuning of vouw je hem in drieën op het bed. Omdat het linnen dun is, blijft hij plat liggen.
 
 **Is elke plaid precies hetzelfde?**  
 Niet helemaal. Elke Dune wordt in Indonesië met de hand geweven, dus kleur en maat kunnen per exemplaar licht verschillen en er kan een kleine onregelmatigheid in het weefsel zitten.

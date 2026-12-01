@@ -20,7 +20,7 @@ Meta-description (146): Roze schelpentoren op standaard van jute en schelp, met 
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Deze schelpentoren in roze heeft hetzelfde ontwerp als de witte uitvoering, maar brengt een zachte kleur in een interieur dat verder vooral uit neutrale tinten bestaat. Met zijn 52 cm hoogte geeft hij een dressoir, een vensterbank of een open boekenkast een duidelijk hoogste punt, en op een voetafdruk van 10 bij 9 cm past hij ook op een smalle wandplank. Tegen een lichte muur valt het roze zacht op, terwijl het naast grijze of zandkleurige stoffen een warme toon toevoegt.
+Deze schelpentoren in roze heeft hetzelfde ontwerp als de witte uitvoering, maar brengt een zachte kleur in een interieur dat verder vooral uit neutrale tinten bestaat. Met zijn 52 cm hoogte geeft hij een dressoir, een vensterbank of een open boekenkast een duidelijk hoogste punt. Op een voetafdruk van 10 bij 9 cm zet je hem ook neer op een smalle wandplank. Tegen een lichte muur valt het roze zacht op, terwijl het naast grijze of zandkleurige stoffen een warme toon toevoegt.
 
 ### Materiaal en maakwijze
 De toren is van jute en schelp en wordt in Indonesië met de hand gemaakt, waardoor kleur en maat per exemplaar licht kunnen afwijken. Met 840 gram verplaats je hem makkelijk als je een kast opnieuw inricht, en monteren is niet nodig. Stof neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder het materiaal te laten weken.
@@ -50,10 +50,10 @@ Ik kies de roze toren als een kamer vooral uit wit, beige en hout bestaat en é�
 ## Veelgestelde vragen
 
 **Hoe groot is de roze schelpentoren?**  
-De toren is 52 cm hoog en neemt 10 bij 9 cm in op je kast of plank, net als de witte uitvoering.
+Net als de witte uitvoering geeft de toren met zijn 52 cm hoogte een dressoir of open kast een duidelijk hoogste punt. Op een voetafdruk van 10 bij 9 cm zet je hem ook neer op een smalle wandplank of vensterbank.
 
 **Waarin verschilt roze van wit?**  
-In kleur en in gewicht: de roze toren weegt 840 gram, de witte 940 gram. Maten, materiaal, onderhoud en herkomst zijn gelijk.
+In kleur en in gewicht. Met 840 gram til je de roze toren makkelijk van de plank als je een kast opnieuw inricht. De witte uitvoering verplaats je met 940 gram net zo eenvoudig. Maten, materiaal, onderhoud en herkomst zijn gelijk.
 
 **Hoe onderhoud ik de schelpentoren?**  
 Neem hem af met een vochtige, niet natte doek. Laat het materiaal niet weken en gebruik geen agressieve schoonmaakmiddelen.

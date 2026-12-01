@@ -44,7 +44,7 @@ Op een dressoir van eiken vormt het bruin van de ketting één kleurfamilie met 
 
 ## Advies van InHuys
 
-Ik geef de J71 een plek op ooghoogte, op een wandplank of in een open kastvak, want de tekening van schelp en veer zie je pas echt van dichtbij. Omdat hij klein is, zet ik er hoogstens één of twee andere voorwerpen naast, zodat hij niet verdwijnt tussen de decoratie. In een kamer met veel lichte tinten kies ik hem juist om het zwart en bruin, dat een donker accent geeft zonder de ruimte zwaar te maken.
+In een kamer met veel lichte tinten kies ik hem juist om het zwart en bruin, dat een donker accent geeft zonder de ruimte zwaar te maken.
 
 ## Veelgestelde vragen
 

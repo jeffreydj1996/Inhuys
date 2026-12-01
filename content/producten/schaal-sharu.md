@@ -20,7 +20,7 @@ Meta-description (159): Sharu keramische schaal met een organische, onregelmatig
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een blad met alleen strakke lijnen krijgt meer leven zodra er één voorwerp op staat dat zijn eigen vorm heeft. De Sharu is zo'n voorwerp niet door kleur of glans, maar door zijn organische, onregelmatige contour die aan iets uit de natuur doet denken. Op een salontafel of dressoir trekt hij de blik naar het midden, terwijl het oppervlak eromheen leeg en rustig blijft. Met zijn 28 cm breedte neemt de schaal een duidelijke plek in zonder het blad te vullen, zodat er naast hem nog ruimte is voor een boek of een kaars. Doordat hij met 14 cm hoogte diep genoeg is voor een handvol fruit, gebruik je hem op de eettafel net zo goed als fruitschaal. Laat je hem leeg staan, dan draagt de vorm het beeld alleen.
+Een blad met alleen strakke lijnen krijgt meer leven zodra er één voorwerp op staat dat zijn eigen vorm heeft. De Sharu doet dat niet met kleur of glans, maar met zijn organische, onregelmatige contour, die zijn lijn ontleent aan vormen uit de natuur. Op een salontafel of dressoir trekt hij de blik naar het midden, terwijl het oppervlak eromheen leeg en rustig blijft. Met zijn 28 cm breedte neemt de schaal een duidelijke plek in zonder het blad te vullen, zodat er naast hem nog ruimte is voor een boek of een kaars. Doordat hij met 14 cm hoogte diep genoeg is voor een handvol fruit, gebruik je hem op de eettafel net zo goed als fruitschaal. Laat je hem leeg staan, dan draagt de vorm het beeld alleen.
 
 ### Materiaal en maakwijze
 De Sharu is van keramiek met een getextureerde afwerking, waardoor licht dat schuin over de schaal valt de kleine oneffenheden in het oppervlak zichtbaar maakt. Door de grillige lijn oogt hij als met de hand gevormd, en dat zie je vooral in daglicht bij een raam. Met zijn gewicht van 1,1 kg staat de schaal stevig op het blad, ook als je hem vult met fruit of een paar losse objecten. Je haalt hem uit de doos en zet hem direct neer, want montage is niet nodig. Voor het onderhoud neem je de schaal af met een vochtige, niet natte doek; laat hem niet weken en houd agressieve schoonmaakmiddelen weg van het oppervlak. De Sharu komt uit China en hoort bij de collectie van Pole To Pole.
@@ -44,7 +44,7 @@ Op een eiken salontafel krijgt de textuur van de keramiek een warme tegenhanger 
 
 ## Advies van InHuys
 
-Ik geef de Sharu het liefst een eigen plek met wat lege ruimte eromheen, want een schaal met zo'n uitgesproken, grillige vorm verliest zijn lijn tussen stapels boeken en kaarsen. Zet hem waar het licht van opzij komt, bijvoorbeeld op een dressoir naast het raam, zodat de textuur van de keramiek zichtbaar wordt. Gebruik je hem als fruitschaal, houd het dan bij één soort fruit in één kleur; dan blijft de schaal zelf het beeld bepalen.
+Ik geef de Sharu het liefst een eigen plek met wat lege ruimte eromheen, want een schaal met een uitgesproken, grillige vorm verliest zijn lijn tussen stapels boeken en kaarsen. Zet hem waar het licht van opzij komt, bijvoorbeeld op een dressoir naast het raam, zodat de textuur van de keramiek zichtbaar wordt. Gebruik je hem als fruitschaal, houd het dan bij één soort fruit in één kleur; dan blijft de schaal zelf het beeld bepalen.
 
 ## Veelgestelde vragen
 
