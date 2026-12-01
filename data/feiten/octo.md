@@ -62,3 +62,38 @@ Geen Pole To Pole-pagina opgehaald voor K32 en K33; afmetingen, gewicht en mater
 - https://poletopole.nl/en/product/871974353123/k35-black-and-white-octo-necklace-s-on-stand/ · productpagina K35 (idem) · geraadpleegd 2026-11-05
 - https://poletopole.nl/en/product/871974353204/brass-door-handle-octopus-set-of-2/ · zoekresultaat "octo", niet opgehaald voor dit model · geraadpleegd 2026-11-05
 - https://poletopole.nl/en/product/871917285744/tassel-octo/ · zoekresultaat "octo", niet opgehaald voor dit model · geraadpleegd 2026-11-05
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Datum: 2026-12-01
+
+Ontwerp: zelfde ontwerp als K34 en K35 (Octo ketting, schelpketting op metalen standaard; alleen maat S/L en kleur/patroon zwarte tijger of zwart-wit verschillen). Titels K32 t/m K35 volgen hetzelfde patroon; K32 = zwarte tijger S, K33 = zwart-wit L, K34 = zwarte tijger L, K35 = zwart-wit S. Het ontwerp is afgeleid uit titels en importtekst; Pole To Pole-pagina's voor K32 en K33 zijn er niet.
+
+### Bronproducten (Orderchamp-concepten)
+| bronhandle | titel | status | prijs | sku | voorraad | uitlezing |
+|---|---|---|---|---|---|---|
+| `k32-zwarte-tijger-octo-ketting-s` | K32 zwarte tijger octo ketting s | DRAFT | € 39,90 | 871974353698 (Default Title) | 0 | data/orderchamp/k32-zwarte-tijger-octo-ketting-s.json |
+| `k33-zwart-wit-octo-ketting-l` | K33 zwart wit octo ketting l | DRAFT | € 59,90 | 871974353699 (Default Title) | 0 | data/orderchamp/k33-zwart-wit-octo-ketting-l.json |
+
+### Feiten
+| feit | K32 (S, zwarte tijger) | K33 (L, zwart-wit) | bron | datum |
+|---|---|---|---|---|
+| afmetingen (h × b × d) | niet gevonden | niet gevonden | Orderchamp-uitlezing zwijgt; SKU niet op poletopole.nl; dealers gigameubel.nl, huismerken.nl, homka-living.de: 0 treffers | 2026-12-01 |
+| gewicht | 1,6 kg | 2,5 kg | Orderchamp-uitlezing (Details) | 2026-12-01 |
+| materiaal | hout, metaal (importtekst); schelp niet vermeld | hout, metaal (importtekst); schelp niet vermeld | Orderchamp-uitlezing; "schaalketting" in importtekst | 2026-12-01 |
+| kleur | zwarte tijger (titel) | zwart wit (titel); importtekst: witte tinten | Orderchamp-uitlezing | 2026-12-01 |
+| set-inhoud | 1 stuk; op metalen standaard (importtekst) | 1 stuk; op metalen standaard (importtekst) | Orderchamp-uitlezing | 2026-12-01 |
+| herkomst | Indonesië (importtekst) | Indonesië (importtekst) | Orderchamp-uitlezing | 2026-12-01 |
+| onderhoud | niet gevonden (K34/K35-pagina's noemen vochtige doek; niet voor K32 bevestigd) | idem | niet gevonden | 2026-12-01 |
+| levertijd (leverancier) | importtekst: verschilt per item; geen aantal dagen | idem | Orderchamp-uitlezing | 2026-12-01 |
+| garantie | niet gevonden | niet gevonden | - | 2026-12-01 |
+| retour | standaard retourvoorwaarden; maatwerk uitgezonderd (importtekst) | idem | Orderchamp-uitlezing | 2026-12-01 |
+| bijzonderheden | handgemaakt (importtekst); voorraad 0 | handgemaakt (importtekst); voorraad 0 | Orderchamp-uitlezing | 2026-12-01 |
+
+### Afwijkingen en opmerkingen
+- Geen tegenspraak tussen Orderchamp en fabrikant vastgesteld: fabrikantpagina's voor K32/K33 bestaan niet. Gewichten K32 1,6 kg en K33 2,5 kg (Orderchamp) wijken af van de maatvergelijking K35 S 1,4 kg en K34 L 2,26 kg (Pole To Pole), maar dat zijn andere SKU's; geen tegenspraak.
+- Importtekst noemt geen schelp; de fabrikantpagina's van K34/K35 noemen wel schelp (andere SKU's): niet overgenomen voor K32/K33.
+- Dealerzoek "octo" op gigameubel.nl, huismerken.nl, homka-living.de: 0 product-URL's. `bron_ophalen.py sku` voor beide SKU's: "niet op poletopole.nl". Geen onbereikbare hosts.
+
+### Bronnen (nieuwe concepten)
+- data/orderchamp/k32-zwarte-tijger-octo-ketting-s.json · titel, variant, prijs, importtekst · geraadpleegd 2026-12-01
+- data/orderchamp/k33-zwart-wit-octo-ketting-l.json · idem · geraadpleegd 2026-12-01

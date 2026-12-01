@@ -39,3 +39,36 @@ Concept voor Orderchamp: `high-five-stoel-beige-set-van-2` (SKU 871974353084). F
 ## Bronnen
 - https://poletopole.nl/en/product/871974353084/high-five-chair-beige/ · productpagina High Five Chair Beige (SKU 871974353084), alle kenmerken hierboven · geraadpleegd 2026-11-05
 - zoekopdracht `zoek high-five` en `zoek high` · levert alleen dezelfde productpagina op, geen extra bronnen · geraadpleegd 2026-11-05
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Datum: 2026-12-01
+
+Ontwerp: zelfde ontwerp (High Five Chair); alleen de kleur verschilt (caramel, cream, mink, naast het bestaande beige). Zelfde prijs (€ 399,80), zelfde setopzet (set van 2), zelfde productType Stoelen. Orderchamp-uitlezing: importtekst is afgekapt ("…") en bevat geen maten of materialen; alleen merk, levering en retour (algemeen).
+
+### Bronproducten (Orderchamp-uitlezing)
+| bronhandle | titel | status | prijs | sku | voorraad | variant |
+|---|---|---|---|---|---|---|
+| `high-five-chair-caramel-set-van-2` | High Five Chair Caramel (set van 2) | DRAFT | € 399,80 | 871974353136 | 0 | Default Title |
+| `high-five-chair-cream-set-van-2` | High Five Chair Cream (set van 2) | DRAFT | € 399,80 | 871974353135 | 0 | Default Title |
+| `high-five-chair-mink-set-van-2` | High Five Chair Mink (set van 2) | DRAFT | € 399,80 | 871974353126 | 0 | Default Title |
+
+### Feiten
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen (h × b × d) | Orderchamp: niet vermeld. Fabrikant: SKU's staan niet op poletopole.nl. Dealer (kleur niet vastgesteld): 75 × 60 × 53 cm; gelijk aan beige-pagina | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-high-five-zand-wit | 2026-12-01 |
+| zithoogte | 48 cm (dealer, zand/wit; gelijk aan beige) | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-high-five-zand-wit | 2026-12-01 |
+| zitdiepte | niet gevonden voor deze kleuren (beige: 44,5 cm, zie boven) | - | - |
+| gewicht | Orderchamp: "0,01 kg" = onbruikbaar (placeholder). Dealer zand/wit: 7 kg; beige-fabrikantpagina: 7,35 kg per stoel | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-high-five-zand-wit | 2026-12-01 |
+| materiaal frame | niet gevonden voor deze kleuren. Dealer zand/wit: onderstel metaal; beige-pagina: staal/multiplex | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-high-five-zand-wit | 2026-12-01 |
+| materiaal bekleding | niet gevonden voor deze kleuren. Dealer zand/wit: velvet; beige-fabrikantpagina: 96% polyester / 4% acryl (afwijking tussen dealer en fabrikant, kleur-/uitvoeringsverschil niet vastgesteld: te verifiëren) | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-high-five-zand-wit | 2026-12-01 |
+| kleuren / afwerkingen | Orderchamp: caramel (hout, metaal), cream, mink (kleurnamen uit titel en importtekst) | data/orderchamp/high-five-chair-*-set-van-2.json | 2026-12-01 |
+| set-inhoud | Orderchamp: set van 2 (titel) | data/orderchamp/high-five-chair-*-set-van-2.json | 2026-12-01 |
+| onderhoud | niet gevonden voor deze kleuren (beige: zie boven) | - | - |
+| levertijd (leverancier) | niet gevonden (Orderchamp: "levertijd kan per item verschillen") | data/orderchamp/high-five-chair-caramel-set-van-2.json | 2026-12-01 |
+| garantie | niet gevonden | - | - |
+| bijzonderheden | Voorraad 0 bij alle drie. Naam: surroundback met vijf vingers (Orderchamp-importtekst). Verpakking dealer: 79 × 46 × 64 cm, 18 kg (gelijk aan beige-doos) | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-high-five-zand-wit | 2026-12-01 |
+
+### Bronnen
+- `python3 -I tools/bron_ophalen.py sku` voor 871974353136, 871974353135, 871974353126 · alle drie "niet op poletopole.nl" · 2026-12-01
+- https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-high-five-zand-wit · dealerpagina (enige treffer; kleur zand/wit, niet gekoppeld aan caramel/cream/mink) · 2026-12-01
+- huismerken.nl, homka-living.de · 0 treffers

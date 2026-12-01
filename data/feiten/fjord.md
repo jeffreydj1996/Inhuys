@@ -33,3 +33,36 @@ Orderchamp-concept: `fjord-stoel-taupe-set-van-2` (SKU 871917285546).
 - https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-taupe · dealerpagina Pole to Pole eetkamerstoel Fjord Taupe: afmetingen, zithoogte, zitbreedte, zitdiepte, gewicht, materiaal, montage, verpakking · geraadpleegd op 2026-11-05 (`tools/bron_ophalen.py url`; brontekst aangevuld in `data/bron-teksten/fjord.txt`)
 - Dealerzoekopdracht `tools/bron_ophalen.py dealer fjord` · zoekresultaten gigameubel.nl (beige, bruin, grijs, taupe), huismerken.nl en homka-living.de: geen Fjord-resultaten bij huismerken.nl en homka-living.de · geraadpleegd op 2026-11-05. Niet-geopende zoekresultaten zijn geen bron voor feiten.
 - https://poletopole.nl/sitemap/products.xml?locale=en-GB (product-sitemap, filter op "fjord") · enige product-URL: Taupe · geraadpleegd op 2026-11-05
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Datum onderzoek: 2026-12-01. Ontwerp: hetzelfde ontwerp als de bestaande Fjord-stoel (alleen kleur verschilt: Coco naast Taupe); het concept is de eigen Coco-stoel (SKU 871917285721) die ook al in de eigen export staat (zie bovenaan). Eén nieuw concept.
+
+### Bronproducten (Orderchamp-uitlezing)
+| bronhandle | titel | status | prijs | sku | voorraad | gid |
+|---|---|---|---|---|---|---|
+| `fjord-stoel-coco-set-van-2` | Fjord Stoel Coco (Set van 2) | DRAFT | € 379,80 | 871917285721 (variant Default Title) | 0 | gid://shopify/Product/10447091794259 |
+
+### Feiten
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen (h × b × d) | niet gevonden voor Coco (importtekst zwijgt; SKU niet op poletopole.nl). Taupe-uitvoering: 83,5 × 56 × 60 cm (zie bovenstaande tabel); Giga Meubel Beige: 56 × 60 × 83,5 cm; niet als Coco-feit vastgesteld | data/orderchamp/fjord-stoel-coco-set-van-2.json ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige | 2026-12-01 |
+| zithoogte, zitdiepte, zitbreedte | niet gevonden voor Coco (Giga Meubel Beige: 48 / 60 / 56 cm, andere kleur) | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige | 2026-12-01 |
+| gewicht | Orderchamp: "0,01 kg": onbruikbaar. Fabrikant niet gevonden voor Coco; Taupe 8 kg (Pole To Pole, bovenaan) en Giga Meubel Beige 8 kg (1 stoel) | data/orderchamp/fjord-stoel-coco-set-van-2.json ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige | 2026-12-01 |
+| materiaal frame | Orderchamp: hout, metaal (importtekst, zonder detail). Giga Meubel Beige: onderstel staal; metaal en multiplex | data/orderchamp/fjord-stoel-coco-set-van-2.json ; https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige | 2026-12-01 |
+| materiaal bekleding | Orderchamp: niet vermeld. Giga Meubel Beige: stof/textiel, vulling schuim; samenstelling niet gevonden voor Coco | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige | 2026-12-01 |
+| kleuren / afwerkingen | Coco ("coco tinten", importtekst; titel Coco) | data/orderchamp/fjord-stoel-coco-set-van-2.json | 2026-12-01 |
+| set-inhoud | Set van 2 (titel Orderchamp); prijs € 379,80 per set | data/orderchamp/fjord-stoel-coco-set-van-2.json | 2026-12-01 |
+| onderhoud | niet gevonden voor Coco (Taupe: zie bovenstaande tabel) | - | - |
+| levertijd (leverancier) | Orderchamp-tekst: verzonden via partner, levertijd kan per item verschillen (geen termijn). Fabrikant: niet gevonden | data/orderchamp/fjord-stoel-coco-set-van-2.json | 2026-12-01 |
+| garantie | niet gevonden | - | - |
+| bijzonderheden | Orderchamp: retour volgens standaardvoorwaarden, maatwerk uitgezonderd. Voorraad 0. Montage vereist: Ja (Giga Meubel Beige). Taupe staat als uitlopend (Discontinued) bij Pole To Pole; Coco niet gevonden op poletopole.nl (SKU niet in sitemap en niet in de dealerzoekopdracht van 2026-12-01) | https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige | 2026-12-01 |
+
+### Afwijkingen
+- Orderchamp-gewicht 0,01 kg is onbruikbaar; fabrikantwaarde voor Coco ontbreekt (Taupe 8 kg).
+- Orderchamp noemt hout en metaal; Pole To Pole Taupe noemt staal en multiplex: geen tegenspraak.
+
+### Bronnen
+- data/orderchamp/fjord-stoel-coco-set-van-2.json · titel, variant, prijs, voorraad, importtekst · gelezen 2026-12-01
+- https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige · dealerpagina Beige (andere kleur dan Coco): maten, gewicht, materiaal · geraadpleegd 2026-12-01
+- `tools/bron_ophalen.py sku 871917285721 fjord` · niet in sitemap (en-GB, nl-NL) · 2026-12-01
+- `tools/bron_ophalen.py dealer fjord` · 4 gigameubel-pagina's (beige, bruin, grijs, taupe); huismerken.nl en homka-living.de 0 · 2026-12-01

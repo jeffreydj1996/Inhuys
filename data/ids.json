@@ -242,7 +242,16 @@
     "mand-temple-zwart-l": "gid://shopify/Product/11180329599315",
     "beeld-brass-bull-xxl": "gid://shopify/Product/11180341264723",
     "deurgreep-krokodil-set-van-2": "gid://shopify/Product/11180343198035",
-    "beeld-draakkop-messing": "gid://shopify/Product/11180327698771"
+    "beeld-draakkop-messing": "gid://shopify/Product/11180327698771",
+    "beeld-brass-hammer-shark-xxl": "gid://shopify/Product/11180334154067",
+    "beeld-struisvogel-messing": "gid://shopify/Product/11180342247763",
+    "beeld-messing-zeeschildpad": "gid://shopify/Product/11180342182227",
+    "beeld-schildpad-messing": "gid://shopify/Product/11180327764307",
+    "beeld-wandelende-draak-messing": "gid://shopify/Product/11180338839891",
+    "kandelaar-garis": "gid://shopify/Product/11180341166419",
+    "salontafel-bamboe": "gid://shopify/Product/11180339790163",
+    "kussen-luuma": "gid://shopify/Product/11180339724627",
+    "eettafel-sycomore": "gid://shopify/Product/10447094546771"
   },
   "artikelen": {
     "boucle-onderhouden-zo-blijft-je-bank-mooi": "gid://shopify/Article/617286107475",
@@ -1610,7 +1619,16 @@
     "mand-temple-zwart-l": "basket-temple-black-l",
     "beeld-brass-bull-xxl": "brass-bull-xxl",
     "deurgreep-krokodil-set-van-2": "brass-door-handle-crocodile-set-of-2",
-    "beeld-draakkop-messing": "brass-dragon-head-on-stand-small"
+    "beeld-draakkop-messing": "brass-dragon-head-on-stand-small",
+    "beeld-brass-hammer-shark-xxl": "brass-hammer-shark-on-stand",
+    "beeld-struisvogel-messing": "brass-ostrich-bird",
+    "beeld-messing-zeeschildpad": "brass-sea-turtle-on-stand",
+    "beeld-schildpad-messing": "brass-tortoise-s",
+    "beeld-wandelende-draak-messing": "brass-walking-dragon",
+    "kandelaar-garis": "candle-holder-garis",
+    "salontafel-bamboe": "coffee-table-natural-bamboo",
+    "kussen-luuma": "cushion-luuma-60x40",
+    "eettafel-sycomore": "eettafel-sycomore-l"
   },
   "live_naar_concept": [],
   "naar_live": [],
