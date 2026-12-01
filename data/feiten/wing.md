@@ -42,3 +42,37 @@ Tegenstrijdigheden voor verificatie: gewicht (6,6 kg tegenover 17 kg), bekleding
 - https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-wing-zwart · dealerpagina Wing zwart, maten, materialen (velvet), gewicht, bezorging NL · geraadpleegd 2026-11-05
 - https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-wing-wit · dealerpagina Wing wit, zelfde specificaties als zwart, ter controle · geraadpleegd 2026-11-05
 - https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-wing-grijs · gevonden via zoekfunctie, niet geopend (geen bron voor feiten)
+
+## Nieuwe Orderchamp-concepten (30 november 2026)
+Datum onderzoek: 2026-12-01
+
+Vaststelling: zelfde ontwerp (Wing), alleen kleur/bekleding verschilt. Beide importteksten noemen "de wing stoel" met ondersteunende armleuningen, set van 2, hout en metaal; coco: kleur coco; zandwit: bouclé. Orderchamp geeft geen maten. Fabrikant en dealer hebben de maten van de Wing alleen voor SKU 871917285226 (parelwit) en dealerpagina's zwart/wit (zie hierboven); voor de nieuwe SKU's is geen eigen bronpagina gevonden, dus overname van die maten is niet vastgesteld.
+
+### Bronproducten (Orderchamp-uitlezing)
+| bronhandle | titel | status | prijs | sku | voorraad | bron |
+|---|---|---|---|---|---|---|
+| `oorfauteuil-coco-set-van-2` | Oorfauteuil Coco (Set van 2) | DRAFT | € 439,80 | 871917285728 | 0 | data/orderchamp/oorfauteuil-coco-set-van-2.json |
+| `oorfauteuil-zandwit-set-van-2` | Oorfauteuil zandwit (Set van 2) | DRAFT | € 359,80 | 871917285224 | 0 | data/orderchamp/oorfauteuil-zandwit-set-van-2.json |
+Elk concept heeft één variant (Default Title).
+
+### Feiten
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen (h × b × d) | niet gevonden voor 871917285728 en 871917285224 (Orderchamp zwijgt; SKU's niet op poletopole.nl; niet op de dealerpagina's) | - | 2026-12-01 |
+| zithoogte / zitdiepte | niet gevonden | - | 2026-12-01 |
+| gewicht | coco: 6,6 kg (Orderchamp-importtekst, per set of per stoel niet vermeld; gelijk aan fabrikantwaarde 6,6 kg productgewicht van SKU 871917285226). Zandwit: niet gevonden | data/orderchamp/oorfauteuil-coco-set-van-2.json | 2026-12-01 |
+| materiaal frame | hout en metaal (Orderchamp-importtekst, beide concepten) | data/orderchamp/oorfauteuil-coco-set-van-2.json ; data/orderchamp/oorfauteuil-zandwit-set-van-2.json | 2026-12-01 |
+| materiaal bekleding | coco: niet gevonden (alleen kleur "coco"). Zandwit: bouclé (Orderchamp-importtekst) | data/orderchamp/oorfauteuil-zandwit-set-van-2.json | 2026-12-01 |
+| kleuren / afwerkingen | coco (871917285728); zandwit (871917285224) | Orderchamp-uitlezingen | 2026-12-01 |
+| set-inhoud | set van 2 (Orderchamp-titel, beide concepten) | Orderchamp-uitlezingen | 2026-12-01 |
+| onderhoud | niet gevonden voor deze SKU's (algemeen voor de Wing: zie bovenstaande sectie, SKU 871917285226) | - | 2026-12-01 |
+| levertijd (leverancier) | Orderchamp: verzonden via partner, levertijd verschilt per item (geen termijn) | Orderchamp-uitlezingen | 2026-12-01 |
+| garantie | niet gevonden | - | 2026-12-01 |
+| bijzonderheden | Retour: standaard voorwaarden, maatwerk uitgezonderd (Orderchamp). Voorraad 0 bij beide. Eerdere sectie noemt SKU 871917285226 als "Discontinued"; status van de nieuwe SKU's niet gevonden | Orderchamp-uitlezingen | 2026-12-01 |
+
+Afwijkingen: geen tegenspraak tussen Orderchamp en fabrikant (geen fabrikantpagina voor de nieuwe SKU's). Onbruikbaar: niets.
+
+### Bronnen (nieuw)
+- data/orderchamp/oorfauteuil-coco-set-van-2.json en data/orderchamp/oorfauteuil-zandwit-set-van-2.json · titel, variant, prijs, importtekst · 2026-12-01
+- `python3 -I tools/bron_ophalen.py sku 871917285728 wing` en `... sku 871917285224 wing` · "niet op poletopole.nl" · 2026-12-01
+- `python3 -I tools/bron_ophalen.py dealer wing` · alleen gigameubel.nl wing grijs/wit/zwart (al gebruikt); huismerken.nl en homka-living.de geen treffers · 2026-12-01
