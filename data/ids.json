@@ -1723,19 +1723,7 @@
     "mutaties": [],
     "live_thema_bestanden": []
   },
-  "media_varianten": [
-    "gid://shopify/Product/10447092089171",
-    "gid://shopify/Product/10447092253011",
-    "gid://shopify/Product/10447095628115",
-    "gid://shopify/Product/10447095857491",
-    "gid://shopify/Product/10447097233747",
-    "gid://shopify/Product/10447100543315",
-    "gid://shopify/Product/10447101067603",
-    "gid://shopify/Product/10447101264211",
-    "gid://shopify/Product/11031555572051",
-    "gid://shopify/Product/11180339757395",
-    "gid://shopify/Product/11180359975251"
-  ],
+  "media_varianten": [],
   "live_actief": [
     "gid://shopify/Product/10388933312851",
     "gid://shopify/Product/10388933345619",
@@ -1943,24 +1931,19 @@
     "gid://shopify/Product/10447091794259",
     "gid://shopify/Product/10447091827027",
     "gid://shopify/Product/10447091925331",
-    "gid://shopify/Product/10447092089171",
     "gid://shopify/Product/10447092253011",
     "gid://shopify/Product/10447092941139",
     "gid://shopify/Product/10447093203283",
     "gid://shopify/Product/10447093268819",
     "gid://shopify/Product/10447094251859",
-    "gid://shopify/Product/10447095628115",
     "gid://shopify/Product/10447095693651",
-    "gid://shopify/Product/10447095857491",
     "gid://shopify/Product/10447097233747",
     "gid://shopify/Product/10447098347859",
     "gid://shopify/Product/10447098970451",
     "gid://shopify/Product/10447099101523",
     "gid://shopify/Product/10447099232595",
     "gid://shopify/Product/10447100543315",
-    "gid://shopify/Product/10447101067603",
     "gid://shopify/Product/10447101165907",
-    "gid://shopify/Product/10447101264211",
     "gid://shopify/Product/10447101329747",
     "gid://shopify/Product/10447101428051",
     "gid://shopify/Product/10447101559123",
@@ -1974,9 +1957,7 @@
     "gid://shopify/Product/11031555539283",
     "gid://shopify/Product/11031555572051",
     "gid://shopify/Product/11180330090835",
-    "gid://shopify/Product/11180339757395",
     "gid://shopify/Product/11180343230803",
-    "gid://shopify/Product/11180344541523",
-    "gid://shopify/Product/11180359975251"
+    "gid://shopify/Product/11180344541523"
   ]
 }
