@@ -52,7 +52,7 @@ Ik geef de Brass Dog XL een plek voor zich alleen, met een lege strook vloer ero
 Van messing in goud, met de hand gemaakt en met de hand afgewerkt in Indonesië. Daardoor kan elk exemplaar in details licht verschillen.
 
 **Hoeveel ruimte heeft het beeld nodig?**  
-Langs de wand neemt de hond 88 cm lengte in. Van de muur af heb je aan 34 cm breedte genoeg, en met zijn 69 cm hoogte blijft hij onder de vensterbank van de meeste ramen.
+Langs de wand neemt de hond 88 cm lengte in. Van de muur af heb je aan 34 cm breedte genoeg, zodat hij ook in een smallere hal past. Met zijn 69 cm hoogte staat hij op de vloer goed in het zicht.
 
 **Moet ik het beeld in elkaar zetten?**  
 Nee, montage is niet nodig. Je pakt het beeld uit en zet het direct op zijn plek.
