@@ -258,7 +258,14 @@
     "schelpenketting-j36": "gid://shopify/Product/10447103230291",
     "schelpenketting-j62": "gid://shopify/Product/10447103295827",
     "wanddecoratie-juju-rasta": "gid://shopify/Product/10447096185171",
-    "plaid-thin-linnen": "gid://shopify/Product/11180334285139"
+    "plaid-thin-linnen": "gid://shopify/Product/11180334285139",
+    "kaarsenhouder-atlas-keramiek": "gid://shopify/Product/10447095628115",
+    "kaarsenhouder-soleil-set-van-2": "gid://shopify/Product/10447101067603",
+    "lampenkap-ulu": "gid://shopify/Product/11180339757395",
+    "mand-miso-set-van-3": "gid://shopify/Product/10447101264211",
+    "beeld-dodo-messing-m": "gid://shopify/Product/10447095857491",
+    "beeld-mosaic-panda": "gid://shopify/Product/11180359975251",
+    "eetkamerstoel-olifant": "gid://shopify/Product/10447092089171"
   },
   "artikelen": {
     "boucle-onderhouden-zo-blijft-je-bank-mooi": "gid://shopify/Article/617286107475",
@@ -1690,7 +1697,14 @@
     "schelpenketting-j36": "j36-schelp-ketting",
     "schelpenketting-j62": "j62-schelpenketting",
     "wanddecoratie-juju-rasta": "juju-rasta",
-    "plaid-thin-linnen": "thin-linnen"
+    "plaid-thin-linnen": "thin-linnen",
+    "kaarsenhouder-atlas-keramiek": "keramische-kaarsenhouder-atlas-set-van-2",
+    "kaarsenhouder-soleil-set-van-2": "keramische-kaarsenhouder-soleil-set-van-2",
+    "lampenkap-ulu": "lampshade-ulu",
+    "mand-miso-set-van-3": "mand-miso-set-van-3",
+    "beeld-dodo-messing-m": "messing-dodo-m",
+    "beeld-mosaic-panda": "mosaic-panda",
+    "eetkamerstoel-olifant": "olifant-stoel-steen"
   },
   "live_naar_concept": [],
   "naar_live": [],
