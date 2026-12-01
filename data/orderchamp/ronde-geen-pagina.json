@@ -1,0 +1,167 @@
+{
+ "gid://shopify/Product/11031554916691": {
+  "orderchamp_handle": "bank-amsterdam-4-zits-ottoman-latte",
+  "model": "bank-amsterdam",
+  "reden": "Geen voorraad en het model heeft al een pagina (bank-amsterdam)."
+ },
+ "gid://shopify/Product/11031554883923": {
+  "orderchamp_handle": "bank-amsterdam-5-delige-hoekbank-latte",
+  "model": "bank-amsterdam",
+  "reden": "Geen voorraad en het model heeft al een pagina (bank-amsterdam)."
+ },
+ "gid://shopify/Product/11031554818387": {
+  "orderchamp_handle": "bank-amsterdam-6-zits-hoek-ottoman-bank-latte",
+  "model": "bank-amsterdam",
+  "reden": "Geen voorraad en het model heeft al een pagina (bank-amsterdam)."
+ },
+ "gid://shopify/Product/10447101559123": {
+  "orderchamp_handle": "bank-new-york-4-zits-rechter-lounge-sand-boucle",
+  "model": "bank-new-york",
+  "reden": "Geen voorraad en het model heeft al een pagina."
+ },
+ "gid://shopify/Product/11180343230803": {
+  "orderchamp_handle": "urban-chique-coffee-table-ceramic-marble-walnut-veneer",
+  "model": "urban-chique-bijzettafels",
+  "reden": "Salontafel zonder voorraad; de bijzettafel van het model krijgt de pagina (regel 4)."
+ },
+ "gid://shopify/Product/11180330090835": {
+  "orderchamp_handle": "j87-small-shell-necklace",
+  "model": "kleine-schelpenketting",
+  "reden": "Geen voorraad en J89 (zelfde ontwerp, andere kleur) krijgt de volledige pagina."
+ },
+ "gid://shopify/Product/11180344541523": {
+  "orderchamp_handle": "j80-shell-necklace-on-stand",
+  "model": "schelpenketting-op-standaard",
+  "reden": "J80 (breed, beige) is een ander ontwerp maar heeft voorraad 0 en J78 krijgt al een pagina; dus geen tekst."
+ },
+ "gid://shopify/Product/10447093203283": {
+  "orderchamp_handle": "bank-kathmandu-3-zits-amon-naturel",
+  "model": "kathmandu",
+  "reden": "Geen voorraad en het model heeft al een pagina (fauteuil-kathmandu); de 3-zitsbank is een ander producttype, maar zonder voorraad krijgt hij nu geen tekst (regel 4). Maak een volledige pagina zodra er"
+ },
+ "gid://shopify/Product/10447093268819": {
+  "orderchamp_handle": "bank-kathmandu-3-zits-amon-terracotta",
+  "model": "kathmandu",
+  "reden": "Geen voorraad en het model heeft al een pagina (fauteuil-kathmandu); de 3-zitsbank is een ander producttype, maar zonder voorraad krijgt hij nu geen tekst (regel 4). Maak een volledige pagina zodra er"
+ },
+ "gid://shopify/Product/10447092941139": {
+  "orderchamp_handle": "bank-marbella-4-zits-safiya-terracotta",
+  "model": "bank-marbella",
+  "reden": "Geen voorraad en een ander concept van het model krijgt de pagina."
+ },
+ "gid://shopify/Product/10447094251859": {
+  "orderchamp_handle": "bowl-babi-m",
+  "model": "schaal-babi",
+  "reden": "Bowl Babi M is hetzelfde ontwerp als schaal-babi (Bowl Babi L, bestaande pagina) en heeft geen voorraad; model heeft al een pagina, dus geen tekst."
+ },
+ "gid://shopify/Product/10447098970451": {
+  "orderchamp_handle": "eierstoel-karamel-set-van-2",
+  "model": "egg",
+  "reden": "Zelfde ontwerp als bestaand eetkamerstoel-egg-set-van-2 (live, eigen pagina); voorraad 0, dus geen tekst (regel 4)."
+ },
+ "gid://shopify/Product/11031555440979": {
+  "orderchamp_handle": "eierstoel-nertsen-set-van-2",
+  "model": "egg",
+  "reden": "Zelfde ontwerp als bestaand eetkamerstoel-egg-set-van-2 (live, eigen pagina); voorraad 0, dus geen tekst (regel 4)."
+ },
+ "gid://shopify/Product/10447099101523": {
+  "orderchamp_handle": "eierstoelcreme-set-van-2",
+  "model": "egg",
+  "reden": "Zelfde ontwerp als bestaand eetkamerstoel-egg-set-van-2 (live, eigen pagina); voorraad 0, dus geen tekst (regel 4)."
+ },
+ "gid://shopify/Product/10447091794259": {
+  "orderchamp_handle": "fjord-stoel-coco-set-van-2",
+  "model": "fjord",
+  "reden": "Voorraad 0 en het model heeft al een pagina (eetkamerstoel-fjord-set-van-2, concept); Coco is hetzelfde ontwerp in een andere kleur, dus geen tekst."
+ },
+ "gid://shopify/Product/10447095693651": {
+  "orderchamp_handle": "n1-kleine-schelp-ketting",
+  "model": "kleine-schelp-ketting-g9-n1",
+  "reden": "Zelfde ontwerp, geen voorraad; het andere concept krijgt de pagina."
+ },
+ "gid://shopify/Product/10447098347859": {
+  "orderchamp_handle": "golfstoel-karamel-set-van-2",
+  "model": "wave",
+  "reden": "Zelfde ontwerp als eetkamerstoel-wave-set-van-2 (live, eigen pagina); concept heeft geen voorraad, dus geen tekst."
+ },
+ "gid://shopify/Product/10447091761491": {
+  "orderchamp_handle": "wave-stoel-zandwit-set-van-2",
+  "model": "wave",
+  "reden": "Zelfde ontwerp als eetkamerstoel-wave-set-van-2 (live, eigen pagina); concept heeft geen voorraad, dus geen tekst."
+ },
+ "gid://shopify/Product/10447091827027": {
+  "orderchamp_handle": "wave-stoel-zwart-set-van-2",
+  "model": "wave",
+  "reden": "Zelfde ontwerp als eetkamerstoel-wave-set-van-2 (live, eigen pagina); concept heeft geen voorraad, dus geen tekst."
+ },
+ "gid://shopify/Product/10447101428051": {
+  "orderchamp_handle": "high-five-chair-caramel-set-van-2",
+  "model": "high-five",
+  "reden": "Geen voorraad en het model heeft al een live pagina (eetkamerstoel-high-five-set-van-2); zelfde ontwerp, alleen andere kleur."
+ },
+ "gid://shopify/Product/10447101329747": {
+  "orderchamp_handle": "high-five-chair-cream-set-van-2",
+  "model": "high-five",
+  "reden": "Geen voorraad en het model heeft al een live pagina (eetkamerstoel-high-five-set-van-2); zelfde ontwerp, alleen andere kleur."
+ },
+ "gid://shopify/Product/10447099232595": {
+  "orderchamp_handle": "high-five-chair-mink-set-van-2",
+  "model": "high-five",
+  "reden": "Geen voorraad en het model heeft al een live pagina (eetkamerstoel-high-five-set-van-2); zelfde ontwerp, alleen andere kleur."
+ },
+ "gid://shopify/Product/10447103164755": {
+  "orderchamp_handle": "k32-zwarte-tijger-octo-ketting-s",
+  "model": "octo",
+  "reden": "Geen voorraad en het model heeft al eigen pagina's (octo-ketting-black-tiger, octo-ketting-zwart-wit-s); regel 4."
+ },
+ "gid://shopify/Product/10447103131987": {
+  "orderchamp_handle": "k33-zwart-wit-octo-ketting-l",
+  "model": "octo",
+  "reden": "Geen voorraad en het model heeft al eigen pagina's (octo-ketting-black-tiger, octo-ketting-zwart-wit-s); regel 4."
+ },
+ "gid://shopify/Product/10447097233747": {
+  "orderchamp_handle": "loterijen-lantaarn-m",
+  "model": "lantaarn-raffles",
+  "reden": "Maat M van hetzelfde Raffles-ontwerp, voorraad 0; het model heeft al pagina's (lantaarn-raffles, lantaarn-raffles-s), dus geen tekst (regel 4)."
+ },
+ "gid://shopify/Product/11031555572051": {
+  "orderchamp_handle": "luna-chair-gold-set-van-2",
+  "model": "luna",
+  "reden": "Geen voorraad en het model Luna heeft al volledige pagina's (eetkamerstoel-luna-set-van-2, eetkamerstoel-luna-creme-set-van-2); regel 4."
+ },
+ "gid://shopify/Product/10447092253011": {
+  "orderchamp_handle": "mars-tweezitsbank-beige",
+  "model": "mars",
+  "reden": "Geen voorraad en het model Mars heeft al een pagina (fauteuil-mars); de tweezitsbank is een ander producttype dan die fauteuil, dus geen korte variant. Pagina volgt zodra er voorraad is."
+ },
+ "gid://shopify/Product/10447100543315": {
+  "orderchamp_handle": "messing-dodo-s",
+  "model": "messing-dodo",
+  "reden": "Geen voorraad en een ander concept van het model krijgt de pagina."
+ },
+ "gid://shopify/Product/10447101165907": {
+  "orderchamp_handle": "oorfauteuil-coco-set-van-2",
+  "model": "wing",
+  "reden": "Geen voorraad en het model Wing heeft al een eigen pagina (eetkamerstoel-wing-set-van-2, live); zelfde ontwerp, andere kleur."
+ },
+ "gid://shopify/Product/10447091925331": {
+  "orderchamp_handle": "oorfauteuil-zandwit-set-van-2",
+  "model": "wing",
+  "reden": "Geen voorraad en het model Wing heeft al een eigen pagina (eetkamerstoel-wing-set-van-2, live); zelfde ontwerp, andere kleur."
+ },
+ "gid://shopify/Product/10447090614611": {
+  "orderchamp_handle": "regenboogstoel-beige-set-van-2",
+  "model": "rainbow",
+  "reden": "Geen voorraad; het model Rainbow heeft al een volledige pagina (eetkamerstoel-rainbow-set-van-2) en korte varianten voor taupe en coco."
+ },
+ "gid://shopify/Product/11031555408211": {
+  "orderchamp_handle": "whale-stoel-witte-parel-set-van-2",
+  "model": "whale",
+  "reden": "Voorraad 0 en het model heeft al volledige pagina's (eetkamerstoel-whale-set-van-2, live); dus geen tekst."
+ },
+ "gid://shopify/Product/11031555539283": {
+  "orderchamp_handle": "zwaai-stoel",
+  "model": "rock",
+  "reden": "Voorraad 0; het model heeft al pagina's en het concept is volgens de feiten de Wave Chair, waarvoor eetkamerstoel-wave-set-van-2 al bestaat. Geen tekst."
+ }
+}

@@ -93,13 +93,18 @@ def main():
     winkel = lambda n: sorted((str(v.get("sku")), f'{float(v["price"]):.2f}') for v in var(n))
     rij = lambda g, extra="": {"gid": g, "handle": P[g]["handle"], "titel": P[g]["title"], "status": P[g]["status"], "merk": P[g]["vendor"],
                                "voorraad": voorraad(P[g]), "varianten": [(v["title"], v.get("sku"), v.get("price"), v.get("inventoryQuantity")) for v in var(P[g])], "reden": extra}
-    L = {k: [] for k in ("nieuw", "nieuw_dubbel", "gewijzigd", "verwijderd", "kandidaat_live", "kandidaat_onderling_dubbel", "wacht_op_voorraad", "live_uitverkocht")}
+    gp = os.path.join(ROOT, "data", "orderchamp", "ronde-geen-pagina.json")
+    GEEN = json.load(open(gp, encoding="utf-8")) if os.path.exists(gp) else {}
+    L = {k: [] for k in ("geen_pagina", "nieuw", "nieuw_dubbel", "gewijzigd", "verwijderd", "kandidaat_live", "kandidaat_onderling_dubbel", "wacht_op_voorraad", "live_uitverkocht")}
     for g, n in sorted(P.items(), key=lambda kv: kv[1]["handle"]):
         if g not in onze:
             if n["vendor"] not in DROPSHIP: continue
             gedeeld = sorted({P[o]["handle"] for s in skus(n) for o in (sku_onze.get(s, set()) | sku_live.get(s, set())) if o != g})
             if gedeeld: L["nieuw_dubbel"].append(rij(g, "SKU ook bij " + ", ".join(gedeeld)))
-            elif n["status"] == "DRAFT": L["nieuw"].append(rij(g, "met voorraad" if voorraad(n) > 0 else "zonder voorraad"))
+            elif n["status"] == "DRAFT":
+                # eerder besloten: geen eigen pagina zolang er geen voorraad is (nieuwe kleur of maat van een model dat al een pagina heeft)
+                if g in GEEN and voorraad(n) <= 0: L["geen_pagina"].append(rij(g, GEEN[g].get("reden", "")[:80]))
+                else: L["nieuw"].append(rij(g, "met voorraad" if voorraad(n) > 0 else "zonder voorraad"))
             continue
         h = onze[g]; md = ons_bestand(g)
         if md is not None and md != winkel(n): L["gewijzigd"].append(rij(g, f"ons bestand {md}"))
@@ -124,7 +129,7 @@ def main():
     json.dump(L, open(os.path.join(oc_dir, f"ronde-{datum}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     kop = {"nieuw": "Nieuw: productpagina maken", "nieuw_dubbel": "Nieuw, maar dubbel (geen pagina)", "gewijzigd": "Gewijzigd: tekst en foto's bijwerken",
            "verwijderd": "Verwijderd in Shopify: opruimen", "kandidaat_live": "Kandidaat voor live (na tekstverificatie)", "kandidaat_onderling_dubbel": "Kandidaten die onderling een SKU delen (eigenaar kiest)", "wacht_op_voorraad": "Tekst klaar, wacht op voorraad",
-           "live_uitverkocht": "Live en uitverkocht (ter info)"}
+           "live_uitverkocht": "Live en uitverkocht (ter info)", "geen_pagina": "Geen eigen pagina zolang er geen voorraad is (data/orderchamp/ronde-geen-pagina.json)"}
     R = [f"# Orderchamp-ronde · {datum}", "", f"Uitlezing: `{os.path.relpath(pad, ROOT)}` ({len(P)} producten, {len(actief)} actief). Regel 2g in CLAUDE.md.", ""]
     R += ["| Lijst | Aantal |", "|---|---|"] + [f"| {kop[k]} | {len(L[k])} |" for k in kop] + [""]
     for k in kop:
