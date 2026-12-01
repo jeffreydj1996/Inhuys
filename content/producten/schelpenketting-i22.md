@@ -23,7 +23,7 @@ Meta-description (156): I22 schelpenketting van Pole To Pole: met de hand gemaak
 Een schelpenketting brengt textuur in een kamer waar veel gladde vlakken samenkomen, zoals gelakte kasten, glas en strak stucwerk. De I22 is een decoratief object voor je interieur en geen sieraad. De ketting rust op een eigen metalen standaard, waardoor je hem als één los stuk neerzet en niets aan de muur of in de kast hoeft te bevestigen. Zo verhuist hij net zo makkelijk van het dressoir naar de vensterbank als jij de kamer per seizoen anders inricht. Het metaal van de standaard geeft het geheel een rustige, wat strakkere lijn, terwijl de schelpen er een zachte en onregelmatige tekening tegenover zetten. Die tekening komt het best tot haar recht op een plek met wat lege ruimte eromheen, bijvoorbeeld op een kast die je ziet zodra je de kamer binnenloopt.
 
 ### Materiaal en maakwijze
-De I22 is handwerk uit Indonesië, en de schelpenketting en de metalen standaard komen samen als één stuk bij je binnen. Schelpen zijn een natuurlijk materiaal met elk een eigen vorm, en juist dat geeft de ketting een levendige tekening naast de strakke vlakken van je meubels. Met 2,5 kg heeft het geheel een merkbaar gewicht, en daarom zet je het op een stevige kast of plank in plaats van op een smal wandrekje.
+De I22 is handwerk uit Indonesië, en de schelpenketting en de metalen standaard komen samen als één stuk bij je binnen. Schelpen zijn een natuurlijk materiaal met elk een eigen vorm, en juist dat geeft de ketting een levendige tekening naast de strakke vlakken van je meubels. Wanneer je de ketting met zijn standaard naar een andere plek in huis verplaatst, til je 2,5 kg aan schelp en metaal in één keer op.
 
 ### Combineren
 Op een dressoir van eiken of noten vormt het metaal van de standaard een rustige lijn tegen de warme houtnerf, terwijl de schelpen er een tweede, natuurlijke textuur aan toevoegen. Naast een vaas van travertijn of ongeglazuurd keramiek ontstaat een groep van natuurlijke materialen die bij elkaar horen zonder hetzelfde te zijn. In een kamer met linnen gordijnen en een lichte houten vloer sluit de ketting aan bij het zachte karakter van de ruimte. Tegen een donkere achterwand, zoals in een open vak van een wandkast, komt de tekening van de schelpen juist naar voren.
@@ -55,7 +55,7 @@ Nee, het is een decoratief object voor je interieur. De ketting staat op een met
 Ja, de schelpenketting en de metalen standaard vormen samen één product.
 
 **Hoe zwaar is de I22?**  
-Het geheel weegt 2,5 kg. Zet hem daarom op een stevige kast of plank en niet op een smal wandrekje.
+Als je de schelpenketting samen met de metalen standaard optilt, draag je 2,5 kg in je handen.
 
 **Waar wordt de I22 gemaakt?**  
 De schelpenketting wordt met de hand gemaakt in Indonesië.

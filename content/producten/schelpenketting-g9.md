@@ -20,13 +20,13 @@ Meta-description (141): G9 kleine schelpenketting op een metalen standaard: een 
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een kleine schelpenketting brengt een natuurlijke, onregelmatige vorm in een kamer waar veel strakke lijnen samenkomen, zoals een gelakte kast, een glazen blad of glad stucwerk. De G9 is een decoratief object en geen sieraad: de ketting komt op een eigen metalen standaard, zodat je hem als één geheel neerzet op een dressoir, in een open boekenkast of op een brede vensterbank. Omdat het een klein stuk is, komt hij het best tot zijn recht op een plek waar je van dichtbij kijkt, op ooghoogte of net daaronder. Op een bijzettafel naast de bank of op een nachtkastje staat hij precies waar je dagelijks langs komt en de schelpen even ziet. Zet je hem bij een raam, dan laat daglicht dat van opzij invalt de vorm van elke schelp beter uitkomen dan licht dat recht van voren komt.
+Een kleine schelpenketting brengt een natuurlijke, onregelmatige vorm in een kamer waar veel strakke lijnen samenkomen, zoals een gelakte kast, een glazen blad of glad stucwerk. De G9 is een decoratief object en geen sieraad: de ketting komt op een eigen metalen standaard, zodat je hem als één geheel neerzet op een dressoir, in een open boekenkast of op een brede vensterbank. Omdat het een klein stuk is, komt hij het best tot zijn recht op een plek waar je van dichtbij kijkt. Op een bijzettafel naast de bank of op een nachtkastje staat hij precies waar je dagelijks langs komt en de schelpen even ziet.
 
 ### Materiaal en maakwijze
-De ketting is in Indonesië met de hand gemaakt, en dat handwerk zie je terug in de manier waarop de schelpen aaneengeregen zijn. De standaard van metaal geeft het object een vaste vorm, zodat je de ketting niet hoeft op te hangen of los op een blad hoeft te leggen. Je ontvangt één schelpenketting op zijn standaard, klaar om neer te zetten zodra je hem uitpakt. Geef hem een plek waar hij blijft staan, want een handgemaakt stuk komt het best tot rust als je het niet steeds verplaatst.
+De ketting is in Indonesië met de hand gemaakt, zodat je een object met een eigen herkomst in je kamer zet. De standaard van metaal geeft het object een vaste vorm, zodat je de ketting niet hoeft op te hangen of los op een blad hoeft te leggen. Je ontvangt één schelpenketting op zijn standaard, klaar om neer te zetten zodra je hem uitpakt.
 
 ### Combineren
-Op een eiken dressoir of een plank van naturel hout vormen schelpen en hout samen een rustige groep in natuurlijke materialen, terwijl de metalen standaard er een dunne, strakke lijn aan toevoegt. Naast een schaal van travertijn of een stenen vaas herhaal je die natuurlijke textuur, en een kleine stapel boeken eronder geeft de ketting extra hoogte in de groep. Tegen een effen wand of een linnen gordijn blijft de vorm van de schelpen goed zichtbaar; voor een drukbedrukt behang verliest hij juist zijn tekening. Heb je al metalen details in de kamer, zoals de voet van een tafellamp of een paar metalen fotolijsten, dan sluit de standaard daar vanzelf op aan.
+Op een eiken dressoir of een plank van naturel hout vormen schelpen en hout samen een rustige groep in natuurlijke materialen, terwijl de metalen standaard er een tweede materiaal aan toevoegt. Naast een schaal van travertijn of een stenen vaas herhaal je die natuurlijke textuur, en een kleine stapel boeken eronder geeft de ketting extra hoogte in de groep. Tegen een effen wand of een linnen gordijn blijft de vorm van de schelpen goed zichtbaar; voor een drukbedrukt behang verliest hij juist zijn tekening. Heb je al metalen details in de kamer, zoals de voet van een tafellamp of een paar metalen fotolijsten, dan sluit de standaard daar vanzelf op aan.
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -34,7 +34,7 @@ Op een eiken dressoir of een plank van naturel hout vormen schelpen en hout same
 |---|---|
 | afmetingen | [AANVULLEN] |
 | gewicht | [AANVULLEN] |
-| materiaal_frame | Schelp; standaard van metaal |
+| materiaal_frame | Standaard van metaal |
 | afwerking | [AANVULLEN] |
 | set_inhoud | 1 schelpenketting op metalen standaard |
 | onderhoud | [AANVULLEN] |
@@ -44,7 +44,7 @@ Op een eiken dressoir of een plank van naturel hout vormen schelpen en hout same
 
 ## Advies van InHuys
 
-Ik zet een kleine schelpenketting als de G9 graag op een plek waar je van dichtbij kijkt, zoals een nachtkastje of de plank naast je leesstoel, want op afstand gaat het detail van de schelpen verloren. Geef hem een lege strook blad ernaast en houd het bij twee of drie objecten eromheen, liefst van hout, steen of keramiek. Zo blijft de ketting een bewust gekozen accent en wordt hij geen onderdeel van een volle verzameling.
+Ik zet een kleine schelpenketting als de G9 graag op een plek waar je van dichtbij kijkt, zoals een nachtkastje of de plank naast je leesstoel, want op afstand gaat het detail van de schelpen verloren. Geef hem een lege strook blad ernaast, zodat de ketting een bewust gekozen accent blijft en geen onderdeel wordt van een volle verzameling.
 
 ## Veelgestelde vragen
 

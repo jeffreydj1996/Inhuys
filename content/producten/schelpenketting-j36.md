@@ -7,9 +7,9 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3
 Collecties: gid://shopify/Collection/704710738259
 
 Meta-titel (49): J36 schelpenketting op metalen standaard · InHuys  
-Meta-description (140): J36 schelpenketting op een metalen standaard: een decoratief object voor je dressoir, kast of vensterbank, met de hand gemaakt in Indonesië.
+Meta-description (144): J36 schelpenketting op een metalen standaard, met de hand gemaakt in Indonesië: een object dat als één geheel een natuurlijk accent zet in huis.
 
-**Zin onder de titel:** Een schelpenketting op een standaard van metaal, die als één geheel een natuurlijk accent zet op een dressoir, een kast of een vensterbank.
+**Zin onder de titel:** Een schelpenketting die op een standaard van metaal rust, zodat je hem als één geheel neerzet waar je een natuurlijk accent wilt.
 
 ## Varianten en prijzen
 
@@ -20,10 +20,10 @@ Meta-description (140): J36 schelpenketting op een metalen standaard: een decora
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een schelpenketting brengt een natuurlijke vorm in een kamer waar veel gladde vlakken samenkomen, zoals gelakte kasten, glas en strak stucwerk. De J36 is een decoratief object voor je interieur en geen sieraad: de ketting rust op een standaard van metaal, zodat je hem als één geheel neerzet op een dressoir, in een open boekenkast of op een brede vensterbank. Omdat de standaard het werk doet, heb je geen haak in de muur nodig en zet je hem zonder moeite op een andere plek als je de kamer anders inricht. Naast een tafellamp of een vaas vormt hij een groep, waarin de grillige vormen van de schelpen tegenwicht geven aan de strakke lijn van de lamp. Op een plek waar het daglicht van opzij binnenvalt, tekenen de schelpen zich het duidelijkst af, omdat elke schelp dan een eigen schaduw krijgt.
+Een schelpenketting brengt een natuurlijke vorm in een kamer waar veel gladde vlakken samenkomen, zoals gelakte kasten, glas en strak stucwerk. De ketting van de J36 rust op een standaard van metaal, zodat je hem als één geheel neerzet waar je een natuurlijk accent wilt. Omdat de standaard het werk doet, heb je geen haak in de muur nodig en zet je hem zonder moeite op een andere plek als je de kamer anders inricht. Naast een tafellamp of een vaas vormt hij een groep, waarin de grillige vormen van de schelpen tegenwicht geven aan de strakke lijn van de lamp. Op een plek waar het daglicht van opzij binnenvalt, tekenen de schelpen zich het duidelijkst af, omdat elke schelp dan een eigen schaduw krijgt.
 
 ### Materiaal en maakwijze
-De J36 wordt in Indonesië met de hand gemaakt en staat op een standaard van metaal. Dat metaal geeft een koel, rustig contrast met de natuurlijke vormen van de ketting, en daardoor past het object zowel in een warm interieur met veel hout als in een strakke kamer met weinig decoratie. Met zijn 1,2 kg heeft hij een merkbaar gewicht, en daarom hoort hij op een stevige plank of kast in plaats van op een smal wandrekje. Je pakt hem uit en zet hem neer, want ketting en standaard horen samen bij één stuk.
+De J36 wordt in Indonesië met de hand gemaakt en staat op een standaard van metaal. Dat metaal geeft een koel, rustig contrast met de natuurlijke vormen van de ketting, en daardoor past het object zowel in een warm interieur met veel hout als in een strakke kamer met weinig decoratie. Met zijn 1,2 kg til je ketting en standaard in één keer op als je hem een andere plek in de kamer geeft. Je pakt hem uit en zet hem neer, want ketting en standaard horen samen bij één stuk.
 
 ### Combineren
 Op een dressoir van licht eiken, met een linnen loper eronder, sluit de J36 aan bij de warme natuurtinten van hout en stof. Tegen een donkere achterwand of op een zwarte kast komt de ketting juist naar voren, omdat de vormen van de schelpen dan scherper afsteken tegen de achtergrond. In een kamer met een vloerkleed van jute en een vaas van travertijn of ongeglazuurd keramiek ontstaat een rustige groep in natuurlijke materialen, waarin het metaal van de standaard een klein, koel accent zet.
@@ -49,14 +49,14 @@ Ik zet de J36 op een kast die je ziet zodra je de kamer binnenkomt, met een lege
 
 ## Veelgestelde vragen
 
-**Is de J36 een sieraad?**  
-Nee, het is een decoratief object voor je interieur. Je zet hem als accent op een dressoir, een kast of een vensterbank.
+**Hoe staat de J36 opgesteld?**  
+De ketting rust op een eigen standaard van metaal, zodat je hem als één geheel neerzet zonder haak in de muur.
 
 **Wordt de ketting met standaard geleverd?**  
 Ja, de ketting en de metalen standaard vormen samen één product, zodat je hem direct kunt neerzetten.
 
 **Hoe zwaar is de J36?**  
-Met zijn 1,2 kg hoort hij op een stevige plank of kast en niet op een smal wandrekje.
+Met zijn 1,2 kg til je ketting en standaard samen in één keer op en zet je hem zonder moeite op een andere plek.
 
 **Waar wordt de ketting gemaakt?**  
 De J36 wordt met de hand gemaakt in Indonesië.
