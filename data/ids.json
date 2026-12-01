@@ -1438,7 +1438,18 @@
     "schaal-sharu": "ceramic-bowl-sharu"
   },
   "live_naar_concept": [],
-  "naar_live": [],
+  "naar_live": [
+    "gid://shopify/Product/11180331467091",
+    "gid://shopify/Product/11180331401555",
+    "gid://shopify/Product/11180322128211",
+    "gid://shopify/Product/11180334317907",
+    "gid://shopify/Product/11180322423123",
+    "gid://shopify/Product/11180326093139",
+    "gid://shopify/Product/11180321964371",
+    "gid://shopify/Product/11180332876115",
+    "gid://shopify/Product/11180331073875",
+    "gid://shopify/Product/11180338774355"
+  ],
   "collectie_bronnen": {
     "banken": "gid://shopify/CollectionConditionsSource/52031914323",
     "stoelen": "gid://shopify/CollectionConditionsSource/52031947091",

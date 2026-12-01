@@ -6,10 +6,10 @@ Tags: hondenbeeld, beeld, messing, goud, decoratie, pole-to-pole
 Categorie: gid://shopify/TaxonomyCategory/hg-3  
 Collecties: gid://shopify/Collection/704710738259
 
-Meta-titel (47): Brass Dog XL · hondenbeeld van messing · InHuys  
-Meta-description (147): Brass Dog XL: een hondenbeeld van messing in goud, met de hand gemaakt in Indonesië. 69 cm hoog en 88 cm lang, voor een eigen plek in je woonkamer.
+Meta-titel (43): Brass Dog XL · messing hondenbeeld · InHuys  
+Meta-description (134): Brass Dog XL: een messing hondenbeeld in goud, met de hand gemaakt in Indonesië. Een groot accent voor je hal, woonkamer of werkkamer.
 
-**Zin onder de titel:** Een hondenbeeld van messing in goud, met de hand gemaakt, dat een eigen plek op de vloer van je woonkamer of hal krijgt.
+**Zin onder de titel:** Een hondenbeeld van met de hand afgewerkt messing dat een hal of woonkamer een warm, goudkleurig middelpunt geeft.
 
 ## Varianten en prijzen
 
@@ -20,53 +20,53 @@ Meta-description (147): Brass Dog XL: een hondenbeeld van messing in goud, met d
 ## Beschrijving
 
 ### Zo werkt het in de ruimte
-Een groot beeld op de vloer geeft een kamer een punt waar je blik vanzelf naartoe gaat, en met een glanzend materiaal vangt dat punt ook het licht. De Brass Dog XL is een messing hondenbeeld in goud dat precies die rol pakt in een woonkamer, een hal of aan het eind van een gang. Met zijn 88 cm lengte vraagt hij een vrije strook vloer, bijvoorbeeld naast de open haard, onder een raam of op een plek die je vanaf de voordeur ziet. Op een hoogte van 69 cm blijft het beeld laag in het beeld van de kamer, zodat het zicht naar de rest van de ruimte open blijft. Omdat hij met 34 cm breedte smal van opzet is, staat hij ook goed langs een wand of naast een kast zonder dat je eromheen hoeft te lopen. Overdag weerkaatst het goud het daglicht, en 's avonds geeft het messing de gloed van je lampen terug.
+Een groot beeld op de vloer geeft een kamer een vast punt waar het oog op rust, en de Brass Dog XL doet dat met de warme glans van messing. Je zet hem aan het eind van een gang, in een hoek van de woonkamer of naast een boekenkast in je werkkamer, op een plek die je ziet zodra je binnenkomt. Met zijn 69 cm hoogte is het beeld op de vloer meteen zichtbaar, zonder dat het de zichtlijn door de kamer afsluit. Langs een muur of plint heeft hij 88 cm lengte nodig, zodat de hond in zijn volle vorm te zien is en niemand er langs hoeft te schuiven. Omdat hij maar 34 cm breed is, past hij ook in een smallere hal waar een kast te veel ruimte zou innemen. Het goud van het messing vangt het licht van een raam of een staande lamp, waardoor het beeld 's avonds anders oogt dan overdag.
 
 ### Materiaal en maakwijze
-Het beeld is van messing en wordt in Indonesië met de hand gemaakt en met de hand afgewerkt. Met een gewicht van 11,88 kg staat hij stevig op zijn plek, dus verplaats je hem liever niet elke week. Je hoeft niets te monteren, want het beeld is klaar om neer te zetten zodra je het uitpakt. Voor het onderhoud neem je het messing af met een vochtige, niet natte doek. Agressieve schoonmaakmiddelen laat je weg, en je laat het beeld nooit in water staan of weken.
+De Brass Dog XL is van messing en wordt in Indonesië met de hand gemaakt en met de hand afgewerkt. Omdat dat afwerken handwerk is, kan elk exemplaar in details licht verschillen van het beeld op de foto. Met 11,88 kg heeft het beeld genoeg gewicht om rustig op zijn plek te blijven staan, en wil je het verplaatsen, dan til je het met twee handen op in plaats van het over de vloer te schuiven. Montage is niet nodig: je pakt het beeld uit en zet het meteen neer waar je het wilt hebben. Voor het onderhoud neem je het messing af met een vochtige, niet natte doek. Agressieve schoonmaakmiddelen gebruik je niet, en je laat het beeld nooit in water staan of weken.
 
 ### Combineren
-Op een eiken vloer sluit het goud aan bij de warme ondertoon van het hout, waardoor het beeld bij de kamer lijkt te horen in plaats van erin te staan. Tegen een donkere wand in olijfgroen, antraciet of diepblauw komt het messing juist naar voren en tekent de vorm van de hond zich scherper af. Naast travertijn, linnen gordijnen of een wollen vloerkleed in zand of crème krijgt het metaal een zachte omgeving die de glans in balans houdt. Herhaal je het goud ergens anders in de ruimte, met een kaarsenhouder of een lampvoet van messing, dan ontstaat er een lijn door de kamer.
+Op een eiken vloer of een lichte natuurstenen tegel krijgt het goud van het messing een warme ondergrond in dezelfde kleurfamilie. Tegen een donkere wand in antraciet, olijfgroen of diepblauw komt het beeld juist naar voren, omdat het metaal dan het licht in de kamer opvangt. Naast een vaas van travertijn of een bank in linnen ontstaat een rustig samenspel van matte en glanzende oppervlakken. Houd andere metalen in de ruimte bij voorkeur in dezelfde warme tint, zoals messing bij lampvoeten en grepen, zodat het beeld niet hoeft te concurreren met koel chroom of staal.
 
 ## Specificaties (metavelden `inhuys.*`)
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 69 × 34 × 88 cm (h × b × d) |
+| afmetingen | 69 × 34 × 88 cm (h × b × l) |
 | gewicht | 11,88 kg |
 | materiaal_frame | Messing |
 | afwerking | Goud, met de hand afgewerkt |
 | set_inhoud | 1 beeld (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië, met de hand gemaakt |
+| herkomst | Indonesië (handgemaakt) |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 
 ## Advies van InHuys
 
-Ik zet de Brass Dog XL op een plek die je ziet zodra je de kamer binnenkomt, zoals naast de haard of aan het eind van de gang, en ik laat er vloer omheen vrij. Een beeld van dit formaat werkt het best als het niet hoeft te concurreren met andere decoratie. Heb je al veel goud of messing in huis, dan houd ik de accessoires eromheen in hout, steen of linnen, zodat het beeld het glanzende middelpunt blijft.
+Ik geef de Brass Dog XL een plek voor zich alleen, met een lege strook vloer eromheen, want een beeld van dit formaat heeft ruimte nodig om te werken. Zet je hem tussen planten en manden, dan verdwijnt hij in de groep en zie je het messing nauwelijks nog. Ik kies het liefst een plek waar daglicht of een lamp schuin op het beeld valt, zoals in de hal of naast een raam, zodat de glans van het goud zichtbaar wordt. Plak vooraf de 88 cm lengte af met schilderstape op de vloer, dan zie je meteen of de doorloop vrij blijft.
 
 ## Veelgestelde vragen
 
+**Waarvan is de Brass Dog XL gemaakt?**  
+Van messing in goud, met de hand gemaakt en met de hand afgewerkt in Indonesië. Daardoor kan elk exemplaar in details licht verschillen.
+
 **Hoeveel ruimte heeft het beeld nodig?**  
-Het beeld neemt 88 bij 34 cm vloer in. Houd er daarnaast een vrije strook omheen, zodat de vorm van de hond goed zichtbaar blijft.
+Langs de wand neemt de hond 88 cm lengte in. Van de muur af heb je aan 34 cm breedte genoeg, en met zijn 69 cm hoogte blijft hij onder de vensterbank van de meeste ramen.
 
 **Moet ik het beeld in elkaar zetten?**  
-Nee, montage is niet nodig. Je pakt het beeld uit en zet het meteen op zijn plek.
+Nee, montage is niet nodig. Je pakt het beeld uit en zet het direct op zijn plek.
 
 **Hoe onderhoud ik het messing?**  
-Neem het af met een vochtige, niet natte doek. Gebruik geen agressieve schoonmaakmiddelen en laat het beeld niet weken.
-
-**Waar wordt het beeld gemaakt?**  
-In Indonesië, waar het met de hand wordt gemaakt en afgewerkt.
+Neem het af met een vochtige, niet natte doek. Gebruik geen agressieve schoonmaakmiddelen en laat het beeld nooit weken.
 
 ## Beelden
 
-De beelden horen bij het Orderchamp-concept `brass-dog-xl` en blijven van Orderchamp; hun alt-teksten (nu leeg) blijven gedeeld en ongewijzigd.
+De 6 beelden (1200 px breed) horen bij het Orderchamp-concept `brass-dog-xl` en blijven van Orderchamp; hun alt-teksten zijn nu leeg en blijven gedeeld en ongewijzigd.
 
 ## Opmerking
 
-Afmetingen, gewicht, materiaal (messing), kleur (goud), herkomst (Indonesië, handgemaakt) en het ontbreken van montage komen uit de importtekst van het Orderchamp-concept `brass-dog-xl` en kloppen met de productpagina van Pole To Pole (poletopole.nl, SKU 871974353201, geopend op 30 november 2026); er zijn geen afwijkingen. Orderchamp noemt de 88 cm "lengte", de fabrikant "diepte"; in de tabel staat de maat als diepte. Het onderhoud komt van de fabrikant. Of het messing massief of gelakt is en welke houding de hond heeft, vermeldt geen van beide bronnen. Dit product is het Orderchamp-concept `brass-dog-xl` met één variant; varianten, voorraad, prijs (€ 1999,95, ongewijzigd) en beelden blijven van Orderchamp.
+Afmetingen, gewicht, materiaal, kleur, herkomst, het handwerk en de doosinhoud van 1 komen uit de importtekst van het Orderchamp-concept `brass-dog-xl` en de productpagina van Pole To Pole (poletopole.nl, SKU 871974353201, geopend op 30 november 2026); onderhoud en montage komen van de fabrikant. Orderchamp en fabrikant spreken elkaar niet tegen. Orderchamp noemt de derde maat lengte, de fabrikant diepte; beide geven 88 cm. Of het beeld massief of hol is, welke houding de hond heeft en of het buiten mag staan, vermelden de bronnen niet. Dit product is het Orderchamp-concept `brass-dog-xl` met één variant (Default Title); varianten, voorraad en beelden blijven van Orderchamp. De prijs van € 1999,95 komt ongewijzigd uit het concept.
 
 ## Aan te vullen door de eigenaar
 
