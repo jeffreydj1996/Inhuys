@@ -224,7 +224,17 @@
     "vaas-athens": "gid://shopify/Product/11180341297491",
     "schelpenketting-j71": "gid://shopify/Product/11180343263571",
     "hanglamp-bamboe-natural": "gid://shopify/Product/11180346048851",
-    "schaal-sharu": "gid://shopify/Product/11180323275091"
+    "schaal-sharu": "gid://shopify/Product/11180323275091",
+    "pot-bokito-keramiek-zwart": "gid://shopify/Product/11180337496403",
+    "vaas-sen": "gid://shopify/Product/11180326191443",
+    "vaas-rome": "gid://shopify/Product/11180328583507",
+    "vaas-santorini": "gid://shopify/Product/11180337594707",
+    "wanddecoratie-fatima-hand-xl": "gid://shopify/Product/11180334350675",
+    "beeld-wild-zwijn-messing": "gid://shopify/Product/11180338676051",
+    "deurgreep-octopus-set-van-2": "gid://shopify/Product/11180328616275",
+    "beeld-mosaic-body": "gid://shopify/Product/11180327666003",
+    "bank-zeegras-klein": "gid://shopify/Product/11180328517971",
+    "beeld-hond-messing-xl": "gid://shopify/Product/11180342116691"
   },
   "artikelen": {
     "boucle-onderhouden-zo-blijft-je-bank-mooi": "gid://shopify/Article/617286107475",
@@ -1435,7 +1445,17 @@
     "vaas-athens": "ceramic-vase-athens",
     "schelpenketting-j71": "j71-small-shell-and-feather-necklace",
     "hanglamp-bamboe-natural": "natural-bamboo-lamp",
-    "schaal-sharu": "ceramic-bowl-sharu"
+    "schaal-sharu": "ceramic-bowl-sharu",
+    "pot-bokito-keramiek-zwart": "ceramic-bokito-pot",
+    "vaas-sen": "keramische-vaas-sen",
+    "vaas-rome": "ceramic-vase-rome",
+    "vaas-santorini": "ceramic-vase-santorini",
+    "wanddecoratie-fatima-hand-xl": "brass-hanging-fatima-hand-xl",
+    "beeld-wild-zwijn-messing": "brass-wild-boar",
+    "deurgreep-octopus-set-van-2": "brass-door-handle-octopus-set-of-2",
+    "beeld-mosaic-body": "mosaic-body",
+    "bank-zeegras-klein": "seagrass-sofa",
+    "beeld-hond-messing-xl": "brass-dog-xl"
   },
   "live_naar_concept": [],
   "naar_live": [],

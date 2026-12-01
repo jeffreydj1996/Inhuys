@@ -23,7 +23,7 @@ Meta-description (139): Kleine zeegras bank van 120 cm breed, met handgevlochten
 Een kleine zeegras bank geeft je een zitplek op plekken waar een gewone bank nooit past. In de hal ga je erop zitten terwijl je je schoenen aantrekt, aan het voeteneind van je bed leg je er 's avonds een plaid op, en op een balkon maak je er een eigen buitenhoek mee. Met zijn 120 cm breedte vult de Zeegras een lege wand in de gang of de ruimte onder een slaapkamerraam, zonder dat het stuk de kamer gaat beheersen. Omdat de bank maar 49 cm diep is, houd je in een smalle hal genoeg vloer over om er langs te lopen. Met een hoogte van 50 cm blijft hij laag in het beeld, zodat een spiegel of een rij haken aan de wand erboven gewoon zichtbaar blijft.
 
 ### Materiaal en maakwijze
-Het zitvlak is van handgevlochten zeegras, gespannen over een frame van hout. Dat vlechtwerk geeft de bank een zichtbare structuur en een natuurlijke kleur, waardoor hij in een strak, wit interieur juist opvalt en in een landelijk interieur vanzelf meedoet. Met 11,48 kg is de bank licht genoeg om hem zelf van de hal naar de slaapkamer te dragen als je de indeling wilt veranderen. Je hoeft niets in elkaar te zetten, want de bank wordt in één stuk geleverd. Stof en vlekken neem je af met een vochtige doek die niet nat is; agressieve schoonmaakmiddelen laat je staan en het zeegras laat je nooit weken. De bank wordt gemaakt in Indonesië.
+Het zitvlak is van handgevlochten zeegras op een frame van hout. Dat vlechtwerk geeft de bank een zichtbare structuur en een natuurlijke kleur, waardoor hij in een strak, wit interieur juist opvalt en in een landelijk interieur vanzelf meedoet. Met 11,48 kg is de bank licht genoeg om hem zelf van de hal naar de slaapkamer te dragen als je de indeling wilt veranderen. Je hoeft niets in elkaar te zetten, want de bank wordt in één stuk geleverd. Stof en vlekken neem je af met een vochtige doek die niet nat is; agressieve schoonmaakmiddelen laat je staan en het zeegras laat je nooit weken. De bank wordt gemaakt in Indonesië.
 
 ### Combineren
 Zeegras komt het best tot zijn recht naast hout, linnen en rustige, neutrale tinten. Op een eiken vloer in de slaapkamer vormen bank en vloer samen één warme houtfamilie, en een linnen sprei die over het voeteneind van het bed valt, sluit daar zacht op aan. In de hal werkt de bank goed tegen een witte of zandkleurige wand, met een houten kapstok erboven, zodat de gang een natuurlijk en kalm geheel wordt. Wie het interieur sober houdt, laat het vlechtwerk het enige patroon in de hoek zijn.
@@ -52,13 +52,13 @@ Ik zet de Zeegras het liefst in de hal, omdat je daar elke dag een plek mist om 
 ## Veelgestelde vragen
 
 **Hoeveel ruimte heeft de bank nodig?**  
-Reken op 120 bij 49 cm vloer. Daarmee past de bank tegen een wand in een smalle hal of aan het voeteneind van een bed.
+Met een breedte van 120 cm past de bank tegen een wand in een smalle hal of aan het voeteneind van een bed.
 
 **Moet ik de bank in elkaar zetten?**  
 Nee, de bank wordt in één stuk geleverd en is direct klaar om te gebruiken.
 
 **Kan de bank op mijn balkon staan?**  
-De bank is bedoeld voor binnen en voor een balkon. Omdat zeegras niet mag weken, zet je hem buiten het best onder een afdak en haal je hem bij regen naar binnen.
+De bank is gemaakt voor een plek als de hal, het voeteneind van een bed of een klein balkon. Omdat zeegras niet mag weken, zet je hem buiten het best onder een afdak en haal je hem bij regen naar binnen.
 
 **Hoe maak ik het zeegras schoon?**  
 Neem het vlechtwerk af met een vochtige, niet natte doek. Gebruik geen agressieve schoonmaakmiddelen en laat het zeegras nooit weken.
