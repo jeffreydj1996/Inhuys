@@ -52,7 +52,7 @@ Ik zet de Rome het liefst op de vloer in een hoek die nu leeg voelt, of bij de v
 Wit. Omdat elke vaas met de hand wordt gemaakt, kan de tint per exemplaar iets verschillen.
 
 **Hoe zwaar is de vaas?**  
-De vaas weegt 16,7 kg. Kies daarom vooraf een vaste plek, op de vloer of op een stevige lage kast.
+Met haar 16,7 kg zet je de vaas het liefst één keer neer, op een vaste plek op de vloer of op een stevige lage kast.
 
 **Hoe maak ik de vaas schoon?**  
 Met een vochtige doek die niet nat is. Gebruik geen agressieve schoonmaakmiddelen en laat de vaas niet in water weken.

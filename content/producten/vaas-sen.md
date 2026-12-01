@@ -52,7 +52,7 @@ Ik zet de Sen het liefst alleen op een dressoir of console, met aan weerszijden 
 Van keramiek in beige. Het oppervlak heeft een rijke textuur, die de vaas een handgemaakte uitstraling geeft.
 
 **Hoeveel ruimte heeft de vaas nodig?**  
-Met zijn 42 cm hoogte staat hij goed op een dressoir of console. Op de plank heb je 37 cm breedte nodig, en in de diepte neemt hij 32 cm in.
+Met zijn 42 cm hoogte staat hij goed op een dressoir of console. Op de plank heb je 37 cm breedte nodig om hem vrij te laten staan. Kies een vensterbank of plank met minstens 32 cm diepte, dan staat hij stevig en steekt hij niet over de rand.
 
 **Wat zet ik er het beste in?**  
 Een paar hoge takken, of niets: de Sen is ook bedoeld om leeg als sculptuur te staan.

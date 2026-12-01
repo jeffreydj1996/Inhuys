@@ -55,7 +55,7 @@ Van keramiek, met de hand gemaakt in Indonesië. Door dat handwerk kan je vaas i
 Op de vloer, in de woonkamer, de hal of de slaapkamer. Met zijn 85 cm hoogte heeft hij geen tafel of sokkel nodig.
 
 **Hoe zwaar is de vaas?**  
-Hij weegt 16,7 kg. Kies de plek dus vooraf, want even verschuiven doe je hem niet.
+Met zijn 16,7 kg staat de vaas stevig op de vloer, dus kies je de plek vooraf, want even verschuiven doe je hem niet.
 
 **Hoe maak ik de vaas schoon?**  
 Met een vochtige doek die niet nat is. Gebruik geen agressieve schoonmaakmiddelen en laat de vaas niet in water weken.
