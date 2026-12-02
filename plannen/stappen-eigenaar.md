@@ -1,4 +1,4 @@
-# Stappen voor de eigenaar · stand 30 november 2026
+# Stappen voor de eigenaar · stand 2 december 2026
 
 Wat alleen jij kunt doen voordat de werkversie live kan. In deze volgorde; bij elke stap staat waar het in Shopify zit en wat er klaarligt.
 Details: `analyse/20-open-punten-2026-11-23.md`, `plannen/fase-4.md` (draaiboek in sectie 7).
@@ -50,11 +50,11 @@ Online winkel > Voorkeuren: titel en meta-omschrijving van de homepage. Het voor
 
 ## 8 · Kleurnamen in Orderchamp
 
-De werkversie vertaalt de namen (Omber → Umber, room → Crème). De checkout, de orderbevestiging en e-mails tonen de Orderchamp-namen. Aanpassen kan alleen in de Orderchamp-app of via de leveranciers. Het gaat nu om 28 producten; de lijst staat in `analyse/18-winkelcontrole-2026-11-30.txt`.
+De werkversie vertaalt de namen (Omber → Umber, room → Crème). De checkout, de orderbevestiging en e-mails tonen de Orderchamp-namen. Aanpassen kan alleen in de Orderchamp-app of via de leveranciers. Na de Orderchamp-ronde gaat het om 62 live producten; de lijst staat in `analyse/18-winkelcontrole-2026-12-01.txt`.
 
 ## 9 · Besluiten uit fase 4
 
-- 8 live producten zijn uitverkocht (Artboard, Cloud karamel, twee Safiya, drie Breeze, Luna mink): live laten met "uitverkocht", of naar concept?
+- 2 live producten zijn uitverkocht (Artboard, Cloud karamel set van 2; stand 1 december): live laten met "uitverkocht", of naar concept?
 - Dunne collecties (Windlichten en kaarsenhouders heeft 2 producten): publiceren of wachten?
 - Garantie (alleen wettelijk) en de levertijd per merk.
 - Raffles: maat S (€ 129,95) is in Orderchamp duurder dan L (€ 119,95). Klopt dat?
@@ -63,6 +63,18 @@ De werkversie vertaalt de namen (Omber → Umber, room → Crème). De checkout,
 ## 10 · Akkoord op fase 4 (publicatie)
 
 Zeg "akkoord fase 4". Dan volgt per stap van het draaiboek (collecties, pagina's en artikelen, handles en redirects, menu's, thema) een opening in de beveiliging, met een momentopname vóór en na. Daarna: sitemap opnieuw indienen in Search Console.
+
+## 11 · Punten uit de Orderchamp-ronde (30 november tot 2 december)
+
+Er staan nu 176 producten live (was 77). Deze punten kunnen alleen in Orderchamp of door jou worden beslist; de volledige lijst (178 punten bij 102 producten) staat in `analyse/21-orderchamp-afwijkingen-2026-12-01.md`.
+
+- **Krab L of Krab messing:** beide concepten hebben hetzelfde artikelnummer. Welke blijft? De andere kan in de Orderchamp-app weg.
+- **Prijs per stuk of per doos:** Orderchamp geeft één prijs per variant, de fabrikant noemt een doosinhoud van meer dan één. Het speelt bij Ritz, Ritz met armleuningen, Art Deco, Oak en Panda (doos van 2) en bij een reeks lampen, vazen en planten (soort (c) in de lijst).
+- **Oak stoel:** Orderchamp noemt linnen, de fabrikant 100% polyester. De tekst volgt Orderchamp.
+- **Art Deco stoel:** 10 van de 31 beelden tonen bordeaux en groen; die kleuren worden niet verkocht. Weghalen kan alleen in Orderchamp.
+- **Eettafel Danish:** Onyx € 2989,95 en Travertine € 2239,95 bij hetzelfde ontwerp en dezelfde maten. Klopt dat?
+- **Maten zonder eigen foto:** bij Raffia Resort, Pebble, Uiengras pampas, Lume Ridge, Tierra Gloed en Raffles XL wisselt de foto niet mee met de gekozen maat, omdat Orderchamp geen foto per maat levert.
+- **36 concepten wachten op voorraad:** de tekst staat erop; ze gaan vanzelf live in de zondagse ronde zodra Orderchamp voorraad meldt.
 
 ## Loopt vanzelf
 

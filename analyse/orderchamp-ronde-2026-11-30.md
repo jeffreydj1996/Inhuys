@@ -288,3 +288,48 @@ Voor de eigenaar:
 - Art Deco: Orderchamp noemt een verchroomd frame, de fabrikant gepoedercoat staal.
 - Vierkante bistrotafel op eethoogte: Orderchamp-gewicht "26g" (fabrikant 26,2 kg) en kleurveld "Wit" voor beide bladen.
 - Checkout en e-mails tonen de Orderchamp-namen Ivory en ESPRESSO; de werkversie vertaalt ze.
+
+## Slot van de ronde · 2 december 2026
+
+Alle modellen die op 30 november klaarstonden zijn verwerkt (besluit eigenaar: alles volledig, batches van 10). De eindstand komt uit de uitlezing van 1 december (`data/orderchamp/media-2026-12-01.json`, 331 producten) en staat per product in `analyse/orderchamp-ronde-2026-12-01.md`.
+
+| Stand | Aantal |
+|---|---|
+| Live vóór de ronde | 77 |
+| Live gezet in de ronde | 99 |
+| Live na de ronde (`live_actief`) | 176 |
+| Concept met volledige tekst, wacht op voorraad | 36 |
+| Concept zonder eigen pagina (geen voorraad, model heeft al een pagina) | 32 |
+| Dubbel met een live product (geen pagina) | 39 |
+| Wacht op een keuze van de eigenaar (`krab-l`, `krab-messing`: zelfde artikelnummer) | 2 |
+
+Live gezet, per onderdeel (elk onder regel 2g: voorraad, tekst byte-voor-byte gelijk, geen gedeeld artikelnummer, `check_tekst.py` goed; status ACTIVE en 5 kanalen teruggelezen):
+
+| Onderdeel | Modellen | Live | Blijft concept met tekst |
+|---|---|---|---|
+| Eerste ronde 30 november (bestaande concepten) | 3 | 3 | 0 |
+| Eerste batch 30 november (Ritz, Art Deco, bistrotafels, Oak) | 10 | 10 | 0 |
+| Batch 1 (banken Amsterdam, Londen, New York; eettafel, stoelen, salontafels) | 10 | 22 | 0 |
+| Batch 2 | 10 | 10 | 0 |
+| Batch 3 | 10 | 10 | 0 |
+| Batch 4 | 10 | 10 | 0 |
+| Batch 5 | 10 | 10 | 0 |
+| Batch 6 | 10 | 12 | 0 |
+| Batch 7 | 10 | 10 | 0 |
+| Batch 8 | 10 | 2 | 6 |
+| Batch 9 | 10 | 0 | 9 |
+| Batch 10 | 10 | 0 | 6 |
+| Batch 11 | 10 | 0 | 7 |
+| Batch 12 | 5 | 0 | 1 |
+
+De handles per batch staan in `data/tmp/ronde/batch-<n>-uitkomst.json`. De batches 8 tot en met 12 zijn de modellen zonder voorraad: de tekst staat op het concept, en de zondagse ronde zet ze live zodra er voorraad is. In batch 1 wachtten `fauteuil-japandi` en `draaistoel-atlas` eerst op de foto per kleur; na vergelijking met de fabrikantpagina per artikelnummer zijn ze gekoppeld en live gezet. Van de 36 concepten die op voorraad wachten komen er 29 uit deze batches; 7 hadden al een tekst van vóór de ronde.
+
+Maten zonder eigen foto (de beelden van Orderchamp tonen de maten niet apart; bekend, vastgelegd in `data/orderchamp/winkel-uitzonderingen.json`): `hanglamp-raffia-resort` (S, L), `kaarsenhouder-pebble` (S, M, L), `kunstplant-uiengras-pampas` (120 cm, 210 cm), `lamp-lume-ridge` (S, L), `tafellamp-tierra-gloed` (S, L) en `lantaarn-raffles` (XL).
+
+Nazorg na het live zetten:
+- 40 alt-teksten van eigen beelden met een Orderchamp-kleurnaam (Ivory, Omber, Bruinen, Kokos, ESPRESSO, LATTE) zijn gelijkgetrokken met onze kleurnamen en teruggelezen.
+- Thema-kopie 210233098579: knoppen "andere uitvoeringen" voor Bank Amsterdam (8), Bank Londen (4 erbij), Bank New York (3 erbij) en Schelpentoren op standaard (wit, roze); zes nieuwe vertalingen in `data/orderchamp/kleurnamen.json` (Natural, Black, Copper, Witte symbolen, Sand Bouclé, optienaam size). Niets gepubliceerd.
+- Afwijkingen tussen Orderchamp en de fabrikant: 178 punten bij 102 producten, per product in `analyse/21-orderchamp-afwijkingen-2026-12-01.md`. De tekst volgt overal Orderchamp; de afwijking staat onder "Opmerking".
+- Slotcontrole: `guard_shopify.py --test` 37 van 37; `naar_live`, `media_varianten`, `ronde_concepten` en `live_naar_concept` leeg; `redirects_check.py` zonder fouten in de doelen; winkelcontrole in `analyse/18-winkelcontrole-2026-12-01.txt`.
+
+Voor de eigenaar: zie `plannen/stappen-eigenaar.md`, punt 11.
