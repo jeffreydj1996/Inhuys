@@ -157,8 +157,9 @@ UITVOERINGEN_LIQUID = """{%- assign hoofd = product.metafields.inhuys.hoofdprodu
 <div class="inhuys-uitvoeringen"><h3 class="h5">Andere uitvoeringen</h3><p>Onderdeel van <a href="{{ hoofd.url }}">{{ hoofd.title }}</a></p></div>
 {%- endif -%}"""
 UITV_GROEPEN = [
-    [("bank-londen", "3-zits"), ("bank-londen-3-zits-ottoman-umber", "3-zits met ottoman"), ("bank-londen-6-zits-tan", "6-zits"), ("bank-londen-6-zits-ottoman", "6-zits met ottoman")],
-    [("bank-new-york", "2,5-zits lounge"), ("bank-new-york-4-zits-lounge-beige", "4-zits lounge beige"), ("bank-new-york-4-zits-lounge-coco", "4-zits lounge coco")],
+    [("bank-londen", "3-zits"), ("bank-londen-3-zits-ottoman-umber", "3-zits met ottoman"), ("bank-londen-6-zits-tan", "6-zits"), ("bank-londen-6-zits-ottoman", "6-zits met ottoman"), ("bank-londen-ottomaan", "Ottomaan"), ("bank-londen-linkerarmdeel", "Linkerarmdeel"), ("bank-londen-middendeel", "Middendeel"), ("bank-londen-rechterarmdeel", "Rechterarmdeel")],
+    [("bank-new-york", "2,5-zits lounge"), ("bank-new-york-4-zits-lounge-beige", "4-zits lounge beige"), ("bank-new-york-4-zits-lounge-coco", "4-zits lounge coco"), ("bank-new-york-linkerarm", "Linkerarm"), ("bank-new-york-middendeel", "Middendeel"), ("bank-new-york-rechter-lounge", "Rechter lounge")],
+    [("bank-amsterdam", "4-zits"), ("bank-amsterdam-2-5-zits", "2,5-zits"), ("bank-amsterdam-2-5-zits-ottoman", "2,5-zits met ottoman"), ("bank-amsterdam-4-zits-ottoman", "4-zits met ottoman"), ("bank-amsterdam-linksarmbank", "Linksarmbank"), ("bank-amsterdam-rechtsarmbank", "Rechtsarmbank"), ("bank-amsterdam-middendeel", "Middendeel"), ("bank-amsterdam-ottoman", "Ottoman")],
     [("cloud-kitchen-barstoel-creme", "Keukenbarkruk"), ("cloud-barstoel-creme", "Barkruk"), ("cloud-stoel-creme-set-van-2", "Eetkamerstoel")],
     [("eetkamerstoel-japandi", "Eetkamerstoel"), ("barkruk-japandi-tan-set-van-2", "Barkruk tan"), ("keukenbarkruk-japandi-set-van-2", "Keukenbarkruk okura"), ("keukenbarkruk-japandi-umber-set-van-2", "Keukenbarkruk umber")],
     [("eetkamerstoel-ritz", "Zonder armleuningen"), ("eetkamerstoel-ritz-met-armleuningen", "Met armleuningen")],
@@ -167,6 +168,7 @@ UITV_GROEPEN = [
     [("springplek-binnen", "Jumpspot binnen"), ("jumpspot-buiten", "Jumpspot buiten"), ("hoes-jumpspot-binnen", "Hoes binnen"), ("hoes-jumpspot-buiten", "Hoes buiten")],
     [("holzrutsche-binnen", "Glijbaan binnen"), ("glijbaan-white-dolphin", "Glijbaan buiten")],
     [("octo-ketting-zwart-wit-s", "Maat S"), ("octo-ketting-black-tiger", "Maat L")],
+    [("schelpentoren-standaard-wit", "Wit"), ("schelpentoren-standaard-roze", "Roze")],
     [("schelpenketting-j63", "J63"), ("schelpenketting-j69", "J69"), ("schelpenketting-j47", "J47"), ("schelpenketting-j65", "J65"), ("schelpenketting-j66", "J66"), ("schelpenketting-j37", "J37"), ("schelpenketting-h1", "H1")],
 ]
 UITV_LIQUID_TPL = """{%- comment -%} Knoppen naar andere opstellingen en maten van hetzelfde model; kleuren blijven varianten. Alleen beschikbare, gepubliceerde producten. {%- endcomment -%}
@@ -204,7 +206,7 @@ main["blocks"]["specificaties_inhuys"] = {"type": "custom_liquid", "settings": {
 main["blocks"]["advies_inhuys"] = {"type": "custom_liquid", "settings": {"custom_liquid": ADVIES_LIQUID}}
 main["blocks"]["uitvoeringen_inhuys"] = {"type": "custom_liquid", "settings": {"custom_liquid": "{% render 'inhuys-uitvoeringen' %}\n" + UITVOERINGEN_LIQUID}}
 dump("snippets/inhuys-uitvoeringen.liquid", UITV_LIQUID, as_json=False)
-log("snippets/inhuys-uitvoeringen.liquid", "Nieuw: rij knoppen 'Andere uitvoeringen' voor modelgroepen met een vaste lijst {handle, label} in Liquid (geen metavelden): bank Londen (met 3-zits), bank New York, Cloud, Japandi (eetkamerstoel, barkruk tan, keukenbarkrukken okura en umber), Ritz, bistrotafel rond en vierkant, Jumpspot met hoezen, glijbanen, octo-kettingen, schelpenkettingen. De knop van het huidige product is gevuld; de andere linken naar /products/<handle> en verschijnen alleen als all_products[handle] bestaat en beschikbaar is; de rij verschijnt bij minstens twee knoppen. Kleuren blijven varianten.")
+log("snippets/inhuys-uitvoeringen.liquid", "Nieuw: rij knoppen 'Andere uitvoeringen' voor modelgroepen met een vaste lijst {handle, label} in Liquid (geen metavelden): bank Amsterdam, bank Londen (met 3-zits en losse delen), bank New York (met losse delen), schelpentoren op standaard (wit, roze), Cloud, Japandi (eetkamerstoel, barkruk tan, keukenbarkrukken okura en umber), Ritz, bistrotafel rond en vierkant, Jumpspot met hoezen, glijbanen, octo-kettingen, schelpenkettingen. De knop van het huidige product is gevuld; de andere linken naar /products/<handle> en verschijnen alleen als all_products[handle] bestaat en beschikbaar is; de rij verschijnt bij minstens twee knoppen. Kleuren blijven varianten.")
 log("templates/product.json", "Blok 'uitvoeringen_inhuys' rendert eerst snippet inhuys-uitvoeringen (modelgroepen) en daarna de bestaande 'Onderdeel van <hoofdproduct>'-regel.")
 main["block_order"] = ["badge_ChqgGj", "title", "short_description_inhuys", "uitvoeringen_inhuys", "price", "variant_picker", "ai_room_preview_dygHXd", "inventory_status_wbzGXC", "buy_buttons", "shipping_VBJFtx", "trust_badge_NyBMd4", "description_d6MgGK", "specificaties_inhuys", "advies_inhuys"]
 RETOUR = "Je hebt 14 dagen bedenktijd na ontvangst. Retourneren kost je € 6,95 voor een pakket en € 49 voor een meubel; maatwerk is uitgezonderd. Alle voorwaarden staan in het <a href='/policies/refund-policy'>retourbeleid</a>."

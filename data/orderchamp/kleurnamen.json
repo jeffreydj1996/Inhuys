@@ -25,14 +25,20 @@
   "Grün - \"Groene Uil\"": "Groen",
   "Roze - \"Roze Konijn\"": "Roze",
   "ESPRESSO": "Espresso",
-  "Ivory": "Ivoor"
+  "Ivory": "Ivoor",
+  "Natural": "Naturel",
+  "Black": "Zwart",
+  "Copper": "Koper",
+  "Witte symbolen": "Wit met symbolen",
+  "Sand Bouclé": "Zand bouclé"
  },
  "opties": {
   "color": "Kleur",
   "kleur": "Kleur",
   "Color": "Kleur",
   "Materiaal/farbe": "Uitvoering",
-  "diameter": "Diameter"
+  "diameter": "Diameter",
+  "size": "Maat"
  },
  "zoekwoorden": {
   "Umber": [
