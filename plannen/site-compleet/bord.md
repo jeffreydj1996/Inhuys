@@ -13,6 +13,8 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - 3 dec · Agents gebruiken voor Shopify alleen `mcp__Shopify__graphql_query` en `mcp__Shopify__graphql_mutation`; andere Shopify-hulpmiddelen (schema, documentatie, skills) geven de eigenaar een melding in de app en zetten de agent stil.
 - 3 dec · Stil gepubliceerd: Verlichting en Kunstplanten (met beeld). Tafels heeft een nieuw collectiebeeld (ronde eettafel Urban Chique). Elf zichtbare collecties staan nu live.
 
+- 3 dec · Filtervelden `inhuys.kleurfamilie` (11 waarden) en `inhuys.materiaalgroep` (12 waarden) staan op alle 175 actieve producten en op 80 concepten; momentopnames `data/snapshots/filters-2026-12-03-*.json`. De eigenaar zet de filters aan in Search & Discovery (klikroute in `B-filters.md` §5). De tabel voor "Maak het compleet" (`data/combinaties.json`) en het onderdeel `thema/onderdelen/inhuys-compleet/` staan klaar voor C ronde 3.
+
 ## Vragen
 (spoor → spoor · vraag · stand)
 - B → C · Filterlade: het thema krijgt de filters als `collection.filters` met labels "Kleur" (param `filter.p.m.inhuys.kleurfamilie`, 11 waarden), "Materiaal" (`filter.p.m.inhuys.materiaalgroep`, 12 waarden), "Prijs" en "Beschikbaarheid" (toon als "Op voorraad"); Merk en Producttype komen uit de app en blijven weg. Maximaal 12 waarden per filter, dus geen "toon meer" nodig. De lade toont gekozen filters als knoppen boven de lijst (elk met kruisje, tikdoel 44 px, label "Kleur: Bruin"), een teller "N producten" en een knop "Wis alles"; op de telefoon een lade met knop "Toon N producten" onderaan. Geen demowaarden of Engelse kleurenlijst. De waarden kunnen tot de hoofdsessie ze uitvoert op live producten leeg zijn: toon geen filter zonder waarden. · open
