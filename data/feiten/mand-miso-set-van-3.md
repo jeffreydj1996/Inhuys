@@ -32,3 +32,8 @@ Ontwerp: één Orderchamp-concept, één variant (Default Title); geen vergelijk
 - data/orderchamp/mand-miso-set-van-3.json · importtekst, variant, prijs, SKU · 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871917285615 mand-miso-set-van-3` · niet op poletopole.nl · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer miso` · 0 treffers · 2026-12-01
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| gewicht, materiaal frame, onderhoud, herkomst | niet opgegeven door de fabrikant (gezocht 3 december 2026: WebSearch op SKU en EAN, tools/bron_ophalen.py sku/zoek/dealer; poletopole.nl-zoek miso: 0; dealers: 0; WebSearch op SKU en EAN: 0 treffers) | - | 2026-12-03 |

@@ -28,3 +28,8 @@ Ontwerp: één Orderchamp-concept, één product (linnen plaid, één variant, k
 - data/orderchamp/thin-linnen.json · importtekst en variant van het Orderchamp-concept · 2026-12-01
 - poletopole.nl: SKU 871974353276 niet in de product-sitemap (script, exit 1) · 2026-12-01
 - gigameubel.nl, huismerken.nl, homka-living.de: dealerzoekopdracht "thin-linnen" gaf 0 productpagina's · 2026-12-01
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: WebSearch op SKU en EAN, tools/bron_ophalen.py sku/zoek/dealer; zoek thin en linnen: 0; WebSearch op SKU en EAN: 0 treffers) | - | 2026-12-03 |

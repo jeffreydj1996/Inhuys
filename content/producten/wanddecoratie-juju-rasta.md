@@ -34,11 +34,11 @@ Boven een dressoir van eiken krijgt de Juju Rasta gezelschap van een tafellamp o
 |---|---|
 | afmetingen | 60 × 60 × 4,5 cm (b × h × d) |
 | gewicht | [AANVULLEN] |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | Palmbladeren, hout en schelpen |
 | afwerking | [AANVULLEN] |
 | set_inhoud | 1 wanddecoratie |
 | onderhoud | [AANVULLEN] |
-| herkomst | [AANVULLEN] |
+| herkomst | Indonesië |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 
@@ -66,8 +66,8 @@ De 2 beelden (1200 px breed) horen bij het Orderchamp-concept `juju-rasta` en bl
 
 ## Opmerking
 
-Alle feiten komen uit de importtekst van het Orderchamp-concept `juju-rasta` (geraadpleegd op 1 december 2026): breedte 60 cm, hoogte 60 cm en een "lengte" van 4,5 cm, hier gelezen als diepte (te verifiëren). De fabrikant vermeldt SKU 871917285747 niet op poletopole.nl en drie dealers gaven geen treffers, dus gewicht, materiaal, kleur, onderhoud, herkomst, levertijd en garantie zijn niet gevonden; de importtekst noemt alleen een "neutrale basis" zonder kleurnaam, en die staat daarom niet in de tekst. De enige variant heet bij Orderchamp "Default Title" en heeft geen voorraad (0); het concept blijft daarom concept. Orderchamp geeft producttype Accessoires; deze pagina gebruikt Decoratie volgens de categorietabel. De prijs van € 39,90 komt ongewijzigd uit het concept.
+Alle feiten komen uit de importtekst van het Orderchamp-concept `juju-rasta` (geraadpleegd op 1 december 2026): breedte 60 cm, hoogte 60 cm en een "lengte" van 4,5 cm, hier gelezen als diepte (te verifiëren). De fabrikant vermeldt SKU 871917285747 niet op poletopole.nl en drie dealers gaven geen treffers, dus een fabrikantbron ontbreekt; het materiaal (palmbladeren, hout en schelpen) komt van de dealer kunstplaza.de (artikelnummer 871917285747, zelfde maten) en Indonesië als herkomst van de dealer sneakids.com (3 december 2026); gewicht, afwerking, onderhoud, levertijd en garantie zijn niet gevonden; de importtekst noemt alleen een "neutrale basis" zonder kleurnaam, en die staat daarom niet in de tekst. De enige variant heet bij Orderchamp "Default Title" en heeft geen voorraad (0); het concept blijft daarom concept. Orderchamp geeft producttype Accessoires; deze pagina gebruikt Decoratie volgens de categorietabel. De prijs van € 39,90 komt ongewijzigd uit het concept.
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (gewicht, materiaal, afwerking, onderhoud, herkomst, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (gewicht, afwerking, onderhoud, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

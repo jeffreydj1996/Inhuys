@@ -109,3 +109,9 @@ Bronnen:
 | feit | waarde | bron | datum |
 |---|---|---|---|
 | J73 Pearl L afwerking (871917285768) | kleurveld fabrikant: 'Other Color' zonder omschrijving; niet gevonden, afwerking blijft [AANVULLEN] | https://poletopole.nl/en/product/871917285768/j73-shell-tower-pearl-on-stand-l/ | 2026-12-03 |
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| H19 Krab L (871974353388): afmetingen, afwerking, onderhoud, herkomst | niet opgegeven door de fabrikant (gezocht 3 december 2026: WebSearch op SKU en EAN, tools/bron_ophalen.py sku/zoek/dealer; zoek h19 en crab op poletopole.nl geeft alleen de H20) | - | 2026-12-03 |
+| let op SKU | De variantentabel in content/producten/krab-l.md noemt SKU 871974353389; dat is de SKU van de H20 Crab S (16 × 16 × 12 cm, 0,46 kg, messing, goud, Indonesië). Orderchamp noemt voor de H19 871974353388. De H20-waarden zijn daarom niet overgenomen voor de H19 en de tabel is niet aangepast. | https://poletopole.nl/en/product/871974353389/h20-crab-s/ | 2026-12-03 |

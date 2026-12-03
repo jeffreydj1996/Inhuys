@@ -32,3 +32,14 @@ Ontwerp: één Orderchamp-concept, één product (Juju Rasta, één variant). Ge
 - data/orderchamp/juju-rasta.json · titel, variant, SKU, prijs, voorraad, importtekst met maten · geraadpleegd op 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871917285747 juju-rasta` · niet op poletopole.nl · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer juju-rasta|juju|rasta` · 0 treffers op de drie dealers · 2026-12-01
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| identiteit | Dealer kunstplaza.de voert artikelnummer 871917285747, EAN 8719172857474, 60 × 60 × 4,5 cm (b × h × d): gelijk aan Orderchamp | https://www.kunstplaza.de/en/shop/juju-rasta-wall-decoration-in-ethnic-style-made-from-natural-materials | 2026-12-03 |
+| materiaal frame | Palmbladeren, hout en schelpen (dealer, Engels: palm leaves, wood, shells); gevuld in de tabel | https://www.kunstplaza.de/en/shop/juju-rasta-wall-decoration-in-ethnic-style-made-from-natural-materials | 2026-12-03 |
+| herkomst | Indonesië (dealer sneakids.com: handgemaakt door ambachtslieden in Indonesië); kunstplaza noemt geen productieland; gevuld in de tabel | https://sneakids.com/871917285747-wall-decoration-pole-to-pole-juju-rasta-natural-60x4-5x60-cm | 2026-12-03 |
+| afwerking (kleur) | niet in de tabel: kunstplaza noemt bruin en beige, sneakids natuur en beige; de kleuren verschillen per dealer | https://www.kunstplaza.de/en/shop/juju-rasta-wall-decoration-in-ethnic-style-made-from-natural-materials ; https://sneakids.com/871917285747-wall-decoration-pole-to-pole-juju-rasta-natural-60x4-5x60-cm | 2026-12-03 |
+| gewicht | niet opgegeven door de fabrikant (gezocht 3 december 2026: kunstplaza.de en sneakids.com noemen geen gewicht; sneakids: lichte constructie zonder waarde) | - | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: kunstplaza.de en sneakids.com: geen onderhoud) | - | 2026-12-03 |
+| levertijd dealer | 4 tot 8 werkdagen bij kunstplaza.de: dealertermijn, niet van de fabrikant, niet overgenomen | https://www.kunstplaza.de/en/shop/juju-rasta-wall-decoration-in-ethnic-style-made-from-natural-materials | 2026-12-03 |

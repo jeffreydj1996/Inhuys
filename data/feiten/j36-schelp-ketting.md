@@ -28,3 +28,8 @@ Eén Orderchamp-concept, één ontwerp (geen varianten: Default Title).
 - data/orderchamp/j36-schelp-ketting.json · titel, variant, prijs, voorraad 0, importtekst · 2026-12-01
 - poletopole.nl · SKU 871974353991 niet in de product-sitemap · 2026-12-01
 - gigameubel.nl, huismerken.nl, homka-living.de · dealerzoekopdracht (j36-schelp-ketting, schelp-ketting): 0 resultaten · 2026-12-01
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen, materiaal bekleding, afwerking, onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: gezocht: WebSearch op SKU en EAN, zoek op poletopole.nl (code en schelp) en dealers: 0 treffers) | - | 2026-12-03 |

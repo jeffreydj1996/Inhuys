@@ -32,3 +32,8 @@ Ontwerpvaststelling: één concept, één variant (Default Title); geen verschil
 - data/orderchamp/lampshade-ulu.json · Orderchamp-uitlezing: titel, variant, prijs, importtekst met maten, gewicht, materialen, EAN · geraadpleegd op 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871974353155 lampshade-ulu` · niet op poletopole.nl · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer lampshade-ulu|ulu|lampshade` · 0 resultaten op drie dealers · 2026-12-01
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afwerking, onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: WebSearch op SKU en EAN, tools/bron_ophalen.py sku/zoek/dealer; poletopole.nl-zoek ulu: 0; WebSearch op SKU en EAN: 0 treffers) | - | 2026-12-03 |

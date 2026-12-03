@@ -33,3 +33,8 @@ Ontwerpvergelijking: één Orderchamp-concept (één variant "Default Title"), d
 - data/orderchamp/basket-temple-black-l.json · titel, variant, prijs, importtekst met maten, gewicht, materiaal, kleur, herkomst, EAN · geraadpleegd op 2026-11-30
 - `python3 -I tools/bron_ophalen.py sku 871974353619 basket-temple-black-l` · niet op poletopole.nl · 2026-11-30
 - `python3 -I tools/bron_ophalen.py dealer temple` · 0 resultaten bij drie dealers · 2026-11-30
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| gewicht, onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: WebSearch op SKU en EAN, tools/bron_ophalen.py sku/zoek/dealer; zoek temple en basket: 0; WebSearch op SKU en EAN: 0 treffers) | - | 2026-12-03 |

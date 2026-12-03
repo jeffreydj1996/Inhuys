@@ -28,3 +28,8 @@ Eén Orderchamp-concept, één ontwerp (geen verschillende producten of kleuren)
 - data/orderchamp/i22-schelp-ketting.json · titel, variant, prijs, SKU, importtekst · 2026-12-01
 - `tools/bron_ophalen.py sku 871974353635` · niet op poletopole.nl · 2026-12-01
 - `tools/bron_ophalen.py dealer i22-schelp-ketting` · 0 treffers op gigameubel.nl, huismerken.nl, homka-living.de · 2026-12-01
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen, afwerking, onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: gezocht: WebSearch op SKU en EAN, zoek op poletopole.nl (code en schelp) en dealers: 0 treffers) | - | 2026-12-03 |

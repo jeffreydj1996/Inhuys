@@ -28,3 +28,8 @@ Ontwerp: G9 en N1 zijn waarschijnlijk dezelfde schelpketting (identieke importte
 - data/orderchamp/g9-kleine-schelp-ketting.json en n1-kleine-schelp-ketting.json · titel, varianten, importtekst · 2026-12-01
 - tools/bron_ophalen.py sku 871974353495 en 871974353825: niet op poletopole.nl · 2026-12-01
 - tools/bron_ophalen.py dealer schelp-ketting: 0 treffers op gigameubel.nl, huismerken.nl, homka-living.de · 2026-12-01
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| G9 (871974353495): afmetingen, gewicht, afwerking, onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: gezocht: WebSearch op SKU en EAN, zoek op poletopole.nl (code en schelp) en dealers: 0 treffers) | - | 2026-12-03 |
