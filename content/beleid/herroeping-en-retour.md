@@ -43,24 +43,27 @@ Wil je de koop ongedaan maken, vul dan dit formulier in en stuur het naar ons. G
 
 ## Retouradres
 
-Stuur je iets zelf terug, dan gaat het naar ons bedrijfsadres in Nederland:
+Je stuurt het product zelf terug naar ons bedrijfsadres in Nederland:
 
 InHuys (Kluster)  
 Netwerk 124  
 1446 WR Purmerend
 
-Stuur je pakket pas op nadat je ons hebt laten weten dat je herroept. Zo weten wij waar het bij hoort en kunnen we je sneller terugbetalen. Een meubel hoef je niet zelf te verzenden; daarvoor regelen wij het ophalen.
+Stuur je pakket pas op nadat je ons hebt laten weten dat je herroept. Zo weten wij waar het bij hoort en kunnen we je sneller terugbetalen. Verstuur het binnen 14 dagen na je melding en bewaar het verzendbewijs tot je je geld terug hebt.
 
 ## Wat het retourneren kost
 
-De kosten van het terugsturen zijn voor jou. Wij noemen ze vooraf, zodat je bij het bestellen weet waar je aan toe bent. Er komen geen andere kosten bij, zoals administratiekosten.
+Je stuurt terug op eigen kosten. Je kiest zelf de vervoerder; wat je betaalt hangt af van het formaat en het gewicht van je pakket. Bij ons komen er geen andere kosten bij, zoals administratiekosten.
+
+Een meubel dat niet met de gewone post terug kan, breng je zelf terug of laat je door een vervoerder naar keuze bij ons bezorgen, ook op eigen kosten. Wil je dat wij het laten ophalen, dan kost dat € 125,00 per ophaalbeurt.
 
 | Soort retour | Kosten voor jou |
 |---|---|
-| Pakket dat je zelf terugstuurt | € 6,95 |
-| Meubel dat wij laten ophalen | € 49,00 |
+| Pakket dat je zelf terugstuurt | Het tarief van de vervoerder die je kiest |
+| Meubel dat je zelf terugbrengt of laat vervoeren | De kosten van je eigen vervoer |
+| Meubel dat wij laten ophalen | € 125,00 |
 
-Bij welk van de twee je product hoort, staat bij het product op de productpagina en in je orderbevestiging. De kosten verrekenen wij met het bedrag dat wij je terugbetalen. Je hoeft dus niets vooraf te betalen.
+De kosten van het ophalen verrekenen wij met het bedrag dat wij je terugbetalen. Daarvoor hoef je dus niets vooraf te betalen. Twijfel je of je product met de gewone post terug kan, mail ons dan vóór je het verstuurt.
 
 Heeft InHuys het product geleverd met een fout, of heb je iets anders gekregen dan je hebt besteld, dan zijn de kosten van de retour niet voor jou. Zie daarvoor het kopje over schade en gebreken.
 
@@ -70,7 +73,7 @@ Na je herroeping betalen wij binnen 14 dagen terug. Dat gaat over het bedrag van
 
 Wij betalen terug op dezelfde manier waarmee jij hebt betaald, tenzij je uitdrukkelijk iets anders met ons afspreekt.
 
-Wij mogen wachten met terugbetalen tot we het product hebt terugontvangen, of tot je hebt aangetoond dat je het hebt teruggestuurd. Het eerste van die twee telt. Bij een meubel dat wij ophalen, betalen wij terug zodra het is opgehaald en bij ons of bij de leverancier is binnengekomen.
+Wij mogen wachten met terugbetalen tot we het product hebben terugontvangen, of tot je hebt aangetoond dat je het hebt teruggestuurd. Het eerste van die twee telt. Bij een meubel dat wij ophalen, betalen wij terug zodra het is opgehaald en bij ons of bij de leverancier is binnengekomen.
 
 Stuur je alleen een deel van je bestelling terug, dan krijg je de bezorgkosten alleen terug voor zover ze voor dat deel zijn gemaakt.
 
