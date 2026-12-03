@@ -37,6 +37,14 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Let op voor A en C: het metaveld `inhuys.hoofdproduct` van `eetkamerstoel-panda-blauw-van-coco` verwijst naar het concept `eetkamerstoel-panda-set-van-2`; toont het thema daar een link, dan is dat een 404. `tools/links_live.py` werkt alleen met een verse varianten-uitlezing (de laatste is van 19 november).
 
 ## A · Structuur, collecties en links
+- 3 dec · Werklijst klaar: `plannen/site-compleet/A-structuur.md` (alleen gelezen, niets gewijzigd; tussenbestanden in `data/tmp/site-compleet/A-*`).
+- Meting: 25 collecties in Shopify (niet 24); 175 van 176 actieve producten in een van de tien nieuwe, Flitsadvies erbuiten; geen product in meer dan twee.
+- Voorstel: twaalf collecties op `TYPE EQUALS <type>` (Verlichting 7 en Kunstplanten 4 erbij), twaalf producttypen, 26 live producten krijgen een ander type (regel 2a). Tags zijn te rommelig; type blijft staan bij Orderchamp-syncs.
+- Oude collecties: Cloud (7) en Amsterdam (8) als lijnpagina, andere 13 bij go-live uit het zicht met redirect. Pagina `collecties` en `/collections` zijn twee hubs: voorstel `/collections`.
+- Menu: hoofdmenu vijf items, Showroom en Contact onder Over InHuys; voet krijgt Inspiratie en beleid.
+- Gevonden fout: vier artikellinks in `content/paginas/inspiratie.md` wijzen naar `/blogs/inspiratie/`, de blog heet `trends`. Beleid (refund, shipping, terms) bestaat niet in Shopify: vier plekken linken naar 404.
+- Open: vijf vragen aan de eigenaar (Verlichting/Kunstplanten, oude collecties, type op live producten, menu, sortering). Nieuwe namen: zie punt 9 van de werklijst.
+- Vragen aan spoor C en E: zie onder "Vragen".
 
 ## B · Filters
 

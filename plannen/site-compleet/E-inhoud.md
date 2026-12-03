@@ -207,3 +207,38 @@ Optie A (aanbevolen): blog `trends` hernoemen naar titel "Inspiratie", handle `i
 5. Blijft het Flitsadvies gratis en mag onze tekst op het product (zodat de oude demotekst "luxe accessoire" verdwijnt)? Voorstel: ja, prijs blijft € 0,00 en het producttype wordt "Dienst".
 
 Al bekend en niet opnieuw gevraagd: de tien open beleidsvelden (inclusief ingangsdatum voorwaarden), eigen foto's voor Projecten, Showroom en Over InHuys, en de goedkeuring van Sylvana voor de ik-alinea's in Over InHuys.
+
+---
+
+## 10 · Stand na uitvoering (3 december 2026, middag)
+
+Gereedschap: `tools/md_naar_pagina.py` en de uitbreiding van `tools/check_tekst.py` staan er en in `tools/README.md`. Gevolg van de hedge-regel voor de productteksten: 0 van 246 vallen erop (de bestaande uitkomst is gelijk gebleven). Pagina's en artikelen hebben nu `---` tussen kopblok en tekst; de artikelen gebruiken "Samenvatting / meta-description" voor omschrijving en samenvatting.
+
+Controles (door de hoofdagent zelf gedraaid, geen aparte controleur beschikbaar): `check_tekst.py` OK op de tien concept- en live-bestanden hieronder en op showroom, over-inhuys, herroepen en projecten; `md_naar_pagina.py --controle` OK op de tien stukken; showroom en over-inhuys ook OK, herroepen en projecten weigeren terecht (formulier en projectblokken). Hook-test 57 van 57.
+
+| Stuk | Nieuwe stand | Variabelenbestand |
+|---|---|---|
+| Werkwijze | af, geplaatst op het concept, teruggelezen | `data/out/pageUpdate-werkwijze.json` |
+| Veelgestelde vragen | af (vragen als h3, geen garantievraag, levertijden volgens verzendbeleid, nieuwe vraag over beschadiging); plaatsing geweigerd | `data/out/pageUpdate-veelgestelde-vragen.json` |
+| Bouclé-artikel | af (titel nu "Bouclé"; actief is alleen het middendeel van de New York bank); niet geplaatst | `data/out/articleUpdate-boucle-onderhouden-zo-blijft-je-bank-mooi.json` |
+| Eetkamerstoelen-artikel | af (Scandi, collecties erbij, showroomclaim verzacht); niet geplaatst | `data/out/articleUpdate-eetkamerstoelen-bij-een-ronde-tafel.json` |
+| Interieur-artikel | af ("binnen een paar dagen" weg); niet geplaatst | `data/out/articleUpdate-interieur-inrichten-na-een-verbouwing.json` |
+| Travertijn-artikel | af (Agano en echte travertijn uit het aanbod; keramiek in travertijnlook); niet geplaatst | `data/out/articleUpdate-travertijn-in-huis-onderhoud-en-combineren.json` |
+| Interieuradvies, Contact, Collecties, Inspiratie | af, live pagina's niet gewijzigd | zie onder |
+| Showroom, Over InHuys, Projecten, Herroepen | alleen hedge, links en lengte hersteld; feiten, foto's en formulier wachten op de eigenaar | – |
+
+**Klaar voor stille publicatie** (controle goed, body gelijk aan variabelenbestand):
+- Werkwijze · `gid://shopify/Page/185596346707` · check OK, `--controle` OK, teruggelezen body gelijk (tekens gelijk; Shopify zet alleen regeleinden in lijsten) · momentopname vóór: `data/snapshots/paginas-2026-12-03-voor.json`.
+
+**Klaar, nog te plaatsen op het concept** (controle goed, plaatsing door de gebruiker geweigerd; daarna stil te publiceren):
+- Veelgestelde vragen · `gid://shopify/Page/185596477779`
+- Bouclé · `gid://shopify/Article/617286107475`; Eetkamerstoelen · `.../617286140243`; Interieur · `.../617286173011`; Travertijn · `.../617286205779`
+- Momentopname vóór staat voor alle vijf in het bestand hierboven. Beeld voor de artikelen komt van D.
+
+**Klaar, wacht op akkoord voor een live pagina** (niet gewijzigd in Shopify):
+- Contact · `gid://shopify/Page/160458670419` · `data/out/pageUpdate-contact.json`
+- Interieuradvies · `gid://shopify/Page/160583745875` · `data/out/pageUpdate-interieuradvies.json`
+- Inspiratie · `gid://shopify/Page/160576635219` · `data/out/pageUpdate-inspiratie.json` (links naar `/blogs/trends/...`)
+- Collecties · `gid://shopify/Page/160578011475` · `data/out/pageUpdate-collecties.json` (herschreven naar het actieve assortiment)
+
+Open voor de hoofdsessie: de vijf gids van de vier live pagina's en herroepen staan niet in `data/ids.json`; `md_naar_pagina.py` kent ze vast ingebouwd. Blog hernoemen naar `inspiratie`: fase 4.
