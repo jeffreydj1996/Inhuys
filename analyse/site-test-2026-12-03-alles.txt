@@ -1,0 +1,80 @@
+SITE-TEST 2026-12-03 · voorvertoning thema 210233098579 · alle productpagina's
+Begin 2026-12-03T18:23:06; meettijd 8.0 minuten in 64 aanvragen; stand: ONVOLLEDIG (nog 1 pagina's of stroom te meten; draai opnieuw)
+Getoetst: 31 pagina's (31 metingen telefoon, 31 desktop), 0 extra interne links gecontroleerd, 0 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
+
+soort                    blokkerend     moet nog       bekend     aanvaard
+--------------------------------------------------------------------------
+console                           2            0           46            0
+cookiebanner                      0           31            0            0
+title-lengte                      0            2            0            0
+--------------------------------------------------------------------------
+totaal                            2           33           46            0
+
+Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
+
+====================================================================================================
+BLOKKEREND (2)
+====================================================================================================
+
+[console] 2 meldingen op 1 pagina's
+  - Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/
+      pagina's (1): /products/bank-londen-3-zits-ottoman-umber; apparaat: desktop
+  - Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ 
+      pagina's (1): /products/bank-londen-3-zits-ottoman-umber; apparaat: desktop
+
+====================================================================================================
+MOET NOG (33)
+====================================================================================================
+
+[cookiebanner] 31 meldingen op 31 pagina's
+  - de cookiebanner bedekt 53% van het scherm
+      pagina's (31): /, /blogs/trends, /cart, /collections, /pagina-bestaat-niet-h-test ...; apparaat: telefoon
+
+[title-lengte] 2 meldingen op 1 pagina's
+  - title 6 tekens: InHuys
+      pagina's (1): /; apparaat: desktop, telefoon
+
+====================================================================================================
+BEKEND (46)
+====================================================================================================
+
+[console] 46 meldingen op 23 pagina's
+  - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/
+      pagina's (23): /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+
+====================================================================================================
+STROMEN OP DE TELEFOON
+====================================================================================================
+
+GETOETSTE PAGINA'S
+  200  /  <- seed, home:kop
+  200  /blogs/trends  <- seed
+  200  /cart  <- seed, home:kop
+  200  /collections  <- seed, home:kop
+  404  /pagina-bestaat-niet-h-test  <- seed
+  200  /products/artboard  <- alles
+  200  /products/ballenbak  <- alles
+  200  /products/bank-amsterdam  <- bijzonder:uitvoeringen, alles
+  200  /products/bank-amsterdam-2-5-zits  <- alles
+  200  /products/bank-amsterdam-2-5-zits-ottoman  <- alles
+  200  /products/bank-amsterdam-4-zits-ottoman  <- alles
+  200  /products/bank-amsterdam-linksarmbank  <- alles
+  200  /products/bank-amsterdam-middendeel  <- alles
+  200  /products/bank-amsterdam-ottoman  <- alles
+  200  /products/bank-amsterdam-rechtsarmbank  <- alles
+  200  /products/bank-londen  <- alles
+  200  /products/bank-londen-3-zits-ottoman-umber  <- alles
+  200  /products/bank-londen-6-zits-ottoman  <- alles
+  200  /products/bank-londen-6-zits-tan  <- alles
+  200  /products/bank-londen-linkerarmdeel  <- alles
+  200  /products/bank-londen-middendeel  <- alles
+  200  /products/bank-londen-ottomaan  <- alles
+  200  /products/bank-londen-rechterarmdeel  <- alles
+  200  /products/bank-new-york  <- alles
+  200  /products/bank-new-york-4-zits-lounge-beige  <- alles
+  200  /products/bank-new-york-4-zits-lounge-coco  <- alles
+  200  /products/cloud-kitchen-barstoel-creme  <- bijzonder:kleur, alles
+  200  /products/flitsadvies  <- bijzonder:flitsadvies, alles
+  200  /products/luna-chair-mink-set-van-2  <- bijzonder:uitverkocht, alles
+  200  /products/salontafel-craft  <- bijzonder:maat, alles
+  200  /search?q=bank  <- seed

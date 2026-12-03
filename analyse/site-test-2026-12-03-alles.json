@@ -1,0 +1,756 @@
+{
+ "datum": "2026-12-03",
+ "modus": "voorvertoning",
+ "paginas": 31,
+ "tellingen": {
+  "cookiebanner": {
+   "moet nog": 31
+  },
+  "title-lengte": {
+   "moet nog": 2
+  },
+  "console": {
+   "bekend": 46,
+   "blokkerend": 2
+  }
+ },
+ "totaal": {
+  "moet nog": 33,
+  "bekend": 46,
+  "blokkerend": 2
+ },
+ "stromen": {},
+ "niet_getoetst": {},
+ "fouten": [
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/",
+   "apparaat": "telefoon",
+   "voorbeeld": "title 6 tekens: InHuys",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/",
+   "apparaat": "desktop",
+   "voorbeeld": "title 6 tekens: InHuys",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/collections",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/search?q=bank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/cart",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pagina-bestaat-niet-h-test",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-kitchen-barstoel-creme",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-kitchen-barstoel-creme",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-kitchen-barstoel-creme",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/salontafel-craft",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/salontafel-craft",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/salontafel-craft",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/luna-chair-mink-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/flitsadvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/flitsadvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/flitsadvies",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/artboard",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/ballenbak",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/ballenbak",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/ballenbak",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-3-zits-ottoman-umber",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-3-zits-ottoman-umber",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bank-londen-3-zits-ottoman-umber",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bank-londen-3-zits-ottoman-umber",
+   "apparaat": "desktop",
+   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-3-zits-ottoman-umber",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  }
+ ],
+ "paginaladingen": 64,
+ "meettijd_minuten": 8.0,
+ "onvolledig": true,
+ "getoetst": [
+  "/",
+  "/blogs/trends",
+  "/cart",
+  "/collections",
+  "/pagina-bestaat-niet-h-test",
+  "/products/artboard",
+  "/products/ballenbak",
+  "/products/bank-amsterdam",
+  "/products/bank-amsterdam-2-5-zits",
+  "/products/bank-amsterdam-2-5-zits-ottoman",
+  "/products/bank-amsterdam-4-zits-ottoman",
+  "/products/bank-amsterdam-linksarmbank",
+  "/products/bank-amsterdam-middendeel",
+  "/products/bank-amsterdam-ottoman",
+  "/products/bank-amsterdam-rechtsarmbank",
+  "/products/bank-londen",
+  "/products/bank-londen-3-zits-ottoman-umber",
+  "/products/bank-londen-6-zits-ottoman",
+  "/products/bank-londen-6-zits-tan",
+  "/products/bank-londen-linkerarmdeel",
+  "/products/bank-londen-middendeel",
+  "/products/bank-londen-ottomaan",
+  "/products/bank-londen-rechterarmdeel",
+  "/products/bank-new-york",
+  "/products/bank-new-york-4-zits-lounge-beige",
+  "/products/bank-new-york-4-zits-lounge-coco",
+  "/products/cloud-kitchen-barstoel-creme",
+  "/products/flitsadvies",
+  "/products/luna-chair-mink-set-van-2",
+  "/products/salontafel-craft",
+  "/search?q=bank"
+ ]
+}
