@@ -14,6 +14,7 @@ Uitvoer: analyse/orderchamp-ronde-<datum>.md en data/orderchamp/ronde-<datum>.js
   kandidaat_live   concept met onze inhoud, Orderchamp-koppeling, voorraad > 0, varianten gelijk aan ons bestand, geen SKU gedeeld met een live product
                    (vóór het live zetten nog: verifieer_overzetting.py gelijk en check_tekst.py zonder fout)
   wacht_op_voorraad concept met onze inhoud dat alleen op voorraad wacht
+  oud_concept_dubbel concept met onze inhoud dat een SKU deelt met een live product (geen kandidaat; alleen melden, de eigenaar kiest welke blijft)
   live_uitverkocht actief product zonder voorraad (ter info)
 Veiligheid: ontbreekt meer dan 10% van de bekende gids in de uitlezing, dan stopt het script (uitlezing onvolledig) en schrijft het niets."""
 import json, os, re, sys
@@ -95,7 +96,7 @@ def main():
                                "voorraad": voorraad(P[g]), "varianten": [(v["title"], v.get("sku"), v.get("price"), v.get("inventoryQuantity")) for v in var(P[g])], "reden": extra}
     gp = os.path.join(ROOT, "data", "orderchamp", "ronde-geen-pagina.json")
     GEEN = json.load(open(gp, encoding="utf-8")) if os.path.exists(gp) else {}
-    L = {k: [] for k in ("geen_pagina", "nieuw", "nieuw_dubbel", "gewijzigd", "verwijderd", "kandidaat_live", "kandidaat_onderling_dubbel", "wacht_op_voorraad", "live_uitverkocht")}
+    L = {k: [] for k in ("geen_pagina", "nieuw", "nieuw_dubbel", "gewijzigd", "verwijderd", "kandidaat_live", "kandidaat_onderling_dubbel", "wacht_op_voorraad", "oud_concept_dubbel", "live_uitverkocht")}
     for g, n in sorted(P.items(), key=lambda kv: kv[1]["handle"]):
         if g not in onze:
             if n["vendor"] not in DROPSHIP: continue
@@ -113,7 +114,8 @@ def main():
             continue
         if n["status"] != "DRAFT" or n["vendor"] not in DROPSHIP or h not in oc or h.endswith("-eigen") or md is None: continue
         dubbel_live = sorted({P[o]["handle"] for s in skus(n) for o in sku_live.get(s, set()) if o != g})
-        if dubbel_live: continue                                                    # een live product draagt deze SKU al
+        if dubbel_live:                                                             # een live product draagt deze SKU al: geen kandidaat, wel melden
+            L["oud_concept_dubbel"].append(rij(g, "SKU ook bij live " + ", ".join(dubbel_live))); continue
         if md != winkel(n): continue                                                # eerst de tekst bijwerken (staat onder gewijzigd)
         (L["kandidaat_live"] if voorraad(n) > 0 else L["wacht_op_voorraad"]).append(rij(g))
     # kandidaten die onderling een SKU delen zijn dubbelen van elkaar: geen van beide gaat live, de eigenaar kiest
@@ -129,6 +131,7 @@ def main():
     json.dump(L, open(os.path.join(oc_dir, f"ronde-{datum}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     kop = {"nieuw": "Nieuw: productpagina maken", "nieuw_dubbel": "Nieuw, maar dubbel (geen pagina)", "gewijzigd": "Gewijzigd: tekst en foto's bijwerken",
            "verwijderd": "Verwijderd in Shopify: opruimen", "kandidaat_live": "Kandidaat voor live (na tekstverificatie)", "kandidaat_onderling_dubbel": "Kandidaten die onderling een SKU delen (eigenaar kiest)", "wacht_op_voorraad": "Tekst klaar, wacht op voorraad",
+           "oud_concept_dubbel": "Concept met tekst, zelfde artikelnummer als een live product (eigenaar kiest)",
            "live_uitverkocht": "Live en uitverkocht (ter info)", "geen_pagina": "Geen eigen pagina zolang er geen voorraad is (data/orderchamp/ronde-geen-pagina.json)"}
     R = [f"# Orderchamp-ronde · {datum}", "", f"Uitlezing: `{os.path.relpath(pad, ROOT)}` ({len(P)} producten, {len(actief)} actief). Regel 2g in CLAUDE.md.", ""]
     R += ["| Lijst | Aantal |", "|---|---|"] + [f"| {kop[k]} | {len(L[k])} |" for k in kop] + [""]

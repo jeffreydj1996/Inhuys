@@ -1900,6 +1900,501 @@
    "reden": ""
   }
  ],
+ "oud_concept_dubbel": [
+  {
+   "gid": "gid://shopify/Product/10447101821267",
+   "handle": "bank-londen-3-zits-ottoman-tan",
+   "titel": "Bank Londen · 3-zits met ottoman, tan",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353296",
+     "4500.00",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live bank-londen-3-zits-ottoman-umber"
+  },
+  {
+   "gid": "gid://shopify/Product/10447101886803",
+   "handle": "bank-londen-6-zits-umber",
+   "titel": "Bank Londen · 6-zits, umber",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353299",
+     "4740.00",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live bank-londen-6-zits-tan"
+  },
+  {
+   "gid": "gid://shopify/Product/10447092449619",
+   "handle": "bank-new-york-2-5-zits-lounge-coco",
+   "titel": "Bank New York · 2,5-zits met lounge rechts, coco",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 11,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285934",
+     "2980.00",
+     11
+    ]
+   ],
+   "reden": "SKU ook bij live bank-new-york"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555113299",
+   "handle": "barkruk-japandi",
+   "titel": "Japandi barkruk in okura",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353231",
+     "279.95",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live barkruk-japandi-tan-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447098380627",
+   "handle": "boogstoel-karamel-set-van-2",
+   "titel": "Boog eetkamerstoel · karamel, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 3,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353094",
+     "319.80",
+     3
+    ]
+   ],
+   "reden": "SKU ook bij live boogstoelcreme-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090188627",
+   "handle": "draaistoel-pebble-beige",
+   "titel": "Pebble draaistoel · beige, per stuk",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353005",
+     "359.90",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live draaistoel-pebble"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090516307",
+   "handle": "draaistoel-storm-coco",
+   "titel": "Storm draaistoel · coco",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285737",
+     "299.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live draaistoel-storm"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099658579",
+   "handle": "eetkamerstoel-avena-karamel-set-van-2",
+   "titel": "Avena eetkamerstoel · karamel, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 158,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353224",
+     "439.80",
+     158
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-avena-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099822419",
+   "handle": "eetkamerstoel-avena-mink-set-van-2",
+   "titel": "Avena eetkamerstoel · mink, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353223",
+     "439.80",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-avena-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099298131",
+   "handle": "eetkamerstoel-edo-set-van-2",
+   "titel": "EDO eetkamerstoel met armleuningen in zwart, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353114",
+     "599.80",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-edo-reddish-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555277139",
+   "handle": "eetkamerstoel-fuji-umber",
+   "titel": "Fuji eetkamerstoel · umber",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353312",
+     "249.95",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-fuji"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099953491",
+   "handle": "eetkamerstoel-nox-set-van-2",
+   "titel": "Nox eetkamerstoel in tan, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353221",
+     "519.80",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-nox-umber-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555178835",
+   "handle": "eetkamerstoel-osaka-okura",
+   "titel": "Osaka eetkamerstoel · okura",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 121,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353305",
+     "229.95",
+     121
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-osaka"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555211603",
+   "handle": "eetkamerstoel-osaka-umber",
+   "titel": "Osaka eetkamerstoel · umber",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353309",
+     "229.95",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-osaka"
+  },
+  {
+   "gid": "gid://shopify/Product/10447090549075",
+   "handle": "eetkamerstoel-rainbow-set-van-2",
+   "titel": "Rainbow eetkamerstoel in zandwit, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285667",
+     "439.80",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-rainbow-coco-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089434963",
+   "handle": "eetkamerstoel-rock-bruin-set-van-2",
+   "titel": "Rock eetkamerstoel · bruin, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 163,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285449",
+     "479.80",
+     163
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-rock-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447098478931",
+   "handle": "eetkamerstoel-rock-creme-set-van-2",
+   "titel": "Rock eetkamerstoel · crème, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353085",
+     "479.80",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-rock-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447098511699",
+   "handle": "eetkamerstoel-rock-karamel-set-van-2",
+   "titel": "Rock eetkamerstoel · karamel, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353087",
+     "479.80",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-rock-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089467731",
+   "handle": "eetkamerstoel-rock-taupe-set-van-2",
+   "titel": "Rock eetkamerstoel · taupe, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 100,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285451",
+     "479.80",
+     100
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-rock-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/11031555146067",
+   "handle": "eetkamerstoel-sake-umber",
+   "titel": "Sake eetkamerstoel · umber",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 260,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353303",
+     "249.95",
+     260
+    ]
+   ],
+   "reden": "SKU ook bij live eetkamerstoel-sake"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099593043",
+   "handle": "eetkamerstoel-scandi-okura-set-van-2",
+   "titel": "Scandi eetkamerstoel · okura, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 172,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353217",
+     "379.80",
+     172
+    ]
+   ],
+   "reden": "SKU ook bij live scandi-stoel-tan-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447100182867",
+   "handle": "eetkamerstoel-scandi-umber-set-van-2",
+   "titel": "Scandi eetkamerstoel · umber, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353218",
+     "379.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live scandi-stoel-tan-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447098642771",
+   "handle": "eetkamerstoel-whale-retro-set-van-2",
+   "titel": "Whale Retro eetkamerstoel met armleuningen, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353088",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live whale-stoel-coco-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447097528659",
+   "handle": "lantaarn-raffles-s",
+   "titel": "Raffles lantaarn van rotan, maat S",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 28,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285785",
+     "99.90",
+     28
+    ]
+   ],
+   "reden": "SKU ook bij live lantaarn-raffles"
+  },
+  {
+   "gid": "gid://shopify/Product/10447099035987",
+   "handle": "luna-stoel-caramel-set-van-2",
+   "titel": "Luna eetkamerstoel in karamel, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353109",
+     "419.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live luna-stoelcreme-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447102280019",
+   "handle": "schelpenketting-a2-1",
+   "titel": "A2.1 schelpenketting in beige",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 41,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285804",
+     "49.90",
+     41
+    ]
+   ],
+   "reden": "SKU ook bij live schelpenketting-h1"
+  },
+  {
+   "gid": "gid://shopify/Product/10447089762643",
+   "handle": "whale-stoel-beige-set-van-2",
+   "titel": "Whale eetkamerstoel · beige, set van 2",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871917285669",
+     "479.80",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live whale-stoel-coco-set-van-2"
+  },
+  {
+   "gid": "gid://shopify/Product/10447098610003",
+   "handle": "wolkenbar-stoel-karamel",
+   "titel": "Cloud barkruk · karamel, met rugleuning",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353090",
+     "299.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live cloud-barstoel-creme"
+  },
+  {
+   "gid": "gid://shopify/Product/10624276955475",
+   "handle": "wolkenkeukenbar-stoel-karamel",
+   "titel": "Cloud keukenbarkruk · karamel, met rugleuning",
+   "status": "DRAFT",
+   "merk": "Pole To Pole",
+   "voorraad": 0,
+   "varianten": [
+    [
+     "Default Title",
+     "871974353089",
+     "279.90",
+     0
+    ]
+   ],
+   "reden": "SKU ook bij live cloud-kitchen-barstoel-creme"
+  }
+ ],
  "live_uitverkocht": [
   {
    "gid": "gid://shopify/Product/10388935672147",

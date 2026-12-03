@@ -11,6 +11,7 @@ Uitlezing: `data/orderchamp/media-2026-12-01.json` (331 producten, 176 actief). 
 | Kandidaat voor live (na tekstverificatie) | 0 |
 | Kandidaten die onderling een SKU delen (eigenaar kiest) | 2 |
 | Tekst klaar, wacht op voorraad | 36 |
+| Concept met tekst, zelfde artikelnummer als een live product (eigenaar kiest) | 29 |
 | Live en uitverkocht (ter info) | 2 |
 | Geen eigen pagina zolang er geen voorraad is (data/orderchamp/ronde-geen-pagina.json) | 32 |
 
@@ -105,6 +106,40 @@ Uitlezing: `data/orderchamp/media-2026-12-01.json` (331 producten, 176 actief). 
 | `schelpenketting-j36` | DRAFT | 0 | 1 |  | https://admin.shopify.com/store/in-huys/products/10447103230291 |
 | `schelpenketting-j62` | DRAFT | 0 | 1 |  | https://admin.shopify.com/store/in-huys/products/10447103295827 |
 | `wanddecoratie-juju-rasta` | DRAFT | 0 | 1 |  | https://admin.shopify.com/store/in-huys/products/10447096185171 |
+
+## Concept met tekst, zelfde artikelnummer als een live product (eigenaar kiest)
+
+| Handle | Status | Voorraad | Varianten | Opmerking | Beheer |
+|---|---|---|---|---|---|
+| `bank-londen-3-zits-ottoman-tan` | DRAFT | 0 | 1 | SKU ook bij live bank-londen-3-zits-ottoman-umber | https://admin.shopify.com/store/in-huys/products/10447101821267 |
+| `bank-londen-6-zits-umber` | DRAFT | 100 | 1 | SKU ook bij live bank-londen-6-zits-tan | https://admin.shopify.com/store/in-huys/products/10447101886803 |
+| `bank-new-york-2-5-zits-lounge-coco` | DRAFT | 11 | 1 | SKU ook bij live bank-new-york | https://admin.shopify.com/store/in-huys/products/10447092449619 |
+| `barkruk-japandi` | DRAFT | 0 | 1 | SKU ook bij live barkruk-japandi-tan-set-van-2 | https://admin.shopify.com/store/in-huys/products/11031555113299 |
+| `boogstoel-karamel-set-van-2` | DRAFT | 3 | 1 | SKU ook bij live boogstoelcreme-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447098380627 |
+| `draaistoel-pebble-beige` | DRAFT | 100 | 1 | SKU ook bij live draaistoel-pebble | https://admin.shopify.com/store/in-huys/products/10447090188627 |
+| `draaistoel-storm-coco` | DRAFT | 0 | 1 | SKU ook bij live draaistoel-storm | https://admin.shopify.com/store/in-huys/products/10447090516307 |
+| `eetkamerstoel-avena-karamel-set-van-2` | DRAFT | 158 | 1 | SKU ook bij live eetkamerstoel-avena-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447099658579 |
+| `eetkamerstoel-avena-mink-set-van-2` | DRAFT | 100 | 1 | SKU ook bij live eetkamerstoel-avena-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447099822419 |
+| `eetkamerstoel-edo-set-van-2` | DRAFT | 100 | 1 | SKU ook bij live eetkamerstoel-edo-reddish-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447099298131 |
+| `eetkamerstoel-fuji-umber` | DRAFT | 0 | 1 | SKU ook bij live eetkamerstoel-fuji | https://admin.shopify.com/store/in-huys/products/11031555277139 |
+| `eetkamerstoel-nox-set-van-2` | DRAFT | 100 | 1 | SKU ook bij live eetkamerstoel-nox-umber-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447099953491 |
+| `eetkamerstoel-osaka-okura` | DRAFT | 121 | 1 | SKU ook bij live eetkamerstoel-osaka | https://admin.shopify.com/store/in-huys/products/11031555178835 |
+| `eetkamerstoel-osaka-umber` | DRAFT | 0 | 1 | SKU ook bij live eetkamerstoel-osaka | https://admin.shopify.com/store/in-huys/products/11031555211603 |
+| `eetkamerstoel-rainbow-set-van-2` | DRAFT | 100 | 1 | SKU ook bij live eetkamerstoel-rainbow-coco-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447090549075 |
+| `eetkamerstoel-rock-bruin-set-van-2` | DRAFT | 163 | 1 | SKU ook bij live eetkamerstoel-rock-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447089434963 |
+| `eetkamerstoel-rock-creme-set-van-2` | DRAFT | 100 | 1 | SKU ook bij live eetkamerstoel-rock-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447098478931 |
+| `eetkamerstoel-rock-karamel-set-van-2` | DRAFT | 100 | 1 | SKU ook bij live eetkamerstoel-rock-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447098511699 |
+| `eetkamerstoel-rock-taupe-set-van-2` | DRAFT | 100 | 1 | SKU ook bij live eetkamerstoel-rock-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447089467731 |
+| `eetkamerstoel-sake-umber` | DRAFT | 260 | 1 | SKU ook bij live eetkamerstoel-sake | https://admin.shopify.com/store/in-huys/products/11031555146067 |
+| `eetkamerstoel-scandi-okura-set-van-2` | DRAFT | 172 | 1 | SKU ook bij live scandi-stoel-tan-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447099593043 |
+| `eetkamerstoel-scandi-umber-set-van-2` | DRAFT | 0 | 1 | SKU ook bij live scandi-stoel-tan-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447100182867 |
+| `eetkamerstoel-whale-retro-set-van-2` | DRAFT | 0 | 1 | SKU ook bij live whale-stoel-coco-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447098642771 |
+| `lantaarn-raffles-s` | DRAFT | 28 | 1 | SKU ook bij live lantaarn-raffles | https://admin.shopify.com/store/in-huys/products/10447097528659 |
+| `luna-stoel-caramel-set-van-2` | DRAFT | 0 | 1 | SKU ook bij live luna-stoelcreme-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447099035987 |
+| `schelpenketting-a2-1` | DRAFT | 41 | 1 | SKU ook bij live schelpenketting-h1 | https://admin.shopify.com/store/in-huys/products/10447102280019 |
+| `whale-stoel-beige-set-van-2` | DRAFT | 0 | 1 | SKU ook bij live whale-stoel-coco-set-van-2 | https://admin.shopify.com/store/in-huys/products/10447089762643 |
+| `wolkenbar-stoel-karamel` | DRAFT | 0 | 1 | SKU ook bij live cloud-barstoel-creme | https://admin.shopify.com/store/in-huys/products/10447098610003 |
+| `wolkenkeukenbar-stoel-karamel` | DRAFT | 0 | 1 | SKU ook bij live cloud-kitchen-barstoel-creme | https://admin.shopify.com/store/in-huys/products/10624276955475 |
 
 ## Live en uitverkocht (ter info)
 

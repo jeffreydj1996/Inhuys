@@ -303,6 +303,8 @@ Alle modellen die op 30 november klaarstonden zijn verwerkt (besluit eigenaar: a
 | Dubbel met een live product (geen pagina) | 39 |
 | Wacht op een keuze van de eigenaar (`krab-l`, `krab-messing`: zelfde artikelnummer) | 2 |
 
+Toelichting bij de 32: `data/orderchamp/ronde-geen-pagina.json` telt 33 regels. Het script toont 32, omdat één daarvan (`bank-new-york-4-zits-rechter-lounge-sand-boucle`) een artikelnummer deelt met `bank-new-york-eigen` en daarom onder "Nieuw, maar dubbel" valt (in de 39); 32 is dus het juiste aantal in deze tabel.
+
 Live gezet, per onderdeel (elk onder regel 2g: voorraad, tekst byte-voor-byte gelijk, geen gedeeld artikelnummer, `check_tekst.py` goed; status ACTIVE en 5 kanalen teruggelezen):
 
 | Onderdeel | Modellen | Live | Blijft concept met tekst |

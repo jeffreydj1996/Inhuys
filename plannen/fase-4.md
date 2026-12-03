@@ -1,5 +1,7 @@
 # Faseplan 4 · go-live en nazorg
 
+**Stand 3 december 2026:** 176 producten staan live (`live_actief` in `data/ids.json`). Fase 4 start pas na "site compleet" (`plannen/site-compleet/plan.md`). Stap 0 is gedaan. Stap 1 en 2 (collecties, pagina's, artikelen) lopen vooruit als stille publicatie onder regel 2h, zodra een stuk af is. De getallen in sectie 2 en 4 zijn van 23 november; alleen de aantoonbaar foute zijn bijgewerkt.
+
 Bijgewerkt 30 november 2026: Maatwerk uit het concept-menu; kleurnamen vertaald via het thema; H1 blijft; redirects aangepast op 23 november (34 doelen, controle schoon); bouclé-artikel gecorrigeerd; concepten met tekst gaan live zodra ze voorraad hebben (regel 2g), besluit 5 vervalt; de stappen voor de eigenaar staan in `plannen/stappen-eigenaar.md`.
 
 Status: **concept, wacht op akkoord van de eigenaar**. Opgesteld 19 november 2026 door de hoofdsessie na afronding van fase 3. Niets uit dit plan is uitgevoerd; elke stap hieronder vraagt zijn expliciete akkoord en `INHUYS_GOLIVE=1` of een nieuwe opening in `tools/guard_shopify.py`.
@@ -10,10 +12,10 @@ Alle voorbereide inhoud gaat in één gecontroleerde omschakeling naar de bezoek
 
 ## 2. Wat al live staat of live mag
 
-- 26 Orderchamp-producten zijn actief (21 Pole To Pole, 5 Jupiduu); 19 daarvan dragen onze tekst (`live_tekst`). Flitsadvies (dienst) is het zevenentwintigste actieve product.
+- 26 Orderchamp-producten waren actief op 23 november (21 Pole To Pole, 5 Jupiduu; op 3 december staan 176 producten live); 19 daarvan dragen onze tekst (`live_tekst`). Flitsadvies (dienst) is het zevenentwintigste actieve product.
 - 56 concepten met onze tekst, voorraad en zonder dubbel mogen volgens `analyse/12-voorstel-live-zetten.md` actief (lijst `naar_live` in `data/ids.json`; de guard staat `productUpdate` met id en `status: ACTIVE` plus `publishablePublish` voor deze gids al toe).
 - 6 actieve dubbelen gaan naar concept (`live_naar_concept` is leeg en wordt voor deze zes gevuld).
-- Na deze stap: 76 actieve Orderchamp-producten plus Flitsadvies.
+- Na deze stap: 76 actieve Orderchamp-producten plus Flitsadvies (stand 23 november; op 3 december 176 actieve producten in totaal).
 - Controles vooraf: `analyse/13-redirects-controle.md` (redirects), `analyse/14-collecties-controle.md` (collecties), `analyse/11-dubbele-producten.md` (dubbelen).
 
 ## 3. De omschakeling in volgorde
@@ -71,7 +73,7 @@ Volgorde met reden: eerst de inhoud die niemand tot nu toe ziet, dan de URL-wijz
 3. **Krab met gedeelde SKU** (`krab-messing` en `krab-l`): eerst in Orderchamp nakijken; het product blijft tot die tijd concept en de twee regels in `redirects.csv` wijzen naar een concept.
 4. **Prijsverschillen per variant** tussen Orderchamp en de oude winkelprijzen: de concepten houden de Orderchamp-prijs (regel 2); bevestig dat die prijzen bij go-live gelden.
 5. ~~Tien concepten met tekst zonder voorraad~~ Vervallen (30 november): concepten met onze tekst gaan live zodra ze voorraad hebben, volgens regel 2g en de wekelijkse `/orderchamp-ronde`; zonder voorraad blijven ze concept. Redirects wijzen naar een live doel of de collectie.
-6. **13 live producten zonder voorraad** (Cloud crème, karamel en beide Safiya, vier Breeze, Cloud barkruk karamel twee keer, Luna karamel en mink): actief laten (zichtbaar met de status uitverkocht) of naar concept. Breeze heeft de meeste vertoningen.
+6. **9 live producten zonder voorraad** (stand 3 december; drie Breeze, twee Safiya, Luna mink, Artboard, Cloud karamel set van 2 en Flitsadvies, een dienst): actief laten (zichtbaar met de status uitverkocht) of naar concept. Breeze heeft de meeste vertoningen.
 7. **Oude eigen concepten** uit fase 2 (18, zie `analyse/11`): blijven concept of worden verwijderd; verwijderen vraagt zijn akkoord per product.
 8. **Dunne collecties**: Fauteuils (1), Windlichten (2), Decoratie (2, of 11 met de kettingen) en Maatwerk (0), zie `analyse/14`. Publiceren of wachten.
 9. **Flitsadvies** blijft actief; **marmer waxinelichthouder, Agano vaas en boekhouder** staan op concept; hun redirects wijzen naar concepten.

@@ -1,4 +1,4 @@
-# Stappen voor de eigenaar · stand 2 december 2026
+# Stappen voor de eigenaar · stand 3 december 2026
 
 Wat alleen jij kunt doen voordat de werkversie live kan. In deze volgorde; bij elke stap staat waar het in Shopify zit en wat er klaarligt.
 Details: `analyse/20-open-punten-2026-11-23.md`, `plannen/fase-4.md` (draaiboek in sectie 7).
@@ -34,7 +34,7 @@ Instellingen > Verzending en bezorging > Algemeen profiel: alleen Nederland; zon
 
 ## 4 · Cookiebanner
 
-Instellingen > Klantprivacy > Cookiebanner: de tekst inkorten tot één of twee zinnen. Op de telefoon beslaat de banner nu 68 % van het scherm.
+Instellingen > Klantprivacy > Cookiebanner: de tekst inkorten tot één of twee zinnen. Op de telefoon beslaat de banner nu 53 % van het scherm (meting 3 december).
 
 ## 5 · Herroepknop
 
@@ -54,7 +54,7 @@ De werkversie vertaalt de namen (Omber → Umber, room → Crème). De checkout,
 
 ## 9 · Besluiten uit fase 4
 
-- 2 live producten zijn uitverkocht (Artboard, Cloud karamel set van 2; stand 1 december): live laten met "uitverkocht", of naar concept?
+- 9 live producten hebben geen voorraad (stand 1 december, uitlezing `data/orderchamp/media-2026-12-01.json`): zes zijn dubbelen zonder eigen tekst (drie Breeze-stoelen, twee Safiya, Luna mink); daarnaast Artboard, Cloud karamel set van 2 en Flitsadvies (een dienst). Live laten met "uitverkocht", of naar concept?
 - Dunne collecties (Windlichten en kaarsenhouders heeft 2 producten): publiceren of wachten?
 - Garantie (alleen wettelijk) en de levertijd per merk.
 - Raffles: maat S (€ 129,95) is in Orderchamp duurder dan L (€ 119,95). Klopt dat?
@@ -62,7 +62,7 @@ De werkversie vertaalt de namen (Omber → Umber, room → Crème). De checkout,
 
 ## 10 · Akkoord op fase 4 (publicatie)
 
-Zeg "akkoord fase 4". Dan volgt per stap van het draaiboek (collecties, pagina's en artikelen, handles en redirects, menu's, thema) een opening in de beveiliging, met een momentopname vóór en na. Daarna: sitemap opnieuw indienen in Search Console.
+Fase 4 volgt pas als de site compleet is: twee schone testruns en een eigen rondgang op de telefoon (`plannen/site-compleet/plan.md`). Pagina's, collecties, artikelen en beleid worden vooraf stil gepubliceerd zodra ze af zijn (regel 2h). Zeg daarna "akkoord fase 4". Dan volgt per stap van het draaiboek (collecties, pagina's en artikelen, handles en redirects, menu's, thema) een opening in de beveiliging, met een momentopname vóór en na. Daarna: sitemap opnieuw indienen in Search Console.
 
 ## 11 · Punten uit de Orderchamp-ronde (30 november tot 2 december)
 
@@ -75,6 +75,15 @@ Er staan nu 176 producten live (was 77). Deze punten kunnen alleen in Orderchamp
 - **Eettafel Danish:** Onyx € 2989,95 en Travertine € 2239,95 bij hetzelfde ontwerp en dezelfde maten. Klopt dat?
 - **Maten zonder eigen foto:** bij Raffia Resort, Pebble, Uiengras pampas, Lume Ridge, Tierra Gloed en Raffles XL wisselt de foto niet mee met de gekozen maat, omdat Orderchamp geen foto per maat levert.
 - **36 concepten wachten op voorraad:** de tekst staat erop; ze gaan vanzelf live in de zondagse ronde zodra Orderchamp voorraad meldt.
+
+## 12 · Site compleet (plan van 3 december)
+
+Wat volgens `plannen/site-compleet/plan.md` op jou wacht en nog niet in de punten 1 tot 11 staat. De stand per spoor staat op `plannen/site-compleet/bord.md`.
+
+- **Eigen foto's** voor Projecten, Showroom en Over InHuys. Zonder eigen beeld blijven deze pagina's leeg.
+- **Filters aanzetten** in de app Search & Discovery. De klikroute volgt van ons.
+- **Cookiebanner:** op de telefoon bedekt de banner 53 % van het scherm (zie punt 4, daar staat dezelfde meting).
+- **Merkenband in het huidige thema:** die linkt naar twee collecties die niet bestaan (`jesper-home`, `mooisa`). Dat verdwijnt met het nieuwe thema; je hoeft niets te doen.
 
 ## Loopt vanzelf
 
