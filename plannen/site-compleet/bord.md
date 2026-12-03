@@ -8,6 +8,11 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 
 ## Vragen
 (spoor → spoor · vraag · stand)
+- E → A · Definitieve collectie-handles voor `collecties.md` (Verlichting, Kunstplanten?) en akkoord op de linkmatrix in E-inhoud §1 (minstens drie links per pagina); `Projecten` uit het werkversie-menu tot er een project is; blog `trends` hernoemen naar `inspiratie`? · open
+- E → D · Beeldverzoeken: hero's voor werkwijze, interieuradvies, inspiratie; vier artikelbeelden (productbeelden, één Stock-voorstel voor "inrichten na verbouwing"); eigen foto's van de eigenaar voor showroom, over-inhuys, projecten, contact · open
+- E → C · Sjabloon `page.herroepen` met Shopify Forms-blok; beeldplek op pagina's zonder beeld; footer-service met links naar retour-, verzend- en voorwaardenbeleid zodra die bestaan · open
+- E → F · FAQPage-markup voor veelgestelde-vragen (vragen als h3), Article-markup, SEO-titel op contact, collecties, interieuradvies, herroepen; redirectregels voor demo-artikel, `woontips-1`, `/blogs/nieuws`, `/blogs/woontips` · open
+- E → hoofdsessie · Opening voor de vier live pagina's; blogbesluit; `tools/md_naar_pagina.py`; vijf gids in `ids.json`; `check_tekst.py` uitzondering voor beleid en "ongeveer" vangen · open
 
 ## Stap 0
 - 3 dec · Regel 2h staat in `tools/guard_shopify.py` (57 van 57 tests). Lijsten `stil_publiceren` en `stil_beleid` in `data/ids.json` vult alleen de hoofdsessie.
@@ -25,6 +30,15 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 ## D · Beeld en iconen
 
 ## E · Inhoud en pagina's
+- 3 dec · Werklijst klaar: `plannen/site-compleet/E-inhoud.md` (alleen gelezen, niets gewijzigd). Body-vergelijking per zin, niet byte voor byte.
+- Vier pagina's staan al LIVE met oude tekst: contact (leeg), collecties ("lijst met collecties"), interieuradvies (u-vorm), inspiratie. Wijzigen vraagt een opening (eigenaarsvraag 1).
+- Alle tien pagina's en alle artikelen bekend; `ids.json` mist vijf pagina-gids (herroepen, contact, inspiratie, collecties, interieuradvies).
+- Plaatshouders: projecten (3 projectblokken) en herroepen (formulier). Beide wachten op de eigenaar; Projecten uit het menu tot er een project is.
+- Zonder eigenaar af, klein: werkwijze, veelgestelde-vragen, interieuradvies, contact, collecties, inspiratie, vier artikelen (beeld van D nodig), Flitsadvies voorbereiden.
+- Wacht op eigenaar: showroom (feiten), over-inhuys (goedkeuring Sylvana), projecten, herroepen, drie beleidsteksten (10 velden). Retourbeleid is volledig en kan stil via 2h (herstelt de 404 op elke productpagina).
+- Fout gevonden: `inspiratie.md` linkt naar `/blogs/inspiratie/...`, die blog bestaat niet (artikelen staan in `trends`). Blogbesluit nodig (E-inhoud §8, voorstel hernoemen).
+- Hedge-woord "ongeveer" in showroom, werkwijze, veelgestelde-vragen: schrijver haalt weg. Er is geen md-naar-pagina-omzetter (voorstel `tools/md_naar_pagina.py`, hoofdsessie).
+- Artikelfouten: travertijnartikel noemt de Agano-vaas (concept); interieurartikel belooft een opzet "binnen een paar dagen" (past niet bij Flitsadvies).
 
 ## F · SEO en techniek
 
