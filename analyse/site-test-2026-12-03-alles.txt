@@ -1,23 +1,22 @@
 SITE-TEST 2026-12-03 · voorvertoning thema 210233098579 · alle productpagina's
-Begin 2026-12-03T18:23:06; meettijd 73.2 minuten in 575 aanvragen; stand: KLAAR
-Getoetst: 224 pagina's (224 metingen telefoon, 224 desktop), 0 extra interne links gecontroleerd, 3 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
+Begin 2026-12-03T20:21:48; meettijd 60.7 minuten in 479 aanvragen; stand: KLAAR
+Getoetst: 224 pagina's (224 metingen telefoon, 224 desktop), 0 extra interne links gecontroleerd (van 228 gevonden interne links zijn 223 zelf als pagina gemeten), 3 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
 
 soort                    blokkerend     moet nog       bekend     aanvaard
 --------------------------------------------------------------------------
 cookiebanner                      0          224            0            0
 title-lengte                      0            6            0            0
-tikdoel                           0            5            0            0
 stroom-filter                     0            2            0            0
 stroom-koop                       0            1            0            0
 404-link                          0            0            0           30
 console                           0            0          334            0
 --------------------------------------------------------------------------
-totaal                            0          238          334           30
+totaal                            0          233          334           30
 
 Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
 
 ====================================================================================================
-MOET NOG (238)
+MOET NOG (233)
 ====================================================================================================
 
 [cookiebanner] 224 meldingen op 224 pagina's
@@ -33,10 +32,6 @@ MOET NOG (238)
 [stroom-koop] 1 meldingen op 1 pagina's
   - cookiebanner bedekt de koopknop niet: de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek
       pagina's (1): stroom koop; apparaat: telefoon
-
-[tikdoel] 5 meldingen op 5 pagina's
-  - 4 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40
-      pagina's (5): /products/bistrotafel-vierkant, /products/eetkamerstoel-art-deco, /products/eetkamerstoel-japandi, /products/eettafel-danish, /products/wandhaak-messing; apparaat: telefoon
 
 [title-lengte] 6 meldingen op 3 pagina's
   - title 6 tekens: InHuys
@@ -61,18 +56,18 @@ AANVAARD (30)
 [404-link] 30 meldingen op 9 pagina's
   - pagina geeft status 404
       pagina's (6): /pages/herroepen, /pages/over-inhuys, /pages/projecten, /pages/showroom, /pages/veelgestelde-vragen ...; apparaat: desktop, telefoon; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+  - link /policies/refund-policy geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna beleid plaatsen
   - link /pages/herroepen geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: herroepformulier in Shopify Forms
   - link /pages/projecten geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: foto's van een project
-  - link /policies/refund-policy geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna beleid plaatsen
-  - link /pages/veelgestelde-vragen geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna stil publiceren
-  - link /pages/showroom geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
   - link /pages/over-inhuys geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: portretfoto, daarna stil publiceren
+  - link /pages/showroom geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+  - link /pages/veelgestelde-vragen geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna stil publiceren
 
 ====================================================================================================
 STROMEN OP DE TELEFOON
@@ -95,14 +90,14 @@ STROMEN OP DE TELEFOON
   ok   lade: tikdoelen minstens 44 px: 
   ok   aantal in de lade verhogen: [2, [2]]
   ok   aantal in de lade verlagen: [1, [1]]
-  ok   blok 'Maak het compleet' in de lade: [21, True]
+  ok   blok 'Maak het compleet' in de lade: [24, True]
   ok   suggestie toevoegen: [1, [1]] naar [2, [1, 1]]
   ok   winkelwagenpagina toont het product: status 200, 40 regels
   ok   knop naar de checkout aanwezig: 1 knop(pen): AFREKENEN
 
 [filter]
   ok   collectie openen: /collections/stoelen status 200
-  ok   filterlade opent: koppen: ['Filters', 'Prijs', 'Van', 'Op voorraad', 'Op voorraad', 'Toon 34 producten']
+  ok   filterlade opent: koppen: ['Filters', 'Prijs', 'Van', 'Beschikbaarheid', 'Op voorraad', 'Toon 34 producten']
   FOUT filter Kleur aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
   FOUT filter Materiaal aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
   ok   filterwaarden om te kiezen: 4 keuzevakjes, 1 zichtbaar; gekozen: Op voorraad (27)

@@ -89,3 +89,55 @@ Blokkerend: 0 na herhaling. Nieuw zichtbaar probleem tegenover run 1: ja, drie (
 
 ### Alleen de eigenaar
 Cookiebanner (Instellingen > Klantprivacy), filters Kleur en Materiaal aanzetten in Search & Discovery, homepagetitel in Voorkeuren, de zes aanvaarde 404's (pagina's en beleid publiceren), en het live thema (kaart 1:1 en het nieuwe thema in fase 4).
+
+## Derde run (thema-kopie, alle actieve productpagina's, na ronde 5) · `analyse/site-test-2026-12-03-alles.txt`
+Uitkomst van run 2 bewaard in `analyse/site-test-2026-12-03-run2.txt` en `-run2.json`; de eerste doorloop van deze run (vóór herhaling) staat in `analyse/site-test-2026-12-03-run3-eerste-doorloop.txt`. Gedraaid met `--nieuw --alles --budget 500`, daarna negen aanroepen `--alles --budget 500` en één keer `--alles --herhaal`. Meettijd 61 minuten, 479 aanvragen (run 2: 72 minuten, 575).
+224 pagina's op telefoon en desktop, 3 stromen, 0 niet getoetst.
+| soort | run 2 | run 3 | opmerking |
+|---|---|---|---|
+| blokkerend, eerste doorloop | 168 (429) | 14 | alleen Shop Pay op desktop (`frame-ancestors`, 403 `chrome-error`) op 7 pagina's; 0 meldingen over 429 of JSON |
+| blokkerend, na herhaling | 0 (na vijf herhalingen) | 0 (na één herhaling) | |
+| cookiebanner | 224 | 224 | elke pagina; eigenaar |
+| tikdoel | 5 | 0 | kleurlabel nu 44 px |
+| overloop, alt, kaartbeeld, koppen, meta, meta-lengte, contrast | 0 | 0 | blijft schoon |
+| title-lengte | 6 | 6 | homepage "InHuys" en twee Safiya-titels; eigenaar/F |
+| stroom-filter | 2 | 2 | Kleur en Materiaal niet aan; eigenaar |
+| stroom-koop | 1 | 1 | cookiebanner over "In winkelwagen" bij het eerste bezoek; eigenaar |
+| console bekend (monorail) | 334 | 334 | gelijk |
+| 404 aanvaard | 30 | 30 | gelijk |
+Nieuw tegenover run 2: geen nieuwe soort in het script. De 429-fout is weg: het kaartscript haalt `/products/<handle>.js` nog één keer op en vangt een 429 af.
+
+Wijziging aan `tools/site_test.py` (alleen verslagregel): de regel "extra interne links gecontroleerd" meldt nu ook hoeveel interne links zijn gevonden en hoeveel daarvan zelf als pagina zijn gemeten. Met `--alles` waren van 228 gevonden links 223 al een gemeten pagina; de 5 andere zijn `/search?q=...` (bewust overgeslagen), dus de dekking was al volledig en "0 extra" was geen gat. De metingen zelf zijn niet veranderd.
+
+### Bevindingen van run 2 nagelopen (afdrukken `analyse/schermafdrukken/2026-12-03/h-r3-*.png`, telefoon 390 op 2x)
+1. Cookiebanner 53%: niet weg (eigenaar).
+2. Filterlade: "Op voorraad" staat nu één keer (als vakje onder "Beschikbaarheid"): weg. Kleur en Materiaal ontbreken nog (eigenaar).
+3. Kleurkeuze `bistrotafel-vierkant`: twee ronde knoppen met tint (grijs en zand), label "Kleur: Marmer": weg. `eetkamerstoel-art-deco` toont vier tinten en "Maze bruin": goed.
+4. Kleurlabel 40x40: weg (script: tikdoel 0).
+5. Specificatietabel: label "Afmetingen" met waarde "73 × 300 × 102 cm (h × b × d); zitbreedte 250 cm": de dubbele eenheid is weg.
+6. "Maak het compleet" op de telefoon: kaarten staan als rij met een opening, de derde kaart steekt bewust uit als scrollhint; titels breken af op twee regels zonder restje: weg.
+7. Collectiepagina: kop, tekst en raster staan op één lijn, de lege strook boven de broodkruimel is weg: weg.
+8. Streep onder "Combineren": de onderstreping zit nu bij de linktekst ("vierkante bistrotafel"): weg.
+9. Safiya-titels en homepagetitel: niet weg (F en eigenaar).
+10. Links naar de zes 404's: ongewijzigd (aanvaard, wacht op publicatie).
+
+### Tien pagina's met het oog bekeken (niet eerder bekeken)
+Homepage telefoon en desktop, collectie `stoelen` met filterlade (telefoon en desktop), `bank-amsterdam` (specificaties, advies, omschrijving, veelgestelde vragen), `eetkamerstoel-art-deco` (kleurkeuze), `hanglamp-bamboe-natural` (maten), `ballenbak` (kinderkamer, kleurkeuze als tekstknoppen), lade met "Maak het compleet", artikel "Bouclé onderhouden", `/pages/contact`, `/pages/werkwijze`. Geen overlappende tekst, geen lege of dubbele sectie, geen horizontale overloop, huisstijl (serif-koppen, bruine knoppen) consequent, geen Engelse resten behalve de Orderchamp-titel hieronder. Nieuw of blijvend:
+- Desktop, filterlade in de zijkolom van de collectie: er staat een sluitkruis naast de kop "Filters" (x 511, y 1052) dat lager ligt dan de kop (y 1024) en op desktop niets sluit, want de lijst staat open. Klein, zichtbaar, nieuw in ons zicht (in run 2 geen desktopafdruk van de filterkolom). Spoor C (kruis verbergen vanaf desktopbreedte).
+- Homepage desktop: de ondertitel in de hero ("Interieurstyling en 3D-ontwerp...") staat wit over een drukke foto (plank en televisie); leesbaar maar zonder donkere laag minder scherp. Het script meet hier geen contrast (beeld). Spoor C of D (lichte overlay), laag.
+- Homepage telefoon, tegels: de naam onder "Barkrukken" staat lager dan "Fauteuils en loungestoelen" (twee regels, tekst gecentreerd tegen de beeldrand): kleine verspringing. Spoor C, laag.
+- `hanglamp-bamboe-natural`: titel "Natural Bamboo hanglamp van handgeweven bamboe" (Orderchamp-titel, deels Engels). Spoor I of eigenaar; titels zijn van Orderchamp.
+- Specificatietabel `bank-amsterdam`, regel "Herkomst": waarde "Pole To Pole" is een merk, geen herkomst. Spoor I of E.
+- Afdruk `h-r3-lade-art.png` toont de Shopify-voorbeeldbalk ("View as"): komt van mijn tik op de balk, geen probleem van het thema.
+
+### Oordeel: is deze run schoon?
+Blokkerend: 0 na herhaling, en de eerste doorloop is van 168 naar 14 gegaan (alleen Shop Pay, buiten ons bereik). Nieuw zichtbaar probleem dat wij kunnen herstellen: ja, één klein (sluitkruis in de desktopfilter) plus twee lage punten (hero-ondertitel, tegelnamen). Strikt genomen telt deze run dus niet als schoon; telling schone runs: 0 van 2, maar het gaat om één klein herstel in C. Alle negen zichtbare punten van run 2 die wij konden herstellen zijn weg.
+
+### Wat nog herstel vraagt per spoor
+- C: sluitkruis in de desktopfilter verbergen; hero-ondertitel desktop leesbaarder; uitlijning tegelnamen op de homepage.
+- I of E: specificatieregel "Herkomst" met een merknaam (Pole To Pole) bij producten waar herkomst niet bekend is (laten vervallen of "[AANVULLEN]" uit de tabel); Orderchamp-titels met Engelse resten ("Natural Bamboo") in overleg met de eigenaar.
+- F: de twee Safiya-titels (66 en 67 tekens).
+
+### Alleen de eigenaar
+Cookiebanner (Instellingen > Klantprivacy), filters Kleur en Materiaal aanzetten in Search & Discovery, homepagetitel in Voorkeuren, de zes aanvaarde 404's (pagina's en beleid publiceren), de twee Safiya-titels als F ze niet zelf mag wijzigen, en het live thema (kaart 1:1 en het nieuwe thema in fase 4).
+

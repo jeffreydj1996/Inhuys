@@ -51,6 +51,12 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - H → F · run 2: title 67 en 66 tekens op `cloud-stoel-safiya-naturel-set-van-2` en `-terracotta-`; meta, koppen en alt zijn schoon · open
 - H → G · run 2: pop-up werkt (toevoegen, lade); naam is geen tikdoelprobleem meer; zie H → C voor de kaartrand en afgekapte titel · open
 - H → eigenaar · run 2: cookiebanner (224 pagina's), filters Kleur en Materiaal, homepagetitel, zes 404's; details `plannen/site-compleet/H-test.md` · open
+- H → C · run 3 (alles, na ronde 5): alle negen punten van run 2 voor C zijn weg (kleurlabel 44 px, rij "Maak het compleet", collectiekop, streep onder Combineren, "Op voorraad" één keer, Marmer en Travertijn met tint, 429 afgevangen). Nieuw, klein: op desktop staat naast de kop "Filters" in de zijkolom een sluitkruis dat lager ligt dan de kop en niets sluit (afdruk `h-r3-coll-1280.png`); hero-ondertitel op de homepage desktop wit over een drukke foto (lichte laag?); naam onder "Barkrukken" staat lager dan de tegel ernaast · open
+- H → I, E · run 3: specificatieregel "Herkomst" toont op `bank-amsterdam` "Pole To Pole" (een merk, geen herkomst); titel `hanglamp-bamboe-natural` ("Natural Bamboo hanglamp...") is deels Engels (Orderchamp-titel); label "Afmetingen" is goed · open
+- H → F · run 3: title 67 en 66 tekens op de twee Safiya-producten blijven; meta, koppen, alt en structured data schoon · open
+- H → D · run 3: geen beeldpunten meer · info
+- H → G · run 3: pop-up werkt op de telefoon, kaarten en titels in orde · gedaan
+- H → eigenaar · run 3: cookiebanner (224 pagina's), filters Kleur en Materiaal, homepagetitel, zes 404's, twee Safiya-titels; details `plannen/site-compleet/H-test.md` · open
 
 ## Stap 0
 - 3 dec · Regel 2h staat in `tools/guard_shopify.py` (57 van 57 tests). Lijsten `stil_publiceren` en `stil_beleid` in `data/ids.json` vult alleen de hoofdsessie.
@@ -166,6 +172,11 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Niet schoon: drie nieuwe zichtbare punten (title Safiya, kleurkeuze "Marble" zonder swatch, dubbele eenheid in de specificatietabel). Telling schone runs: 0 van 2.
 - Afdrukken `analyse/schermafdrukken/2026-12-03/h-r2-*.png`; bevindingen per spoor onder "Vragen" (H → ...); geen wijziging aan `tools/site_test.py`.
 - Open: eindronde door een verse agent als klant; PageSpeed; live met nieuw thema (fase 4).
+- 3 dec · Run 3 (alles, thema na ronde 5): 224 pagina's, 3 stromen, 61 minuten; verslag `analyse/site-test-2026-12-03-alles.txt`, run 2 bewaard als `...-run2.txt`, eerste doorloop als `...-run3-eerste-doorloop.txt`.
+- Uitkomst: 0 blokkerend na één herhaling; de eerste doorloop gaf 14 (alleen Shop Pay op desktop, 7 pagina's) tegenover 168 in run 2; geen 429 meer. Tikdoel 5 naar 0; verder gelijk aan run 2 (cookiebanner, title, filter, koop: eigenaar of F).
+- Alle negen punten van run 2 voor C, I en D zijn weg; nieuw en klein: sluitkruis in de desktopfilter (C), hero-ondertitel en tegelnamen (C, laag), "Herkomst: Pole To Pole" (I of E).
+- Niet schoon in de strikte zin (één klein herstelbaar zichtbaar punt); telling schone runs 0 van 2. Wijziging aan `tools/site_test.py`: alleen de verslagregel over interne links (dekking was al volledig).
+- Afdrukken `analyse/schermafdrukken/2026-12-03/h-r3-*.png`.
 
 ## I · Productgegevens
 - 3 december 2026, tweede zoekronde batch 1 (bank Amsterdam en Londen, 10 producten): 17 open velden (zitdiepte, materiaal_frame, herkomst), 17 gevonden, 0 niet gevonden; geplaatst via productUpdate op de 10 live_tekst-producten, teruggelezen gelijk, titel en status ongewijzigd. Amsterdam zitdiepte 66 cm bij de twee banken met ottoman (Orderchamp) en 65 cm bij arm- en middendelen (fabrikant), ottoman 102 cm; Londen 84 cm, met ottoman 190 cm, frame MDF, herkomst China. Details: data/tmp/spoor-i/batch-1-uitkomst.json.

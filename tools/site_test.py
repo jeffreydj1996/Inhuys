@@ -736,7 +736,7 @@ class Test:
         out = []
         out.append(f"SITE-TEST {DATUM} · {'live winkel' if self.live else 'voorvertoning thema ' + THEMA} · {'alle productpagina' + chr(39) + 's' if '--alles' in self.a else 'steekproef'}")
         out.append(f"Begin {s['begin']}; meettijd {s['duur']/60:.1f} minuten in {s['paginaladingen']} aanvragen; stand: {'KLAAR' if not wacht and 'koop' in s['stroom'] and 'filter' in s['stroom'] else 'ONVOLLEDIG (nog ' + str(len(wacht)) + ' pagina' + chr(39) + 's of stroom te meten; draai opnieuw)'}")
-        out.append(f"Getoetst: {len(paden)} pagina's ({n_tel} metingen telefoon, {n_desk} desktop), {len(s['linkstatus'])} extra interne links gecontroleerd, {len(s['stroom'])} stromen. Niet getoetst: {len(niet)}; {len(overslaan)} links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).")
+        out.append(f"Getoetst: {len(paden)} pagina's ({n_tel} metingen telefoon, {n_desk} desktop), {len(s['linkstatus'])} extra interne links gecontroleerd (van {len(s.get('linksbron', {}))} gevonden interne links zijn {sum(1 for l in s.get('linksbron', {}) if l in paden)} zelf als pagina gemeten), {len(s['stroom'])} stromen. Niet getoetst: {len(niet)}; {len(overslaan)} links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).")
         by = collections.Counter(fl["ernst"] for fl in F)
         out.append("")
         out.append(f"{'soort':<22}" + "".join(f"{e:>13}" for e in ERN))
