@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Controleert analyse/redirects.csv: dubbelen, kringen/ketens, onbekende doelen, ontbrekende regels.
+Bronnen zijn productgrepen (kolom oude_handle zonder slash) of collectie- en paginapaden ("/collections/<handle>", "/pages/<handle>");
+voor collectiebronnen controleert het of de collectie een bekende oude collectie is en of elk van de dertien oude collecties plus de pagina collecties een regel heeft.
 Gebruik: python3 -I tools/redirects_check.py [--fix]   (--fix: platslaan van ketens en exacte dubbelen weg)"""
 import csv, json, sys
 from collections import Counter
@@ -23,9 +25,20 @@ uit["dubbel_exact"] = ex
 uit["dubbel_strijdig"] = sorted(h for h, d in doel.items() if len(d) > 1)
 uit["zelfverwijzing"] = [r for r in regels if r[0] == r[1]]
 uit["keten"] = [r for r in regels if r[1] in oude and r[0] != r[1]]
-bekend = set(gepland) | set(var) | {f"/collections/{h}" for h in ids.get("collecties", {})} | {"/collections/all"}
+# Collectiebronnen (site compleet, spoor A): de dertien oude collecties die bij go-live uit het zicht gaan, en de pagina collecties.
+# Cloud en Amsterdam blijven als lijnpagina; de eindcollecties (twaalf, waarvan verlichting en kunstplanten nieuw) zijn nooit een bron.
+OUDE_COLLECTIES = {"frontpage", "bestsellers", "adviezen", "luna", "breeze", "whale", "rocking", "eier", "boog", "rainbow", "panda", "edo", "kathmandu"}
+LIJNPAGINAS = {"cloud", "amsterdam"}
+EIND = set(ids.get("collecties", {})) | {"verlichting", "kunstplanten"}
+BRON_PAGINA = {"/pages/collecties"}
+bekend = (set(gepland) | set(var) | {f"/collections/{h}" for h in EIND | LIJNPAGINAS} | {"/collections", "/collections/all"}
+          | {f"/pages/{h}" for h in ids.get("paginas", {})})
 uit["oude_is_geplande_handle"] = [r for r in regels if r[0] in gepland and gepland[r[0]] != var.get(r[0], {}).get("gid")]
 uit["onbekend_doel"] = [r for r in regels if r[1] not in bekend]
+bronnen_pad = [r for r in regels if r[0].startswith("/")]
+uit["collectiebron_onbekend"] = [r for r in bronnen_pad if r[0] not in BRON_PAGINA and not (r[0].startswith("/collections/") and r[0][13:] in OUDE_COLLECTIES)]
+uit["collectiebron_is_eindcollectie"] = [r for r in bronnen_pad if r[0].startswith("/collections/") and r[0][13:] in EIND | LIJNPAGINAS]
+uit["collectie_zonder_regel"] = sorted([f"/collections/{h}" for h in OUDE_COLLECTIES if f"/collections/{h}" not in oude] + [b for b in BRON_PAGINA if b not in oude])
 uit["ontbrekend"] = []
 for h, v in var.items():
     if v["status"] != "ACTIVE": continue

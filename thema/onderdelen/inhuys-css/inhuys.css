@@ -28,7 +28,8 @@ body .m-footer--block-newsletter-desc,
 body .m-footer--block-content,
 body .m-footer .rte,
 body .m-footer .rte p,
-body .m-footer .m-link { color: var(--ih-voet-sub); }
+body .m-footer .m-link,
+body .m-footer--middle .m-footer--block ul li a { color: var(--ih-voet-sub); }
 body .m-footer .m-footer--bottom,
 body .m-footer .m-footer--bottom * { color: #ffffff; }
 body .m-section__description,
@@ -110,7 +111,7 @@ body .m-button--scroll-top { width: 44px; height: 44px; }
 body .m-footer .rte ul { list-style: none; margin: 14px 0 6px; padding: 0; }
 body .m-footer .rte ul li { margin: 0; padding: 0; }
 body .m-footer .rte ul a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; }
-body .m-footer .rte ul a::before { content: ""; flex: none; width: 20px; height: 20px; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }
+body .m-footer .rte ul a::before { content: ""; position: static; flex: none; width: 20px; height: 20px; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }
 body .m-footer .rte ul a:hover { text-decoration: underline; }
 
 /* ---------- 6. Productkaart: acties ---------- */
@@ -128,6 +129,9 @@ body .m-footer .rte ul a:hover { text-decoration: underline; }
   body .m-product-media--slider__pagination { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 0; margin: 0; padding: 10px 0 0; pointer-events: none; }
   body .m-product-media--slider__pagination .swiper-pagination-bullet { width: 7px; height: 7px; margin: 0 3px; flex: none; }
 
+  /* gewone tekstlinks in lopende tekst: tikvlak van 44 px zonder de regelafstand te veranderen */
+  body :is(p, li, .rte) a:not([class]) { padding: 11px 2px; margin: -11px -2px; }
+
   /* informatieblokken dichter op elkaar; prijs direct onder de titel */
   body .main-product__block { margin-bottom: 12px; }
   body .main-product__block-title :is(h1, h2) { font-size: 28px; line-height: 1.2; }
@@ -139,7 +143,8 @@ body .m-footer .rte ul a:hover { text-decoration: underline; }
 
   /* aantal en koopknop op één regel; Shop Pay eronder */
   body .m-product-form--wrapper { flex-wrap: wrap; align-items: stretch; gap: 10px; }
-  body .m-product-form--wrapper .m-product-form--input { flex: 0 0 auto; }
+  body .m-product-form--wrapper .m-product-form--input { flex: 0 0 132px; width: 132px; margin: 0; }
+  body .m-product-form--wrapper .m-quantity { width: 100%; }
   body .m-product-form--wrapper .m-product-form--input .m-product-option--label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); }
   body .m-product-form--wrapper .m-add-to-cart { flex: 1 1 0; min-width: 0; margin: 0; }
   body .m-product-form--wrapper .m-product-dynamic-checkout { flex: 1 1 100%; margin: 0; }
@@ -147,10 +152,10 @@ body .m-footer .rte ul a:hover { text-decoration: underline; }
   body .m-quantity__button { min-width: 44px; min-height: 44px; }
 
   /* vaste koopbalk: de echte koopknop, 44 px hoog; Shop Pay zit al in het koopblok */
-  body .m-sticky-addtocart .m-add-to-cart.show-dynamic-checkout { display: inline-flex; flex: 1 1 50%; min-width: 0; padding-left: 12px; padding-right: 12px; white-space: nowrap; }
+  body .m-sticky-addtocart .m-add-to-cart.show-dynamic-checkout { display: inline-flex; flex: 1 1 58%; min-width: 0; padding-left: 8px; padding-right: 8px; white-space: nowrap; font-size: 15px; letter-spacing: 0; }
   body .m-sticky-addtocart .m-product-dynamic-checkout { display: none; }
   body .m-sticky-addtocart .m-product-form__wrapper { gap: 10px; align-items: center; }
-  body .m-sticky-addtocart .m-product-option--dropdown-select { flex: 1 1 50%; max-width: none; min-width: 0; min-height: 44px; margin-right: 0; font-size: 15px; }
+  body .m-sticky-addtocart .m-product-option--dropdown-select { flex: 0 1 40%; max-width: none; min-width: 0; min-height: 44px; margin-right: 0; font-size: 15px; }
   body .m-sticky-addtocart .m-add-to-cart { min-height: 44px; height: 44px; }
   body .m-sticky-addtocart .m-sticky-addtocart--rightblock { padding: 10px 0; }
 

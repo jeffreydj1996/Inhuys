@@ -2,7 +2,7 @@
 """Orderchamp-ronde (regel 2g): vergelijkt een verse uitlezing van alle producten met data/ids.json en onze variabelenbestanden
 en zegt wat er te doen is. Wijzigt niets in Shopify. Schrijft alleen een rapport en, met --bijwerken, de lijst live_actief (regel 2f).
 
-Invoer: {gid: productknoop} met id handle title status vendor totalInventory variants{nodes{title sku price inventoryQuantity}}
+Invoer: {gid: productknoop} met id handle title status vendor productType totalInventory variants{nodes{title sku price inventoryQuantity}}
 (uit het logboek van de lezer: python3 -I tools/orderchamp_ronde.py --uit-logboek <lezer.output> <uit.json> [tool-results/*.txt ...];
 slaat de harness grote resultaten los op, geef die bestanden dan mee; controleer het aantal tegen het rapport van de lezer).
 Gebruik: python3 -I tools/orderchamp_ronde.py <uitlezing.json> <JJJJ-MM-DD> [--bijwerken]
@@ -16,10 +16,12 @@ Uitvoer: analyse/orderchamp-ronde-<datum>.md en data/orderchamp/ronde-<datum>.js
   wacht_op_voorraad concept met onze inhoud dat alleen op voorraad wacht
   oud_concept_dubbel concept met onze inhoud dat een SKU deelt met een live product (geen kandidaat; alleen melden, de eigenaar kiest welke blijft)
   live_uitverkocht actief product zonder voorraad (ter info)
+  type_buiten_twaalf actief product met een producttype buiten de twaalf (site compleet, spoor A; alleen verslag): zo valt het in geen enkele collectie
 Veiligheid: ontbreekt meer dan 10% van de bekende gids in de uitlezing, dan stopt het script (uitlezing onvolledig) en schrijft het niets."""
 import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DROPSHIP = ("Pole To Pole", "Jupiduu - Designed for Kids")
+TWAALF_TYPEN = ("Banken", "Stoelen", "Fauteuils", "Barkrukken", "Tafels", "Vazen", "Windlichten", "Verlichting", "Kunstplanten", "Decoratie", "Kinderkamer", "Advies")   # elke collectie heeft regel TYPE EQUALS <type>
 BEHEER = "https://admin.shopify.com/store/in-huys/products/"
 
 def uit_logboek(pad, uit, extras=()):
@@ -96,7 +98,7 @@ def main():
                                "voorraad": voorraad(P[g]), "varianten": [(v["title"], v.get("sku"), v.get("price"), v.get("inventoryQuantity")) for v in var(P[g])], "reden": extra}
     gp = os.path.join(ROOT, "data", "orderchamp", "ronde-geen-pagina.json")
     GEEN = json.load(open(gp, encoding="utf-8")) if os.path.exists(gp) else {}
-    L = {k: [] for k in ("geen_pagina", "nieuw", "nieuw_dubbel", "gewijzigd", "verwijderd", "kandidaat_live", "kandidaat_onderling_dubbel", "wacht_op_voorraad", "oud_concept_dubbel", "live_uitverkocht")}
+    L = {k: [] for k in ("geen_pagina", "nieuw", "nieuw_dubbel", "gewijzigd", "verwijderd", "kandidaat_live", "kandidaat_onderling_dubbel", "wacht_op_voorraad", "oud_concept_dubbel", "live_uitverkocht", "type_buiten_twaalf")}
     for g, n in sorted(P.items(), key=lambda kv: kv[1]["handle"]):
         if g not in onze:
             if n["vendor"] not in DROPSHIP: continue
@@ -125,6 +127,12 @@ def main():
     onderling = {h for hs in kand_sku.values() if len(hs) > 1 for h in hs}
     L["kandidaat_onderling_dubbel"] = [dict(x, reden="deelt een SKU met een andere kandidaat") for x in L["kandidaat_live"] if x["handle"] in onderling]
     L["kandidaat_live"] = [x for x in L["kandidaat_live"] if x["handle"] not in onderling]
+    # dekkingscontrole (alleen verslag): elk actief product heeft een type uit de twaalf, anders valt het uit elke collectie
+    if all("productType" in n for n in P.values()):
+        for g in sorted(actief, key=lambda x: P[x]["handle"]):
+            t = P[g].get("productType") or ""
+            if t not in TWAALF_TYPEN: L["type_buiten_twaalf"].append(rij(g, f"type '{t}'" if t else "type leeg"))
+    else: print("LET OP: de uitlezing bevat geen productType; de dekkingscontrole (type_buiten_twaalf) is overgeslagen")
     for g in weg: L["verwijderd"].append({"gid": g, "handle": onze.get(g, ""), "was_live": g in set(ids.get("live_actief", []))})
     L["actief"] = sorted(actief)
     oc_dir = os.path.join(ROOT, "data", "orderchamp")
@@ -132,7 +140,8 @@ def main():
     kop = {"nieuw": "Nieuw: productpagina maken", "nieuw_dubbel": "Nieuw, maar dubbel (geen pagina)", "gewijzigd": "Gewijzigd: tekst en foto's bijwerken",
            "verwijderd": "Verwijderd in Shopify: opruimen", "kandidaat_live": "Kandidaat voor live (na tekstverificatie)", "kandidaat_onderling_dubbel": "Kandidaten die onderling een SKU delen (eigenaar kiest)", "wacht_op_voorraad": "Tekst klaar, wacht op voorraad",
            "oud_concept_dubbel": "Concept met tekst, zelfde artikelnummer als een live product (eigenaar kiest)",
-           "live_uitverkocht": "Live en uitverkocht (ter info)", "geen_pagina": "Geen eigen pagina zolang er geen voorraad is (data/orderchamp/ronde-geen-pagina.json)"}
+           "live_uitverkocht": "Live en uitverkocht (ter info)", "geen_pagina": "Geen eigen pagina zolang er geen voorraad is (data/orderchamp/ronde-geen-pagina.json)",
+           "type_buiten_twaalf": "Actief, producttype buiten de twaalf (valt in geen collectie; type zetten)"}
     R = [f"# Orderchamp-ronde · {datum}", "", f"Uitlezing: `{os.path.relpath(pad, ROOT)}` ({len(P)} producten, {len(actief)} actief). Regel 2g in CLAUDE.md.", ""]
     R += ["| Lijst | Aantal |", "|---|---|"] + [f"| {kop[k]} | {len(L[k])} |" for k in kop] + [""]
     for k in kop:
