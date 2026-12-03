@@ -1016,6 +1016,66 @@ ps = ps.replace(_ps_old, """    {% if search.performed %}
 dump("sections/page-search.liquid", ps, as_json=False)
 log("sections/page-search.liquid", "Ronde 3 (F): op de zoekpagina een visueel verborgen h2 'Producten' tussen de h1 en de filters en kaarten (h3), dus geen sprong.")
 
+# ================= Ronde 4 (spoor C, testverslag H van 3 december 2026) =================
+# --- contrast: sectiekleurschema met zand als achtergrond (subtext #666 gaf 3,96:1)
+_sd4 = _out("config/settings_data.json")
+_m4 = re.match(r"^(/\*.*?\*/\s*)?(.*)$", _sd4, flags=re.S)
+_h4, _o4 = (_m4.group(1) or ""), json.loads(_m4.group(2))
+_o4["current"]["color_schemes"]["scheme-09e5b5b4-774c-4b6c-8025-416ced49cc74"]["settings"]["subtext"] = "#5a524a"
+dump("config/settings_data.json", _o4)
+log("config/settings_data.json", "Ronde 4 (H, contrast): kleurschema scheme-09e5b5b4 (zand #dfd5c7, 'Ik ben Sylvana' op de homepage en de artikelkaarten op /pages/inspiratie): tekstkleur subtext #666666 (3,96:1) wordt #5a524a, de subtekstkleur van de voet (5,1:1 op zand).")
+
+# --- locale: Winkelwagen overal, je-vorm in de voorraadmelding
+_loc4 = _out("locales/nl.json")
+_m5 = re.match(r"^(/\*.*?\*/\s*)?(.*)$", _loc4, flags=re.S)
+_h5, _o5 = (_m5.group(1) or ""), json.loads(_m5.group(2))
+assert _o5["cart"]["general"]["title"] == "Winkelmand"
+_o5["cart"]["general"]["title"] = "Winkelwagen"
+_q = _o5["cart"]["general"]["cart_quantity_error_html"]
+assert _q.startswith("U kunt slechts") and "uw winkelwagen" in _q
+_o5["cart"]["general"]["cart_quantity_error_html"] = _q.replace("U kunt slechts", "Je kunt slechts").replace("uw winkelwagen", "je winkelwagen")
+dump("locales/nl.json", _h5 + json.dumps(_o5, ensure_ascii=False, indent=2) + "\n", as_json=False)
+log("locales/nl.json", "Ronde 4 (H): 'Winkelmand' (titel van de lade, kop van /cart) wordt 'Winkelwagen' (cart.general.title); melding bij te hoog aantal in je-vorm ('Je kunt slechts ... aan je winkelwagen toevoegen', stond in u-vorm).")
+
+# --- titel en omschrijving: blogtags, winkelwagen, zoeken, beleid
+_patch_out("layout/theme.liquid", [
+    ("        assign inh_title = 'Inspiratie en woontips'\n",
+     "        assign inh_title = 'Inspiratie en woontips'\n        if current_tags != blank\n          assign inh_title = 'Inspiratie'\n        endif\n", 1),
+    ("      elsif template.name == 'collection'\n        if collection.handle == 'all'",
+     "      elsif template.name == 'cart'\n"
+     "        if inh_desc == blank\n"
+     "          assign inh_desc = 'Bekijk je winkelwagen bij InHuys, controleer je bestelling en reken veilig af. Heb je een vraag? We helpen je graag verder.'\n"
+     "        endif\n"
+     "      elsif template.name == 'search'\n"
+     "        assign inh_desc = 'Zoek in het assortiment van InHuys: banken, stoelen, tafels, vazen en meer voor je woonkamer en inrichting.'\n"
+     "      elsif request.page_type == 'policy'\n"
+     "        if inh_desc == blank\n"
+     "          if request.path contains 'contact-information'\n"
+     "            assign inh_desc = 'Contactgegevens van InHuys: bel, mail of stuur een bericht. Je kunt ook langskomen in de showroom in Purmerend, op afspraak.'\n"
+     "          elsif request.path contains 'privacy-policy'\n"
+     "            assign inh_desc = 'Privacybeleid van InHuys: lees welke gegevens we verzamelen, waarom we dat doen en welke rechten je hebt.'\n"
+     "          else\n"
+     "            assign inh_desc = page_title | append: ' van InHuys: lees wat je van ons mag verwachten. Heb je een vraag, neem dan contact met ons op.'\n"
+     "          endif\n"
+     "        endif\n"
+     "      elsif template.name == 'collection'\n        if collection.handle == 'all'", 1)])
+log("layout/theme.liquid", "Ronde 4 (H, F): omschrijving voor /cart, /search (de standaard was de winkelomschrijving) en beleidspagina's (privacy, contactgegevens, overige met titel); titel van blogtags 'Inspiratie – Getagd met ... – InHuys' (was 62 tekens met 'Inspiratie en woontips', nu 50). De homepagetitel 'InHuys' (6 tekens) is van de eigenaar en blijft.")
+
+# --- koppen: lege winkelwagen h2, verborgen h2 boven de voet, sticky-balk geen kop
+_patch("sections/cart-template.liquid", [('<h3 class="m:text-center m:text-xl">', '<h2 class="m:text-center m:text-xl">', 1), ("                </a>\n              </h3>", "                </a>\n              </h2>", 1)])
+log("sections/cart-template.liquid", "Ronde 4 (H): de lege staat van /cart ('Je winkelwagen is momenteel leeg.') is een h2 in plaats van h3 (h1, h2 zonder sprong). Bron toegevoegd aan data/theme-origineel (uit de kopie, MD5 fdf0d9b9).")
+_patch_out("layout/theme.liquid", [("    {%- liquid\n      sections 'footer-group'\n", "    <h2 class=\"m:visually-hidden\">Informatie, service en contact</h2>\n    {%- liquid\n      sections 'footer-group'\n", 1)])
+log("layout/theme.liquid", "Ronde 4 (H): visueel verborgen h2 'Informatie, service en contact' boven de voet (de voettitels zijn h3); op pagina's met alleen een h1 (/cart, /policies/*) sprong de reeks van h1 naar h3.")
+_patch_out("snippets/sticky-atc.liquid", [('<div class="m-sticky-addtocart--title">\n          <h3 class="m:text-base">\n            {{ product.title }}\n          </h3>',
+    '<div class="m-sticky-addtocart--title">\n          <div class="m:text-base inhuys-sticky-titel">\n            {{ product.title }}\n          </div>', 1)])
+log("snippets/sticky-atc.liquid", "Ronde 4 (H): de productnaam in de vaste koopbalk is geen h3 meer maar een div met dezelfde opmaak (inhuys.css .inhuys-sticky-titel): de balk is bediening, geen kop, en gaf op Luna Chair en Flitsadvies een sprong h1 naar h3.")
+
+# --- alt voor beelden die het thema zelf plaatst
+log("sections/inhuys-artikel.liquid", "Ronde 4 (H, alt): de beeldjes van 'Meer inspiratie' (lege alt, de titel staat ernaast als linktekst) staan in een span met aria-hidden: versiering.")
+log("assets/inhuys.js", "Ronde 4 (H, alt): beelden die het thema zelf plaatst (tekst-met-beeld op de homepage en /pages/interieuradvies, hoofdbeeld van die pagina, tekstkaarten in custom-content) zonder alt (bestand in Shopify zonder alt, of geen alt-attribuut): de kop van de sectie is de alt, zonder kop een lege alt met aria-hidden. Via JS omdat sections/custom-content.liquid 170 KB is en de twee sectiebestanden 32 KB; de alt van het Shopify-bestand zelf blijft ongemoeid (regel 4).")
+log("assets/inhuys.css", "Ronde 4 (H): hamburger 44 x 44 (was 90 x 28 en 20 x 28), lade: sluitknop 44, aantalveld 44 x 44 (veld 44 breed), productbeeld- en titellink 44 hoog; sectie 'Anderen bekeken ook' knipt zijwaarts (de pijl stond in rust 80 px buiten de houder: 30 px overloop op desktop); kaartbeelden object-fit contain (niet-vierkante beelden volledig zichtbaar); .inhuys-sticky-titel.")
+log("assets/inhuys-compleet.css", "Ronde 4 (H, G): productnaam in 'Maak het compleet' minstens 44 px hoog (was 118 x 38).")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",

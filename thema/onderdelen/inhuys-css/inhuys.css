@@ -303,3 +303,18 @@ body .inhuys-toon { display: none; }
 @media (max-width: 1279px) {
   body .m-sidebar--content .inhuys-toon { display: block; position: sticky; bottom: 16px; width: calc(100% - 40px); min-height: 48px; margin: 16px 20px 0; z-index: 2; }
 }
+
+/* Ronde 4 (testverslag H): tikdoelen kop en lade, overloop slider, kaartbeeld volledig */
+body .m-menu-button { min-height: 44px; align-items: center; }
+body .m-hamburger-box { box-sizing: border-box; width: 44px; height: 44px; padding: 0; margin-inline-start: -12px; }
+body .m-hamburger-box__inner { left: 12px; width: 20px; }
+body .m-cart-drawer__close { top: 3px; right: 3px; padding: 10px; }
+body .m-cart-drawer-item__image a { display: block; }
+body .m-cart-drawer-item .m-cart-item__title { display: inline-block; padding: 10px 0; margin: -10px 0; }
+body .m-cart-drawer-item .m-quantity { width: 136px; max-width: none; min-height: 44px; }
+body .option-label { padding: 10px 0; margin: -10px 0; }
+/* de pijl van "Anderen bekeken ook" staat in rust 80 px buiten de houder: de sectie knipt zijwaarts, de pijl blijft bij hover binnen beeld */
+body .m-product-recommendations { overflow-x: clip; }
+/* een kaartbeeld dat niet vierkant is toon je volledig, niet afgesneden */
+body .m-product-card .m-product-card__media img { object-fit: contain; }
+body .inhuys-sticky-titel { font-family: "EB Garamond", serif; font-weight: 500; font-size: 16px; line-height: 24px; margin: 0; }

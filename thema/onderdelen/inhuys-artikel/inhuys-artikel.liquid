@@ -20,7 +20,7 @@
           {%- assign anderen = anderen | plus: 1 -%}
           <li class="inhuys-artikel__meer-item">
             <a class="inhuys-artikel__meer-link" href="{{ a.url }}">
-              {%- if a.image -%}<span class="inhuys-artikel__meer-beeld">{{ a.image | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 750px) 280px, 100vw', alt: '' }}</span>{%- endif -%}
+              {%- if a.image -%}<span class="inhuys-artikel__meer-beeld" aria-hidden="true">{{ a.image | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 750px) 280px, 100vw', alt: '' }}</span>{%- endif -%}
               <span class="inhuys-artikel__meer-titel">{{ a.title | escape }}</span>
             </a>
           </li>

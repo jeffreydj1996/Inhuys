@@ -60,8 +60,16 @@
       if (k.textContent !== txt) k.textContent = txt;
     });
   }
+  // Ronde 4: beelden die het thema zelf plaatst (tekst met beeld, hoofdbeeld van een pagina, tekstkaarten) zonder alt: de kop van de sectie is de alt, zonder kop is het versiering
+  function alts() {
+    document.querySelectorAll('.m-image-with-text img, .m-hero img, .text-card-with-image img').forEach(function (i) {
+      if ((i.getAttribute('alt') || '').trim() || i.closest('[aria-hidden="true"]')) return;
+      var k = i.closest('.text-card-with-image, section'), h = k && k.querySelector('h1,h2,h3,h4,h5,h6'), tekst = h && h.textContent.trim();
+      if (tekst) i.setAttribute('alt', tekst); else { i.setAttribute('alt', ''); i.setAttribute('aria-hidden', 'true'); }
+    });
+  }
   var t;
-  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); }, 60); }
+  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); alts(); }, 60); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', plan); else plan();
   new MutationObserver(plan).observe(document.documentElement, { childList: true, subtree: true });
 })();
