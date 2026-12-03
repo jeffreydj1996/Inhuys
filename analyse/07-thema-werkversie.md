@@ -256,7 +256,7 @@ Niet gelukt: telefoonbeeld 4:5 in Shopify Bestanden: `stagedUploadsCreate` is do
 
 ## Spoor C · site compleet, ronde 4 (3 december 2026, uitgevoerd op de kopie 210233098579)
 
-Bron: testverslag van spoor H (`analyse/site-test-2026-12-03.txt`). Alles via `tools/theme_build.py`; geüpload met `themeFilesUpsert` (userErrors leeg, rol van de kopie UNPUBLISHED vooraf en achteraf gecontroleerd) en teruggelezen met `checksumMd5`: alle bestanden byte-gelijk aan de build, behalve `assets/inhuys.css` en `layout/theme.liquid` (slotnieuwregel, 1 byte korter) en `config/settings_data.json` (Shopify slaat dit bestand zelf opgemaakt op, met commentaarkop). Voorgaande ronden: de bestandslijst van een bestand dat in meer dan één ronde voorkomt geldt per ronde.
+Bron: testverslag van spoor H (`analyse/site-test-2026-12-03.txt`). Alles via `tools/theme_build.py`; geüpload met `themeFilesUpsert` (userErrors leeg, rol van de kopie UNPUBLISHED vooraf en achteraf gecontroleerd) en teruggelezen met `checksumMd5`: alle bestanden byte-gelijk aan de build, behalve `assets/inhuys.css` en `layout/theme.liquid` (slotnieuwregel, 1 byte korter) en `config/settings_data.json` (Shopify slaat dit bestand zelf opgemaakt op, met commentaarkop).
 
 | Bestand | Wijziging en reden |
 |---|---|
