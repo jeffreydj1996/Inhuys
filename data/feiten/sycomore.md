@@ -38,3 +38,9 @@ Bestaand feitenbestand `data/feiten/eettafel-sycomore.md` (2026-11-04) blijft on
 - data/orderchamp/eettafel-sycomore-l.json · titel, variant, prijs, voorraad, importtekst met maten en EAN · gelezen 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871917285650 sycomore` · "niet op poletopole.nl" · 2026-12-01
 - https://www.gigameubel.nl/pole-to-pole-eettafel-sycomore-aluminium-bruin · dealerpagina (maten, gewicht, aluminium, bruin, 1-2 personen, montage, verpakking) · geraadpleegd 2026-11-04 (via data/feiten/eettafel-sycomore.md; niet opnieuw opgehaald)
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- Dealerpagina opnieuw gelezen (Art.nr. 871917285650 gelijk aan onze SKU): specificatietabel noemt materiaal aluminium, kleur bruin, geen veld bewerking of afwerking; geen onderhoudstekst (alleen de claim "onderhoudsgemak").
+- Extra bron: https://www.kunstplaza.de/en/shop/elegant-dining-table-sycomore-l-in-organic-design/ (3 december 2026): merk Pole to Pole, materiaal "cast aluminum" (gietaluminium), oppervlak getextureerd, maten 79 × 78 × 79 cm (W × H × D), EAN 8719172856507 (gelijk aan onze SKU + controlecijfer). Geen soort afwerking (lak, poeder, anodisatie) en geen onderhoud.
+- afwerking (soort): niet opgegeven door de fabrikant (gezocht 3 december 2026: gigameubel.nl, kunstplaza.de, websearch).
+- onderhoud: niet opgegeven door de fabrikant (gezocht 3 december 2026: gigameubel.nl, kunstplaza.de, websearch).

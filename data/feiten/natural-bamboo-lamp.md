@@ -31,3 +31,6 @@ Ontwerpvaststelling: één Orderchamp-concept, één SKU, geen kleur- of maatvar
 ## Bronnen
 - data/orderchamp/natural-bamboo-lamp.json · titel, SKU, prijs 69,95, voorraad 13, importtekst met maten en materiaal · geraadpleegd op 2026-11-30
 - https://poletopole.nl/en/product/871917285270/natural-bamboo-lamp/ · maten, gewicht, materialen, onderhoud, herkomst, doos, kleur · geraadpleegd op 2026-11-30
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- materiaal_bekleding: fabrikantpagina (https://poletopole.nl/en/product/871917285270/natural-bamboo-lamp/, opnieuw opgehaald incl. paginagegevens) noemt alleen "Materials: Metal, Bamboo, Fabric"; de groep "Fabric and composition" heeft geen waarde. Welk onderdeel van stof is en welke stof: niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl, dealerzoek "bamboo" 0 treffers).

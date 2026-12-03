@@ -34,3 +34,6 @@ Orderchamp-bron: data/orderchamp/bananenboom.json (importtekst), 2026-11-30. Fab
 - https://poletopole.nl/en/product/871974353379/banana-tree-120cm/ · hoogte, gewicht, materiaal, montage, doos · 2026-11-30
 - https://poletopole.nl/en/product/871974353380/banana-tree-180cm/ · idem · 2026-11-30
 - https://poletopole.nl/en/product/871974353381/banana-tree-240cm/ · idem · 2026-11-30
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- breedte en diepte: niet opgegeven door de fabrikant (gezocht 3 december 2026: paginagegevens van de drie SKU-pagina's op poletopole.nl bevatten alleen Product Height, Product Weight en doosmaten; dealerzoek "banaan" en "bananen" 0 treffers; websearch vond alleen andere merken, geen vergelijkbaar product met deze SKU).

@@ -40,3 +40,6 @@ Alle waarden uit de productpagina's van de fabrikant (Engelstalige tabel, vertaa
 - https://poletopole.nl/en/product/871974353305/osaka-chair-okura/ · productpagina Okura (SKU 871974353305), alle specificaties · geraadpleegd 2026-11-05
 - https://poletopole.nl/en/product/871974353309/osaka-chair-umber/ · productpagina Umber (SKU 871974353309), alle specificaties · geraadpleegd 2026-11-05
 - https://poletopole.nl/en/product/872160652009/osaka-chair-oatly/ · productpagina Oatly (SKU 872160652009), alleen kleurvermelding en productomschrijving · geraadpleegd 2026-11-05
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- set_inhoud (Okura 871974353305, Umber 871974353309): niet opnieuw gezocht; doosinhoud 2 (fabrikant) tegenover één prijs per variant (Orderchamp) ligt bij de eigenaar.

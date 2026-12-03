@@ -35,3 +35,7 @@ Ontwerp: één Orderchamp-concept (olifant-stoel-steen), dus één product; geen
 - https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-elephant-stone · dealerpagina Elephant Stone: maten, gewicht, materialen, montage, verpakking · geraadpleegd op 2026-12-01
 - https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-elephant-chocolade · alleen gevonden via dealerzoek, niet geopend · 2026-12-01
 - Onbereikbaar: geen. poletopole.nl: SKU niet aanwezig.
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- SKU vastgesteld: de dealerpagina https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-elephant-stone toont Art.nr. 871917285542, gelijk aan onze SKU. Onderstel aluminium, bewerking powder coating, kleur onderstel zwart, zitting stof/textiel, vulling schuim, stijl industrieel.
+- onderhoud: niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl `zoek elephant` en `zoek olifant` 0 treffers; dealerpagina toont alleen het kopje "Onderhoud" zonder tekst).

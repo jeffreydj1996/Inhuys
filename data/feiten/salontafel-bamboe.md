@@ -32,3 +32,7 @@ Ontwerpvaststelling: één Orderchamp-concept, één variant (Default Title); ge
 - data/orderchamp/coffee-table-natural-bamboo.json · titel, variant, prijs, SKU, importtekst (maten, gewicht, materiaal, EAN) · geraadpleegd op 2026-12-01
 - poletopole.nl · SKU niet gevonden in sitemap · 2026-12-01
 - gigameubel.nl, huismerken.nl, homka-living.de · dealerzoek zonder resultaat · 2026-12-01
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- materiaal_frame: niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl sitemap, dealerzoek gigameubel, huismerken, homka op "bamboo"/"banaan" 0 treffers, websearch op SKU en merk geen pagina). Orderchamp noemt bamboe in titel en tekst, rotan in de materiaallijst: blijft open.
+- materiaal_bekleding: niet van toepassing / niet gevonden. onderhoud: niet opgegeven door de fabrikant (zelfde zoekopdrachten).

@@ -77,3 +77,6 @@ Afwijkingen: geen tegenspraak tussen Orderchamp en fabrikant (geen fabrikantpagi
 - `python3 -I tools/bron_ophalen.py sku 871917285728 wing` en `... sku 871917285224 wing` · "niet op poletopole.nl" · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer wing` · alleen gigameubel.nl wing grijs/wit/zwart (al gebruikt); huismerken.nl en homka-living.de geen treffers · 2026-12-01
 Gewicht: gezocht 3 december 2026 niet opnieuw; tegenstrijdigheid 6,6 kg (fabrikant) tegenover 17 kg (dealer) blijft voor de eigenaar.
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- gewicht zwart (871917285225): niet opnieuw gezocht (gezocht 3 december 2026 in batch 4); fabrikant 6,6 kg tegenover dealer 17 kg blijft voor de eigenaar.

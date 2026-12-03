@@ -36,3 +36,6 @@ Niet aangevraagd in deze taak: de SKU's staan in de opdracht (`sake-stoel` = 871
 - https://poletopole.nl/en/product/871974353303/sake-chair-umber/ · productpagina SKU 871974353303 (Umber): zelfde velden als Tan · geraadpleegd op 2026-11-05
 - https://poletopole.nl/en/product/872160652008/sake-chair-oatly/ · productpagina andere kleur (Oatly): feitregel over houtlook-frame · geraadpleegd op 2026-11-05
 - https://poletopole.nl/en/product/871974353302/sake-chair-okura/ · productpagina andere kleur (Okura): zelfde feitregel, geen kleurveld geopend · geraadpleegd op 2026-11-05
+
+## Zoekronde 3 december 2026 (spoor I, batch 6)
+- set_inhoud (Umber 871974353303): niet opnieuw gezocht; doosinhoud 2 (fabrikant) tegenover één prijs per variant (Orderchamp) ligt bij de eigenaar.
