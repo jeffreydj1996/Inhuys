@@ -30,3 +30,10 @@ Ontwerp: één Orderchamp-concept met één variant (Default Title); geen vergel
 - poletopole.nl via `bron_ophalen.py sku 871917285361` · SKU niet in product-sitemap (en-GB, nl-NL) · 2026-12-01
 - gigameubel.nl, huismerken.nl, homka-living.de via `bron_ophalen.py dealer` (zoekwoorden atlas, kaarsenhouder, SKU) · 0 treffers · 2026-12-01
 - WebSearch `site:gigameubel.nl keramische kaarsenhouder Atlas` · geen relevante pagina · 2026-12-01
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| afwerking (kleurnaam) | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

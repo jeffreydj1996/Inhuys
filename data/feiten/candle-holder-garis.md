@@ -30,3 +30,9 @@ Ontwerp: één product (Orderchamp-concept `candle-holder-garis`), twee maten (M
 - data/orderchamp/candle-holder-garis.json · titel, varianten, prijs, SKU, importtekst met maten, gewicht, EAN, herkomst · geraadpleegd op 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871974353473 / 871974353474` · niet op poletopole.nl · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer garis` · 0 resultaten bij gigameubel.nl, huismerken.nl, homka-living.de · 2026-12-01
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afwerking (kleurnaam) | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

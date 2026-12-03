@@ -104,3 +104,8 @@ Bronnen:
 - data/raw/products-2.json · Orderchamp-export, handle h19-krab-l (titel, prijs, SKU, gewicht, materiaal) · 2026-11-19
 - bron_ophalen sku 871974353388: niet op poletopole.nl (exit 1) · 2026-11-19
 - bron_ophalen dealer H19: 0 treffers op gigameubel.nl, huismerken.nl, homka-living.de · 2026-11-19
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| J73 Pearl L afwerking (871917285768) | kleurveld fabrikant: 'Other Color' zonder omschrijving; niet gevonden, afwerking blijft [AANVULLEN] | https://poletopole.nl/en/product/871917285768/j73-shell-tower-pearl-on-stand-l/ | 2026-12-03 |

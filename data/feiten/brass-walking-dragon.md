@@ -33,3 +33,8 @@ Ontwerp: één Orderchamp-concept, één variant (Default Title); geen vergelijk
 - data/orderchamp/brass-walking-dragon.json · titel, variant, prijs, SKU, importtekst · geraadpleegd op 2026-11-30
 - `python3 -I tools/bron_ophalen.py sku 871917285968 brass-walking-dragon` · niet op poletopole.nl · 2026-11-30
 - `python3 -I tools/bron_ophalen.py dealer dragon` · 0 resultaten bij drie dealers · 2026-11-30
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

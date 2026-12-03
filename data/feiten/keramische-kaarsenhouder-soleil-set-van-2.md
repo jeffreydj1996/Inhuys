@@ -29,3 +29,10 @@ Ontwerp: één Orderchamp-concept, één variant (Default Title); geen vergelijk
 - poletopole.nl SKU-zoek · SKU 871917285360 niet in de product-sitemap · 2026-12-01
 - gigameubel.nl, huismerken.nl, homka-living.de via dealer-zoek "soleil" · 0 resultaten · 2026-12-01
 - https://poletopole.nl/s/decoration/pots-vases-collection/ · collectiepagina, geen maten/materiaal · 2026-12-01
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| afmetingen | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| afwerking (kleurnaam) | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

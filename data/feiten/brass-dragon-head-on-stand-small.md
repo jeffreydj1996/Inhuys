@@ -31,3 +31,8 @@ Ontwerp: één concept, één variant; geen vergelijking met andere ontwerpen no
 - data/orderchamp/brass-dragon-head-on-stand-small.json · importtekst, variant, prijs · geraadpleegd op 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871974353238 ...` · niet op poletopole.nl · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer dragon` · 0 resultaten op drie dealers · 2026-12-01
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

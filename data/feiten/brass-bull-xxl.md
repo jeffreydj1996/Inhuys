@@ -30,3 +30,8 @@ Ontwerp: één Orderchamp-concept, één variant (Default Title); geen vergelijk
 ## Bronnen
 - data/orderchamp/brass-bull-xxl.json · titel, variant, prijs, importtekst · geraadpleegd op 2026-11-30
 - `python3 -I tools/bron_ophalen.py sku 871974353205 brass-bull-xxl` en `dealer brass-bull` · niets gevonden · 2026-11-30
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: SKU 871974353205 niet in de sitemap van poletopole.nl; websearch op SKU en onderhoud: geen treffer) | - | 2026-12-03 |

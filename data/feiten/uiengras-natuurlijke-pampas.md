@@ -35,3 +35,8 @@ Ontwerp: één ontwerp (kunstplant uiengras met pampaspluimen, beige, plastic); 
 - data/orderchamp/uiengras-natuurlijke-pampas.json · titel, varianten, prijs, voorraad, importtekst · 2026-11-30
 - https://poletopole.nl/en/product/871974353401/onion-grass-natural-pampas-120cm/ · hoogte, gewicht, materiaal, onderhoud, herkomst, doos · geraadpleegd op 2026-11-30
 - https://poletopole.nl/en/product/871974353402/onion-grass-natural-pampas-210cm/ · idem voor 210 cm · geraadpleegd op 2026-11-30
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| breedte en diepte (plant) | niet opgegeven door de fabrikant (gezocht 3 december 2026: paginagegevens van beide SKU-pagina's: alleen hoogte (210-variant: 240 cm), gewicht, doosmaten) | https://poletopole.nl/en/product/871974353401/onion-grass-natural-pampas-120cm/ ; .../871974353402/onion-grass-natural-pampas-210cm/ | 2026-12-03 |

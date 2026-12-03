@@ -40,3 +40,8 @@ Totaal voorraad 151. Optie: Maat (S, L, XL). Bron: data/orderchamp/sahara-loom.j
 - https://poletopole.nl/en/product/871974353356/sahara-loom-lamp-s/ · maten, gewicht, materiaal, kleur, onderhoud, doos · 2026-11-30
 - https://poletopole.nl/en/product/871974353357/sahara-loom-lamp-l/ · idem L · 2026-11-30
 - https://poletopole.nl/en/product/871974353358/sahara-loom-floor-lamp/ · idem XL · 2026-11-30
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| materiaal kap (bekleding) | niet opgegeven door de fabrikant (gezocht 3 december 2026: paginagegevens en beschrijving van de S-, L- en XL-pagina: 'woven loom lampshade', Materials alleen Ceramic) | https://poletopole.nl/en/product/871974353356/sahara-loom-lamp-s/ ; .../871974353357/sahara-loom-lamp-l/ ; .../871974353358/sahara-loom-floor-lamp/ | 2026-12-03 |

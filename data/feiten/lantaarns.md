@@ -114,3 +114,8 @@ Opmerking: de export noemt deze variant "Loterij Lantaarn L", maar de dealer-pag
 - Zoekmodus `zoek lottery` op poletopole.nl: 0 treffers · geraadpleegd 2026-11-05
 - Zoekmodus `zoek lantern` op poletopole.nl: 3 productpagina's (L, S, Peninsula) · geraadpleegd 2026-11-05
 - Dealer-modus `lantaarn`: gigameubel.nl (5 treffers, waaronder L, XL, M, S en Peninsula), huismerken.nl (1 niet-relevante treffer), homka-living.de (0)
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| Peninsula herkomst (871917285789) | fabrikant: land van herkomst Indonesië; Orderchamp-importtekst: lantaarn 'van myanmar'. Orderchamp is de basis en spreekt tegen, dus niet in de tabel; herkomst blijft [AANVULLEN] | https://poletopole.nl/en/product/871917285789/peninsula-lantern/ ; data/orderchamp/schiereiland-lantaarn.json | 2026-12-03 |

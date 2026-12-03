@@ -28,3 +28,8 @@ Ontwerp: één concept (Brass Tortoise S), dus één product. De "S" in de titel
 - data/orderchamp/brass-tortoise-s.json · Orderchamp-uitlezing: titel, variant, prijs, voorraad, importtekst met maten, gewicht, kleur, materiaal · 2026-11-30
 - poletopole.nl · SKU 871974353241 niet in de product-sitemap (en-GB, nl-NL) · 2026-11-30
 - gigameubel.nl, huismerken.nl, homka-living.de · dealerzoekopdracht "tortoise": 0 producten · 2026-11-30
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

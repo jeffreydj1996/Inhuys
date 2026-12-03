@@ -36,3 +36,8 @@ Ontwerp: één product, drie maten (kunstolijfboom in 150, 180 en 240 cm; alleen
 - https://poletopole.nl/en/product/871974353386/olive-tree-150cm/ · hoogte, gewicht, materiaal, montage, onderhoud, doos · 2026-11-30
 - https://poletopole.nl/en/product/871974353387/olive-tree-180cm/ · idem 180 cm · 2026-11-30
 - https://poletopole.nl/en/product/871974353390/olive-tree-240cm/ · idem 240 cm · 2026-11-30
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| breedte en diepte (plant) | niet opgegeven door de fabrikant (gezocht 3 december 2026: attributen in de paginagegevens van alle drie de SKU-pagina's: alleen hoogte, gewicht, doosmaten) | https://poletopole.nl/en/product/871974353386/olive-tree-150cm/ ; .../871974353387/olive-tree-180cm/ ; .../871974353390/olive-tree-240cm/ | 2026-12-03 |

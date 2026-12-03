@@ -32,13 +32,13 @@ Naast de J63 op een dressoir krijg je een groepje van twee schelpenkettingen, en
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | [AANVULLEN] |
+| afmetingen | M 40 × 31 × 12 cm (h × b × d) |
 | gewicht | 0,50 kg |
 | materiaal_frame | Metaal |
-| afwerking | [AANVULLEN] |
+| afwerking | Beige (maat M) |
 | set_inhoud | 1 schelpenketting op een metalen standaard |
-| onderhoud | [AANVULLEN] |
-| herkomst | [AANVULLEN] |
+| onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; het materiaal niet laten weken |
+| herkomst | Indonesië (maat M) |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | schelpenketting-j63 |
@@ -68,6 +68,8 @@ De varianten volgen het Orderchamp-concept (`data/orderchamp/varianten-2026-11-1
 
 Stand 23 november 2026: Orderchamp heeft onder H1 twee verschillende kettingen als maten samengevoegd. Maat M (871917285804) is bij Pole To Pole de "A2.1 Shell Necklace" (poletopole.nl, `data/feiten/schelpenketting-h1.md`) en ook het concept `schelpenketting-a2-1`; maat L (871917285819) is het concept `a6-2-shell-ketting` ("A6.2 Shell ketting") en staat niet op poletopole.nl. De tekst volgt Orderchamp; de foto's per maat komen van die twee concepten. Keuze voor de eigenaar: twee aparte producten in Orderchamp, of zo laten.
 
+Tweede zoekronde 3 december 2026: afmetingen, afwerking, onderhoud en herkomst van maat M komen van de pagina van de A2.1 Shell Necklace (SKU 871917285804, poletopole.nl). Voor maat L (SKU 871917285819) is niets gevonden. Pole To Pole noemt voor M een gewicht van 1 kg, de tabel houdt 0,50 kg uit de oudere export; Orderchamp noemt bij het concept A2.1 1,2 kg. De drie waarden spreken elkaar tegen en blijven te verifiëren.
+
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (afmetingen, afwerking, onderhoud, herkomst, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

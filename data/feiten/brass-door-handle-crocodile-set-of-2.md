@@ -27,3 +27,8 @@ Ontwerp: één concept, één variant; geen vergelijking met andere ontwerpen no
 - data/orderchamp/brass-door-handle-crocodile-set-of-2.json · titel, variant, prijs, importtekst met maten, gewicht, materiaal · 2026-12-01
 - poletopole.nl: SKU 871974353209 niet in de product-sitemap (script meldt "niet op poletopole.nl") · 2026-12-01
 - dealer-zoekopdracht "crocodile" (gigameubel.nl, huismerken.nl, homka-living.de): alleen een draaistoel, geen relevante pagina; geen dealerpagina geopend · 2026-12-01
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

@@ -35,3 +35,8 @@ Ontwerp: één concept, één ontwerp (kunstplant Travellers Palm Tree); alleen 
 - https://poletopole.nl/en/product/871974353383/travellers-palm-tree-90cm/ · hoogte, gewicht, materiaal, doos, herkomst · geraadpleegd op 2026-11-30
 - https://poletopole.nl/en/product/871974353384/travellers-palm-tree-150-cm/ · idem · 2026-11-30
 - https://poletopole.nl/en/product/871974353385/travellers-palm-tree-180cm/ · idem · 2026-11-30
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| breedte en diepte (plant) | niet opgegeven door de fabrikant (gezocht 3 december 2026: paginagegevens van de drie SKU-pagina's: alleen hoogte, gewicht, doosmaten) | https://poletopole.nl/en/product/871974353383/travellers-palm-tree-90cm/ ; .../871974353384/travellers-palm-tree-150-cm/ ; .../871974353385/travellers-palm-tree-180cm/ | 2026-12-03 |

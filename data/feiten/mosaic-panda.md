@@ -32,3 +32,9 @@ Ontwerp: één concept (Orderchamp-handle `mosaic-panda`), één variant. Decora
 - data/orderchamp/mosaic-panda.json · Orderchamp-uitlezing, importtekst descriptionHtml, variant, prijs, voorraad · geraadpleegd op 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871974353194 mosaic-panda` · niet op poletopole.nl · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer mosaic-panda` / `mosaic` / `panda` · geen passende pagina's · 2026-12-01
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| herkomst | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |

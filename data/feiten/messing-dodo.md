@@ -31,3 +31,10 @@ Ontwerp: twee concepten, zelfde ontwerp (dodo-beeld van messing/brass) in twee m
 - https://www.gigameubel.nl/pole-to-pole-beeld-dodo-brass-m · afmeting, gewicht, kleur · 2026-12-01
 - https://www.gigameubel.nl/pole-to-pole-beeld-dodo-brass-s · afmeting, gewicht, kleur · 2026-12-01
 - poletopole.nl: SKU's niet aanwezig; huismerken.nl en homka-living.de: geen resultaat
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| herkomst | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| bijzonderheden | Dealer Giga Meubel voert Art.nr. 871917285322, gelijk aan de SKU van `messing-dodo-m`: 1,86 kg, 18x35x35 cm (LxBxH), kleur Brass, merk Pole to Pole; geen herkomst of onderhoud. Het gewicht wijkt af van Orderchamp (2,5 kg), zie hierboven; de tabel volgt Orderchamp. | https://www.gigameubel.nl/pole-to-pole-beeld-dodo-brass-m | 2026-12-03 |

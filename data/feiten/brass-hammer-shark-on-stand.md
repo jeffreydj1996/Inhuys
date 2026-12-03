@@ -33,3 +33,10 @@ Ontwerpvraag: één Orderchamp-concept, één variant (Default Title); geen verg
 - data/orderchamp/brass-hammer-shark-on-stand.json · Orderchamp-uitlezing: titel, variant, SKU, prijs, importtekst met maten, gewicht, kleur, EAN · 2026-11-30
 - https://www.gigameubel.nl/pole-to-pole-beeld-hammer-shark-brass · ander model (50x25x31 cm, 1,6 kg), niet gebruikt · geraadpleegd op 2026-11-30
 - `python3 -I tools/bron_ophalen.py sku 871974353240 ...` · niet op poletopole.nl · 2026-11-30
+
+## Zoekronde specificaties (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| materiaal standaard | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 3 december 2026: poletopole.nl (SKU niet in sitemap en-GB en nl-NL, zoekopdracht op modelnaam leeg), gigameubel.nl, huismerken.nl en homka-living.de (eigen zoekfunctie), sneakids.com en een open webzoekopdracht op SKU en modelnaam) | - | 2026-12-03 |
+| bijzonderheden | Giga Meubel voert Art.nr. 871917285970 (Hammer Shark Brass, 50x25x31 cm, 1,6 kg): ander artikel dan onze SKU 871974353240, daarom niet gebruikt. | https://www.gigameubel.nl/pole-to-pole-beeld-hammer-shark-brass | 2026-12-03 |

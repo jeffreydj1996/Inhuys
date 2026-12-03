@@ -27,3 +27,8 @@ Ontwerp: één Orderchamp-concept, één product (geen varianten, Default Title)
 ## Bronnen
 - data/orderchamp/ceramic-lamp-base-white-sand.json · titel, variant, prijs 99,95, voorraad 118, importtekst met maten, gewicht, kleur, materiaal, EAN · geraadpleegd 2026-11-30
 - https://poletopole.nl/en/product/871974353118/ceramic-lamp-base-white-sand/ · maten, gewicht, materiaal, onderhoud, herkomst, doos · geraadpleegd 2026-11-30
+
+## Tweede zoekronde (3 december 2026)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| zithoogte, zitdiepte, materiaal bekleding | niet van toepassing (lampvoet); niet gezocht | - | 2026-12-03 |
