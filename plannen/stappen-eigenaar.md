@@ -85,6 +85,31 @@ Wat volgens `plannen/site-compleet/plan.md` op jou wacht en nog niet in de punte
 - **Cookiebanner:** op de telefoon bedekt de banner 53 % van het scherm (zie punt 4, daar staat dezelfde meting).
 - **Merkenband in het huidige thema:** die linkt naar twee collecties die niet bestaan (`jesper-home`, `mooisa`). Dat verdwijnt met het nieuwe thema; je hoeft niets te doen.
 
+## 13 · Gebundelde vragen van 3 december (avond)
+
+Wat vandaag is gedaan staat op `plannen/site-compleet/bord.md`. Dit zijn de punten die alleen jij kunt beslissen of doen, in volgorde van belang.
+
+**Doen (een paar minuten per stuk)**
+1. Live thema: Online winkel > Thema's > Aanpassen > Thema-instellingen > Product card > Aspect ratio > 1:1. Dan zien klanten de hele productfoto in de lijsten.
+2. Search & Discovery: de filters Kleur en Materiaal aanzetten (klikroute in `plannen/site-compleet/B-filters.md`, sectie 5). De gegevens staan op alle 175 producten.
+3. Cookiebanner inkorten (Instellingen > Klantprivacy): hij bedekt 53% van het telefoonscherm en bij een eerste bezoek ook de koopknop.
+4. Het bestand `thema/onderdelen/beeld/hoofdbeeld-telefoon-4x5.jpg` uploaden in Inhoud > Bestanden; daarna stellen wij het in als hoofdbeeld op de telefoon. Het deelbeeld `thema/onderdelen/beeld/deelbeeld-1200x630.jpg` en de homepagetitel zet je in Online winkel > Voorkeuren.
+5. Shopify Forms: de zwevende knop "Gratis adviesgesprek" kleiner of alleen op de homepage; en het herroepformulier aanmaken (zes velden, zie `content/paginas/herroepen.md`).
+
+**Beslissen**
+6. Retour: "akkoord retour" op het voorstel in `content/beleid/herroeping-en-retour.md` (terugsturen op eigen kosten binnen 14 dagen na de melding; ophalen van een meubel € 125), of een ander bedrag. Daarna plaatsen wij het beleid en gaat Veelgestelde vragen live.
+7. Showroom: kloppen het adres (Netwerk 124, Purmerend), de openingstijden en het nummer voor bellen en appen? Daarna gaat de pagina Showroom live.
+8. Levering: verstuurt de leverancier altijd rechtstreeks, of soms een vervoerder die jullie inschakelen? En klopt "Flitsadvies binnen een week gepland" naast "reactie binnen twee werkdagen"?
+9. Flitsadvies: blijft het gratis (€ 0,00) en mag onze tekst erop? De winkel toont nu nog de demotekst. Mag het als laatste suggestie in "Maak het compleet" bij banken en tafels?
+10. Projecten: tot er een project met foto's is, halen wij Projecten uit het menu van de werkversie. Akkoord?
+11. De 10 open velden in verzending, voorwaarden en privacy (punt 1 van dit bestand).
+
+**Aanleveren**
+12. Foto's: Projecten (6 tot 10 per project, liggend), Showroom (gevel, overzicht, zithoek, stalenwand), en een staand portret voor Over InHuys.
+
+**Nalopen in Orderchamp** (uit de zoekronde, `plannen/site-compleet/I-productgegevens.md`)
+13. Krab L: het artikelnummer in de variant hoort bij een kleinere krab. Schelpenketting H1: gewicht en twee kettingen als één product. Lantaarn Peninsula: herkomst Indonesië of Myanmar. Wing-stoel: 6,6 of 17 kg. Fjord-stoel: zitdiepte 47 of 60 cm. Set-inhoud bij Oak, Panda, Ritz, Osaka en Sake (doos van 2 tegenover één prijs).
+
 ## Loopt vanzelf
 
 Elke zondag 07:44 uur draait de Orderchamp-ronde (regel 2g): alle nieuwe imports krijgen een volledige productpagina, in batches van 10 modellen, en gaan live als ze voorraad hebben; gewijzigde producten worden bijgewerkt; verwijderde opgeruimd. Je krijgt een kort verslag.
