@@ -355,6 +355,24 @@ body .m-product-card .m-product-option:not(:has(.m-product-option--node)) { disp
 body a.m-collection-card__link { box-sizing: border-box; align-items: flex-start; padding: 8px 0; }
 
 /* ---------- 20. Ronde 7 (testverslag H, run 4) ---------- */
+/* Adviespagina (/pages/interieuradvies): de hero toont alleen de inleiding (klasse inhuys-hero-inleiding, zie sections/image-with-text-2.liquid). Vanaf 768 px staat die wit over de foto:
+   de alinea blijft links van de mensen op de foto (die beginnen op de helft van de breedte) en staat zo overal op de donkere wand. Op de telefoon staat de tekst donker onder de foto. */
+@media (min-width: 768px) {
+  body .inhuys-hero-inleiding .m-hero__text { max-width: min(540px, calc(50vw - 45px)); }
+  /* zelfde rustige donkere laag als in de hero van de homepage, tot waar de mensen beginnen: ook een lichte glimp in de foto (de stemknop van de gitaar) blijft onder de tekst boven 4,5:1 */
+  body .inhuys-hero-inleiding .m-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(90deg, rgba(31, 26, 21, 0.52) 0, rgba(31, 26, 21, 0.52) 47%, rgba(31, 26, 21, 0) 57%); }
+}
+/* De rest van de paginatekst in het blok eronder (klasse inhuys-zonder-inleiding): leesbreedte in plaats van regels over de hele breedte. */
+body .inhuys-zonder-inleiding .m-richtext { max-width: 760px; margin-left: auto; margin-right: auto; }
+/* Tussenkop 'Kies de vorm die bij je vraag past' is een h2 (kopreeks h1, h2, h3) met de maat van een h3, zoals hij stond. */
+body .inhuys-tussenkop .rte h2 { font-size: calc(((var(--font-h3-mobile)) / (var(--font-base-size))) * 1rem); line-height: 1.36; }
+@media (min-width: 768px) {
+  body .inhuys-tussenkop .rte h2 { font-size: calc(((var(--font-h3-tablet)) / (var(--font-base-size))) * 1rem); }
+}
+@media (min-width: 1280px) {
+  body .inhuys-tussenkop .rte h2 { font-size: calc(((var(--font-h3-desktop)) / (var(--font-base-size))) * 1rem); line-height: 1.278; }
+}
 /* Zoekresultaten: zelfde ruimte tussen de rijen als in een collectie (30 px). Het thema gaf die alleen vanaf 768 px; op de telefoon raakte de prijs het beeld eronder. */
 body .m-search-result { row-gap: 30px; }
 /* Keuzeknoppen: de optiewaarde staat zoals hij is ingevoerd ("240 cm", niet "240 Cm"). Kleurnamen komen al met een hoofdletter uit inhuys-kleurnaam. */
@@ -363,7 +381,7 @@ body .m-product-option--button .m-product-option--node__label { text-transform: 
 @media (max-width: 767px) {
   body .m-sticky-addtocart .m-product-form__wrapper { flex-wrap: wrap; }
   body .m-sticky-addtocart .m-product-option--dropdown-select { flex: 1 1 auto; min-width: auto; max-width: 100%; padding-left: 12px; text-overflow: ellipsis; }
-  body .m-sticky-addtocart .m-add-to-cart.show-dynamic-checkout { flex: 1 1 150px; }
+  body .m-sticky-addtocart .m-add-to-cart.show-dynamic-checkout { flex: 1 1 128px; }
 }
 /* Vaste koopbalk op desktop: keuzelijst, aantal en knop houden hun eigen hoogte; ze rekten mee met de kolom van Shop Pay (104 px hoog). */
 @media (min-width: 768px) {

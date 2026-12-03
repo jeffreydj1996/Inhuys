@@ -1210,6 +1210,11 @@ assert _pa7["sections"]["image_with_text_2_pwc7gk"]["settings"]["text"] == "{{ p
 _pa7["sections"]["image_with_text_2_pwc7gk"]["settings"]["custom_class"] = "inhuys-hero-inleiding"
 assert [b for b in _pa7["sections"]["rich_text_67JWrW"]["blocks"].values() if b["type"] == "text"][0]["settings"]["text"] == "{{ page.content }}"
 _pa7["sections"]["rich_text_67JWrW"]["settings"]["custom_class"] = "inhuys-zonder-inleiding"
+# kopreeks: zonder de h2's van de paginatekst in de hero volgde de h3 'Kies de vorm die bij je vraag past' direct op de h1; het wordt een h2 met de maat van een h3 (klasse inhuys-tussenkop, inhuys.css sectie 20)
+_tk = [b for b in _pa7["sections"]["rich_text_rWADei"]["blocks"].values() if b["type"] == "text"][0]["settings"]
+assert _tk["text"] == "<h3><em>Kies de vorm die bij je vraag past</em></h3>"
+_tk["text"] = "<h2><em>Kies de vorm die bij je vraag past</em></h2>"
+_pa7["sections"]["rich_text_rWADei"]["settings"]["custom_class"] = "inhuys-tussenkop"
 # geen ander sjabloon mag de paginatekst in twee ingeschakelde secties tonen
 for _rel in sorted(os.listdir(f"{OUT}/templates")):
     if not _rel.startswith("page.") or not _rel.endswith(".json"): continue
@@ -1222,9 +1227,9 @@ for _rel in sorted(os.listdir(f"{OUT}/templates")):
         if _vol and "inhuys-zonder-inleiding" not in _s.get("settings", {}).get("custom_class", "") and "inhuys-hero-inleiding" not in _s.get("settings", {}).get("custom_class", ""): _n += 1
     assert _n <= 1, f"{_rel}: paginatekst in {_n} secties"
 dump("templates/page.interieuradvies.json", _pa7)
-log("templates/page.interieuradvies.json", "Ronde 7 (H run 4, punt 1): hero met klasse 'inhuys-hero-inleiding' (bovenregel, h1 en alleen de eerste alinea van de paginatekst), tekstblok met klasse 'inhuys-zonder-inleiding' (de rest van de paginatekst, één keer). De paginatekst zelf is niet gewijzigd.")
+log("templates/page.interieuradvies.json", "Ronde 7 (H run 4, punt 1): hero met klasse 'inhuys-hero-inleiding' (bovenregel, h1 en alleen de eerste alinea van de paginatekst), tekstblok met klasse 'inhuys-zonder-inleiding' (de rest van de paginatekst, één keer); de tussenkop 'Kies de vorm die bij je vraag past' is een h2 in plaats van een h3 (zelfde maat via klasse 'inhuys-tussenkop'), zodat de kopreeks h1, h2, h3 blijft. De paginatekst zelf is niet gewijzigd.")
 log("sections/inhuys-artikel.liquid", "Ronde 7 (H run 4, punt 5): spatie voor het middenpunt in de regel onder de titel ('03-12-2026 · Sylvana'); de Liquid-tag at de spatie op.")
-log("assets/inhuys.css", "Ronde 7 (H run 4): (1) adviespagina: hero en tekstblok, zie sectie 20; (2) zoekresultaten 30 px tussen de rijen op elke breedte; (3) keuzeknoppen zonder text-transform ('240 cm'); (4) vaste koopbalk op de telefoon: keuzelijst zo breed als zijn langste regel, de knop gaat naar een eigen regel als hij er niet naast past.")
+log("assets/inhuys.css", "Ronde 7 (H run 4): (1) adviespagina: de inleiding in de hero blijft vanaf 768 px links van de mensen op de foto (max-width) met dezelfde donkere laag als de hero van de homepage, de rest van de tekst in leesbreedte (760 px), de tussenkop als h2 met de maat van een h3; (2) zoekresultaten 30 px tussen de rijen op elke breedte; (3) keuzeknoppen zonder text-transform ('240 cm'); (4) vaste koopbalk op de telefoon: keuzelijst zo breed als zijn langste regel, de knop gaat naar een eigen regel als hij er niet naast past; op desktop houden keuzelijst, aantal en knop hun eigen hoogte (rekten mee tot 104 px).")
 
 # ---------------- batches ----------------
 files = {}
