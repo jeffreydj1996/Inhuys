@@ -1,11 +1,13 @@
 # Eetkamerstoelen bij een ronde tafel: hoeveel passen er en welke werken
 
-Handle: `/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel` · Status: **concept** (niet gepubliceerd) in blog Trends · Auteur: Sylvana, InHuys · 460 woorden
+Handle: `/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel` · Status: concept (niet gepubliceerd) in blog Trends · Auteur: Sylvana, InHuys · Tekst van 3 december 2026. De claim dat de modellen uit het artikel in de showroom staan is vervangen door de algemene zin uit de veelgestelde vragen; de eigenaar bevestigt welke modellen er staan (vraag 3). Cloud, Whale, Breeze en Scandi zijn actief.
 
 Meta-titel (54): Stoelen bij een ronde tafel · aantal en keuze · InHuys  
 Samenvatting / meta-description: Een ronde tafel is gezelliger, maar vergeeft minder. Dit zijn de maten die we in onze inrichtingen aanhouden en de stoelen die er goed bij staan.
 
-Interne links in het artikel (gezet 23 november 2026, 4): `/products/cloud-stoel-creme-set-van-2`, `/products/whale-stoel-coco-set-van-2`, `/products/breeze-stoel-beige-set-van-2`, `/pages/interieuradvies` (live handles uit `data/orderchamp/media-2026-11-23.json`; de handles `eetkamerstoel-cloud/whale/breeze-set-van-2` zijn geen `live_actief`). `/collections/stoelen` vervalt door het maximum van 4.
+---
+
+Een ronde tafel is gezelliger dan een rechthoekige, maar vergeeft minder. Hieronder lees je hoeveel stoelen er passen en welke modellen er goed bij staan.
 
 ## Waarom een ronde tafel anders werkt
 
@@ -25,7 +27,7 @@ Houd rondom de tafel 80 cm vrij om te kunnen aanschuiven en langslopen. Een tafe
 
 ## Welke stoelen goed staan
 
-Bij een ronde tafel werkt een stoel met een ronde of gebogen rug het best; de vorm komt terug in het blad. De [Cloud](/products/cloud-stoel-creme-set-van-2) met zijn ronde kuip en de [Whale](/products/whale-stoel-coco-set-van-2) met zijn doorlopende gebogen rug zijn hier voor gemaakt. Een rechte stoel zoals de Scandi kan ook, maar oogt aan een ronde tafel wat strenger.
+Bij een ronde tafel werkt een stoel met een ronde of gebogen rug het best; de vorm komt terug in het blad. De [Cloud](/products/cloud-stoel-creme-set-van-2) met zijn ronde kuip en de [Whale](/products/whale-stoel-coco-set-van-2) met zijn doorlopende gebogen rug zijn hier voor gemaakt. Een rechte stoel zoals de [Scandi](/products/scandi-stoel-tan-set-van-2) kan ook, maar oogt aan een ronde tafel wat strenger.
 
 Een stoel met armleuning, zoals de [Breeze](/products/breeze-stoel-beige-set-van-2), neemt meer ruimte en past daarom pas vanaf Ø 130 cm. Hij zit wel het langst comfortabel.
 
@@ -39,4 +41,6 @@ De meeste eettafels zijn 75 tot 78 cm hoog. Daar hoort een zithoogte van 46 tot 
 
 ## Hulp bij de keuze
 
-Stuur de maat van je tafel en een foto van de eethoek mee met een [Flitsadvies](/pages/interieuradvies), dan rekenen we het aantal en het model voor je uit. In de showroom in Purmerend staan de modellen uit dit artikel; je kunt ze er aan een ronde tafel proberen.
+Meer eetkamerstoelen bekijk je in de [collectie stoelen](/collections/stoelen), en bij de [tafels](/collections/tafels) vind je de bladmaten en hoogtes.
+
+Stuur de maat van je tafel en een foto van de eethoek mee met een [Flitsadvies](/pages/interieuradvies), dan rekenen we het aantal en het model voor je uit. In de [showroom in Purmerend](/pages/showroom) staan stoelen uit onze collectie, op afspraak; neem de maat van je tafel mee en probeer ze uit.

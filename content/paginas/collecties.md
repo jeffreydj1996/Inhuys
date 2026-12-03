@@ -1,6 +1,6 @@
 # Collecties (bestaande pagina · nieuwe tekst voor na akkoord)
 
-Handle: `/pages/collecties` · bestaande live pagina (body nu "lijst met collecties"), NIET gewijzigd via de API. Deze tekst staat klaar voor na akkoord van de eigenaar. Feiten uit de collectieteksten in `tools/collections.py` (er is geen `content/collecties/`), aangevuld met de bladmaterialen uit `content/producten/` voor de tafels. Maatwerk staat bewust niet in de lijst; Kinderkamer staat los onderaan, omdat die collectie niet in het hoofdmenu komt.
+Handle: `/pages/collecties` · bestaande live pagina (body nu "lijst met collecties"), NIET gewijzigd in Shopify; wacht op akkoord van de eigenaar. Tekst van 3 december 2026, herschreven naar het actieve assortiment (`data/orderchamp/media-2026-12-01.json`, 176 actieve producten): geen echte travertijn, geen marmeren kaarsenhouders, geen boekensteun en bouclé alleen als middendeel van de New York bank. Maatwerk staat bewust niet in de lijst (0 producten). Definitieve collectie-handles volgen van spoor A.
 
 Meta-titel (58): Collecties · banken, stoelen, tafels en decoratie · InHuys  
 Meta-description (137): Banken, eetkamerstoelen, fauteuils, barkrukken, tafels, vazen, windlichten en decoratie, gekozen op maat, materiaal en rust in de ruimte.
@@ -11,21 +11,21 @@ Elk stuk in onze collectie kiezen we zoals we een interieur ontwerpen: op de ver
 
 ## Meubels
 
-- [Banken](/collections/banken): banken, hoekbanken en loungebanken in boucle of een stevige weefstof, van 2,5 tot 6 zits en met of zonder ottoman, zodat de bank zich voegt naar je plattegrond in plaats van andersom.
-- [Stoelen](/collections/stoelen): eetkamerstoelen per set van twee, met of zonder armleuning, in boucle, velvet of een gladde weefstof en in kleuren van crème en beige tot karamel, taupe en zwart, om af te stemmen op vloer, tafel en wand.
-- [Fauteuils en loungestoelen](/collections/fauteuils): fauteuils met een omsluitende rug, loungestoelen met een lage, brede zit en draaifauteuils voor de leeshoek, de erker of de plek naast de bank.
-- [Barkrukken](/collections/barkrukken): barkrukken en keukenbarkrukken in twee zithoogtes, zodat de zitting klopt met het blad van je keukeneiland of bar.
-- [Tafels](/collections/tafels): ronde en ovale eettafels en een salontafel, met bladen van keramiek in marmer- of travertijnlook of van aluminium, en bij elke tafel de bladmaat en de hoogte.
+- [Banken](/collections/banken): modulaire banken van 2,5 tot 6 zits in beige, kokos, latte, tan en umber, met losse armdelen, middendelen en ottomanen, zodat de bank zich voegt naar je plattegrond in plaats van andersom.
+- [Stoelen](/collections/stoelen): eetkamerstoelen, vaak per set van twee, met of zonder armleuning en in kleuren van crème en beige tot karamel, mink en taupe, om af te stemmen op vloer, tafel en wand. Daarnaast draaistoelen voor aan de eettafel.
+- [Fauteuils en loungestoelen](/collections/fauteuils): een lage, brede loungestoel, een fauteuil zonder frame en een fauteuil met lage rug voor de leeshoek of de plek naast de bank.
+- [Barkrukken](/collections/barkrukken): barkrukken en keukenbarkrukken in crème, tan, umber en okura, voor het blad van je keukeneiland of bar.
+- [Tafels](/collections/tafels): eettafels, een salontafel, bijzettafels en bistrotafels met bladen van keramiek in marmerlook of travertijnlook, van microcement en van walnoot, met bij elke tafel de bladmaat en de hoogte.
 
 ## De laatste laag
 
-- [Vazen](/collections/vazen): vazen van travertijn, gedraaid uit één blok, en keramische vazen in sets, met bij elke vaas of hij waterdicht is en hoe je hem onderhoudt.
-- [Windlichten en kaarsenhouders](/collections/windlichten-en-kaarsenhouders): lantaarns, kaarsenhouders van marmer en keramische kaarsenhouders per set van twee, voor de eettafel, het dressoir of het terras.
-- [Decoratie](/collections/decoratie): schalen, manden, objecten van messing en een boekensteun van mangohout, de stukken die een ingerichte ruimte bewoond laten voelen.
+- [Vazen](/collections/vazen): vazen van keramiek, glas en aluminium in brons, in wit, beige en blauw en in verschillende maten, voor een los takje of een groep op het dressoir.
+- [Windlichten en kaarsenhouders](/collections/windlichten-en-kaarsenhouders): lantaarns van rotan en kaarsenhouders van keramiek of aluminium, voor de eettafel, het dressoir of het terras.
+- [Decoratie](/collections/decoratie): schalen, kunstplanten, kussens, wanddecoratie en objecten van messing, de stukken die een ingerichte ruimte bewoond laten voelen.
 
 ## Kinderkamer
 
-- [Kinderkamer](/collections/kinderkamer): speelmeubels van Jupiduu, zoals een ballenbak, een glijbaan en speelplekken met verwisselbare hoezen, in rustige kleuren die passen in een ontworpen interieur.
+- [Kinderkamer](/collections/kinderkamer): speelmeubels van Jupiduu, zoals een ballenbak, een glijbaan, een Jumpspot en een bank van corduroy, in rustige kleuren die passen in een ontworpen interieur.
 
 ## Hulp bij het kiezen
 

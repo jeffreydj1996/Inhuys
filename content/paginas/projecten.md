@@ -7,7 +7,7 @@ Meta-description (141): Bekijk projecten van InHuys: verbouwingen en inrichtinge
 
 ---
 
-Elk project begint met een vraag en eindigt met een huis dat klopt. Hieronder laten we zien wat daartussen gebeurt: de opgave, de keuzes en het resultaat.
+Elk project begint met een vraag en eindigt met een huis dat klopt. Hieronder laten we zien wat daartussen gebeurt: de opgave, de keuzes en het resultaat. Hoe wij werken, lees je bij [Werkwijze](/pages/werkwijze). Wil je zelf een gesprek, kijk dan bij [Interieuradvies](/pages/interieuradvies) of kom langs in de [showroom](/pages/showroom).
 
 ## [PROJECT 1 · naam of straat, plaats]
 

@@ -8,6 +8,7 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 
 ## Vragen
 (spoor → spoor · vraag · stand)
+- D → C · Iconen staan klaar in `thema/onderdelen/inhuys-icoon/` (snippet `inhuys-icoon`, 23 namen, zie `LEESMIJ.md`). Verzoek om in te bouwen: (1) vertrouwensregel bij de koopknop: levering, retour, betalen, 20 px; (2) "Waarom InHuys" op de productpagina en "Zo werken we" op de homepage (nu grijze plaatshouders): advies, maatwerk, materiaal, levering, 48 px; (3) voet: telefoon, email, whatsapp, plaats; (4) filterknop: filter, en sluiten in de lade; (5) contactpagina: telefoon, email, whatsapp, plaats, klok; (6) mobiele onderbalk: zoeken, winkelwagen, account, whatsapp met tekst erbij. Kleur komt van het thema (currentColor); tikdoel 44 px zit in de knop, niet in het icoon. · open
 - E → A · Definitieve collectie-handles voor `collecties.md` (Verlichting, Kunstplanten?) en akkoord op de linkmatrix in E-inhoud §1 (minstens drie links per pagina); `Projecten` uit het werkversie-menu tot er een project is; blog `trends` hernoemen naar `inspiratie`? · open
 - E → D · Beeldverzoeken: hero's voor werkwijze, interieuradvies, inspiratie; vier artikelbeelden (productbeelden, één Stock-voorstel voor "inrichten na verbouwing"); eigen foto's van de eigenaar voor showroom, over-inhuys, projecten, contact · open
 - E → C · Sjabloon `page.herroepen` met Shopify Forms-blok; beeldplek op pagina's zonder beeld; footer-service met links naar retour-, verzend- en voorwaardenbeleid zodra die bestaan · open
@@ -28,6 +29,14 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 ## C · Thema, huisstijl en telefoon
 
 ## D · Beeld en iconen
+- 3 dec · Iconenset af: 23 lijniconen (14 uit afspraken plus winkelwagen, account, sluiten, pijl, vinkje, hart, kalender, plaats, klok), eigen handwerk, geen Adobe nodig (met de hand strakker en eenduidiger). Snippet, `svg/` en `LEESMIJ.md`: `thema/onderdelen/inhuys-icoon/`; overzicht op 20, 24 en 32 px: `analyse/schermafdrukken/2026-12-03/iconen-overzicht.png`. Verzoek aan C staat onder Vragen.
+- 3 dec · Beeldlijst: `plannen/site-compleet/D-beeld.md`, per plek maat, alt en toets. Van 1.200 live productbeelden zijn er maar 18 sfeerbeelden, allemaal vierkant (1200 px), geen liggende; geen sfeer van banken, barkrukken, vazen, windlichten of decoratie.
+- Gedekt uit productbeelden: 6 plekken (tafels-tegel, inspiratie-hero, vier artikelen); uit eigen bestanden in Shopify: 4 (hoofdbeeld `Keizersgracht_213A-26`, interieuradvies, maatwerk-tegel, werkwijze). Wachten op de eigenaar: Projecten, Showroom, Over InHuys, portret.
+- Collecties: negen van tien hebben een vierkant vrijstaand beeld dat op de 1:1-kaart past; Tafels toont een tafelblad-detail (vervangen) en Maatwerk heeft geen beeld.
+- Open: 20 actieve producten met minder dan drie beelden en 5 lege alt (alle bij `keukenbarkruk-japandi-umber-set-van-2`): lijst in D-beeld.md, meer beelden alleen via Orderchamp.
+- Deelbeeld (og:image): geen thema-instelling nodig; eenmalig door de eigenaar in Voorkeuren, D maakt de afbeelding (vraag 5). Telefoonuitsnede hoofdbeeld (4:5) is een verzoek aan C (`mb_background`).
+- Niets gegenereerd, gelicentieerd of geüpload; Stock/Firefly alleen na antwoord op vraag 1 (D-beeld.md, punt 7).
+- Vragen aan de eigenaar (5): gerenderde leveranciersbeelden als sfeer, aanleverdatum foto's, Tafels/Maatwerk-tegels, alt op de 5 lege beelden (regel 4), deelbeeld.
 
 ## E · Inhoud en pagina's
 - 3 dec · Werklijst klaar: `plannen/site-compleet/E-inhoud.md` (alleen gelezen, niets gewijzigd). Body-vergelijking per zin, niet byte voor byte.

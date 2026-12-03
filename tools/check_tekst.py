@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Tekstcontrole voor content/*.md: aanspreekvorm, Engels, plaatshouders, meta-lengtes, verplichte koppen, 7-woord-overlap met oude productteksten (data/raw) en fabrikantteksten (data/bron-teksten).
+Ook voor pagina's (content/paginas) en artikelen (content/inspiratie): die hebben een kopblok, een regel '---' en de tekst; de tekst wordt gecontroleerd en de omschrijving mag hoogstens 155 tekens zijn ("Samenvatting / meta-description" telt mee). Hedge-woorden (circa, ongeveer, zo'n, ca.) zijn in elk bestand een fout in lopende tekst.
 Gebruik: python3 tools/check_tekst.py content/producten/<handle>.md [...]   Exit 1 bij één of meer FOUT-regels. Alleen foutregels worden geprint, plus één OK-regel per schoon bestand."""
 import re, sys, os, glob, json, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -33,6 +34,16 @@ def proza(md):
 def controleer(path, oud):
     md = open(path, encoding="utf-8").read(); fouten = []
     tekst = proza(md)
+    pagina = re.search(r"^Handle: `/(pages|blogs)/", md, re.M) is not None
+    if pagina:
+        if "\n---\n" not in md: fouten.append("geen scheidingsregel '---' tussen kopblok en tekst")
+        tekst = proza(md.split("\n---\n", 1)[1]) if "\n---\n" in md else tekst
+        for m in re.finditer(r"^Samenvatting / meta-description: (.*?)\s*$", md, re.M):
+            n = len(m.group(1).strip())
+            if n > 155: fouten.append(f"omschrijving {n} tekens (max 155)")
+            if n < 120: fouten.append(f"omschrijving {n} tekens (min 120)")
+        for m in re.finditer(r"^Meta-description \((\d+)\): (.*?)\s*$", md, re.M):
+            if len(m.group(2).strip()) > 155: fouten.append(f"meta-description {len(m.group(2).strip())} tekens (max 155 voor pagina's en artikelen)")
     for m in re.finditer(r"^Meta-titel \((\d+)\): (.*?)\s*$", md, re.M):
         n = len(m.group(2).strip())
         if n > 60: fouten.append(f"meta-titel {n} tekens (max 60)")
@@ -54,6 +65,8 @@ def controleer(path, oud):
         for z in zinnen:
             reeks = reeks + 1 if len(z.split()) <= 8 else 0
             if reeks == 3: fouten.append(f"drie korte zinnen op rij in de beschrijving, bij: '{z[:60]}'"); break
+    hedge_alle = sorted(set(h.lower() for h in re.findall(r"\b(circa|ongeveer|zo'n|ca\.)", tekst, re.I)))
+    if hedge_alle and not any(x.startswith("hedge-woord") for x in fouten): fouten.append(f"hedge-woord in lopende tekst: {hedge_alle}")
     en = EN_RE.findall(tekst)
     if len(en) >= 3: fouten.append(f"Engels in de tekst: {sorted(set(x.lower() for x in en))[:5]}")
     if FAB_RE.search(md): fouten.append("sjabloon- of fabrikantzin uit de oude teksten")
