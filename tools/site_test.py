@@ -147,6 +147,125 @@ JS = r"""(mobiel) => {
  return out;
 }"""
 
+# ---------------------------------------------------------------- opmaakcontroles (los van JS, zodat de bestaande metingen gelijk blijven)
+# dubbel: tekstblok van 120 tekens of meer dat twee keer zichtbaar staat; kap: tekst die 20 px of meer onder of naast een rand met verborgen overloop valt;
+# rij: minder dan 12 px tussen een productkaart en de kaart eronder; keuze: gekozen optie breder dan de keuzelijst; hoofdletter: keuzeknop met capitalize.
+JS2 = r"""() => {
+ const U = {dubbel: [], kap: [], rij: [], keuze: [], hoofdletter: [], stat: {blokken: 0, klemmen: 0, kaarten: 0, keuzelijsten: 0, knoppen: 0}};
+ const de = document.documentElement, body = document.body;
+ const main = document.querySelector('main') || body;
+ const stijl = e => getComputedStyle(e);
+ const norm = t => (t || '').replace(/\s+/g, ' ').trim();
+ const sel = e => { let s = e.tagName.toLowerCase(); if (e.id) s += '#'+e.id; const c=[...e.classList].slice(0,2).join('.'); if(c) s+='.'+c; return s; };
+ const BANNER = '#shopify-pc__banner,.m-cookie-banner,#preview-bar-iframe,#PBarNextFrameWrapper';
+ const BUITEN = 'header,footer,.m-header,.m-footer,' + BANNER + ',.m-cart-drawer,.m-sidebar,.m-megamenu-mobile,.m-search-popup,.m-mobile-sticky-bar,.m-sticky-addtocart,[class*=drawer],[class*=popup],[class*=modal],[class*=sticky-bar],[class*=sticky-atc],[role=dialog],script,style,noscript,template,svg,select,iframe';
+ const KAART = '.m-product-card,[class*=product-card],[class*=article-card],[class*=collection-card],[class*=blog-card]';
+ const SCHUIF = '[class*=slider],[class*=swiper],[class*=carousel],[class*=slideshow],[class*=flickity],[class*=marquee],[class*=scrolling],[class*=ticker],[class*=scroller]';
+ // per element: knipt het af (x, y), positie, en is het een houder voor absoluut geplaatste inhoud
+ const INFO = new Map();
+ const info = x => { let i = INFO.get(x); if (!i) { const s = stijl(x); i = {x: /hidden|clip/.test(s.overflowX), y: /hidden|clip/.test(s.overflowY), pos: s.position, cb: s.position !== 'static' || s.transform !== 'none', op: parseFloat(s.opacity) < 0.05}; INFO.set(x, i); } return i; };
+ const vak = e => { const i = info(e); if (!i.v) { const r = e.getBoundingClientRect(); i.v = {l: r.left + e.clientLeft, t: r.top + e.clientTop, r: r.left + e.clientLeft + e.clientWidth, b: r.top + e.clientTop + e.clientHeight}; } return i.v; };
+ const doorz = e => { for (let x = e; x && x !== de; x = x.parentElement) if (info(x).op) return true; return false; };
+ // het deel van rechthoek q dat de afknippende voorouders vanaf 'start' tot aan 'tot' doorlaten (null: niets); los = absoluut geplaatst ten opzichte van iets hogers
+ const door = (start, q, tot, los) => { const r = {l: q.left, t: q.top, r: q.right, b: q.bottom};
+   for (let x = start; x && x !== tot && x !== de && x !== body; x = x.parentElement) { const i = info(x);
+     if (!los || i.cb) { los = false; if (i.x || i.y) { const v = vak(x); if (i.x) { r.l = Math.max(r.l, v.l); r.r = Math.min(r.r, v.r); } if (i.y) { r.t = Math.max(r.t, v.t); r.b = Math.min(r.b, v.b); } if (r.r - r.l < 1 || r.b - r.t < 1) return null; } }
+     if (i.pos === 'fixed') return {r, los: true, vast: true};
+     if (i.pos === 'absolute') los = true; }
+   return {r, los}; };
+ const zicht = e => { const q = e.getBoundingClientRect(); if (q.width < 2 || q.height < 2) return false;
+   const s = stijl(e); if (s.visibility !== 'visible' || s.display === 'none' || doorz(e)) return false;
+   if (q.right < 1 || q.left > Math.max(de.scrollWidth, innerWidth) - 1 || q.bottom + scrollY < 1) return false;
+   if (s.position === 'fixed') return true;
+   return !!door(e.parentElement, q, de, s.position === 'absolute'); };
+ const vast = e => { for (let x = e; x && x !== de; x = x.parentElement) if (info(x).pos === 'fixed') return true; return false; };
+
+ // 1. dubbele tekst
+ const groepen = new Map();
+ for (const e of main.querySelectorAll('*')) {
+   const ruw = e.textContent; if (ruw.length < 120 || ruw.length > 40000) continue;
+   const t = norm(ruw); if (t.length < 120) continue;
+   if (e.closest(BUITEN) || e.closest(KAART) || vast(e) || !zicht(e)) continue;
+   U.stat.blokken++;
+   if (!groepen.has(t)) groepen.set(t, []); groepen.get(t).push(e);
+ }
+ const dubbel = [];
+ for (const [t, els] of groepen) { if (els.length < 2) continue; const top = els.filter(e => !els.some(o => o !== e && o.contains(e))); if (top.length > 1) dubbel.push({t, els: top}); }
+ dubbel.sort((a, b) => b.t.length - a.t.length);
+ const grootste = [];
+ for (const d of dubbel) { if (d.els.every(e => grootste.some(g => g.els.some(o => o !== e && o.contains(e))))) continue; grootste.push(d); }
+ U.dubbel = grootste.slice(0, 20).map(d => ({n: d.els.length, len: d.t.length, t: d.t.slice(0, 50), waar: d.els.slice(0, 2).map(e => sel(e).slice(0, 40)), y: d.els.slice(0, 2).map(e => Math.round(e.getBoundingClientRect().top + scrollY))}));
+
+ // 2. afgekapte tekst
+ const MEER = /^(lees|toon|bekijk|zie) (meer|verder|alles|minder)|^meer (lezen|tonen|weergeven)/i;
+ const schakelaar = e => { const o = e.parentElement; if (!o) return false;
+   return [...o.querySelectorAll(':scope > button, :scope > [role=button], :scope > summary, :scope > label, :scope > a:not([href]), :scope > a[href^="#"], :scope > * > button, :scope > * > [role=button]')].some(b => !e.contains(b) && (b.hasAttribute('aria-expanded') || MEER.test(norm(b.textContent)))); };
+ const gemeld = [];
+ for (const e of main.querySelectorAll('*')) {
+   const i = info(e); if (!i.x && !i.y) continue;
+   const opY = i.y && e.scrollHeight - e.clientHeight >= 20, opX = i.x && e.scrollWidth - e.clientWidth >= 20; if (!opY && !opX) continue;
+   if (e.clientWidth < 10 || e.clientHeight < 10) continue;
+   if (e.closest(BUITEN) || e.closest(SCHUIF) || !zicht(e) || gemeld.some(k => k.contains(e))) continue;
+   U.stat.klemmen++;
+   const s = stijl(e); const regels = s.webkitLineClamp && s.webkitLineClamp !== 'none' ? parseInt(s.webkitLineClamp) : 0;
+   if ((regels ? regels <= 2 : s.textOverflow === 'ellipsis') && e.closest(KAART)) continue;   // bewust: kaarttitel van hoogstens twee regels met beletselteken
+   if (!regels && s.textOverflow === 'ellipsis' && s.whiteSpace === 'nowrap' && e.closest('[class*=breadcrumb]')) continue;   // bewust: laatste stap van het kruimelpad op één regel met beletselteken
+   if (schakelaar(e)) continue;                                                              // bewust: ingekort met een knop "Lees meer"
+   const v = vak(e); let weg = 0, n = 0, vb = '', as = '';
+   const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
+   for (let t = w.nextNode(); t; t = w.nextNode()) {
+     if (t.textContent.trim().length < 2) continue; const p = t.parentElement;
+     if (!p || p.closest('script,style,noscript,template,select,svg') || stijl(p).visibility !== 'visible' || doorz(p)) continue;
+     const rg = document.createRange(); rg.selectNodeContents(t);
+     for (const q of rg.getClientRects()) { if (q.width < 2 || q.height < 2) continue;
+       const d = door(p, q, e, false); if (!d || d.vast || (d.los && !i.cb)) continue;
+       const y = opY ? Math.max(d.r.b - v.b, v.t - d.r.t) : 0, x = opX ? Math.max(d.r.r - v.r, v.l - d.r.l) : 0, m = Math.max(x, y);
+       if (m >= 6) { n++; if (!vb) vb = norm(t.textContent).slice(0, 40); if (m > weg) { weg = m; as = y >= x ? 'hoogte' : 'breedte'; } } } }
+   if (n && weg >= 20) { gemeld.push(e); U.kap.push({el: sel(e).slice(0, 70), as, zicht: as === 'hoogte' ? e.clientHeight : e.clientWidth, inhoud: as === 'hoogte' ? e.scrollHeight : e.scrollWidth, weg: Math.round(weg), regels: n, vb}); }
+ }
+
+ // 3. ruimte tussen de rijen van een productraster
+ const kaarten = [...document.querySelectorAll('.m-product-card')].filter(c => !c.closest(BUITEN) && zicht(c)).map(c => { const q = c.getBoundingClientRect(); return {c, l: q.left, r: q.right, t: q.top + scrollY, b: q.bottom + scrollY, w: q.width, h: q.height}; }).filter(k => k.w > 50 && k.h > 50);
+ U.stat.kaarten = kaarten.length;
+ const rasters = new Map();
+ for (const k of kaarten) { const g = k.c.closest('.shopify-section') || k.c.closest('section') || main; if (!rasters.has(g)) rasters.set(g, []); rasters.get(g).push(k); }
+ for (const [g, ks] of rasters) { let min = null, onder = 0, paren = 0, vb = '';
+   for (const a of ks) { let b = null;
+     for (const x of ks) { if (x === a || x.t < a.t + a.h / 2) continue; if (Math.min(a.r, x.r) - Math.max(a.l, x.l) < Math.min(a.w, x.w) * 0.5) continue; if (!b || x.t < b.t) b = x; }
+     if (!b) continue; paren++; const gat = b.t - a.b; if (gat < 12) onder++;
+     if (min === null || gat < min) { min = gat; vb = norm((a.c.querySelector('[class*=title],h3,h2') || a.c).textContent).slice(0, 30); } }
+   if (paren && min < 12) U.rij.push({raster: sel(g).slice(0, 70), min: Math.round(min * 10) / 10, onder, paren, vb}); }
+
+ // 4. afgekapte keuzelijst: een kopie met alleen de gekozen optie en vrije breedte geeft de breedte die de tekst vraagt
+ for (const s of document.querySelectorAll('select')) {
+   if (s.closest(BANNER) || s.multiple || s.size > 1 || !zicht(s)) continue;
+   const o = s.options[s.selectedIndex]; if (!o || !norm(o.text)) continue;
+   U.stat.keuzelijsten++;
+   const cs = stijl(s); const k = document.createElement('select'); const ko = document.createElement('option'); ko.textContent = o.text; k.appendChild(ko);
+   for (const p of ['fontFamily','fontSize','fontWeight','fontStyle','fontStretch','letterSpacing','wordSpacing','textTransform','textIndent','paddingLeft','paddingRight','borderLeftWidth','borderRightWidth','borderLeftStyle','borderRightStyle','boxSizing','appearance']) k.style[p] = cs[p];
+   k.style.setProperty('position', 'absolute', 'important'); k.style.setProperty('left', '-9999px', 'important'); k.style.setProperty('top', '0', 'important'); k.style.setProperty('visibility', 'hidden', 'important');
+   k.style.setProperty('display', 'inline-block', 'important'); k.style.setProperty('width', 'auto', 'important'); k.style.setProperty('min-width', '0', 'important'); k.style.setProperty('max-width', 'none', 'important'); k.style.setProperty('margin', '0', 'important');
+   body.appendChild(k); const nodig = k.getBoundingClientRect().width; k.remove();
+   const heeft = s.getBoundingClientRect().width; if (nodig - heeft < 1.5) continue;
+   const c = document.createElement('canvas').getContext('2d'); c.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+   let t = norm(o.text); if (cs.textTransform === 'uppercase') t = t.toUpperCase();
+   const tb = c.measureText(t).width + (parseFloat(cs.letterSpacing) || 0) * t.length;
+   U.keuze.push({el: sel(s).slice(0, 50) + (s.closest('.m-sticky-addtocart,[class*=sticky]') ? ' (vaste balk)' : ''), tekst: norm(o.text).slice(0, 40), tekstbreedte: Math.round(tb), ruimte: Math.round(tb - (nodig - heeft)), vak: Math.round(heeft)});
+ }
+
+ // 5. keuzeknop die door text-transform: capitalize een hoofdletter toont die niet in de waarde staat (de eerste letter telt niet mee)
+ const gezien = new Set();
+ for (const e of document.querySelectorAll('.m-product-option--node__label, .main-product__block-variant_picker label, .main-product__block-variant_picker button, .m-product-option--button label')) {
+   if (e.closest(BUITEN) || !zicht(e) || ![...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) continue;
+   U.stat.knoppen++;
+   if (stijl(e).textTransform !== 'capitalize') continue;
+   const bron = norm(e.textContent), toon = norm(e.innerText);
+   if (toon.toLowerCase() !== bron.toLowerCase() || toon.slice(1) === bron.slice(1) || gezien.has(bron)) continue;
+   gezien.add(bron); U.hoofdletter.push('"' + toon.slice(0, 30) + '" (waarde "' + bron.slice(0, 30) + '")');
+ }
+ return U;
+}"""
+
 
 def nu(): return time.time()
 
@@ -313,6 +432,8 @@ class Test:
         except Exception: pass
         try: m = pg.evaluate(JS, dev == "telefoon")
         except Exception as e: m = {"meetfout": str(e)[:150]}
+        try: m["opmaak"] = pg.evaluate(JS2)   # na de bestaande meting: verandert niets aan wat JS teruggeeft
+        except Exception as e: m["opmaak"] = {"meetfout": str(e)[:150]}
         m["status"] = st; m["logs"] = list(pg._logs); m["soort"] = self.soort(pad); m["t"] = round(nu(), 0)
         tx = m.get("tekst") or ""
         m["tekst_lengte"] = len(tx)
@@ -666,6 +787,14 @@ class Test:
             ct = sum(m.get("contrast", {}).values())
             if ct: f("contrast", "moet nog", pad, dev, f"{ct} teksten onder 4,5:1, bijv. " + "; ".join(list(m["contrast"])[:3]))
             if m.get("bannerAandeel", 0) > 0.3: f("cookiebanner", "moet nog", pad, dev, f"de cookiebanner bedekt {int(m['bannerAandeel']*100)}% van het scherm")
+            o = m.get("opmaak") or {}   # opmaakcontroles (JS2); een stand van voor de uitbreiding heeft deze sleutel niet
+            if o.get("meetfout"): f("meetfout", "moet nog", pad, dev, "opmaakcontroles: " + o["meetfout"])
+            if o.get("dubbel"):
+                d = o["dubbel"]; f("dubbele-tekst", "moet nog", pad, dev, f"{len(d)} tekstblokken staan twee keer zichtbaar (samen {sum(x['len'] for x in d)} tekens), bijv. \"{d[0]['t']}\" in {' en '.join(d[0]['waar'])}")
+            for x in o.get("kap", []): f("afgekapte-tekst", "moet nog", pad, dev, f"{x['el']}: {x['weg']} px tekst valt weg in de {x['as']} (vak {x['zicht']} px, inhoud {x['inhoud']} px, {x['regels']} regels), bijv. \"{x['vb']}\"")
+            for x in o.get("rij", []): f("rijruimte", "moet nog", pad, dev, f"{x['min']} px tussen een kaart en de kaart eronder in {x['raster']} ({x['onder']} van {x['paren']} kaarten onder 12 px), bijv. onder \"{x['vb']}\"")
+            for x in o.get("keuze", []): f("afgekapte-keuzelijst", "moet nog", pad, dev, f"{x['el']}: de gekozen optie \"{x['tekst']}\" is {x['tekstbreedte']} px breed, het vak biedt {x['ruimte']} px")
+            if o.get("hoofdletter"): f("hoofdletter-optie", "moet nog", pad, dev, f"{len(o['hoofdletter'])} keuzeknoppen tonen een hoofdletter die niet in de waarde staat (text-transform: capitalize), bijv. " + "; ".join(o["hoofdletter"][:3]))
             if soort != "404" and st == 200:
                 t = m.get("title") or ""; d = m.get("metaDesc")
                 if not t: f("title", "blokkerend", pad, dev, "title ontbreekt")
