@@ -84,7 +84,7 @@ body .m-button--scroll-top { width: 44px; height: 44px; }
 .inhuys-vertrouwen { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; font-size: 14px; line-height: 1.45; color: var(--ih-tekst); }
 .inhuys-vertrouwen__item { display: flex; align-items: flex-start; gap: 10px; }
 .inhuys-vertrouwen .inhuys-icoon { flex: none; color: var(--ih-bruin); margin-top: 1px; }
-.inhuys-vertrouwen a { text-decoration: underline; display: inline-block; padding: 12px 2px; margin: -12px -2px; color: inherit; }
+body .inhuys-vertrouwen .inhuys-vertrouwen__item a:not([class]) { text-decoration: underline; display: inline-block; padding: 12px 2px; margin: -12px -2px; color: inherit; }
 .inhuys-vertrouwen--compact { margin: 12px 0 14px; gap: 6px; }
 
 /* ---------- 4. Iconenblok ('Zo werken we', 'Waarom InHuys') ---------- */
@@ -128,6 +128,8 @@ body .m-footer .rte ul a:hover { text-decoration: underline; }
   /* galerij: bolletjes als rustige indicator in één regel */
   body .m-product-media--slider__pagination { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 0; margin: 0; padding: 10px 0 0; pointer-events: none; }
   body .m-product-media--slider__pagination .swiper-pagination-bullet { width: 7px; height: 7px; margin: 0 3px; flex: none; }
+
+  body a.m-link { display: inline-flex; align-items: center; min-height: 44px; }
 
   /* gewone tekstlinks in lopende tekst: tikvlak van 44 px zonder de regelafstand te veranderen */
   body :is(p, li, .rte) a:not([class]) { padding: 11px 2px; margin: -11px -2px; }

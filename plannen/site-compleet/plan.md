@@ -1,5 +1,61 @@
 # Plan: de nieuwe InHuys-site compleet maken vóór go-live
 
+## Vervolg · stand 3 december 15:30 uur
+
+De sessie is herstart en staat weer in planmodus. Het goedgekeurde plan hieronder blijft gelden; dit deel zegt wat af is en wat er nu volgt.
+
+### Af (golf 0 en een groot deel van golf 1)
+
+- **Productkaart 1:1** in de werkversie; het live thema zet de eigenaar zelf (de koppeling weigert schrijven naar het live thema).
+- **Kapotte links** in twee live productteksten hersteld en op de winkel nagekeken.
+- **Beveiliging:** regel 2h (stille publicatie) in `tools/guard_shopify.py`, 57 van 57 tests.
+- **Stil gepubliceerd en bereikbaar (status 200):** pagina Werkwijze, de vier artikelen met beeld, en de negen collecties banken, stoelen, fauteuils, barkrukken, tafels, vazen, windlichten-en-kaarsenhouders, decoratie en kinderkamer.
+- **Teksten:** nieuwe tekst op de live pagina's Contact, Interieuradvies, Inspiratie en Collecties, en op het concept Veelgestelde vragen. Omzetter `tools/md_naar_pagina.py`.
+- **Structuur:** twaalf collecties op één producttype (Verlichting en Kunstplanten nieuw), type gelijkgetrokken op 29 live producten, 175 van 175 producten in precies één collectie, menu's van de werkversie, 14 redirectregels voor go-live.
+- **Iconen:** 23 lijniconen in huisstijl, ingebouwd in de werkversie.
+- **Thema ronde 1 (telefoon):** tikdoelen onder 44 px van 401 naar 1, tekst onder 14 px van 67 naar 0, contrastfouten naar 0, vertrouwensregel bij de koopknop en in de lade, echte koopknop in de vaste balk, dubbele beschrijving weg, demo-kaarten en grijze plaatshouders weg.
+- **SEO:** werklijst en nulmeting (203 adressen ingediend, 0 geïndexeerd).
+
+### Direct na akkoord (opruimen, 10 minuten)
+
+1. `stil_publiceren` in `data/ids.json` leegmaken (de negen collecties staan al live); commit en push van het werk van spoor C, de momentopnames en het bord.
+2. De afdrukken van spoor C bekijken en de belangrijkste naar de eigenaar sturen.
+3. De twee nog niet geverifieerde menu-items (derde niveau) uitlezen en registreren; `footer-inhuys` afmaken.
+
+### Golf 2 (hoogstens vier agents tegelijk; de hoofdsessie verdeelt, want agents kunnen zelf geen subagents starten)
+
+| Spoor | Werk | Af als |
+|---|---|---|
+| B · Filters | Metavelden `inhuys.kleurfamilie` en `inhuys.materiaalgroep` met keuzelijst; vullen uit varianten en bestaande velden (concepten direct, live producten per batch onder regel 2a); klikroute voor Search & Discovery | Elk actief product heeft beide velden; de eigenaar kan de filters aanzetten |
+| G · Pop-up | `data/combinaties.json` (twee tot vier bijpassende live producten per product) en het onderdeel `inhuys-compleet` | Tabel dekt alle actieve producten; onderdeel klaar voor C |
+| C · Thema ronde 2 | Verzoeken van F (één h1, koppenvolgorde, FAQPage, Article, eigen productmarkering, openingstijden en prijsklasse eruit), body op de contactpagina, artikelbeeld naar 3:2, filterlade met gekozen filters en teller, pop-up inbouwen, bronbestanden van de lade in `data/theme-origineel`, koopknop hoger | Meting op de elf testpagina's schoon; pop-up en filters werken op de telefoon |
+| D · Beeld | Collectiebeeld voor Verlichting en Kunstplanten (daarna stil publiceren), hoofdbeeld 4:5 voor de telefoon, deelbeeld 1200 x 630, lege alt op 5 eigen beelden | Geen collectie of artikel zonder beeld |
+| E · Inhoud | Eén leesronde door de schrijver (opus) over de tien teksten; Veelgestelde vragen en de RETOUR-tekst in het thema gelijk met het retourbesluit | `check_tekst` en `md_naar_pagina --controle` zonder fouten |
+| I · Productgegevens | Vanaf 19:00 uur: tweede zoekronde voor 93 teksten, batches van 10 | Loopt naast de rest, hoogstens twee batches tegelijk |
+
+Na "akkoord retour" van de eigenaar: beleid omzetten, plaatsen onder regel 2h (`stil_beleid`), Veelgestelde vragen stil publiceren.
+
+### Golf 3
+
+Spoor H: `tools/site_test.py` (alle interne links, telefoon en desktop, fouten, teksten, markering), twee schone runs, en een eindronde door een verse agent die als klant op de telefoon bestelt tot aan de checkout. Daarna loopt de eigenaar de werkversie na.
+
+### Wacht op de eigenaar
+
+1. Live thema: Thema-instellingen > Product card > Aspect ratio > 1:1.
+2. Retourvoorstel: eigen kosten, ophalen meubel € 125 ("akkoord retour" of een ander bedrag).
+3. Showroom: adres, openingstijden en telefoontijden bevestigen; daarna stil publiceren.
+4. Foto's: Projecten, Showroom, portret voor Over InHuys. Tot er een project is, gaat Projecten uit het menu van de werkversie.
+5. Herroepformulier in Shopify Forms; Flitsadvies (prijs en tekst); de 10 open beleidsvelden; cookiebanner en de zwevende knop "Gratis adviesgesprek" verkleinen.
+6. Meldingen in de app toestaan als een agent de Shopify-koppeling wil gebruiken; een geweigerde melding zet die agent stil.
+
+### Verificatie van dit vervolg
+
+- `data/ids.json`: `stil_publiceren`, `stil_beleid`, `naar_live`, `media_varianten` en `fase_ab` leeg; `guard_shopify.py --test` 57 van 57.
+- Per spoor de meting uit zijn werklijst in `plannen/site-compleet/`; stand op `plannen/site-compleet/bord.md`.
+- Elke golf: commit, push en een verslag van hoogstens 10 regels.
+
+---
+
 ## Context
 
 De eigenaar wil pas live met de nieuwe site als die compleet is: vindbaar (SEO), in de huisstijl, met goede foto's, alle pagina's aanwezig en onderling gelinkt, juiste collecties, duidelijke filters, goed leesbaar op de telefoon, iconen waar ze helpen, een pop-up met bijpassende producten, en zonder foutmeldingen. Meerdere agents werken tegelijk en stemmen af.

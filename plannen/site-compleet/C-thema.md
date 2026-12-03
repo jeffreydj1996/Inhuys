@@ -49,6 +49,39 @@ Aanpak: **I** = instelling, **O** = eigen onderdeel (`inhuys-*`, `inhuys.css`, `
 | 34 | `aria-label="0"` op de winkelwagenknop en andere vaste Engelse labels in de bron aanpassen in plaats van met `inhuys.js` | `snippets/cart.liquid`, `sections/mobile-sticky-bar.liquid`, `sections/slider.liquid` | T | geen vertaling meer nodig in `inhuys.js` |
 | 35 | Cookiebanner van Shopify (Klantprivacy) | alleen de eigenaar (Instellingen) | | buiten het thema |
 
-## Stand
+## Uitkomst ronde 1 (3 december 2026)
 
-Wordt na uitvoering aangevuld onder "Uitkomst" (stap 3).
+Meting: `data/tmp/c/meet.py` (`meting-voor.json`, `meting-na3.json`), elf testpagina's, voorvertoning met `Shopify.theme.id` 210233098579 gecontroleerd, 2 seconden tussen pagina's. Tekst onder 14 px telt zonder de kleurtegels met bewust verborgen tekst (`font-size: 0`); tikdoelen tellen zonder de visueel verborgen keuzerondjes (1 x 1 px). Alle geüploade bestanden zijn teruggelezen: MD5 gelijk aan de build.
+
+| Nr | Uitkomst | Voor | Na |
+|---|---|---|---|
+| 1 | gedaan: `inhuys.css` geladen op alle pagina's, geen `!important` | n.v.t. | 11 van 11 pagina's |
+| 2 | gedaan: `inhuys-icoon` rendert in de voorvertoning (Liquid werkt; D kon dat niet testen) | geen iconen | 3 iconen bij de koopknop, 3 bij "Waarom InHuys", 4 bij "Zo werken we", 4 in de voet, 3 in de lade |
+| 3 | gedaan | levertijd en retour niet bij de koopknop | drie regels direct onder de koopknop; retourlink `/policies/refund-policy` |
+| 4 | gedaan | grijze plaatshouders | 0 plaatshouders in "Zo werken we" en "Waarom InHuys" |
+| 5 | gedaan: telefoon, e-mail, WhatsApp, plaats met icoon, tikbaar | links 23 px hoog | 54 px hoog (tel:, mailto:, wa.me, kaartlink) |
+| 6 | gedaan op de telefoon | 401 tikdoelen onder 44 px | 1 (afbeeldingslink van het showroomblok die pas na het laden van de foto groot is; geen echte afwijking) |
+| 6 | desktop (niet het doel van dit spoor) | 252 | 77: topbalk (telefoon, e-mail 23 px), prijsschuif van de filters (spoor B), tekstlinks |
+| 7 | gedaan | 67 elementen onder 14 px (merknaam 12 px, aantal in tas 12 px, datum en tags artikel 11 px) | 0 |
+| 8 | gedaan | voet en nieuwsbrief 3,96; voorraad 2,76 en 4,22; aantal in tas 4,41 | 0 onder 4,5:1; uitzondering: gedimde uitverkochte kleurtegel (2,25, bewust uitgegrijsd) |
+| 9 | gedaan | drie ronde knoppen over de onderkant van de foto | alleen hart, 44 px, rechtsboven (`c-collectie-na-390.png`) |
+| 10 | gedaan: tekstlabels Home, Collectie, Winkelwagen, Zoeken (14 px) | alleen iconen, 4 tikdoelen van 40 px | vier labels, elk item minstens 60 px hoog. Gekozen voor labels, niet voor weglaten: de balk is de duim-route naar winkelwagen en zoeken, en de labels maken de iconen eenduidig. WhatsApp (D 6) staat niet in de balk: het Minimog-blok kent die plek niet; staat in de voet |
+| 11 | gedaan | "Scroll to Top", "Submit" e.a. | 0 Engelse aria-labels in de pagina |
+| 12 | niet te reproduceren; toch verholpen | 0 px verschil op 1280, 1366, 1440, 1920 | 0 px; tooltip begrensd, horizontale overloop geclipt |
+| 13 | gedaan | alleen Shop Pay, koopknop verborgen | koopknop in de balk, 44 px hoog, zichtbaar vanaf het eerste scherm (balk op y 790 van 844) |
+| 14 | gedaan, doel niet helemaal gehaald | onderkant koopknop Ritz op y 1244 (1,47 schermhoogte) | Ritz 1044, bank Amsterdam 1006, vaas Sen 876 (844 = één scherm). Hoger kan niet zonder de foto of de kleurkeuze te verkleinen; de echte koopknop zit nu in de vaste balk |
+| 15 | gedaan via 3 | | zie 3 |
+| 16 | gedaan | beschrijving 2 keer | 1 keer (tab Omschrijving) |
+| 17 | gedaan | knoppen 32 px | 44 px |
+| 18 | werkt al (spoor A); opnieuw gemeten met touch-tik op Ritz | | Oatly: slide 1, `?variant=56126496899411`; Espresso: slide 12, `?variant=56126496964947`; Ivoor: slide 6, `?variant=56126496932179`; alt-tekst van de actieve foto gelijk aan de gekozen kleur |
+| 19 | gedaan | in elke tegel, met hoofdletters | alleen bij echt uitverkochte tegel, gewone schrijfwijze; 0 zichtbaar op Ritz |
+| 20 | gedaan: aantal was al aanpasbaar | "Uitchecken" | plus en min werken (1, 2, 1), vertrouwensregel van drie regels, "Afrekenen" |
+| 21 | gedaan | 4 demokaarten | 0 |
+| 22 | gedaan voor "Zo werken we"; collectietegels op de homepage tonen in de voorvertoning nog een grijs vlak zolang de collecties ongepubliceerd zijn (spoor A: `collection-card` valt terug op het collectiebeeld) | | |
+| 23 | al gedaan door spoor A | 0 lege h1 | 0 lege h1 (drie kopieën van dezelfde h1 door de kloon van de slider) |
+| 24 | gedaan | pil bedekte koopbalk, afrekenknop en onderbalk | pil achter die onderdelen |
+| 25 | gedaan | | 0 Liquid-fouten, 0 "translation missing", consolefouten op de elf pagina's: alleen de bestaande `MonorailRequestError` van Shopify op de productpagina's (was er voor ook), geen nieuwe |
+
+Afdrukken (iPhone 390 breed, deviceScaleFactor 2, en desktop 1280) in `analyse/schermafdrukken/2026-12-03/`: `c-product-scherm1-voor|na-390.png`, `c-product-scherm2-voor|na-390.png`, `c-collectie-voor|na-390.png`, `c-collectie-lijst-voor|na-390.png`, `c-voet-voor|na-390.png`, `c-voet-boven-voor|na-390.png`, `c-winkelwagenlade-voor|na-390.png`, `c-home-zowerkenwe-voor|na-390.png`, en 1280: `c-product-scherm1-`, `c-collectie-`, `c-voet-` met `voor|na`.
+
+Open uit ronde 1: de zichtbare tekst "Gratis Adviesgesprek" blijft over het scherm zweven (Shopify Forms, app-embed van de eigenaar); aan de eigenaar om hem in de app te verkleinen of te verbergen op de telefoon. De cookiebanner van Shopify (Klantprivacy) is niet te beïnvloeden vanuit het thema.

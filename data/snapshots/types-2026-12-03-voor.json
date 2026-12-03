@@ -1,0 +1,462 @@
+[
+ {
+  "id": "gid://shopify/Product/10447096316243",
+  "handle": "cloud-kitchen-barstoel-creme",
+  "status": "ACTIVE",
+  "productType": "Barstoel",
+  "title": "Cloud keukenbarkruk in crème, met rugleuning",
+  "updatedAt": "2026-12-03T01:47:56Z",
+  "tags": [
+   "barkruk",
+   "crème",
+   "keukenbarkruk",
+   "pole-to-pole",
+   "rugleuning",
+   "staal"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10447096447315",
+  "handle": "cloud-barstoel-creme",
+  "status": "ACTIVE",
+  "productType": "Barstoel",
+  "title": "Cloud barkruk · crème, met rugleuning",
+  "updatedAt": "2026-12-03T01:47:51Z",
+  "tags": [
+   "barkruk",
+   "crème",
+   "pole-to-pole",
+   "rugleuning",
+   "staal"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10447097463123",
+  "handle": "lantaarn-raffles",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Raffles lantaarn van rotan, maat S en L",
+  "updatedAt": "2026-12-03T12:22:38Z",
+  "tags": [
+   "lantaarn",
+   "naturel",
+   "pole-to-pole",
+   "rotan"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10447098184019",
+  "handle": "lantaarn-peninsula",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Peninsula lantaarn in naturel",
+  "updatedAt": "2026-12-03T02:54:25Z",
+  "tags": [
+   "lantaarn",
+   "naturel",
+   "pole-to-pole",
+   "rotan"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180322521427",
+  "handle": "vaas-mars",
+  "status": "ACTIVE",
+  "productType": "Vaas",
+  "title": "Mars vaas van beige glas",
+  "updatedAt": "2026-12-03T12:15:14Z",
+  "tags": [
+   "beige",
+   "glas",
+   "glazen vaas",
+   "handgemaakt",
+   "pole-to-pole",
+   "vaas"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180324553043",
+  "handle": "kunstplant-olijfboom",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Olijfboom kunstplant in 150, 180 en 240 cm",
+  "updatedAt": "2026-12-03T03:19:56Z",
+  "tags": [
+   "groen",
+   "kunstolijfboom",
+   "kunstplant",
+   "olijfboom",
+   "plastic",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180324585811",
+  "handle": "tafellamp-tierra-gloed",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Tierra Gloed tafellamp met keramische voet en stoffen kap",
+  "updatedAt": "2026-12-03T03:19:56Z",
+  "tags": [
+   "beige",
+   "keramiek",
+   "lamp",
+   "pole-to-pole",
+   "tafellamp",
+   "vloerlamp"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180324749651",
+  "handle": "kaarsenhouder-tame",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Tame kaarsenhouder van keramiek in wit",
+  "updatedAt": "2026-12-03T03:02:47Z",
+  "tags": [
+   "handgemaakt",
+   "kaarsenhouder",
+   "keramiek",
+   "pole-to-pole",
+   "wit"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180326093139",
+  "handle": "kunstplant-uiengras-pampas",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Kunstplant uiengras met pampaspluimen in beige",
+  "updatedAt": "2026-12-03T03:19:56Z",
+  "tags": [
+   "beige",
+   "kunstplant",
+   "pampas",
+   "plastic",
+   "pole-to-pole",
+   "uiengras"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180326125907",
+  "handle": "kunstplant-bananenboom",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Bananenboom kunstplant in 120, 180 en 240 cm",
+  "updatedAt": "2026-12-03T03:20:06Z",
+  "tags": [
+   "bananenboom",
+   "groen",
+   "kunstplant",
+   "plastic",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180331565395",
+  "handle": "tafellamp-sahara-loom",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Sahara Loom lamp met geweven kap en keramische voet",
+  "updatedAt": "2026-12-03T03:19:36Z",
+  "tags": [
+   "beige",
+   "geweven kap",
+   "keramiek",
+   "lamp",
+   "pole-to-pole",
+   "tafellamp",
+   "vloerlamp"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180332712275",
+  "handle": "lampvoet-keramiek-wit-zand",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Keramische lampvoet in zandwit",
+  "updatedAt": "2026-12-03T02:55:06Z",
+  "tags": [
+   "handgemaakt",
+   "keramiek",
+   "lampvoet",
+   "pole-to-pole",
+   "tafellamp",
+   "wit",
+   "zandwit"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180341068115",
+  "handle": "lamp-lume-ridge",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Lume Ridge keramische lamp met geribbelde voet",
+  "updatedAt": "2026-12-03T03:20:06Z",
+  "tags": [
+   "beige",
+   "keramiek",
+   "keramische lamp",
+   "pole-to-pole",
+   "tafellamp",
+   "vloerlamp"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180342149459",
+  "handle": "vaas-trotol-wit",
+  "status": "ACTIVE",
+  "productType": "Vaas, pot",
+  "title": "Witte keramische vaas Trotol",
+  "updatedAt": "2026-12-03T02:54:56Z",
+  "tags": [
+   "handgemaakt",
+   "keramiek",
+   "pole-to-pole",
+   "vaas",
+   "wit"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180346048851",
+  "handle": "hanglamp-bamboe-natural",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Natural Bamboo hanglamp van handgeweven bamboe",
+  "updatedAt": "2026-12-02T02:39:44Z",
+  "tags": [
+   "bamboe",
+   "handgemaakt",
+   "hanglamp",
+   "lamp",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180321898835",
+  "handle": "kaarsenhouder-pebble",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Pebble kaarsenhouder van aluminium",
+  "updatedAt": "2026-12-03T12:14:32Z",
+  "tags": [
+   "aluminium",
+   "brons",
+   "handgemaakt",
+   "kaarsenhouder",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180321964371",
+  "handle": "kandelaar-lumiere",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Kandelaar Lumiére van aluminium in brons, maat S en L",
+  "updatedAt": "2026-12-03T12:14:36Z",
+  "tags": [
+   "aluminium",
+   "brons",
+   "handgemaakt",
+   "kaarsenhouder",
+   "kandelaar",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180322423123",
+  "handle": "kaarsenhouder-cairn",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Cairn kaarsenhouder van aluminium",
+  "updatedAt": "2026-12-03T02:55:15Z",
+  "tags": [
+   "aluminium",
+   "brons",
+   "handgemaakt",
+   "kaarsenhouder",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10447099363667",
+  "handle": "barkruk-japandi-tan-set-van-2",
+  "status": "ACTIVE",
+  "productType": "Barstoel",
+  "title": "Japandi barkruk · tan, oatly, umber en okura",
+  "updatedAt": "2026-12-03T12:17:28Z",
+  "tags": [
+   "barkruk",
+   "japandi",
+   "oatly",
+   "okura",
+   "pole-to-pole",
+   "rugleuning",
+   "set van 2",
+   "tan",
+   "umber"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10447099625811",
+  "handle": "keukenbarkruk-japandi-set-van-2",
+  "status": "ACTIVE",
+  "productType": "Keukenbarstoel",
+  "title": "Japandi keukenbarkruk in okura, set van 2",
+  "updatedAt": "2026-12-03T11:32:24Z",
+  "tags": [
+   "barkruk",
+   "japandi",
+   "keukenbarkruk",
+   "okura",
+   "pole-to-pole",
+   "rugleuning",
+   "set van 2"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180332777811",
+  "handle": "lampvoet-luz",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Luz keramische lampvoet in wit",
+  "updatedAt": "2026-11-30T21:30:24Z",
+  "tags": [
+   "handgemaakt",
+   "keramiek",
+   "keramische lampvoet",
+   "lampvoet",
+   "pole-to-pole",
+   "wit"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180332908883",
+  "handle": "hanglamp-raffia-resort",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Hanglamp Raffia Resort",
+  "updatedAt": "2026-12-03T03:19:55Z",
+  "tags": [
+   "handgemaakt",
+   "hanglamp",
+   "lamp",
+   "naturel",
+   "pole-to-pole",
+   "raffia"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180332974419",
+  "handle": "kunstplant-reizigerspalm",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Reizigerspalm kunstplant in 90, 150 en 180 cm",
+  "updatedAt": "2026-12-03T03:19:55Z",
+  "tags": [
+   "groen",
+   "kunstplant",
+   "palm",
+   "plastic",
+   "pole-to-pole",
+   "reizigerspalm"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180335661395",
+  "handle": "kaarsenhouder-kawdera",
+  "status": "ACTIVE",
+  "productType": "Decoratie",
+  "title": "Kawdera kaarsenhouder van keramiek, maat S en L",
+  "updatedAt": "2026-12-03T03:20:06Z",
+  "tags": [
+   "beige",
+   "glanzend",
+   "kaarsenhouder",
+   "keramiek",
+   "keramische kaarsenhouder",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11180335694163",
+  "handle": "draaistoel-atlas",
+  "status": "ACTIVE",
+  "productType": "Stoelen",
+  "title": "Draaistoel Atlas met pocketveren in vier kleuren",
+  "updatedAt": "2026-12-02T02:41:17Z",
+  "tags": [
+   "armleuning",
+   "beige",
+   "bruin",
+   "draaistoel",
+   "eetkamerstoel",
+   "messing",
+   "pocketveren",
+   "pole-to-pole"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10447090254163",
+  "handle": "draaistoel-pebble",
+  "status": "ACTIVE",
+  "productType": "Stoelen",
+  "title": "Pebble draaistoel, per stuk",
+  "updatedAt": "2026-11-24T23:56:50Z",
+  "tags": [
+   "beige",
+   "draaistoel",
+   "eetkamerstoel",
+   "latte",
+   "pole-to-pole",
+   "staal"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10447090286931",
+  "handle": "draaistoel-storm",
+  "status": "ACTIVE",
+  "productType": "Stoelen",
+  "title": "Storm draaistoel in beige, per stuk",
+  "updatedAt": "2026-12-03T01:47:51Z",
+  "tags": [
+   "armleuning",
+   "beige",
+   "draaistoel",
+   "eetkamerstoel",
+   "pole-to-pole",
+   "staal"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/10425596870995",
+  "handle": "flitsadvies",
+  "status": "ACTIVE",
+  "productType": "Accessoires",
+  "title": "Flitsadvies",
+  "updatedAt": "2026-03-30T20:02:21Z",
+  "tags": [
+   "accessoires",
+   "inhuys",
+   "inhuys-selectie",
+   "luxe",
+   "modern"
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/11031555047763",
+  "handle": "keukenbarkruk-japandi-umber-set-van-2",
+  "status": "ACTIVE",
+  "productType": "Keukenbarstoel",
+  "title": "Japandi keukenbarkruk · umber, set van 2",
+  "updatedAt": "2026-12-03T01:47:52Z",
+  "tags": [
+   "japandi",
+   "keukenbarkruk",
+   "pole-to-pole",
+   "rugleuning",
+   "set van 2",
+   "umber"
+  ]
+ }
+]

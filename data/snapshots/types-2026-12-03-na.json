@@ -1,0 +1,205 @@
+[
+ {
+  "id": "gid://shopify/Product/10447096316243",
+  "handle": "cloud-kitchen-barstoel-creme",
+  "status": "ACTIVE",
+  "productType": "Barkrukken",
+  "updatedAt": "2026-12-03T12:27:29Z"
+ },
+ {
+  "id": "gid://shopify/Product/10447096447315",
+  "handle": "cloud-barstoel-creme",
+  "status": "ACTIVE",
+  "productType": "Barkrukken",
+  "updatedAt": "2026-12-03T12:28:01Z"
+ },
+ {
+  "id": "gid://shopify/Product/10447097463123",
+  "handle": "lantaarn-raffles",
+  "status": "ACTIVE",
+  "productType": "Windlichten",
+  "updatedAt": "2026-12-03T12:28:08Z"
+ },
+ {
+  "id": "gid://shopify/Product/10447098184019",
+  "handle": "lantaarn-peninsula",
+  "status": "ACTIVE",
+  "productType": "Windlichten",
+  "updatedAt": "2026-12-03T12:28:12Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180322521427",
+  "handle": "vaas-mars",
+  "status": "ACTIVE",
+  "productType": "Vazen",
+  "updatedAt": "2026-12-03T12:28:14Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180324553043",
+  "handle": "kunstplant-olijfboom",
+  "status": "ACTIVE",
+  "productType": "Kunstplanten",
+  "updatedAt": "2026-12-03T12:28:17Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180324585811",
+  "handle": "tafellamp-tierra-gloed",
+  "status": "ACTIVE",
+  "productType": "Verlichting",
+  "updatedAt": "2026-12-03T12:28:21Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180324749651",
+  "handle": "kaarsenhouder-tame",
+  "status": "ACTIVE",
+  "productType": "Windlichten",
+  "updatedAt": "2026-12-03T12:28:24Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180326093139",
+  "handle": "kunstplant-uiengras-pampas",
+  "status": "ACTIVE",
+  "productType": "Kunstplanten",
+  "updatedAt": "2026-12-03T12:28:27Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180326125907",
+  "handle": "kunstplant-bananenboom",
+  "status": "ACTIVE",
+  "productType": "Kunstplanten",
+  "updatedAt": "2026-12-03T12:28:30Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180331565395",
+  "handle": "tafellamp-sahara-loom",
+  "status": "ACTIVE",
+  "productType": "Verlichting",
+  "updatedAt": "2026-12-03T12:28:33Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180332712275",
+  "handle": "lampvoet-keramiek-wit-zand",
+  "status": "ACTIVE",
+  "productType": "Verlichting",
+  "updatedAt": "2026-12-03T12:28:38Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180341068115",
+  "handle": "lamp-lume-ridge",
+  "status": "ACTIVE",
+  "productType": "Verlichting",
+  "updatedAt": "2026-12-03T12:28:43Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180342149459",
+  "handle": "vaas-trotol-wit",
+  "status": "ACTIVE",
+  "productType": "Vazen",
+  "updatedAt": "2026-12-03T12:28:45Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180346048851",
+  "handle": "hanglamp-bamboe-natural",
+  "status": "ACTIVE",
+  "productType": "Verlichting",
+  "updatedAt": "2026-12-03T12:28:46Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180321898835",
+  "handle": "kaarsenhouder-pebble",
+  "status": "ACTIVE",
+  "productType": "Windlichten",
+  "updatedAt": "2026-12-03T12:28:48Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180321964371",
+  "handle": "kandelaar-lumiere",
+  "status": "ACTIVE",
+  "productType": "Windlichten",
+  "updatedAt": "2026-12-03T12:28:50Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180322423123",
+  "handle": "kaarsenhouder-cairn",
+  "status": "ACTIVE",
+  "productType": "Windlichten",
+  "updatedAt": "2026-12-03T12:28:52Z"
+ },
+ {
+  "id": "gid://shopify/Product/10447099363667",
+  "handle": "barkruk-japandi-tan-set-van-2",
+  "status": "ACTIVE",
+  "productType": "Barkrukken",
+  "updatedAt": "2026-12-03T12:28:54Z"
+ },
+ {
+  "id": "gid://shopify/Product/10447099625811",
+  "handle": "keukenbarkruk-japandi-set-van-2",
+  "status": "ACTIVE",
+  "productType": "Barkrukken",
+  "updatedAt": "2026-12-03T12:28:56Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180332777811",
+  "handle": "lampvoet-luz",
+  "status": "ACTIVE",
+  "productType": "Verlichting",
+  "updatedAt": "2026-12-03T12:28:58Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180332908883",
+  "handle": "hanglamp-raffia-resort",
+  "status": "ACTIVE",
+  "productType": "Verlichting",
+  "updatedAt": "2026-12-03T12:29:03Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180332974419",
+  "handle": "kunstplant-reizigerspalm",
+  "status": "ACTIVE",
+  "productType": "Kunstplanten",
+  "updatedAt": "2026-12-03T12:29:06Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180335661395",
+  "handle": "kaarsenhouder-kawdera",
+  "status": "ACTIVE",
+  "productType": "Windlichten",
+  "updatedAt": "2026-12-03T12:29:08Z"
+ },
+ {
+  "id": "gid://shopify/Product/11180335694163",
+  "handle": "draaistoel-atlas",
+  "status": "ACTIVE",
+  "productType": "Fauteuils",
+  "updatedAt": "2026-12-03T12:29:10Z"
+ },
+ {
+  "id": "gid://shopify/Product/10447090254163",
+  "handle": "draaistoel-pebble",
+  "status": "ACTIVE",
+  "productType": "Fauteuils",
+  "updatedAt": "2026-12-03T12:29:13Z"
+ },
+ {
+  "id": "gid://shopify/Product/10447090286931",
+  "handle": "draaistoel-storm",
+  "status": "ACTIVE",
+  "productType": "Fauteuils",
+  "updatedAt": "2026-12-03T12:29:15Z"
+ },
+ {
+  "id": "gid://shopify/Product/10425596870995",
+  "handle": "flitsadvies",
+  "status": "ACTIVE",
+  "productType": "Advies",
+  "updatedAt": "2026-12-03T12:29:22Z"
+ },
+ {
+  "id": "gid://shopify/Product/11031555047763",
+  "handle": "keukenbarkruk-japandi-umber-set-van-2",
+  "status": "ACTIVE",
+  "productType": "Barkrukken",
+  "updatedAt": "2026-12-03T12:29:24Z"
+ }
+]
