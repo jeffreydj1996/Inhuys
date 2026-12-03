@@ -33,3 +33,7 @@ Varianten: één variant (optie "Title": Default Title).
 - data/raw/products-2.json · handle `klim-en-springkoepel`: titel, status, prijs, SKU Dome1, beschrijving · geraadpleegd 2026-11-19
 - https://jupiduu.com/en/products/climb-jump-dome · Jupiduu Climb & Jump Dome: gewicht 15 kg, prijs € 799,90, 0,9 mm PVC, 100 kg, 5 jaar garantie, inbussleutel, veiligheid 1,5 m · geraadpleegd 2026-11-19
 - https://jupiduu.com/products/climb-jump-dome · Duitse versie: 70 cm hoog, Ø 190 cm, verzendkarton, pflegehinweise, 0,7 bar, leeftijd 3 jaar, reparatieset · geraadpleegd 2026-11-19
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: de fabrikantpagina https://jupiduu.com/en/products/climb-jump-dome, de pagina's van de fabrikant voor klimkoepel, schommel, zwembad en Slide & Surf Way, en dealers). Alleen merkbrede dealeruitspraken, zonder artikelcode of verwijzing naar dit product, en onderling niet gelijk: kiddykind.com/blogs/blog/jupiduu-brand-guide ("Designed in Germany, manufactured in Europe", geopend 3 december 2026) en lespetits.fr/en/collections/jupiduu ("Made 100% in Germany" voor houten glijbanen, geopend 3 december 2026). Niet in de tabel overgenomen; productieland blijft `[AANVULLEN]`.
+- afwerking: niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/en/products/climb-jump-dome; de pagina noemt alleen de 0,9 mm PVC-folie, handverklebt; dealers lespetits.fr, galaxus.ch, kiddykind.com zonder kleur- of afwerkingsregel).

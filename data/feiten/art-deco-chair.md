@@ -37,3 +37,6 @@ Orderchamp-concept (gid://shopify/Product/11180332941651), handle `art-deco-chai
 - https://poletopole.nl/en/product/872160652001/art-deco-chair-espresso/ · idem, zelfde maten/materialen · 2026-11-30
 - https://poletopole.nl/en/product/872160652002/art-deco-chair-maze-beige/ · idem · 2026-11-30
 - https://poletopole.nl/en/product/872160652003/art-deco-chair-maze-brown/ · idem · 2026-11-30
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- set_inhoud: niet opgelost; Pole To Pole noemt doosinhoud 2, Orderchamp één prijs per variant. Orderchamp is de basis en de eigenaar moet bevestigen; geen nieuwe bron gevonden (bestaande bronnen opnieuw bekeken 3 december 2026, geen nieuwe zoekopdracht).

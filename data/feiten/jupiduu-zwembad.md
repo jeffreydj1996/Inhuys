@@ -39,3 +39,8 @@ Opmerking: de fabrikant noemt 150, 200 en 250 cm als maten; de eigen export heef
 - https://jupiduu.com/en/products/pool · Jupiduu Outdoor Pool: varianten 150/200/250 cm met gewicht en prijs, 35 cm zijwand, 5 jaar garantie, materiaal, afstemming op de glijbaan · geraadpleegd 2026-11-19
 - https://jupiduu.com/products/pool · Duitse versie: BPA-vrij, 9 mm PVC-folie, dreilagige drop-stitch-structuur, 5 jaar garantie, "Abmessungen" en "Pflegehinweise" zonder tekst · geraadpleegd 2026-11-19
 - Zoekopdracht WebSearch `site:jupiduu.com zwembad pool`: geen jupiduu.com-pagina in de resultaten (niet als bron gebruikt)
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: de fabrikantpagina https://jupiduu.com/en/products/pool, de pagina's van de fabrikant voor klimkoepel, schommel, zwembad en Slide & Surf Way, en dealers). Alleen merkbrede dealeruitspraken, zonder artikelcode of verwijzing naar dit product, en onderling niet gelijk: kiddykind.com/blogs/blog/jupiduu-brand-guide ("Designed in Germany, manufactured in Europe", geopend 3 december 2026) en lespetits.fr/en/collections/jupiduu ("Made 100% in Germany" voor houten glijbanen, geopend 3 december 2026). Niet in de tabel overgenomen; productieland blijft `[AANVULLEN]`.
+- afwerking, set_inhoud, onderhoud: niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/en/products/pool en https://jupiduu.com/products/pool.json; de tab Care instructions toont geen tekst; pomp en reparatieset worden niet genoemd).
+- afmetingen: fabrikant noemt drie diameters (150, 200, 250 cm) met 35 cm hoge wand en SKU's Pool/grey-1 tot -3; gewicht 8,0 / 8,0 / 10,0 kg (https://jupiduu.com/products/pool.json, 3 december 2026).

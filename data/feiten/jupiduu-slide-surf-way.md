@@ -39,3 +39,9 @@ Fabrikant wijkt af: nee. Export en fabrikant zijn gelijk voor gewicht (5,0 kg) e
 - https://jupiduu.com/products/slide-surf-way · Duitse versie van dezelfde pagina: titel en gewicht 5.0 kg, prijs 289.90 (uitvoer toonde geen materiaalregels) · geraadpleegd 2026-11-19
 - data/raw/products-3.json (Orderchamp-export, handle `slide-surf-way`) · titel, variant, prijs, SKU, gewicht, leveringstekst · geraadpleegd 2026-11-19
 - https://jupiduu.com/sitemap.xml · HTTP 200, geen feitregels; geen productlinks zichtbaar via het script · geraadpleegd 2026-11-19
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: de fabrikantpagina https://jupiduu.com/en/products/slide-surf-way, de pagina's van de fabrikant voor klimkoepel, schommel, zwembad en Slide & Surf Way, en dealers). Alleen merkbrede dealeruitspraken, zonder artikelcode of verwijzing naar dit product, en onderling niet gelijk: kiddykind.com/blogs/blog/jupiduu-brand-guide ("Designed in Germany, manufactured in Europe", geopend 3 december 2026) en lespetits.fr/en/collections/jupiduu ("Made 100% in Germany" voor houten glijbanen, geopend 3 december 2026). Niet in de tabel overgenomen; productieland blijft `[AANVULLEN]`.
+- afmetingen: niet opgegeven (gezocht 3 december 2026: https://jupiduu.com/en/products/slide-surf-way, https://jupiduu.com/products/slide-surf-way.json, kiddykind.com; de uitklapsectie Dimensions staat leeg in de paginatekst; alleen waterlaag van 5 cm en folie van 0,9 mm).
+- afwerking, set_inhoud, onderhoud: niet opgegeven door de fabrikant (zelfde bronnen). Onderhoud: alleen een klantbeoordeling noemt schrobben met een siliconenbezem; dat is geen fabrikantadvies en gaat niet in de tabel.
+- fabrikant-SKU: Slisurf/gre/out, prijs op fabrikantpagina 249,90 (doorgestreept 289,90); gewicht 5,0 kg komt overeen (https://jupiduu.com/products/slide-surf-way.json, 3 december 2026).

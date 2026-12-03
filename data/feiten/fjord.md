@@ -66,3 +66,6 @@ Datum onderzoek: 2026-12-01. Ontwerp: hetzelfde ontwerp als de bestaande Fjord-s
 - https://www.gigameubel.nl/pole-to-pole-eetkamerstoel-fjord-beige · dealerpagina Beige (andere kleur dan Coco): maten, gewicht, materiaal · geraadpleegd 2026-12-01
 - `tools/bron_ophalen.py sku 871917285721 fjord` · niet in sitemap (en-GB, nl-NL) · 2026-12-01
 - `tools/bron_ophalen.py dealer fjord` · 4 gigameubel-pagina's (beige, bruin, grijs, taupe); huismerken.nl en homka-living.de 0 · 2026-12-01
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- zitdiepte: fabrikant 47 cm, dealer Giga Meubel 60 cm; geen derde bron gezocht, de tekst volgt de fabrikant; waarde blijft `[AANVULLEN]` tot de eigenaar de bron bevestigt (3 december 2026).

@@ -37,3 +37,6 @@ Opmerking: de export bevat vijf kleurvarianten, niet vier zoals in de opdracht. 
 - https://jupiduu.com/sitemap_products_1.xml?from=4432071098468&to=15720534704393 · productsitemap (lijst van productpagina's, handle `jupiduu-jumpspot` gevonden) · geraadpleegd 2026-11-19
 - https://jupiduu.com/products/jupiduu-jumpspot · Indoor Jumpspot, DE: maten, gewicht, materiaal, leeftijd, onderhoud, garantie, Shopify-varianten en prijs · geraadpleegd 2026-11-19
 - data/raw/products-2.json · Orderchamp-export, handle `springplek-binnen`: titel, varianten, SKU's, prijzen, beschrijving · export
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: de fabrikantpagina https://jupiduu.com/products/jupiduu-jumpspot, de pagina's van de fabrikant voor klimkoepel, schommel, zwembad en Slide & Surf Way, en dealers). Alleen merkbrede dealeruitspraken, zonder artikelcode of verwijzing naar dit product, en onderling niet gelijk: kiddykind.com/blogs/blog/jupiduu-brand-guide ("Designed in Germany, manufactured in Europe", geopend 3 december 2026) en lespetits.fr/en/collections/jupiduu ("Made 100% in Germany" voor houten glijbanen, geopend 3 december 2026). Niet in de tabel overgenomen; productieland blijft `[AANVULLEN]`.

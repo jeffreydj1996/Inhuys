@@ -41,3 +41,6 @@ Fabrikant wijkt af: materiaal frame (export "hout; plastic"; fabrikant alleen ve
 - https://jupiduu.com/products/holzrutsche-white-elephant · HTTP 404 · geraadpleegd 2026-11-19
 - https://jupiduu.com/products/jupiduu-rutsche-white-elephant-limited-edition · HTTP 404 · geraadpleegd 2026-11-19
 - https://jupiduu.com/en/collections/all en https://jupiduu.com/collections/all · HTTP 200, geen feitregels · geraadpleegd 2026-11-19
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: de fabrikantpagina https://jupiduu.com/products/kinderrutsche, de pagina's van de fabrikant voor klimkoepel, schommel, zwembad en Slide & Surf Way, en dealers). Alleen merkbrede dealeruitspraken, zonder artikelcode of verwijzing naar dit product, en onderling niet gelijk: kiddykind.com/blogs/blog/jupiduu-brand-guide ("Designed in Germany, manufactured in Europe", geopend 3 december 2026) en lespetits.fr/en/collections/jupiduu ("Made 100% in Germany" voor houten glijbanen, geopend 3 december 2026). Niet in de tabel overgenomen; productieland blijft `[AANVULLEN]`.

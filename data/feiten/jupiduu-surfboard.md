@@ -33,3 +33,7 @@ Variant (export, `data/raw/products-4.json`): "Default Title", SKU `Surf/Grey`, 
 - https://jupiduu.com/en/products/surfboard · productpagina (EN), zelfde product, Multiplex wood, can hold up to 100 kg, 5 years Warranty · geraadpleegd 2026-11-19
 - https://jupiduu.com/products.json · productdata (body_html) van "surfboard": functie, ergonomisch ontwerp, rutschfeste Oberfläche · geraadpleegd 2026-11-19
 - data/raw/products-4.json · eigen export (Orderchamp-basis) · export 2026-11-19
+
+## Zoekronde 3 december 2026 (spoor I, batch 3)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: de fabrikantpagina https://jupiduu.com/en/products/surfboard, de pagina's van de fabrikant voor klimkoepel, schommel, zwembad en Slide & Surf Way, en dealers). Alleen merkbrede dealeruitspraken, zonder artikelcode of verwijzing naar dit product, en onderling niet gelijk: kiddykind.com/blogs/blog/jupiduu-brand-guide ("Designed in Germany, manufactured in Europe", geopend 3 december 2026) en lespetits.fr/en/collections/jupiduu ("Made 100% in Germany" voor houten glijbanen, geopend 3 december 2026). Niet in de tabel overgenomen; productieland blijft `[AANVULLEN]`.
+- afmetingen, set_inhoud, onderhoud: niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/en/products/surfboard, https://jupiduu.com/products/surfboard.json, kiddykind.com/products/jupiduu-kids-surfboard-for-slide-surf-way; alleen gewicht 3,0 kg en SKU Surf/Grey).
