@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-24-4
 Collecties: gid://shopify/Collection/704710639955
 
 Meta-titel (59): Vierkante bistrotafel op barhoogte, keramisch blad · InHuys  
-Meta-description (157): Vierkante bistrotafel op barhoogte met keramisch blad in marmer- of travertijnlook. Zet hem met de rechte kant tegen een muur of onder het raam in de keuken.
+Meta-description (144): Vierkante bistrotafel op barhoogte met keramisch blad in marmer- of travertijnlook. Zet hem met de rechte kant tegen een muur of onder het raam.
 
 **Zin onder de titel:** De vierkante bistrotafel op barhoogte, voor een hoge zitplek tegen de muur of onder het keukenraam.
 

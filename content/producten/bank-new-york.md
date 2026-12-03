@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-22
 Collecties: gid://shopify/Collection/704710508883
 
 Meta-titel (60): Bank New York 2,5-zits lounge rechts, beige of coco · InHuys  
-Meta-description (159): Lage New York bank in beige of coco, 2,5-zits met een lounge-element aan de rechterkant om je uit te strekken. Frame van beukenhout en multiplex, 204 cm breed.
+Meta-description (143): Lage New York bank in beige of coco, 2,5-zits met lounge-element rechts om je uit te strekken. Frame van beukenhout en multiplex, 204 cm breed.
 
 **Zin onder de titel:** Een lage, zachte 2,5-zits met een lounge-element aan de rechterkant, in beige of coco.
 

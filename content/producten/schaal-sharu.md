@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3
 Collecties: gid://shopify/Collection/704710738259
 
 Meta-titel (40): Sharu keramische schaal · 28 cm · InHuys  
-Meta-description (159): Sharu keramische schaal met een organische, onregelmatige vorm en getextureerde afwerking: een accent voor je salontafel, dressoir of eettafel, ook voor fruit.
+Meta-description (155): Sharu keramische schaal met organische, onregelmatige vorm en getextureerde afwerking: een accent voor je salontafel, dressoir of eettafel, ook voor fruit.
 
 **Zin onder de titel:** Een keramische schaal met een organische, grillige vorm en een getextureerd oppervlak, als rustig middelpunt op je salontafel, dressoir of eettafel.
 

@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3
 Collecties: gid://shopify/Collection/704710738259
 
 Meta-titel (49): Fatima-hand XL wanddecoratie van messing · InHuys  
-Meta-description (158): Fatima-hand XL van messing in goud, met de hand gemaakt in Indonesië: een wanddecoratie die warm licht vangt op een kale muur, in de hal of boven je dressoir.
+Meta-description (154): Fatima-hand XL van messing in goud, met de hand gemaakt in Indonesië: wanddecoratie die warm licht vangt op een kale muur, in de hal of boven je dressoir.
 
 **Zin onder de titel:** Een grote Fatima-hand van messing in goud, die een rustige wand in je hal of woonkamer een warm, handgemaakt middelpunt geeft.
 

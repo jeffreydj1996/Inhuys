@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-7-9
 Collecties: gid://shopify/Collection/704710541651
 
 Meta-titel (55): Atlas draaistoel met pocketveren, vier kleuren · InHuys  
-Meta-description (156): Atlas draaistoel voor de eettafel: een zitting met pocketveren die ronddraait, op een metalen voet in messingkleur. In Maze Beige, Maze Brown, Tan en Umber.
+Meta-description (152): Atlas draaistoel voor de eettafel: zitting met pocketveren die ronddraait, op een metalen voet in messingkleur. In Maze Beige, Maze Brown, Tan en Umber.
 
 **Zin onder de titel:** Een ronde, gestoffeerde draaistoel met armleuningen en pocketveren in de zitting, op een metalen voet in messingkleur.
 

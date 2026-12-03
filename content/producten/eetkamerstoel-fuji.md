@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-7-9
 Collecties: gid://shopify/Collection/704710541651
 
 Meta-titel (44): Fuji eetkamerstoel met armleuningen · InHuys  
-Meta-description (158): Fuji eetkamerstoel in oatly, okura, umber of tan: brede armleuningen voor je onderarmen, een gestoffeerde zitting en rug, op een frame van gepoedercoat staal.
+Meta-description (154): Fuji eetkamerstoel in oatly, okura, umber of tan: brede armleuningen voor je onderarmen, gestoffeerde zitting en rug, op een frame van gepoedercoat staal.
 
 **Zin onder de titel:** Een eetkamerstoel met brede armleuningen in oatly, okura, umber of tan, voor een tafel waar je lang na blijft praten.
 

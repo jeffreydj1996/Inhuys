@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3-67
 Collecties: gid://shopify/Collection/704710672723
 
 Meta-titel (47): Glazen vaas Kristal in wit, drie maten · InHuys  
-Meta-description (156): Glazen vaas Kristal in wit, handgemaakt in India, in drie maten. Met 16 cm hoogte staat de kleinste op een vensterbank, de grotere op een dressoir of tafel.
+Meta-description (146): Glazen vaas Kristal in wit, handgemaakt in India, in drie maten. Met 16 cm hoogte past de kleinste op een vensterbank, de grotere op een dressoir.
 
 **Zin onder de titel:** Een witte glazen vaas in drie maten, die je los neerzet of samen als groepje op een vensterbank, dressoir of tafel.
 

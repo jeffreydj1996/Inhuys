@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-7-9
 Collecties: gid://shopify/Collection/704710541651
 
 Meta-titel (50): Sake eetkamerstoel in tan, umber of oatly · InHuys  
-Meta-description (156): Sake eetkamerstoel in tan, umber of oatly: slanke armleuningen, een gestoffeerde zitting en rug, op een frame van gepoedercoat staal en multiplex. Per stuk.
+Meta-description (152): Sake eetkamerstoel in tan, umber of oatly: slanke armleuningen, gestoffeerde zitting en rug, op een frame van gepoedercoat staal en multiplex. Per stuk.
 
 **Zin onder de titel:** Een eetkamerstoel met dunne armleuningen in tan, umber of oatly, voor een eethoek waar je na het eten blijft zitten.
 
