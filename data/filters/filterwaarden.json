@@ -1,0 +1,6879 @@
+{
+ "gid://shopify/Product/10447092121939": {
+  "handle": "mars-lounge-chair-beige",
+  "status": "DRAFT",
+  "titel": "Mars Lounge Chair Beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "producttype Stoelen (standaard)",
+    "Metaal": "producttype Stoelen (standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092154707": {
+  "handle": "mars-loungestoel-coco",
+  "status": "DRAFT",
+  "titel": "Mars Loungestoel Coco",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092220243": {
+  "handle": "bank-new-york-2-5-zits-beige",
+  "status": "DRAFT",
+  "titel": "Bank New York 2,5 zits Beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092253011": {
+  "handle": "mars-tweezitsbank-beige",
+  "status": "DRAFT",
+  "titel": "Mars tweezitsbank beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092285779": {
+  "handle": "bank-new-york-2-5-zits-sand-boucle",
+  "status": "DRAFT",
+  "titel": "Bank New York 2,5 zits Sand Boucle",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"sand\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092318547": {
+  "handle": "bank-new-york-2-5-zits-coco",
+  "status": "DRAFT",
+  "titel": "Bank New York 2,5 zits Coco",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092351315": {
+  "handle": "bank-new-york-2-5-zits-rechter-lounge-sand-boucle",
+  "status": "DRAFT",
+  "titel": "Bank New York 2,5 zits (Rechter Lounge) Sand Boucle",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"sand\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092416851": {
+  "handle": "bank-new-york-4-zits-zand-boucle",
+  "status": "DRAFT",
+  "titel": "Bank New York 4 zits Zand Boucle",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"zand\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092449619": {
+  "handle": "bank-new-york-2-5-zits-lounge-coco",
+  "status": "DRAFT",
+  "titel": "Bank New York · 2,5-zits met lounge rechts, coco",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"coco\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092482387": {
+  "handle": "bank-new-york-4-zits-beige",
+  "status": "DRAFT",
+  "titel": "Bank New York 4 zits Beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092515155": {
+  "handle": "bank-new-york-4-zits-coco",
+  "status": "DRAFT",
+  "titel": "Bank New York 4 zits Coco",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092547923": {
+  "handle": "bank-new-york-4-zits-lounge-coco",
+  "status": "ACTIVE",
+  "titel": "Bank New York · 4-zits met lounge rechts, coco",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"coco\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092646227": {
+  "handle": "fauteuil-cairo",
+  "status": "ACTIVE",
+  "titel": "Cairo loungestoel, royaal en laag",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092711763": {
+  "handle": "cairo-loungestoel-sand-boucle",
+  "status": "DRAFT",
+  "titel": "Cairo Loungestoel Sand Boucle",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"sand\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092842835": {
+  "handle": "bank-cairo-6-zits-zand-boucle",
+  "status": "DRAFT",
+  "titel": "Bank Cairo 6-zits in zand bouclé",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"zand\""
+   },
+   "materiaal": {
+    "Bouclé": "materiaalveld \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092875603": {
+  "handle": "bank-marbella-4-zits-naturel",
+  "status": "DRAFT",
+  "titel": "Bank Marbella · 4-zits in naturel",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092908371": {
+  "handle": "kathmandu-loungestoel-amon-terracotta",
+  "status": "DRAFT",
+  "titel": "Kathmandu Loungestoel Amon Terracotta",
+  "kleurfamilies": [
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Roze en terracotta": "titel \"terracotta\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447092941139": {
+  "handle": "bank-marbella-4-zits-safiya-terracotta",
+  "status": "DRAFT",
+  "titel": "Bank Marbella 4 zits Safiya Terracotta",
+  "kleurfamilies": [
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Roze en terracotta": "titel \"terracotta\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447093203283": {
+  "handle": "bank-kathmandu-3-zits-amon-naturel",
+  "status": "DRAFT",
+  "titel": "Bank Kathmandu 3 zits Amon Naturel",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"naturel\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447093268819": {
+  "handle": "bank-kathmandu-3-zits-amon-terracotta",
+  "status": "DRAFT",
+  "titel": "Bank Kathmandu 3 zits Amon Terracotta",
+  "kleurfamilies": [
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Roze en terracotta": "titel \"terracotta\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447094186323": {
+  "handle": "schaal-babi",
+  "status": "ACTIVE",
+  "titel": "Babi schaal van aluminium in brons, groot",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447094219091": {
+  "handle": "vaas-bubble",
+  "status": "ACTIVE",
+  "titel": "Bubble vaas van aluminium in brons",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447094251859": {
+  "handle": "bowl-babi-m",
+  "status": "DRAFT",
+  "titel": "Bowl Babi M",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Metaal": "tag of beschrijving \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447094284627": {
+  "handle": "vaas-swoop-set-van-6",
+  "status": "ACTIVE",
+  "titel": "Swoop vaas van aluminium in brons (set van 6)",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447094317395": {
+  "handle": "vaas-meduse",
+  "status": "ACTIVE",
+  "titel": "Meduse lage vaas van aluminium in brons",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447094546771": {
+  "handle": "eettafel-sycomore",
+  "status": "DRAFT",
+  "titel": "Eettafel Sycomore van bruin aluminium",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447095333203": {
+  "handle": "schelpenketting-h109",
+  "status": "DRAFT",
+  "titel": "H109 schelpenketting op metalen standaard",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447095398739": {
+  "handle": "schelpenketting-j63",
+  "status": "ACTIVE",
+  "titel": "J63 schelpenketting",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447095628115": {
+  "handle": "kaarsenhouder-atlas-keramiek",
+  "status": "DRAFT",
+  "titel": "Atlas kaarsenhouder van keramiek, set van 2",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447095660883": {
+  "handle": "schelpenketting-j69",
+  "status": "ACTIVE",
+  "titel": "J69 schelpenketting",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Rotan en riet",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Rotan en riet": "materiaalveld \"raffia\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447095693651": {
+  "handle": "n1-kleine-schelp-ketting",
+  "status": "DRAFT",
+  "titel": "N1 kleine schelp ketting",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld",
+    "Roze en terracotta": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447095759187": {
+  "handle": "schelpenketting-j47",
+  "status": "ACTIVE",
+  "titel": "J47 schelpenketting op standaard",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447095857491": {
+  "handle": "beeld-dodo-messing-m",
+  "status": "DRAFT",
+  "titel": "Messing dodo beeld M",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"messing\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447096185171": {
+  "handle": "wanddecoratie-juju-rasta",
+  "status": "DRAFT",
+  "titel": "Juju Rasta wanddecoratie 60 x 60 cm",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Rotan en riet": "oog: bekeken op eerste productbeeld",
+    "Schelp": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447096316243": {
+  "handle": "cloud-kitchen-barstoel-creme",
+  "status": "ACTIVE",
+  "titel": "Cloud keukenbarkruk in crème, met rugleuning",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Karamel\"",
+    "Wit en crème": "variant \"Crème\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447096381779": {
+  "handle": "bank-amsterdam-4-zits-poef-wit-glyphs",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam 4 Zits + Poef Wit Glyphs",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"glyphs\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447096447315": {
+  "handle": "cloud-barstoel-creme",
+  "status": "ACTIVE",
+  "titel": "Cloud barkruk · crème, met rugleuning",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Karamel\"",
+    "Wit en crème": "variant \"Crème\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447096545619": {
+  "handle": "bank-amsterdam-2-5-zits-ottoman-wit-glyphs",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam 2,5 Zits + Ottoman Wit Glyphs",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"glyphs\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447096709459": {
+  "handle": "bank-amsterdam-4-zits-wit-glyphs",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam 4 Zits Wit Glyphs",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"glyphs\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447096807763": {
+  "handle": "bank-amsterdam-6-zits-hoekbank-ottoman-bank-wit-glyphs",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam 6 Zits Hoekbank + Ottoman Bank Wit Glyphs",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"glyphs\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447096840531": {
+  "handle": "eettafel-urban-chique",
+  "status": "ACTIVE",
+  "titel": "Urban Chique eettafel met keramisch blad in marmerlook",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld",
+    "Bruin": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447097037139": {
+  "handle": "eettafel-ellipse",
+  "status": "ACTIVE",
+  "titel": "Ellipse ovale eettafel met keramisch blad in marmerlook",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld",
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447097102675": {
+  "handle": "salontafel-craft",
+  "status": "ACTIVE",
+  "titel": "Craft salontafel in keramiek met travertijnlook, maat S en L",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447097200979": {
+  "handle": "craft-salontafel-klein-keramiek-travertijn",
+  "status": "DRAFT",
+  "titel": "Craft salontafel klein keramiek travertijn",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"travertijn\""
+   },
+   "materiaal": {
+    "Keramiek": "titel \"keramiek\"",
+    "Steen": "titel \"travertijn\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447097233747": {
+  "handle": "loterijen-lantaarn-m",
+  "status": "DRAFT",
+  "titel": "Loterijen Lantaarn M",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet",
+   "Glas"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Rotan en riet": "oog: bekeken op eerste productbeeld",
+    "Glas": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447097463123": {
+  "handle": "lantaarn-raffles",
+  "status": "ACTIVE",
+  "titel": "Raffles lantaarn van rotan, maat S en L",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Glas",
+   "Leer",
+   "Metaal",
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Glas": "materiaalveld \"glas\"",
+    "Rotan en riet": "materiaalveld \"rotan\"",
+    "Leer": "materiaalveld \"leer\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447097528659": {
+  "handle": "lantaarn-raffles-s",
+  "status": "DRAFT",
+  "titel": "Raffles lantaarn van rotan, maat S",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Glas",
+   "Leer",
+   "Metaal",
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Glas": "materiaalveld \"glas\"",
+    "Rotan en riet": "materiaalveld \"rotan\"",
+    "Leer": "materiaalveld \"leer\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447097692499": {
+  "handle": "j72-shell-toren-parel-s",
+  "status": "DRAFT",
+  "titel": "J72 Shell Toren Parel S",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"parel\""
+   },
+   "materiaal": {
+    "Schelp": "titel \"shell\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447097725267": {
+  "handle": "schelpentoren-pearl",
+  "status": "ACTIVE",
+  "titel": "Pearl schelpentoren L",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld",
+    "Zwart": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447098184019": {
+  "handle": "lantaarn-peninsula",
+  "status": "ACTIVE",
+  "titel": "Peninsula lantaarn in naturel",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Glas",
+   "Leer",
+   "Metaal",
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Glas": "materiaalveld \"glas\"",
+    "Rotan en riet": "materiaalveld \"rotan\"",
+    "Leer": "materiaalveld \"leer\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447098216787": {
+  "handle": "schelpenketting-j65",
+  "status": "ACTIVE",
+  "titel": "J65 kleine schelpenketting",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447098282323": {
+  "handle": "schelpenketting-j66",
+  "status": "ACTIVE",
+  "titel": "J66 kleine schelpenketting in grijs",
+  "kleurfamilies": [
+   "Grijs"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Grijs": "afwerking \"grijs\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447098347859": {
+  "handle": "golfstoel-karamel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Golfstoel karamel (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"karamel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447098380627": {
+  "handle": "boogstoel-karamel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Boog eetkamerstoel · karamel, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"karamel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447098413395": {
+  "handle": "boogstoelcreme-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Boog eetkamerstoel in crème of karamel, set van 2",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Karamel\"",
+    "Wit en crème": "variant \"Crème\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447098478931": {
+  "handle": "eetkamerstoel-rock-creme-set-van-2",
+  "status": "DRAFT",
+  "titel": "Rock eetkamerstoel · crème, set van 2",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"crème\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447098511699": {
+  "handle": "eetkamerstoel-rock-karamel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Rock eetkamerstoel · karamel, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"karamel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447098610003": {
+  "handle": "wolkenbar-stoel-karamel",
+  "status": "DRAFT",
+  "titel": "Cloud barkruk · karamel, met rugleuning",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"karamel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447098642771": {
+  "handle": "eetkamerstoel-whale-retro-set-van-2",
+  "status": "DRAFT",
+  "titel": "Whale Retro eetkamerstoel met armleuningen, set van 2",
+  "kleurfamilies": [
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Kunststof",
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\"",
+    "Kunststof": "materiaalveld \"kunststof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447098970451": {
+  "handle": "eierstoel-karamel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Eierstoel Karamel (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"karamel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11180322521427": {
+  "handle": "vaas-mars",
+  "status": "ACTIVE",
+  "titel": "Mars vaas van beige glas",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Glas"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Glas": "materiaalveld \"glas\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180322554195": {
+  "handle": "vaas-kristal",
+  "status": "ACTIVE",
+  "titel": "Vaas Kristal van wit glas in drie maten",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Glas"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Glas": "materiaalveld \"glas\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180323111251": {
+  "handle": "schaal-sheru",
+  "status": "ACTIVE",
+  "titel": "Sheru keramieken schaal in beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180323275091": {
+  "handle": "schaal-sharu",
+  "status": "ACTIVE",
+  "titel": "Sharu keramische schaal",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180324421971": {
+  "handle": "londen-3-zitsbank",
+  "status": "DRAFT",
+  "titel": "Londen 3-zitsbank",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11180324454739": {
+  "handle": "fauteuil-plancha",
+  "status": "ACTIVE",
+  "titel": "Plancha fauteuil zonder frame in beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180324487507": {
+  "handle": "bistrotafel-rond",
+  "status": "ACTIVE",
+  "titel": "Ronde bistrotafel op eethoogte met keramisch blad",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Travertine\"",
+    "Wit en crème": "variant \"Marble\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"staal\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180324553043": {
+  "handle": "kunstplant-olijfboom",
+  "status": "ACTIVE",
+  "titel": "Olijfboom kunstplant in 150, 180 en 240 cm",
+  "kleurfamilies": [
+   "Groen"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Groen": "afwerking \"groen\""
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"plastic\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180324585811": {
+  "handle": "tafellamp-tierra-gloed",
+  "status": "ACTIVE",
+  "titel": "Tierra Gloed tafellamp met keramische voet en stoffen kap",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180324749651": {
+  "handle": "kaarsenhouder-tame",
+  "status": "ACTIVE",
+  "titel": "Tame kaarsenhouder van keramiek in wit",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180325962067": {
+  "handle": "bistrotafel-vierkant",
+  "status": "ACTIVE",
+  "titel": "Vierkante bistrotafel op eethoogte met keramisch blad",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "variant \"Marble\"",
+    "Beige en zand": "variant \"Travertine\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"staal\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180325994835": {
+  "handle": "bistrotafel-rond-keuken",
+  "status": "ACTIVE",
+  "titel": "Bistrotafel rond · keukenhoogte",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "variant \"Marble\"",
+    "Beige en zand": "variant \"Travertine\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"stalen\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180326060371": {
+  "handle": "bistrotafel-rond-bar",
+  "status": "ACTIVE",
+  "titel": "Bistrotafel rond · barhoogte",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "variant \"Marble\"",
+    "Beige en zand": "variant \"Travertine\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"stalen\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180326093139": {
+  "handle": "kunstplant-uiengras-pampas",
+  "status": "ACTIVE",
+  "titel": "Kunstplant uiengras met pampaspluimen in beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"plastic\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180326125907": {
+  "handle": "kunstplant-bananenboom",
+  "status": "ACTIVE",
+  "titel": "Bananenboom kunstplant in 120, 180 en 240 cm",
+  "kleurfamilies": [
+   "Groen"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Groen": "afwerking \"groen\""
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"plastic\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180326158675": {
+  "handle": "bistrotafel-vierkant-keuken",
+  "status": "ACTIVE",
+  "titel": "Bistrotafel vierkant · keukenhoogte",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Travertine\"",
+    "Wit en crème": "variant \"Marble\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"stalen\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180326191443": {
+  "handle": "vaas-sen",
+  "status": "ACTIVE",
+  "titel": "Keramische vaas Sen in beige met organische vorm",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180327403859": {
+  "handle": "kussen-sunset",
+  "status": "ACTIVE",
+  "titel": "Kussen Sunset in wit katoen, 60x40",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"katoen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180327534931": {
+  "handle": "wanddecoratie-keramiek-ster",
+  "status": "ACTIVE",
+  "titel": "Wanddecoratie keramiek ster in bruin en brons",
+  "kleurfamilies": [
+   "Bruin",
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\"",
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180327666003": {
+  "handle": "beeld-mosaic-body",
+  "status": "ACTIVE",
+  "titel": "Mosaic Body glasmozaïek beeld",
+  "kleurfamilies": [
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Glas",
+   "Hout",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "afwerking \"meerkleurig\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Steen": "materiaalveld \"steen\"",
+    "Glas": "materiaalveld \"glas\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180327698771": {
+  "handle": "beeld-draakkop-messing",
+  "status": "DRAFT",
+  "titel": "Beeld draakkop op standaard van messing",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180327764307": {
+  "handle": "beeld-schildpad-messing",
+  "status": "DRAFT",
+  "titel": "Brass Tortoise S · beeld van een messing schildpad",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180327862611": {
+  "handle": "bank-amsterdam-2-5-zits",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam · 2,5-zits",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"latte\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180328517971": {
+  "handle": "bank-zeegras-klein",
+  "status": "ACTIVE",
+  "titel": "Bank Zeegras klein, 120 cm",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"natural\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"linnen\"",
+    "Rotan en riet": "materiaalveld \"zeegras\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180328583507": {
+  "handle": "vaas-rome",
+  "status": "ACTIVE",
+  "titel": "Vaas Rome van keramiek in wit, 58 cm",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180328616275": {
+  "handle": "deurgreep-octopus-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Deurgreep Octopus messing, set van 2",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180328649043": {
+  "handle": "bureau-urban-chique",
+  "status": "ACTIVE",
+  "titel": "Bureau Urban Chique in keramiek marmerlook en walnoot",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"fineer\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180329304403": {
+  "handle": "plaid-dune-linnen",
+  "status": "ACTIVE",
+  "titel": "Dune plaid van linnen in beige, 145 × 200 cm",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"linnen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180329337171": {
+  "handle": "eettafel-dubrovnik-travertijn",
+  "status": "ACTIVE",
+  "titel": "Eettafel Dubrovnik, keramiek in travertijnlook",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\"",
+    "Steen": "materiaalveld \"steen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180329566547": {
+  "handle": "schelpentoren-standaard-wit",
+  "status": "ACTIVE",
+  "titel": "Schelpentoren op standaard · wit",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Rotan en riet": "materiaalveld \"jute\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180329599315": {
+  "handle": "mand-temple-zwart-l",
+  "status": "DRAFT",
+  "titel": "Temple mand van rotan in zwart, maat L",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Rotan en riet": "materiaalveld \"rotan\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180330090835": {
+  "handle": "j87-small-shell-necklace",
+  "status": "DRAFT",
+  "titel": "J87 Small Shell Necklace",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld",
+    "Roze en terracotta": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/11180330156371": {
+  "handle": "schelpenketting-j89",
+  "status": "ACTIVE",
+  "titel": "J89 schelpenketting in beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180330189139": {
+  "handle": "eettafel-scandi-microcement",
+  "status": "ACTIVE",
+  "titel": "Scandi eettafel in naturel microcement",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Steen": "materiaalveld \"microcement\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180331073875": {
+  "handle": "schelpenketting-j81",
+  "status": "ACTIVE",
+  "titel": "J81 schelpenketting op standaard",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180331401555": {
+  "handle": "kom-shanghai-l-rotan",
+  "status": "ACTIVE",
+  "titel": "Kom Shanghai L, rotan schaal van 45 cm",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Rotan en riet": "materiaalveld \"rotan\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180331467091": {
+  "handle": "wanddecoratie-hooi-j29",
+  "status": "ACTIVE",
+  "titel": "Hooi wanddecoratie J29 van stro en metaal",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bamboe",
+   "Metaal",
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Rotan en riet": "materiaalveld \"stro\"",
+    "Bamboe": "materiaalveld \"bamboe\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180331532627": {
+  "handle": "japandi-keukenbarstoel",
+  "status": "DRAFT",
+  "titel": "Japandi keukenbarstoel",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Okura\"",
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11180331565395": {
+  "handle": "tafellamp-sahara-loom",
+  "status": "ACTIVE",
+  "titel": "Sahara Loom lamp met geweven kap en keramische voet",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180332712275": {
+  "handle": "lampvoet-keramiek-wit-zand",
+  "status": "ACTIVE",
+  "titel": "Keramische lampvoet in zandwit",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"zandwit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180337529171": {
+  "handle": "wanddecoratie-keramiek-dots",
+  "status": "ACTIVE",
+  "titel": "Dots wanddecoratie van keramiek",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180337561939": {
+  "handle": "salontafel-scandi-microcement",
+  "status": "ACTIVE",
+  "titel": "Scandi salontafel in beige microcement",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Steen": "materiaalveld \"microcement\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180337594707": {
+  "handle": "vaas-santorini",
+  "status": "ACTIVE",
+  "titel": "Santorini vaas van keramiek in wit",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180337627475": {
+  "handle": "kussen-stuco-roze",
+  "status": "ACTIVE",
+  "titel": "Stuco sierkussen in roze",
+  "kleurfamilies": [
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Roze en terracotta": "afwerking \"roze\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"linnen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180337660243": {
+  "handle": "schelpentoren-standaard-roze",
+  "status": "ACTIVE",
+  "titel": "Schelpentoren op standaard · roze",
+  "kleurfamilies": [
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Roze en terracotta": "afwerking \"roze\""
+   },
+   "materiaal": {
+    "Rotan en riet": "materiaalveld \"jute\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180338643283": {
+  "handle": "parasol-amalfi-wit",
+  "status": "ACTIVE",
+  "titel": "Amalfi parasol in wit",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\"",
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"stalen\"",
+    "Stof": "materiaalveld \"polyester\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180338676051": {
+  "handle": "beeld-wild-zwijn-messing",
+  "status": "ACTIVE",
+  "titel": "Wild zwijn beeld van messing",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180338708819": {
+  "handle": "decoratie-opiumpijp-messing",
+  "status": "ACTIVE",
+  "titel": "Opiumpijp van messing op standaard",
+  "kleurfamilies": [
+   "Goud en messing",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek",
+   "Metaal",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"messing\"",
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\"",
+    "Keramiek": "materiaalveld \"keramiek\"",
+    "Steen": "materiaalveld \"steen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180338741587": {
+  "handle": "vaas-pulpo",
+  "status": "ACTIVE",
+  "titel": "Pulpo keramische vaas met octopus in blauw",
+  "kleurfamilies": [
+   "Blauw"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Blauw": "afwerking \"blauw\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180338774355": {
+  "handle": "vaas-vuasu-b",
+  "status": "ACTIVE",
+  "titel": "Vaas Vuasu B van beige keramiek",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180338839891": {
+  "handle": "beeld-wandelende-draak-messing",
+  "status": "DRAFT",
+  "titel": "Beeld wandelende draak van messing",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180339724627": {
+  "handle": "kussen-luuma",
+  "status": "DRAFT",
+  "titel": "Luuma sierkussen in wit katoen",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"katoen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180339757395": {
+  "handle": "lampenkap-ulu",
+  "status": "DRAFT",
+  "titel": "Lampenkap Ulu van hout, linnen en stro",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Rotan en riet",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Stof": "materiaalveld \"linnen\"",
+    "Rotan en riet": "materiaalveld \"stro\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180339790163": {
+  "handle": "salontafel-bamboe",
+  "status": "DRAFT",
+  "titel": "Bamboe salontafel in naturel, rond",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Bamboe"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Bamboe": "titel \"bamboe\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180339822931": {
+  "handle": "bank-new-york-middendeel",
+  "status": "ACTIVE",
+  "titel": "New York bank · middendeel",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180339921235": {
+  "handle": "bank-londen-ottomaan",
+  "status": "ACTIVE",
+  "titel": "Londen · ottomaan",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180339954003": {
+  "handle": "bank-londen-linkerarmdeel",
+  "status": "ACTIVE",
+  "titel": "Londen · linkerarmdeel",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180339986771": {
+  "handle": "bank-new-york-linkerarm",
+  "status": "ACTIVE",
+  "titel": "New York bank · linkerarm",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180340052307": {
+  "handle": "bank-amsterdam-linksarmbank",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam · linksarmbank",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"latte\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180341068115": {
+  "handle": "lamp-lume-ridge",
+  "status": "ACTIVE",
+  "titel": "Lume Ridge keramische lamp met geribbelde voet",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180341100883": {
+  "handle": "eetkamerstoel-oak",
+  "status": "ACTIVE",
+  "titel": "Oak eetkamerstoel met pocketvering",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Oatly\"",
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"linnen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180341133651": {
+  "handle": "eetkamerstoel-ritz-met-armleuningen",
+  "status": "ACTIVE",
+  "titel": "Ritz eetkamerstoel · met armleuningen",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Oatly\"",
+    "Wit en crème": "variant \"Ivoor\"",
+    "Bruin": "variant \"Espresso\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180341166419": {
+  "handle": "kandelaar-garis",
+  "status": "DRAFT",
+  "titel": "Garis kandelaar van keramiek, maat M en S",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180341199187": {
+  "handle": "eettafel-japandi-laag",
+  "status": "ACTIVE",
+  "titel": "Japandi lage eettafel in microcement en walnoot",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"natural\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"fineer\"",
+    "Steen": "materiaalveld \"microcement\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180341264723": {
+  "handle": "beeld-brass-bull-xxl",
+  "status": "DRAFT",
+  "titel": "Brass Bull XXL beeld van messing",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180341297491": {
+  "handle": "vaas-athens",
+  "status": "ACTIVE",
+  "titel": "Athens vaas van keramiek in blauw",
+  "kleurfamilies": [
+   "Blauw"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Blauw": "afwerking \"blauw\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180342116691": {
+  "handle": "beeld-hond-messing-xl",
+  "status": "ACTIVE",
+  "titel": "Brass Dog XL hondenbeeld van messing",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180342149459": {
+  "handle": "vaas-trotol-wit",
+  "status": "ACTIVE",
+  "titel": "Witte keramische vaas Trotol",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180342182227": {
+  "handle": "beeld-messing-zeeschildpad",
+  "status": "DRAFT",
+  "titel": "Zeeschildpadbeeld van messing op standaard",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180342247763": {
+  "handle": "beeld-struisvogel-messing",
+  "status": "DRAFT",
+  "titel": "Struisvogelbeeld van messing",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180342280531": {
+  "handle": "vloerbeschermer-stoelpoot-zwart",
+  "status": "ACTIVE",
+  "titel": "Vloerbeschermer stoelpoot zwart, 14-21 mm",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Kunststof",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"vilt\"",
+    "Kunststof": "materiaalveld \"rubber\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180342313299": {
+  "handle": "bank-amsterdam-ottoman",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam · ottoman",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Latte\"",
+    "Wit en crème": "variant \"Wit met symbolen\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180343099731": {
+  "handle": "vaas-sagres",
+  "status": "ACTIVE",
+  "titel": "Sagres vaas van wit keramiek",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180343198035": {
+  "handle": "deurgreep-krokodil-set-van-2",
+  "status": "DRAFT",
+  "titel": "Deurgreep Krokodil messing, set van 2",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180343230803": {
+  "handle": "urban-chique-coffee-table-ceramic-marble-walnut-veneer",
+  "status": "DRAFT",
+  "titel": "Urban Chique Coffee Table Ceramic Marble / Walnut Veneer",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"marble\""
+   },
+   "materiaal": {
+    "Keramiek": "titel \"ceramic\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180343263571": {
+  "handle": "schelpenketting-j71",
+  "status": "ACTIVE",
+  "titel": "J71 schelpenketting met veer",
+  "kleurfamilies": [
+   "Bruin",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\"",
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180343296339": {
+  "handle": "pot-lobi-keramiek-wit",
+  "status": "ACTIVE",
+  "titel": "Pot Lobi van keramiek in wit",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180344541523": {
+  "handle": "j80-shell-necklace-on-stand",
+  "status": "DRAFT",
+  "titel": "J80 Shell Necklace On Stand",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/11180344574291": {
+  "handle": "bijzettafel-urban-chique",
+  "status": "ACTIVE",
+  "titel": "Urban Chique bijzettafel in keramisch marmerlook en walnoot",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"fineer\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180344607059": {
+  "handle": "vaas-jelly",
+  "status": "ACTIVE",
+  "titel": "Vaas Jelly van aluminium in brons",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180344639827": {
+  "handle": "eetkamerstoel-panda-blauw-van-coco",
+  "status": "ACTIVE",
+  "titel": "Panda eetkamerstoel · Blauw van Coco",
+  "kleurfamilies": [
+   "Blauw",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Blauw": "afwerking \"blauw\"",
+    "Bruin": "afwerking \"coco\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180344672595": {
+  "handle": "bank-new-york-rechter-lounge",
+  "status": "ACTIVE",
+  "titel": "New York bank · rechter lounge",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180344738131": {
+  "handle": "schelpenketting-j78",
+  "status": "ACTIVE",
+  "titel": "Schelpenketting J78 op standaard in grijs",
+  "kleurfamilies": [
+   "Grijs"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Grijs": "afwerking \"grijs\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180344770899": {
+  "handle": "bank-amsterdam-2-5-zits-ottoman",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam · 2,5-zits met ottoman",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"latte\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180344803667": {
+  "handle": "vaas-anyar",
+  "status": "ACTIVE",
+  "titel": "Anyar witte keramische vaas, handgemaakt",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180346048851": {
+  "handle": "hanglamp-bamboe-natural",
+  "status": "ACTIVE",
+  "titel": "Natural Bamboo hanglamp van handgeweven bamboe",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Bamboe"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Bamboe": "materiaalveld \"bamboe\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180346081619": {
+  "handle": "bank-londen-middendeel",
+  "status": "ACTIVE",
+  "titel": "Londen · middendeel",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180346114387": {
+  "handle": "bank-amsterdam-4-zits-ottoman",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam · 4-zits met ottoman",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"latte\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180346147155": {
+  "handle": "bank-amsterdam-rechtsarmbank",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam · rechtsarmbank",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"latte\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180346179923": {
+  "handle": "bank-londen-rechterarmdeel",
+  "status": "ACTIVE",
+  "titel": "Londen · rechterarmdeel",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180359975251": {
+  "handle": "beeld-mosaic-panda",
+  "status": "DRAFT",
+  "titel": "Mosaic Panda beeld van glasmozaïek",
+  "kleurfamilies": [
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Glas",
+   "Hout",
+   "Metaal",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "afwerking \"meerkleurig\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\"",
+    "Steen": "materiaalveld \"steen\"",
+    "Glas": "materiaalveld \"glas\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555146067": {
+  "handle": "eetkamerstoel-sake-umber",
+  "status": "DRAFT",
+  "titel": "Sake eetkamerstoel · umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555178835": {
+  "handle": "eetkamerstoel-osaka-okura",
+  "status": "DRAFT",
+  "titel": "Osaka eetkamerstoel · okura",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"okura\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555211603": {
+  "handle": "eetkamerstoel-osaka-umber",
+  "status": "DRAFT",
+  "titel": "Osaka eetkamerstoel · umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555244371": {
+  "handle": "eetkamerstoel-fuji",
+  "status": "ACTIVE",
+  "titel": "Fuji eetkamerstoel met armleuningen",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Okura\"",
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555277139": {
+  "handle": "eetkamerstoel-fuji-umber",
+  "status": "DRAFT",
+  "titel": "Fuji eetkamerstoel · umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555342675": {
+  "handle": "sake-stoel-2",
+  "status": "DRAFT",
+  "titel": "Sake-stoel",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Stof": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/11031555375443": {
+  "handle": "fuji-stoel-2",
+  "status": "DRAFT",
+  "titel": "Fuji-stoel",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Stof": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/11031555408211": {
+  "handle": "whale-stoel-witte-parel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Whale Stoel Witte Parel (Set van 2)",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"witte parel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11031555440979": {
+  "handle": "eierstoel-nertsen-set-van-2",
+  "status": "DRAFT",
+  "titel": "Eierstoel nertsen (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"nertsen\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11031555539283": {
+  "handle": "zwaai-stoel",
+  "status": "DRAFT",
+  "titel": "Zwaai stoel",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Stof": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/11031555572051": {
+  "handle": "luna-chair-gold-set-van-2",
+  "status": "DRAFT",
+  "titel": "Luna Chair Gold (set van 2)",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Stof",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "titel \"gold\""
+   },
+   "materiaal": {
+    "Stof": "oog: zelfde stoel als Luna",
+    "Metaal": "oog: zelfde stoel als Luna"
+   }
+  }
+ },
+ "gid://shopify/Product/11060983824723": {
+  "handle": "fauteuil-kathmandu",
+  "status": "DRAFT",
+  "titel": "Kathmandu loungestoel met houten frame",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Amon naturel\"",
+    "Roze en terracotta": "variant \"Amon terracotta\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11060987789651": {
+  "handle": "fauteuil-cairo-eigen",
+  "status": "DRAFT",
+  "titel": "Cairo loungestoel, royaal en laag",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/11060989067603": {
+  "handle": "fauteuil-mars",
+  "status": "DRAFT",
+  "titel": "Mars loungestoel op metalen poten",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"ijzer\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11060991131987": {
+  "handle": "eetkamerstoel-panda-set-van-2",
+  "status": "DRAFT",
+  "titel": "Panda eetkamerstoel (set van 2)",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\"",
+    "Wit en crème": "variant \"Witte parel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180321898835": {
+  "handle": "kaarsenhouder-pebble",
+  "status": "ACTIVE",
+  "titel": "Pebble kaarsenhouder van aluminium",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180321931603": {
+  "handle": "decoratieve-veer-hay-plume",
+  "status": "ACTIVE",
+  "titel": "Hay Plume decoratieve veer van bamboe",
+  "kleurfamilies": [
+   "Naturel hout",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Bamboe"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "variant \"Naturel\"",
+    "Zwart": "variant \"Zwart\""
+   },
+   "materiaal": {
+    "Bamboe": "materiaalveld \"bamboe\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180321964371": {
+  "handle": "kandelaar-lumiere",
+  "status": "ACTIVE",
+  "titel": "Kandelaar Lumiére van aluminium in brons, maat S en L",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180322128211": {
+  "handle": "wandhaak-messing",
+  "status": "ACTIVE",
+  "titel": "Wandhaak van messing in twee vormen",
+  "kleurfamilies": [
+   "Bruin",
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\"",
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180322423123": {
+  "handle": "kaarsenhouder-cairn",
+  "status": "ACTIVE",
+  "titel": "Cairn kaarsenhouder van aluminium",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"aluminium\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099003219": {
+  "handle": "eetkamerstoel-egg-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Egg eetkamerstoel in goud of mink, set van 2",
+  "kleurfamilies": [
+   "Bruin",
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Kunststof",
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Mink\"",
+    "Goud en messing": "variant \"Goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\"",
+    "Kunststof": "materiaalveld \"kunststof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099035987": {
+  "handle": "luna-stoel-caramel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Luna eetkamerstoel in karamel, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"karamel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447099068755": {
+  "handle": "luna-stoelcreme-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Luna eetkamerstoel · crème of goud, set van 2",
+  "kleurfamilies": [
+   "Bruin",
+   "Goud en messing",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "variant \"Goud\"",
+    "Bruin": "variant \"Karamel\"",
+    "Wit en crème": "variant \"Crème\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447099101523": {
+  "handle": "eierstoelcreme-set-van-2",
+  "status": "DRAFT",
+  "titel": "Eierstoelcrème (set van 2)",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Stof": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447099134291": {
+  "handle": "octo-ketting-black-tiger",
+  "status": "ACTIVE",
+  "titel": "Octo-ketting Black Tiger L",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099167059": {
+  "handle": "luna-chair-mink-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Luna Chair Mink (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Stof": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447099232595": {
+  "handle": "high-five-chair-mink-set-van-2",
+  "status": "DRAFT",
+  "titel": "High Five Chair Mink (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"mink\""
+   },
+   "materiaal": {
+    "Stof": "producttype Stoelen (standaard)",
+    "Metaal": "producttype Stoelen (standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447099265363": {
+  "handle": "octo-ketting-zwart-wit-s",
+  "status": "ACTIVE",
+  "titel": "Octo-ketting zwart-wit S",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\"",
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099298131": {
+  "handle": "eetkamerstoel-edo-set-van-2",
+  "status": "DRAFT",
+  "titel": "EDO eetkamerstoel met armleuningen in zwart, set van 2",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099330899": {
+  "handle": "eetkamerstoel-edo-reddish-set-van-2",
+  "status": "ACTIVE",
+  "titel": "EDO eetkamerstoel met armleuningen, set van 2",
+  "kleurfamilies": [
+   "Roze en terracotta",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "variant \"Zwart\"",
+    "Roze en terracotta": "variant \"Reddish\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099363667": {
+  "handle": "barkruk-japandi-tan-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Japandi barkruk · tan, oatly, umber en okura",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Oatly\"",
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099560275": {
+  "handle": "eetkamerstoel-mera-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Mera eetkamerstoel in mink, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099593043": {
+  "handle": "eetkamerstoel-scandi-okura-set-van-2",
+  "status": "DRAFT",
+  "titel": "Scandi eetkamerstoel · okura, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"okura\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099625811": {
+  "handle": "keukenbarkruk-japandi-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Japandi keukenbarkruk in okura, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"okura\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099658579": {
+  "handle": "eetkamerstoel-avena-karamel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Avena eetkamerstoel · karamel, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"karamel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099822419": {
+  "handle": "eetkamerstoel-avena-mink-set-van-2",
+  "status": "DRAFT",
+  "titel": "Avena eetkamerstoel · mink, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"mink\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099887955": {
+  "handle": "eetkamerstoel-mera-karamel-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Mera eetkamerstoel · karamel of crème, set van 2",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "variant \"Crème\"",
+    "Bruin": "variant \"Karamel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099920723": {
+  "handle": "eetkamerstoel-nox-umber-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Nox eetkamerstoel · umber of tan, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447099953491": {
+  "handle": "eetkamerstoel-nox-set-van-2",
+  "status": "DRAFT",
+  "titel": "Nox eetkamerstoel in tan, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"tan\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447100019027": {
+  "handle": "ronde-eettafel-urban-chique",
+  "status": "ACTIVE",
+  "titel": "Urban Chique ronde eettafel van 120 cm in marmerlook",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld",
+    "Bruin": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"fineer\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101886803": {
+  "handle": "bank-londen-6-zits-umber",
+  "status": "DRAFT",
+  "titel": "Bank Londen · 6-zits, umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"umber\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101952339": {
+  "handle": "londen-6-zitter-ottoman-umber",
+  "status": "DRAFT",
+  "titel": "Londen 6 zitter + Ottoman umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"umber\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101985107": {
+  "handle": "bank-londen-6-zits-ottoman",
+  "status": "ACTIVE",
+  "titel": "Bank Londen · 6-zits met ottoman",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447102017875": {
+  "handle": "bank-londen-6-zits-tan",
+  "status": "ACTIVE",
+  "titel": "Bank Londen · 6-zits, tan of umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447102050643": {
+  "handle": "schelpenketting-g9",
+  "status": "DRAFT",
+  "titel": "G9 kleine schelpenketting op standaard",
+  "kleurfamilies": [
+   "Bruin",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "oog: bekeken op eerste productbeeld",
+    "Zwart": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447102083411": {
+  "handle": "schelpenketting-i22",
+  "status": "DRAFT",
+  "titel": "I22 schelpenketting op metalen standaard",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447102280019": {
+  "handle": "schelpenketting-a2-1",
+  "status": "DRAFT",
+  "titel": "A2.1 schelpenketting in beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447102640467": {
+  "handle": "krab-messing",
+  "status": "DRAFT",
+  "titel": "H20 krab van messing",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447102837075": {
+  "handle": "schelpenketting-h1",
+  "status": "ACTIVE",
+  "titel": "H1 kleine schelpenketting · maat M",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447102935379": {
+  "handle": "krab-l",
+  "status": "DRAFT",
+  "titel": "H19 krab, groot",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "tag \"brons\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"brons\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447103000915": {
+  "handle": "schelpenketting-j37",
+  "status": "ACTIVE",
+  "titel": "J37 kleine schelpenketting in wit",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Schelp"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Schelp": "materiaalveld \"schelp\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447103131987": {
+  "handle": "k33-zwart-wit-octo-ketting-l",
+  "status": "DRAFT",
+  "titel": "K33 zwart wit octo ketting l",
+  "kleurfamilies": [
+   "Wit en crème",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "titel \"zwart\"",
+    "Wit en crème": "titel \"wit\""
+   },
+   "materiaal": {
+    "Hout": "tag of beschrijving \"hout\"",
+    "Metaal": "tag of beschrijving \"metaal\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447103164755": {
+  "handle": "k32-zwarte-tijger-octo-ketting-s",
+  "status": "DRAFT",
+  "titel": "K32 zwarte tijger octo ketting s",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "titel \"zwarte\""
+   },
+   "materiaal": {
+    "Hout": "tag of beschrijving \"hout\"",
+    "Metaal": "tag of beschrijving \"metaal\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447103230291": {
+  "handle": "schelpenketting-j36",
+  "status": "DRAFT",
+  "titel": "J36 schelpenketting op metalen standaard",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447103295827": {
+  "handle": "schelpenketting-j62",
+  "status": "DRAFT",
+  "titel": "Schelpenketting J62 met metalen standaard",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10490276741459": {
+  "handle": "zwembad",
+  "status": "ACTIVE",
+  "titel": "Zwembad van Jupiduu met stevige dropstitch-wand",
+  "kleurfamilies": [
+   "Grijs"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Grijs": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"pvc\""
+   }
+  }
+ },
+ "gid://shopify/Product/10624276955475": {
+  "handle": "wolkenkeukenbar-stoel-karamel",
+  "status": "DRAFT",
+  "titel": "Cloud keukenbarkruk · karamel, met rugleuning",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"karamel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11027132940627": {
+  "handle": "eetkamerstoel-breeze-set-van-2",
+  "status": "DRAFT",
+  "titel": "Breeze eetkamerstoel met armleuning (set van 2)",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Groen",
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Roze en terracotta": "variant \"Pastelroze\"",
+    "Groen": "variant \"Pistache\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027133038931": {
+  "handle": "eetkamerstoel-cloud-set-van-2",
+  "status": "DRAFT",
+  "titel": "Cloud eetkamerstoel (set van 2)",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Roze en terracotta",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Safiya naturel\"",
+    "Wit en crème": "variant \"Crème\"",
+    "Bruin": "variant \"Karamel\"",
+    "Roze en terracotta": "variant \"Safiya terracotta\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027133202771": {
+  "handle": "barkruk-cloud",
+  "status": "DRAFT",
+  "titel": "Cloud barkruk met rugleuning",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "variant \"Crème\"",
+    "Bruin": "variant \"Karamel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180332777811": {
+  "handle": "lampvoet-luz",
+  "status": "ACTIVE",
+  "titel": "Luz keramische lampvoet in wit",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"wit\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180332876115": {
+  "handle": "vaas-kiko",
+  "status": "ACTIVE",
+  "titel": "Kiko vaas van keramiek in beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180332908883": {
+  "handle": "hanglamp-raffia-resort",
+  "status": "ACTIVE",
+  "titel": "Hanglamp Raffia Resort",
+  "kleurfamilies": [
+   "Naturel hout"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "afwerking \"naturel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Rotan en riet": "materiaalveld \"raffia\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180332941651": {
+  "handle": "eetkamerstoel-art-deco",
+  "status": "ACTIVE",
+  "titel": "Art Deco eetkamerstoel met armleuningen",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Maze Beige\"",
+    "Bruin": "variant \"Maze Brown\"",
+    "Wit en crème": "variant \"Ivoor\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180332974419": {
+  "handle": "kunstplant-reizigerspalm",
+  "status": "ACTIVE",
+  "titel": "Reizigerspalm kunstplant in 90, 150 en 180 cm",
+  "kleurfamilies": [
+   "Groen"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Groen": "afwerking \"groen\""
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"plastic\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334088531": {
+  "handle": "bank-amsterdam-middendeel",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam · middendeel",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Latte\"",
+    "Wit en crème": "variant \"Wit met symbolen\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334154067": {
+  "handle": "beeld-brass-hammer-shark-xxl",
+  "status": "DRAFT",
+  "titel": "Brass Hammer Shark XXL, beeld van messing op standaard",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334186835": {
+  "handle": "eettafel-danish",
+  "status": "ACTIVE",
+  "titel": "Danish keramische eettafel op walnootfineer",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Keramiek",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Travertine\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"fineer\"",
+    "Keramiek": "materiaalveld \"keramiek\"",
+    "Steen": "materiaalveld \"onyx\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334219603": {
+  "handle": "vaas-sorano",
+  "status": "ACTIVE",
+  "titel": "Sorano vaas van keramiek in twee maten",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334252371": {
+  "handle": "eetkamerstoel-ritz",
+  "status": "ACTIVE",
+  "titel": "Ritz eetkamerstoel, rondom gestoffeerd",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Espresso\"",
+    "Wit en crème": "variant \"Ivoor\"",
+    "Beige en zand": "variant \"Oatly\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334285139": {
+  "handle": "plaid-thin-linnen",
+  "status": "DRAFT",
+  "titel": "Thin Linnen plaid in beige, 140 × 200 cm",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"linnen\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334317907": {
+  "handle": "vaas-hana",
+  "status": "ACTIVE",
+  "titel": "Hana keramische vaas in bruin, drie maten",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180334350675": {
+  "handle": "wanddecoratie-fatima-hand-xl",
+  "status": "ACTIVE",
+  "titel": "Wanddecoratie Fatima-hand XL van messing",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180335595859": {
+  "handle": "bistrotafel-vierkant-bar",
+  "status": "ACTIVE",
+  "titel": "Bistrotafel vierkant · barhoogte",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Keramiek",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "variant \"Marble\"",
+    "Beige en zand": "variant \"Travertine\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"stalen\"",
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180335628627": {
+  "handle": "fauteuil-japandi",
+  "status": "ACTIVE",
+  "titel": "Japandi fauteuil met lage rug",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Oatly\"",
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180335661395": {
+  "handle": "kaarsenhouder-kawdera",
+  "status": "ACTIVE",
+  "titel": "Kawdera kaarsenhouder van keramiek, maat S en L",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180335694163": {
+  "handle": "draaistoel-atlas",
+  "status": "ACTIVE",
+  "titel": "Draaistoel Atlas met pocketveren in vier kleuren",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Maze Beige\"",
+    "Bruin": "variant \"Maze Brown\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180335759699": {
+  "handle": "beeld-walvis-messing",
+  "status": "ACTIVE",
+  "titel": "Walvisbeeld van messing op standaard",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "afwerking \"goud\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\"",
+    "Metaal": "materiaalveld \"metaal\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180337070419": {
+  "handle": "hooibundel-small",
+  "status": "ACTIVE",
+  "titel": "Hooibundel Small · handgemaakt decoratief hooi in drie kleuren",
+  "kleurfamilies": [
+   "Goud en messing",
+   "Naturel hout",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Naturel hout": "variant \"Naturel\"",
+    "Zwart": "variant \"Zwart\"",
+    "Goud en messing": "variant \"Koper\""
+   },
+   "materiaal": {
+    "Rotan en riet": "materiaalveld \"hooi\""
+   }
+  }
+ },
+ "gid://shopify/Product/11180337496403": {
+  "handle": "pot-bokito-keramiek-zwart",
+  "status": "ACTIVE",
+  "titel": "Pot Bokito van keramiek in zwart",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447100182867": {
+  "handle": "eetkamerstoel-scandi-umber-set-van-2",
+  "status": "DRAFT",
+  "titel": "Scandi eetkamerstoel · umber, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447100215635": {
+  "handle": "japandi-bar-chair-umber-set-van-2",
+  "status": "DRAFT",
+  "titel": "Japandi Bar Chair Umber (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"umber\""
+   },
+   "materiaal": {
+    "Stof": "producttype Stoelen (standaard)",
+    "Metaal": "producttype Stoelen (standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447100248403": {
+  "handle": "scandi-stoel-tan-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Scandi eetkamerstoel in vier kleuren, set van 2",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Okura\"",
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447100510547": {
+  "handle": "eetkamerstoel-rock-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Rock eetkamerstoel, set van 2",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Bruin\"",
+    "Wit en crème": "variant \"Crème\"",
+    "Beige en zand": "variant \"Beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447100543315": {
+  "handle": "messing-dodo-s",
+  "status": "DRAFT",
+  "titel": "Messing Dodo S",
+  "kleurfamilies": [
+   "Goud en messing"
+  ],
+  "materiaalgroepen": [
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Goud en messing": "titel \"messing\""
+   },
+   "materiaal": {
+    "Metaal": "titel \"messing\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101034835": {
+  "handle": "a6-2-shell-ketting",
+  "status": "DRAFT",
+  "titel": "A6.2 Shell ketting",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Schelp",
+   "Metaal"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Schelp": "oog: bekeken op eerste productbeeld",
+    "Metaal": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101067603": {
+  "handle": "kaarsenhouder-soleil-set-van-2",
+  "status": "DRAFT",
+  "titel": "Soleil kaarsenhouder van keramiek, set van 2",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Keramiek"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Keramiek": "materiaalveld \"keramiek\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101165907": {
+  "handle": "oorfauteuil-coco-set-van-2",
+  "status": "DRAFT",
+  "titel": "Oorfauteuil Coco (Set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101264211": {
+  "handle": "mand-miso-set-van-3",
+  "status": "DRAFT",
+  "titel": "Miso manden in zwart, set van 3",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Rotan en riet"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Rotan en riet": "oog: manden; beeld niet bekeken, titel zegt mand"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101329747": {
+  "handle": "high-five-chair-cream-set-van-2",
+  "status": "DRAFT",
+  "titel": "High Five Chair Cream (set van 2)",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"cream\""
+   },
+   "materiaal": {
+    "Stof": "producttype Stoelen (standaard)",
+    "Metaal": "producttype Stoelen (standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101395283": {
+  "handle": "eetkamerstoel-avena-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Avena eetkamerstoel, set van 2",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Mink\"",
+    "Wit en crème": "variant \"Crème\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101428051": {
+  "handle": "high-five-chair-caramel-set-van-2",
+  "status": "DRAFT",
+  "titel": "High Five Chair Caramel (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"caramel\""
+   },
+   "materiaal": {
+    "Stof": "producttype Stoelen (standaard)",
+    "Metaal": "producttype Stoelen (standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101460819": {
+  "handle": "bank-new-york",
+  "status": "ACTIVE",
+  "titel": "Bank New York, 2,5-zits met lounge rechts in beige of coco",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Coco\"",
+    "Beige en zand": "variant \"Beige\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101526355": {
+  "handle": "bank-new-york-4-zits-lounge-beige",
+  "status": "ACTIVE",
+  "titel": "Bank New York · 4-zits met lounge rechts, beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101559123": {
+  "handle": "bank-new-york-4-zits-rechter-lounge-sand-boucle",
+  "status": "DRAFT",
+  "titel": "Bank New York 4 zits (Rechter Lounge) Sand Boucle",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"sand\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101591891": {
+  "handle": "kathmandu-loungestoel-amon-naturel",
+  "status": "DRAFT",
+  "titel": "Kathmandu Loungestoel Amon Naturel",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"naturel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101624659": {
+  "handle": "cloud-stoel-safiya-naturel-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Cloud Stoel Safiya Naturel (Set van 2)",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: naturel is hier de kleur van de stof"
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447101755731": {
+  "handle": "bank-londen-3-zits-ottoman-umber",
+  "status": "ACTIVE",
+  "titel": "Bank Londen · 3-zits met ottoman, umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101788499": {
+  "handle": "bank-londen",
+  "status": "ACTIVE",
+  "titel": "Bank Londen, 3-zits in umber",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"umber\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447101821267": {
+  "handle": "bank-londen-3-zits-ottoman-tan",
+  "status": "DRAFT",
+  "titel": "Bank Londen · 3-zits met ottoman, tan",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"tan\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447090352467": {
+  "handle": "draaistoel-storm-bruin",
+  "status": "DRAFT",
+  "titel": "Storm draaistoel · bruin",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447090516307": {
+  "handle": "draaistoel-storm-coco",
+  "status": "DRAFT",
+  "titel": "Storm draaistoel · coco",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"coco\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447090549075": {
+  "handle": "eetkamerstoel-rainbow-set-van-2",
+  "status": "DRAFT",
+  "titel": "Rainbow eetkamerstoel in zandwit, set van 2",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"zandwit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447090614611": {
+  "handle": "regenboogstoel-beige-set-van-2",
+  "status": "DRAFT",
+  "titel": "Regenboogstoel Beige (Set van 2)",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447090876755": {
+  "handle": "eetkamerstoel-rainbow-taupe-set-van-2",
+  "status": "DRAFT",
+  "titel": "Rainbow eetkamerstoel · taupe, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"taupe\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447090975059": {
+  "handle": "eetkamerstoel-rainbow-coco-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Rainbow eetkamerstoel · coco of zandwit, set van 2",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Coco\"",
+    "Wit en crème": "variant \"Zandwit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091138899": {
+  "handle": "eetkamerstoel-tusk-zandwit-set-van-2",
+  "status": "DRAFT",
+  "titel": "Tusk eetkamerstoel · zandwit, set van 2",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"zandwit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091335507": {
+  "handle": "eetkamerstoel-tusk-set-van-2",
+  "status": "DRAFT",
+  "titel": "Tusk eetkamerstoel in beige, brandvertragend, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091466579": {
+  "handle": "eetkamerstoel-tusk-bruin-set-van-2",
+  "status": "DRAFT",
+  "titel": "Tusk eetkamerstoel · bruin, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091630419": {
+  "handle": "eetkamerstoel-tusk-coco-set-van-2",
+  "status": "DRAFT",
+  "titel": "Tusk eetkamerstoel · coco, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"coco\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091663187": {
+  "handle": "eetkamerstoel-fjord-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Fjord eetkamerstoel in taupe, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"taupe\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091761491": {
+  "handle": "wave-stoel-zandwit-set-van-2",
+  "status": "DRAFT",
+  "titel": "Wave stoel zandwit (Set van 2)",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"zandwit\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447091794259": {
+  "handle": "fjord-stoel-coco-set-van-2",
+  "status": "DRAFT",
+  "titel": "Fjord Stoel Coco (Set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447091827027": {
+  "handle": "wave-stoel-zwart-set-van-2",
+  "status": "DRAFT",
+  "titel": "Wave stoel zwart (Set van 2)",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "titel \"zwart\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447091892563": {
+  "handle": "eetkamerstoel-wave-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Wave eetkamerstoel in beige, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091925331": {
+  "handle": "oorfauteuil-zandwit-set-van-2",
+  "status": "DRAFT",
+  "titel": "Oorfauteuil zandwit (Set van 2)",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"zandwit\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447091958099": {
+  "handle": "eetkamerstoel-high-five-set-van-2",
+  "status": "ACTIVE",
+  "titel": "High Five eetkamerstoel in beige, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447091990867": {
+  "handle": "eetkamerstoel-wing-zwart-set-van-2",
+  "status": "DRAFT",
+  "titel": "Wing eetkamerstoel · zwart, set van 2",
+  "kleurfamilies": [
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092056403": {
+  "handle": "eetkamerstoel-wing-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Wing eetkamerstoel in parelwit, set van 2",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "afwerking \"parelwit\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447092089171": {
+  "handle": "eetkamerstoel-olifant",
+  "status": "DRAFT",
+  "titel": "Eetkamerstoel Olifant met armleuning, steen",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447089467731": {
+  "handle": "eetkamerstoel-rock-taupe-set-van-2",
+  "status": "DRAFT",
+  "titel": "Rock eetkamerstoel · taupe, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"taupe\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447089566035": {
+  "handle": "cloud-stoel-creme-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Cloud eetkamerstoel in crème, set van 2",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"crème\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089598803": {
+  "handle": "cloud-stoel-karamel-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Cloud eetkamerstoel · karamel, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"karamel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089664339": {
+  "handle": "cloud-stoel-beige-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Cloud eetkamerstoel · beige, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089697107": {
+  "handle": "cloud-stoel-safiya-terracotta-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Cloud Stoel Safiya Terracotta (Set van 2)",
+  "kleurfamilies": [
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Roze en terracotta": "titel \"terracotta\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089762643": {
+  "handle": "whale-stoel-beige-set-van-2",
+  "status": "DRAFT",
+  "titel": "Whale eetkamerstoel · beige, set van 2",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089828179": {
+  "handle": "whale-stoel-coco-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Whale eetkamerstoel in coco of beige, set van 2",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "variant \"Retro\"",
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089860947": {
+  "handle": "panda-stoel-beige-set-van-2",
+  "status": "DRAFT",
+  "titel": "Panda Stoel Beige (Set van 2)",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089893715": {
+  "handle": "panda-stoel-witte-parel-set-van-2",
+  "status": "DRAFT",
+  "titel": "Panda Stoel Witte Parel (Set van 2)",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"witte parel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089926483": {
+  "handle": "panda-stoel-coco-set-van-2",
+  "status": "DRAFT",
+  "titel": "Panda Stoel Coco (Set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089959251": {
+  "handle": "panda-fauteuil-beige",
+  "status": "DRAFT",
+  "titel": "Panda Fauteuil Beige",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"beige\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447089992019": {
+  "handle": "panda-fauteuil-witte-parel",
+  "status": "DRAFT",
+  "titel": "Panda Fauteuil Witte Parel",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"witte parel\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447090024787": {
+  "handle": "panda-fauteuil-coco",
+  "status": "DRAFT",
+  "titel": "Panda fauteuil Coco",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "titel \"coco\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447090057555": {
+  "handle": "breeze-stoel-beige-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Breeze Stoel Beige (Set van 2)",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Roze en terracotta": "variant \"Pastelroze\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447090090323": {
+  "handle": "breeze-stoel-latte-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Breeze Stoel Latte (Set van 2)",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"latte\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447090123091": {
+  "handle": "breeze-stoel-pastel-roze-set-van-2",
+  "status": "DRAFT",
+  "titel": "Breeze Stoel Pastel Roze (Set van 2)",
+  "kleurfamilies": [
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Roze en terracotta": "titel \"pastel roze\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447090155859": {
+  "handle": "breeze-stoel-pistache-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Breeze Stoel Pistache (Set van 2)",
+  "kleurfamilies": [
+   "Groen"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Groen": "titel \"pistache\""
+   },
+   "materiaal": {
+    "Stof": "titel (stoel, standaard)",
+    "Metaal": "titel (stoel, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/10447090188627": {
+  "handle": "draaistoel-pebble-beige",
+  "status": "DRAFT",
+  "titel": "Pebble draaistoel · beige, per stuk",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\"",
+    "Zwart": "afwerking \"zwart\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447090254163": {
+  "handle": "draaistoel-pebble",
+  "status": "ACTIVE",
+  "titel": "Pebble draaistoel, per stuk",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10447090286931": {
+  "handle": "draaistoel-storm",
+  "status": "ACTIVE",
+  "titel": "Storm draaistoel in beige, per stuk",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/9957680054611": {
+  "handle": "travertine-agano-vaas",
+  "status": "DRAFT",
+  "titel": "Travertine Agano Vaas",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"travertine\""
+   },
+   "materiaal": {
+    "Steen": "tag of beschrijving \"steen\""
+   }
+  }
+ },
+ "gid://shopify/Product/9959806337363": {
+  "handle": "yanai-dining-chair-slide-black",
+  "status": "DRAFT",
+  "titel": "Yanai Dining chair Slide Black",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Grijs",
+   "Groen",
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Biscuit Beach\"",
+    "Groen": "variant \"Soft Sage\"",
+    "Roze en terracotta": "variant \"Tuscan Terra\"",
+    "Grijs": "variant \"Pigeon\""
+   },
+   "materiaal": {
+    "Stof": "producttype Stoelen (standaard)",
+    "Metaal": "producttype Stoelen (standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/9959901102419": {
+  "handle": "yanai-dining-chair-slide-gold",
+  "status": "DRAFT",
+  "titel": "Yanai Dining chair Slide Gold",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Grijs",
+   "Groen",
+   "Roze en terracotta"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Biscuit Beach\"",
+    "Groen": "variant \"Soft Sage\"",
+    "Roze en terracotta": "variant \"Tuscan Terra\"",
+    "Grijs": "variant \"Pigeon\""
+   },
+   "materiaal": {
+    "Stof": "producttype Stoelen (standaard)",
+    "Metaal": "producttype Stoelen (standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/9966390739283": {
+  "handle": "marmer-waxinelichthouder",
+  "status": "DRAFT",
+  "titel": "Marmer waxinelichthouder",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"marmer\""
+   },
+   "materiaal": {
+    "Steen": "titel \"marmer\""
+   }
+  }
+ },
+ "gid://shopify/Product/9978474430803": {
+  "handle": "boekhouder",
+  "status": "DRAFT",
+  "titel": "Boekhouder",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Hout"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Hout": "tag of beschrijving \"hout\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388933312851": {
+  "handle": "holzrutsche-binnen",
+  "status": "ACTIVE",
+  "titel": "Houten glijbaan voor binnen",
+  "kleurfamilies": [
+   "Blauw",
+   "Groen",
+   "Roze en terracotta",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout"
+  ],
+  "bron": {
+   "kleur": {
+    "Groen": "variant \"Groen\"",
+    "Roze en terracotta": "variant \"Roze\"",
+    "Blauw": "variant \"Blauw\"",
+    "Wit en crème": "variant \"Wit\""
+   },
+   "materiaal": {
+    "Hout": "titel \"hout\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388933345619": {
+  "handle": "springplek-binnen",
+  "status": "ACTIVE",
+  "titel": "Jumpspot voor binnen, ronde springplek met katoenen hoes",
+  "kleurfamilies": [
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "meer dan vier families: Beige en zand, Roze en terracotta, Groen, Blauw, Bruin"
+   },
+   "materiaal": {
+    "Stof": "titel \"katoen\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388933476691": {
+  "handle": "ballenbak",
+  "status": "ACTIVE",
+  "titel": "Ballenbak met overtrek van katoen",
+  "kleurfamilies": [
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Kunststof",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "meer dan vier families: Bruin, Roze en terracotta, Beige en zand, Blauw, Groen"
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"katoen\"",
+    "Kunststof": "materiaalveld \"polyurethaan\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935213395": {
+  "handle": "jumpspot-buiten",
+  "status": "ACTIVE",
+  "titel": "Jumpspot voor buiten, ronde springplek voor het gras",
+  "kleurfamilies": [
+   "Grijs"
+  ],
+  "materiaalgroepen": [
+   "Kunststof",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Grijs": "afwerking \"grijs\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"weefsel\"",
+    "Kunststof": "materiaalveld \"nylon\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935311699": {
+  "handle": "glijbaan-white-dolphin",
+  "status": "ACTIVE",
+  "titel": "White Dolphin glijbaan voor buiten",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "titel \"white\""
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"kunststof\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935377235": {
+  "handle": "schommel-play-chill",
+  "status": "ACTIVE",
+  "titel": "Play & Chill schommel van katoenen wafelbreisel",
+  "kleurfamilies": [
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "meer dan vier families: Beige en zand, Bruin, Roze en terracotta, Groen, Blauw"
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"katoen\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935410003": {
+  "handle": "hoes-jumpspot-buiten",
+  "status": "ACTIVE",
+  "titel": "Transformeerhoes voor de Jumpspot buiten, voor gebruik binnen",
+  "kleurfamilies": [
+   "Bruin",
+   "Grijs",
+   "Zwart"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Bruin\"",
+    "Grijs": "variant \"Grijs\"",
+    "Zwart": "variant \"Zwart\""
+   },
+   "materiaal": {
+    "Stof": "oog: transformeerhoes"
+   }
+  }
+ },
+ "gid://shopify/Product/10388935442771": {
+  "handle": "hoes-jumpspot-binnen",
+  "status": "ACTIVE",
+  "titel": "Verwisselbare hoes voor de Jumpspot binnen, van katoen",
+  "kleurfamilies": [
+   "Meerkleurig"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Meerkleurig": "meer dan vier families: Bruin, Groen, Roze en terracotta, Blauw, Beige en zand"
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"katoen\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935541075": {
+  "handle": "klimkoepel-climb-jump",
+  "status": "ACTIVE",
+  "titel": "Climb & Jump klim- en springkoepel voor de tuin",
+  "kleurfamilies": [
+   "Grijs"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Grijs": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"pvc\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935573843": {
+  "handle": "slide-surf-way",
+  "status": "ACTIVE",
+  "titel": "Slide & Surf Way, glijbaan en surfbaan voor de tuin",
+  "kleurfamilies": [
+   "Grijs"
+  ],
+  "materiaalgroepen": [
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Grijs": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Kunststof": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/10388935672147": {
+  "handle": "artboard",
+  "status": "ACTIVE",
+  "titel": "Artboard tekenbord van multiplex",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Kunststof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "variant \"Wit\""
+   },
+   "materiaal": {
+    "Kunststof": "materiaalveld \"plexiglas\"",
+    "Hout": "materiaalveld \"multiplex\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935770451": {
+  "handle": "flip-play-bank",
+  "status": "ACTIVE",
+  "titel": "Flip & Play bank van fijn corduroy",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"corduroy\""
+   }
+  }
+ },
+ "gid://shopify/Product/10388935803219": {
+  "handle": "surfboard",
+  "status": "ACTIVE",
+  "titel": "Surfboard van multiplexhout voor de Slide & Surf Way",
+  "kleurfamilies": [
+   "Grijs"
+  ],
+  "materiaalgroepen": [
+   "Hout"
+  ],
+  "bron": {
+   "kleur": {
+    "Grijs": "afwerking \"grijs\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\""
+   }
+  }
+ },
+ "gid://shopify/Product/10425596870995": {
+  "handle": "flitsadvies",
+  "status": "ACTIVE",
+  "titel": "Flitsadvies",
+  "kleurfamilies": [],
+  "materiaalgroepen": [],
+  "bron": {
+   "kleur": {},
+   "materiaal": {}
+  }
+ },
+ "gid://shopify/Product/10447089434963": {
+  "handle": "eetkamerstoel-rock-bruin-set-van-2",
+  "status": "DRAFT",
+  "titel": "Rock eetkamerstoel · bruin, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"bruin\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027158434131": {
+  "handle": "boekensteun-mangohout",
+  "status": "DRAFT",
+  "titel": "Boekensteun van mangohout",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Hout"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Donker mangohout\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"hout\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027175571795": {
+  "handle": "eetkamerstoel-whale-set-van-2",
+  "status": "DRAFT",
+  "titel": "Whale eetkamerstoel (set van 2)",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Kunststof",
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\"",
+    "Kunststof": "materiaalveld \"kunststof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027175702867": {
+  "handle": "eetkamerstoel-luna-set-van-2",
+  "status": "DRAFT",
+  "titel": "Luna eetkamerstoel (set van 2)",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Mink\"",
+    "Wit en crème": "variant \"Crème\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027175833939": {
+  "handle": "eetkamerstoel-boog-set-van-2",
+  "status": "DRAFT",
+  "titel": "Boog eetkamerstoel (set van 2)",
+  "kleurfamilies": [
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Karamel\"",
+    "Wit en crème": "variant \"Crème\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027175932243": {
+  "handle": "eetkamerstoel-scandi-set-van-2",
+  "status": "DRAFT",
+  "titel": "Scandi eetkamerstoel (set van 2)",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027182879059": {
+  "handle": "vaas-agano-travertijn",
+  "status": "DRAFT",
+  "titel": "Agano vaas van travertijn",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"beige\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"massief\"",
+    "Steen": "materiaalveld \"travertijn\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027182977363": {
+  "handle": "waxinelichthouder-marmer",
+  "status": "DRAFT",
+  "titel": "Marmeren waxinelichthouder",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Hout",
+   "Steen"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "tag \"marmer\""
+   },
+   "materiaal": {
+    "Hout": "materiaalveld \"massief\"",
+    "Steen": "materiaalveld \"marmer\""
+   }
+  }
+ },
+ "gid://shopify/Product/11027197755731": {
+  "handle": "bank-amsterdam-eigen",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam",
+  "kleurfamilies": [
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Wit en crème": "oog: bekeken op eerste productbeeld"
+   },
+   "materiaal": {
+    "Stof": "oog: bekeken op eerste productbeeld"
+   }
+  }
+ },
+ "gid://shopify/Product/11027197886803": {
+  "handle": "bank-londen-eigen",
+  "status": "DRAFT",
+  "titel": "Bank Londen",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11027220595027": {
+  "handle": "bank-new-york-eigen",
+  "status": "DRAFT",
+  "titel": "Bank New York",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Bouclé"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\""
+   },
+   "materiaal": {
+    "Bouclé": "titel of variant \"bouclé\""
+   }
+  }
+ },
+ "gid://shopify/Product/11028600258899": {
+  "handle": "fauteuil-panda",
+  "status": "DRAFT",
+  "titel": "Panda fauteuil met armleuningen",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin",
+   "Wit en crème"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Beige\"",
+    "Bruin": "variant \"Coco\"",
+    "Wit en crème": "variant \"Witte parel\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"staal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031554818387": {
+  "handle": "bank-amsterdam-6-zits-hoek-ottoman-bank-latte",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam 6 Zits Hoek + Ottoman Bank Latte",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"latte\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11031554851155": {
+  "handle": "bank-amsterdam",
+  "status": "ACTIVE",
+  "titel": "Bank Amsterdam, 4-zits in latte",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"latte\""
+   },
+   "materiaal": {
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031554883923": {
+  "handle": "bank-amsterdam-5-delige-hoekbank-latte",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam 5 Delige Hoekbank Latte",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"latte\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11031554916691": {
+  "handle": "bank-amsterdam-4-zits-ottoman-latte",
+  "status": "DRAFT",
+  "titel": "Bank Amsterdam 4 Zits + Ottoman Latte",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "titel \"latte\""
+   },
+   "materiaal": {
+    "Stof": "titel (bank, standaard)"
+   }
+  }
+ },
+ "gid://shopify/Product/11031554949459": {
+  "handle": "eetkamerstoel-japandi",
+  "status": "ACTIVE",
+  "titel": "Japandi eetkamerstoel in vier kleuren",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Oatly\"",
+    "Bruin": "variant \"Umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555014995": {
+  "handle": "eetkamerstoel-sake",
+  "status": "ACTIVE",
+  "titel": "Sake eetkamerstoel in tan, umber of oatly",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "variant \"Oatly\"",
+    "Bruin": "variant \"Tan\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555047763": {
+  "handle": "keukenbarkruk-japandi-umber-set-van-2",
+  "status": "ACTIVE",
+  "titel": "Japandi keukenbarkruk · umber, set van 2",
+  "kleurfamilies": [
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "afwerking \"umber\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555080531": {
+  "handle": "eetkamerstoel-osaka",
+  "status": "ACTIVE",
+  "titel": "Osaka eetkamerstoel in tan, okura of oatly",
+  "kleurfamilies": [
+   "Beige en zand",
+   "Bruin"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Bruin": "variant \"Tan\"",
+    "Beige en zand": "variant \"Oatly\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ },
+ "gid://shopify/Product/11031555113299": {
+  "handle": "barkruk-japandi",
+  "status": "DRAFT",
+  "titel": "Japandi barkruk in okura",
+  "kleurfamilies": [
+   "Beige en zand"
+  ],
+  "materiaalgroepen": [
+   "Metaal",
+   "Stof"
+  ],
+  "bron": {
+   "kleur": {
+    "Beige en zand": "afwerking \"okura\""
+   },
+   "materiaal": {
+    "Metaal": "materiaalveld \"metaal\"",
+    "Stof": "materiaalveld \"stof\""
+   }
+  }
+ }
+}

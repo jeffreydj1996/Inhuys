@@ -10,6 +10,7 @@ Basis-url voor de voorstellen: `https://cdn.shopify.com/s/files/1/0965/8128/8275
 Van 1.200 beelden van de 176 live producten zijn er 18 echte sfeerbeelden (interieur of tuin); 930 hebben een wit achtergrondrand (vrijstaand), de rest zijn details. Sfeer zit alleen bij: eetkamerstoelen Pole To Pole (ritz, oak, japandi, art-deco), draaistoel Atlas, fauteuil Plancha en de Jupiduu-lijn (ballenbak, schommel, springplek, glijbaan, klimkoepel). Er is geen sfeerbeeld van banken, barkrukken, vazen, windlichten of decoratie. Let op: de interieurbeelden van Pole To Pole zien er gerenderd uit (ritz, oak, japandi, art-deco, atlas, plancha); zie vraag 1. Beelden met kinderen erop (Jupiduu-foto's) gebruiken we niet op de homepage.
 
 ## 3 · Werklijst per plek
+(Stand en wijzigingen van 3 december, tweede ronde: zie §9 en §10; waar die afwijken van de tabel, gelden zij.)
 
 | Plek | Nu | Voorstel (eerste keus) | Maat en verhouding | Alt (nl) | Af als |
 |---|---|---|---|---|---|
@@ -77,3 +78,46 @@ Via `articleUpdate` (alleen `image`), artikelen blijven ongepubliceerd; teruggel
 - interieur-inrichten-na-een-verbouwing: `eetkamerstoel-oak`, positie 11 (`b981cf46-...png`), afwijking van het voorstel (japandi). Alt: "Eethoek met stucwand, spiegelwand en glazen bouwstenen, een eettafel met bruine stoel en een groene hanglamp".
 - travertijn-in-huis-onderhoud-en-combineren: `eetkamerstoel-japandi`, positie 17 (`37a026ac-...png`), afwijking van het voorstel (oak/ritz). Alt: "Eetkamer met een achterwand van travertijn, een houten kast, een houten eettafel en een crèmekleurige stoel".
 Reden afwijking: bekeken op 800 px blijkt de oak-foto geen steenwand te hebben (stucwand, spiegelwand, glazen bouwstenen) en ritz ook niet; alleen japandi toont echt travertijn. Oak past wel bij een verbouwing (nieuwe vloer, stuc, spiegel). Geen beeld twee keer. Geen tekst of logo; de gerenderde sfeer vraagt om "Foto: leverancier" (vraag 1) in het thema.
+
+## 9 · Tweede ronde (3 december 2026)
+### Collectiebeelden Verlichting en Kunstplanten (gezet, collecties blijven ongepubliceerd)
+Via `collectionUpdate(collection: {id, image})` (de oude `input`-vorm is verouderd in API 2026-10 en wordt door de koppeling afgewezen); selectie alleen `collection { id }` en `userErrors`. 0 userErrors, teruggelezen: beeld en alt staan er. Keuze bekeken op 500 px naast de collectiebeelden van Banken en Vazen (vrijstaand op wit, één object gecentreerd, ruime rand).
+- Verlichting (`gid://shopify/Collection/710740443475`): `tafellamp-sahara-loom`, positie 1, bestand `d1af2f0d-9654-40cc-810e-22aadf79b6db_1200x1200_fill.jpg` (1200 x 1200). Alt: "Tafellamp met een kap van rotan en een terracotta voet". Waarom: leest direct als lamp, warm materiaal, vult het vierkant zonder drukte. Afgevallen: Tierra Gloed (kap en voet los van elkaar, minder duidelijk), Lume Ridge (kap beslaat bijna de hele tegel), Bamboe-hanglamp (hangt zonder context, leest als kap).
+- Kunstplanten (`gid://shopify/Collection/710740476243`): `kunstplant-reizigerspalm`, positie 1, bestand `a703aaaf-e45e-4989-9ef6-1e011e6936ad_1200x1200_fill.jpg` (800 x 800, het bronbestand is niet groter). Alt: "Kunstplant van een reizigerspalm met brede groene bladeren in een zwarte pot". Waarom: de breedste, rustigste vorm en het sterkste groen; olijfboom is te ijl en te donker op de tegel, bananenboom en uiengras staan smal in het beeld.
+- Let op: Shopify heeft het beeld als eigen kopie in `/collections/` gezet; de bron-productbeelden en hun alt zijn niet gewijzigd.
+
+### Voorstel Tafels (collectie is gepubliceerd; niet gewijzigd)
+Nu: `1de62680-...` = `eettafel-ellipse`, positie 1, een detail van het blad (rand en één poot). Voorstel: `ronde-eettafel-urban-chique`, positie 1, `d2fbd010-950f-4f36-afd2-86258c51fa91_1200x1200_fill.jpg` (1200 x 1200): complete ronde tafel op een geribbelde houten voet, vrijstaand op wit, dezelfde stijl als de andere tegels. Alt: "Ronde eettafel met wit blad op een geribbelde voet van donker hout". Beter dan het eerdere voorstel (art-deco, positie 2): dat beeld staat al bij het artikel over de ronde tafel (geen beeld twee keer) en is een gerenderde sfeerfoto tussen negen vrijstaande tegels. Tweede keus: `eettafel-urban-chique`, positie 1 (`0ffc78db-b059-47be-9d9b-d8568965a3fc_1200x1200_fill.jpg`, ovale tafel op twee geribbelde poten). Uitvoering: `collectionUpdate` met `id` `gid://shopify/Collection/704710639955` en `image {src, altText}`.
+
+### Voorstel Maatwerk (collectie heeft nog geen beeld; niet gewijzigd)
+Bron: `Kopie_van_Schetsindeling_meubels.jpg` (4961 x 3308, staat al in Shopify Bestanden: `https://cdn.shopify.com/s/files/1/0965/8128/8275/files/Kopie_van_Schetsindeling_meubels.jpg?v=1751886568`; de bestandsalt is "Flitsadvies InHuys" en blijft). Het beeld is een plattegrond met pijlen naar losse meubels op wit; als tegel leest het als maatwerk-indeling. Uitsnede 1:1 met alleen bijsnijden: 3308 x 3308 vanaf x = 650 (dus x 650 tot 3958, hele hoogte), verkleind naar 1200 x 1200; dat houdt de plattegrond, de kast links, de barkruk rechts en de eettafelhoek erin en laat de linkerrand met de bank en het tapijt deels weg. Eerst uitsnijden (bij de uitvoering, door D), daarna uploaden als eigen bestand (dat kan alleen de hoofdsessie). Alt: "Schets van een indeling met meubels op maat, InHuys". Alternatief zonder uitsnede: de schets 3:2 laten staan; de 1:1-tegel snijdt dan af.
+
+## 10 · Telefoonbeeld, deelbeeld en beeldplekken
+### Uitsneden van `Keizersgracht_213A-26.jpg` (2000 x 1125, alleen bijgesneden en verkleind, kleur en inhoud ongewijzigd, kwaliteit 85)
+- `thema/onderdelen/beeld/hoofdbeeld-telefoon-4x5.jpg`: 900 x 1125 (4:5), 172 KB. Het bronbestand is 1125 px hoog, dus 1080 x 1350 kan alleen met opschalen; ik heb dat niet gedaan. Op de telefoon vult het beeld 900 px native bij schermbreedte 390 px (ruim 2x), dus scherp genoeg. Uitsnede x 450 tot 1350: de plankenwand met schilderijen, de drie hanglampen, tv, tafellamp en de ronde marmeren salontafel met vaas en droogbloemen; de gele fauteuil en de haard vallen weg. Onderkant is vloer en tapijt, bovenkant wand: tekst en knoppen kunnen over het tapijt en de wand zonder het onderwerp te raken.
+- `thema/onderdelen/beeld/deelbeeld-1200x630.jpg`: 1200 x 630 (1,91:1), 118 KB. Hele breedte, y 30 tot 1080. Toont de plankenwand, haard, salontafel en de gele fauteuil; zonder tekst of logo (F vroeg om logo; de opdracht van de hoofdsessie zegt alleen de foto).
+- Beide bekeken met Read: onderwerp heel, niets afgesneden.
+- Opmerking: de eigenaar moet het deelbeeld zelf instellen (Online winkel > Voorkeuren > Sociale deelafbeelding). Voorstel alt voor `og:image:alt`: "Woonkamer met plankenwand, haard en ronde salontafel, ingericht door InHuys".
+
+### Stand beeldplekken
+- Gedekt: vier artikelen (§8, stil gepubliceerd), collectie Verlichting en Kunstplanten (§9), hoofdbeeld desktop (eigen foto) en telefoon (4:5-uitsnede, wacht op C), deelbeeld (bestand klaar, wacht op eigenaar), tegels van de negen bestaande collecties.
+- Voorstel klaar, niet uitgevoerd: Tafels-tegel (ronde eettafel), Maatwerk-tegel (schets, uitsnede).
+- Wachten op foto's van de eigenaar: Projecten, Showroom, portret Sylvana voor Over InHuys (Sylvana-foto `Foto_Syl.jpg` blijft tot dan), optioneel werkwijze en materiaaldetails.
+- Alt: twee oude artikelen en 5 lege alt bij `keukenbarkruk-japandi-umber-set-van-2` wachten op een besluit (vraag 4 en spoor E).
+
+### Beeldplekken die spoor C op de pagina's moet zetten
+| Pagina | Beeld | Url | Alt (nl) | Uitsnede |
+|---|---|---|---|---|
+| Werkwijze, stap 2 (3D-ontwerp) | schets | `https://cdn.shopify.com/s/files/1/0965/8128/8275/files/Kopie_van_Schetsindeling_meubels.jpg?v=1751886568` | "Plattegrond van een woonkamer met pijlen naar de gekozen meubels" | 3:2, het bestand is 4961 x 3308 (3:2); niets uitsnijden |
+| Interieuradvies, hero | `Keizersgracht_213A-29.jpg` | `https://cdn.shopify.com/s/files/1/0965/8128/8275/files/Keizersgracht_213A-29.jpg?v=1751882546` | "Hoek van een woonkamer met hanglampen, een grote ruit en een ronde salontafel, ingericht door InHuys" | 3:2, 2000 x 1333, niets uitsnijden |
+| Inspiratie, hero | `eetkamerstoel-ritz`, positie 11 (oak staat al bij het artikel over de verbouwing en lijkt sterk op ritz; ritz is nog niet gebruikt) | `https://cdn.shopify.com/s/files/1/0965/8128/8275/files/d5e8f0d0-863a-4423-9ef5-149eefe040e8_1200x1200_fill.png` | "Eethoek met een glazen tafel, een bruine stoel en een muur van glazen bouwstenen" | 3:2: uit het vierkant 1200 x 1200 de strook y 200 tot 1000 (1200 x 800); gerenderd beeld, "Foto: leverancier" waar het thema dat kan tonen |
+Opmerking: de afwijking van §3 voor Inspiratie (oak was eerste keus) komt doordat oak nu bij een artikel staat. Alle productbeelden zijn vierkant; elke 3:2-plek moet dus door het thema worden bijgesneden of vooraf door D worden uitgesneden.
+
+## 11 · Lege alt bij `keukenbarkruk-japandi-umber-set-van-2` (niets gewijzigd)
+Product `gid://shopify/Product/11031555047763`, actief, 5 beelden met `alt: ""`. Elk bestand komt in `data/orderchamp/media-2026-12-01.json` alleen bij dit product voor (geen ander product, ook geen concept, gebruikt die bestandsnaam), dus een alt zetten raakt geen ander product; regel 4 vraagt toch toestemming van de eigenaar (vraag 4). Voorgestelde alt per beeld (media-volgorde; bruine stof, bronskleurig metalen frame, vrijstaand op wit):
+1. `59e38816-608c-4dac-a9a5-11bd25792055` (media 63330856599891): "Keukenbarkruk Japandi in umber, schuin van voren gezien"
+2. `c051a44b-4b52-498f-a478-e5504ab36a4f` (63330856632659): "Keukenbarkruk Japandi in umber, van voren gezien"
+3. `8c9951d9-97b1-456a-b027-5d0fc57f0c8d` (63330856665427): "Keukenbarkruk Japandi in umber, van opzij gezien"
+4. `dc240aa9-52fa-4063-a9d5-a314d4c81e75` (63330856698195): "Keukenbarkruk Japandi in umber, schuin van achteren gezien"
+5. `880d3895-ab09-4752-b1c0-c4b1b58b0091` (63330856730963): "Keukenbarkruk Japandi in umber, schuin van achteren gezien, met de rugleuning en het frame"
+Kijkhoek per beeld bekeken op het contactblad `data/tmp/site-compleet/beeld/bk-contact.jpg` (bestandsvolgorde 59e38816, 880d3895, 8c9951d9, c051a44b, dc240aa9): 1 schuin voor, 2 voor, 3 zij, 4 en 5 allebei schuin van achteren (de rugleuning met de metalen beugel is zichtbaar). Maak alt 4 en 5 bij het zetten onderscheidend, bijvoorbeeld "van links" en "van rechts", na een blik op de grote bestanden.

@@ -1,0 +1,53 @@
+{%- comment -%}
+  inhuys-pagina (spoor C, ronde 2): rustige leespagina voor gewone pagina's (Werkwijze, Showroom, Over InHuys, Herroepen, Contact).
+  Kruimelpad, één h1, optioneel één beeld bovenaan, de paginatekst in leesbreedte, optioneel de contactgegevens als tikbare links met iconen
+  en optioneel een plek voor het Shopify Forms-blok (app-blok) met tot die tijd een verwijzing naar e-mail.
+{%- endcomment -%}
+<section class="inhuys-pagina" data-section-id="{{ section.id }}">
+  {%- render 'breadcrumb', container: 'container', justify: 'start' -%}
+  <div class="container inhuys-pagina__binnen">
+    {%- if section.settings.image != blank -%}
+      <div class="inhuys-pagina__beeld">
+        {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '600, 900, 1200, 1600', sizes: '(min-width: 1000px) 900px, 100vw', alt: section.settings.image.alt | default: page.title }}
+      </div>
+    {%- endif -%}
+    <h1 class="inhuys-pagina__titel">{{ page.title | escape }}</h1>
+    {%- if page.content != blank -%}
+      <div class="inhuys-pagina__tekst rte">{{ page.content }}</div>
+    {%- endif -%}
+    {%- if section.settings.toon_contact -%}
+      <ul class="inhuys-contact">
+        <li><a href="tel:+31612932148">{%- render 'inhuys-icoon', naam: 'telefoon', maat: 24 -%}<span>+31 6 12932148</span></a></li>
+        <li><a href="mailto:info@in-huys.nl">{%- render 'inhuys-icoon', naam: 'email', maat: 24 -%}<span>info@in-huys.nl</span></a></li>
+        <li><a href="https://wa.me/31612932148">{%- render 'inhuys-icoon', naam: 'whatsapp', maat: 24 -%}<span>WhatsApp</span></a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Netwerk+124%2C+1446+WR+Purmerend">{%- render 'inhuys-icoon', naam: 'plaats', maat: 24 -%}<span>Netwerk 124, 1446 WR Purmerend</span></a></li>
+        <li class="inhuys-contact__tekst">{%- render 'inhuys-icoon', naam: 'klok', maat: 24 -%}<span>Showroom op afspraak, ook 's avonds</span></li>
+      </ul>
+    {%- endif -%}
+    {%- if section.settings.toon_formulier_plek -%}
+      <div class="inhuys-formulier">
+        {%- for block in section.blocks -%}
+          {%- render block -%}
+        {%- else -%}
+          <div class="inhuys-formulier__nu">
+            <h2 class="inhuys-formulier__kop h4">Herroeping doorgeven</h2>
+            <p>Het formulier voor je herroeping volgt. Tot die tijd geef je hem door per e-mail: stuur een bericht naar <a href="mailto:info@in-huys.nl">info@in-huys.nl</a> met je naam, het bestelnummer en de producten die je terugstuurt.</p>
+          </div>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "InHuys pagina",
+  "settings": [
+    {"type": "image_picker", "id": "image", "label": "Beeld bovenaan (optioneel)"},
+    {"type": "checkbox", "id": "toon_contact", "label": "Contactgegevens tonen", "default": false},
+    {"type": "checkbox", "id": "toon_formulier_plek", "label": "Plek voor een formulier tonen", "default": false, "info": "Voeg het Shopify Forms-blok toe als app-blok; zonder blok staat er een verwijzing naar e-mail."}
+  ],
+  "blocks": [
+    {"type": "@app"}
+  ]
+}
+{% endschema %}

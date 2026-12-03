@@ -1,13 +1,12 @@
 /* inhuys.js (spoor C): twee kleine hulpjes voor teksten die in thema-bestanden vastliggen.
-   1. Engelse aria-labels die Minimog hard in de HTML zet krijgen een Nederlandse tekst (alleen voor schermlezers).
+   1. Engelse aria-labels (alleen wat niet in een bronbestand kon: de lade en de onderbalk; 'Scroll to Top', 'Previous', 'Next' en het winkelwagenlabel staan nu in de bron) die Minimog hard in de HTML zet krijgen een Nederlandse tekst (alleen voor schermlezers).
    2. Vertrouwensregel in de winkelwagenlade, voor de afreken-knop; de lade wordt bij elke wijziging opnieuw opgebouwd. */
 (function () {
-  var VERTAAL = { 'Scroll to Top': 'Terug naar boven', 'Submit': 'Verzenden', 'Close': 'Sluiten', 'Previous': 'Vorige', 'Next': 'Volgende' };
+  var VERTAAL = { 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account' };
   function vertaal() {
     document.querySelectorAll('[aria-label]').forEach(function (e) {
       var a = e.getAttribute('aria-label');
       if (VERTAAL[a]) e.setAttribute('aria-label', VERTAAL[a]);
-      else if (/^\d+$/.test(a) && e.classList.contains('m-cart-icon-bubble')) e.setAttribute('aria-label', 'Winkelwagen');
     });
   }
   function lade() {
@@ -20,8 +19,25 @@
       knop.parentElement.parentNode.insertBefore(tpl.content.cloneNode(true), knop.parentElement);
     });
   }
+  // Collectietekst op de telefoon: langer dan zes regels krijgt 'Lees meer' (ronde 2); de tekst staat in sections/collection-page-header.liquid
+  function meer() {
+    document.querySelectorAll('.m-collection-page-header__description').forEach(function (d) {
+      var knop = d.parentNode.querySelector('[data-inhuys-meer]');
+      if (!knop || knop.dataset.klaar) return;
+      knop.dataset.klaar = '1';
+      if (!window.matchMedia('(max-width: 767px)').matches) return;
+      d.classList.add('is-ingekort');
+      if (d.scrollHeight - d.clientHeight < 4) { d.classList.remove('is-ingekort'); return; }
+      knop.classList.add('is-zichtbaar');
+      knop.addEventListener('click', function () {
+        var open = d.classList.toggle('is-ingekort') === false;
+        knop.textContent = open ? 'Lees minder' : 'Lees meer';
+        knop.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    });
+  }
   var t;
-  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); lade(); }, 60); }
+  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); lade(); meer(); }, 60); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', plan); else plan();
   new MutationObserver(plan).observe(document.documentElement, { childList: true, subtree: true });
 })();

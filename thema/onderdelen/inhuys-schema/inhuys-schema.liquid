@@ -1,0 +1,206 @@
+{%- comment -%}
+  inhuys-schema (spoor C, ronde 2): gestructureerde gegevens in de head. Bron: thema/onderdelen/inhuys-schema/inhuys-schema.liquid.
+  Organization/LocalBusiness (zonder openingstijden en priceRange tot de eigenaar ze bevestigt), WebSite, BreadcrumbList (product, collectie, pagina, blog, artikel),
+  Product (eigen markup, vervangt het blok in product-data.liquid), FAQPage (metaveld inhuys.faq en pagina veelgestelde-vragen) en Article (met dateModified).
+  Geen aggregateRating: er zijn geen beoordelingen.
+{%- endcomment -%}
+{%- liquid
+  assign home = shop.url
+  assign crumbs = ''
+  assign extra = ''
+  case request.page_type
+    when 'product'
+      assign c = collection
+      if c == blank or c.handle == 'all'
+        capture th
+          render 'inhuys-categorie', product: product
+        endcapture
+        assign th = th | strip
+        if th != blank and collections[th].handle != blank
+          assign c = collections[th]
+        else
+          assign c = blank
+        endif
+      endif
+      assign t_product = product.title | json
+      assign u_product = '/products/' | append: product.handle
+      if c != blank
+        assign t_collection = c.title | json
+        assign crumbs = crumbs | append: '{"@type":"ListItem","position":2,"name":' | append: t_collection | append: ',"item":"' | append: home | append: c.url | append: '"},'
+        assign crumbs = crumbs | append: '{"@type":"ListItem","position":3,"name":' | append: t_product | append: ',"item":"' | append: home | append: u_product | append: '"}'
+      else
+        assign crumbs = crumbs | append: '{"@type":"ListItem","position":2,"name":' | append: t_product | append: ',"item":"' | append: home | append: u_product | append: '"}'
+      endif
+    when 'collection'
+      assign t_collection = collection.title | json
+      assign crumbs = crumbs | append: '{"@type":"ListItem","position":2,"name":' | append: t_collection | append: ',"item":"' | append: home | append: collection.url | append: '"}'
+    when 'page'
+      assign t_page = page.title | json
+      assign crumbs = crumbs | append: '{"@type":"ListItem","position":2,"name":' | append: t_page | append: ',"item":"' | append: home | append: page.url | append: '"}'
+    when 'blog'
+      assign blog_naam = blog.title
+      if blog.handle == 'trends'
+        assign blog_naam = 'Inspiratie'
+      endif
+      assign t_blog = blog_naam | json
+      assign crumbs = crumbs | append: '{"@type":"ListItem","position":2,"name":' | append: t_blog | append: ',"item":"' | append: home | append: blog.url | append: '"}'
+    when 'article'
+      assign blog_naam = blog.title
+      if blog.handle == 'trends'
+        assign blog_naam = 'Inspiratie'
+      endif
+      assign t_blog = blog_naam | json
+      assign t_article = article.title | json
+      assign crumbs = crumbs | append: '{"@type":"ListItem","position":2,"name":' | append: t_blog | append: ',"item":"' | append: home | append: blog.url | append: '"},'
+      assign crumbs = crumbs | append: '{"@type":"ListItem","position":3,"name":' | append: t_article | append: ',"item":"' | append: home | append: article.url | append: '"}'
+  endcase
+-%}
+{%- comment -%} Product {%- endcomment -%}
+{%- if request.page_type == 'product' -%}
+  {%- assign p_desc = product.metafields.descriptor.short_description | strip_html | strip -%}
+  {%- if p_desc == blank -%}
+    {%- assign p_desc = product.description | replace: '</h2>', ' ' | replace: '</h3>', ' ' | replace: '</p>', ' ' | replace: '</li>', ' ' | replace: '<br>', ' ' | replace: '<br/>', ' ' | strip_html | strip | normalize_whitespace | truncate: 300 -%}
+  {%- endif -%}
+  {%- capture p_images -%}
+    {%- for img in product.images limit: 6 -%}{{ img | image_url: width: 1200 | prepend: 'https:' | json }}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}
+  {%- endcapture -%}
+  {%- capture p_offers -%}
+    {%- for variant in product.variants -%}
+      {%- capture v_naam -%}{%- render 'inhuys-variantnaam', variant: variant -%}{%- endcapture -%}
+      {%- assign v_naam = v_naam | strip -%}
+      {%- if variant.title == 'Default Title' or v_naam == blank -%}{%- assign v_naam = product.title -%}{%- else -%}{%- assign v_naam = product.title | append: ' · ' | append: v_naam -%}{%- endif -%}
+      {
+        "@type": "Offer",
+        "name": {{ v_naam | json }},
+        {%- if variant.sku != blank -%}"sku": {{ variant.sku | json }},{%- endif -%}
+        {%- if variant.barcode.size == 12 -%}"gtin12": {{ variant.barcode | json }},{%- endif -%}
+        {%- if variant.barcode.size == 13 -%}"gtin13": {{ variant.barcode | json }},{%- endif -%}
+        {%- if variant.barcode.size == 14 -%}"gtin14": {{ variant.barcode | json }},{%- endif -%}
+        "itemCondition": "https://schema.org/NewCondition",
+        "availability": "https://schema.org/{% if variant.available %}InStock{% else %}OutOfStock{% endif %}",
+        "price": {{ variant.price | divided_by: 100.00 | json }},
+        "priceCurrency": {{ cart.currency.iso_code | json }},
+        "url": {{ request.origin | append: variant.url | json }},
+        "seller": {"@id": "{{ home }}/#organization"},
+        "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "NL", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 14, "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility", "returnMethod": "https://schema.org/ReturnByMail"}
+      }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- capture extra -%}
+    ,{
+      "@type": "Product",
+      "@id": {{ request.origin | append: product.url | append: '#product' | json }},
+      "name": {{ product.title | json }},
+      "url": {{ request.origin | append: product.url | json }},
+      {%- if p_images != blank -%}"image": [{{ p_images }}],{%- endif -%}
+      "description": {{ p_desc | json }},
+      {%- if product.selected_or_first_available_variant.sku != blank -%}"sku": {{ product.selected_or_first_available_variant.sku | json }},{%- endif -%}
+      "brand": {"@type": "Brand", "name": {{ product.vendor | json }}},
+      "offers": [{{ p_offers }}]
+    }
+  {%- endcapture -%}
+  {%- comment -%} FAQPage uit het metaveld inhuys.faq: één alinea per vraag, de vetgedrukte eerste run is de vraag, de rest het antwoord. {%- endcomment -%}
+  {%- assign faq = product.metafields.inhuys.faq.value -%}
+  {%- if faq != blank -%}
+    {%- assign faq_eerste = true -%}
+    {%- capture faq_items -%}
+      {%- for par in faq.children -%}
+        {%- if par.type == 'paragraph' -%}
+          {%- assign q = par.children[0].value | strip -%}
+          {%- assign a = '' -%}
+          {%- for ch in par.children offset: 1 -%}
+            {%- if ch.value != nil -%}{%- assign a = a | append: ch.value -%}{%- else -%}{%- for sub in ch.children -%}{%- assign a = a | append: sub.value -%}{%- endfor -%}{%- endif -%}
+          {%- endfor -%}
+          {%- assign a = a | strip -%}
+          {%- if q != blank and a != blank -%}
+            {%- unless faq_eerste -%},{%- endunless -%}{%- assign faq_eerste = false -%}
+            {"@type": "Question", "name": {{ q | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a | json }}}}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    {%- if faq_items != blank -%}
+      {%- capture extra -%}{{ extra }},{"@type": "FAQPage", "mainEntity": [{{ faq_items }}]}{%- endcapture -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}
+{%- comment -%} FAQPage uit de pagina veelgestelde-vragen: vragen zijn h3, het antwoord staat tot de volgende kop {%- endcomment -%}
+{%- if request.page_type == 'page' and page.handle == 'veelgestelde-vragen' -%}
+  {%- assign delen = page.content | split: '<h3>' -%}
+  {%- assign faq_eerste = true -%}
+  {%- capture faq_items -%}
+    {%- for deel in delen offset: 1 -%}
+      {%- assign qa = deel | split: '</h3>' -%}
+      {%- assign q = qa[0] | strip_html | strip -%}
+      {%- assign a = qa[1] | split: '<h2' | first | split: '<h3' | first | strip_html | strip | normalize_whitespace -%}
+      {%- if q != blank and a != blank -%}
+        {%- unless faq_eerste -%},{%- endunless -%}{%- assign faq_eerste = false -%}
+        {"@type": "Question", "name": {{ q | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ a | json }}}}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if faq_items != blank -%}
+    {%- capture extra -%},{"@type": "FAQPage", "mainEntity": [{{ faq_items }}]}{%- endcapture -%}
+  {%- endif -%}
+{%- endif -%}
+{%- comment -%} Article {%- endcomment -%}
+{%- if request.page_type == 'article' -%}
+  {%- assign a_desc = article.excerpt | strip_html | strip -%}
+  {%- if a_desc == blank -%}{%- assign a_desc = article.content | replace: '</h2>', ' ' | replace: '</h3>', ' ' | replace: '</p>', ' ' | strip_html | strip | normalize_whitespace | truncate: 200 -%}{%- endif -%}
+  {%- capture extra -%}
+    ,{
+      "@type": "Article",
+      "@id": {{ request.origin | append: article.url | append: '#article' | json }},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": {{ request.origin | append: article.url | json }}},
+      "headline": {{ article.title | json }},
+      "description": {{ a_desc | json }},
+      {%- if article.image -%}"image": [{{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}],{%- endif -%}
+      "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%:z' | json }},
+      "dateModified": {{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S%:z' | json }},
+      "inLanguage": "nl",
+      "author": {% if article.author != blank %}{"@type": "Person", "name": {{ article.author | json }}}{% else %}{"@id": "{{ home }}/#organization"}{% endif %},
+      "publisher": {"@id": "{{ home }}/#organization"}
+    }
+  {%- endcapture -%}
+{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "LocalBusiness"],
+      "@id": "{{ home }}/#organization",
+      "name": "InHuys",
+      "legalName": "Kluster",
+      "alternateName": ["In-Huys", "In Huys", "InHuys · ontwerp, advies en inrichting"],
+      "vatID": "NL8680053B01",
+      "identifier": {"@type": "PropertyValue", "propertyID": "KvK", "value": "88545857"},
+      "description": "Interieurstyling, 3D-interieurontwerp en inrichting voor verbouwingen in Amsterdam en omgeving. Showroom in Purmerend.",
+      "url": "{{ home }}",
+      "logo": "{{ 'Logo_InHuys.png' | file_url }}",
+      "image": "{{ 'Logo_InHuys.png' | file_url }}",
+      "telephone": "+31612932148",
+      "email": "info@in-huys.nl",
+      "address": {"@type": "PostalAddress", "streetAddress": "Netwerk 124", "postalCode": "1446 WR", "addressLocality": "Purmerend", "addressRegion": "Noord-Holland", "addressCountry": "NL"},
+      "areaServed": [{"@type": "City", "name": "Amsterdam"}, {"@type": "City", "name": "Purmerend"}, {"@type": "AdministrativeArea", "name": "Noord-Holland"}]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ home }}/#website",
+      "url": "{{ home }}",
+      "name": "InHuys",
+      "publisher": {"@id": "{{ home }}/#organization"},
+      "inLanguage": "nl",
+      "potentialAction": {"@type": "SearchAction", "target": "{{ home }}/search?q={search_term_string}", "query-input": "required name=search_term_string"}
+    }{%- if crumbs != blank -%},
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ home }}"},
+        {{ crumbs }}
+      ]
+    }{%- endif -%}
+    {{ extra }}
+  ]
+}
+</script>

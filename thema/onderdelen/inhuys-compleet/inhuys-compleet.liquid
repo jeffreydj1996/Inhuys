@@ -1,0 +1,18 @@
+{%- comment -%}
+  inhuys-compleet · blok "Maak het compleet" in de winkelwagenlade (spoor G).
+  Staat in snippets/cart-drawer.liquid, binnen <m-cart-items id="MinimogCartDrawerBody"> direct na </form>, zodat het blok
+  mee scrolt met de regels en de knop "Afrekenen" in de voet blijft staan. Het thema vervangt de inhoud van die body bij elke
+  wijziging door de sectie 'cart-drawer' van de server; deze snippet wordt dus telkens opnieuw gerenderd met de actuele wagen.
+  De titel is één plek: wordt het "Vaak samen gekocht", wijzig dan alleen de variabele titel hieronder.
+  Het blok blijft verborgen (attribuut hidden) tot assets/inhuys-compleet.js het vult; zonder JavaScript of zonder
+  suggesties is er niets te zien.
+{%- endcomment -%}
+{%- assign titel = 'Maak het compleet' -%}
+{%- if cart.item_count > 0 -%}
+  {%- capture in_wagen -%}{%- for item in cart.items -%}{{ item.product.handle }}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}{%- endcapture -%}
+  <div class="inhuys-compleet" data-inhuys-compleet data-laatste="{{ cart.items.first.product.handle }}" data-in-wagen="{{ in_wagen | escape }}" hidden>
+    <h3 class="inhuys-compleet__titel" id="inhuys-compleet-titel">{{ titel }}</h3>
+    <ul class="inhuys-compleet__rij" role="list" aria-labelledby="inhuys-compleet-titel" tabindex="-1"></ul>
+    <p class="inhuys-compleet__melding" role="status" aria-live="polite"></p>
+  </div>
+{%- endif -%}

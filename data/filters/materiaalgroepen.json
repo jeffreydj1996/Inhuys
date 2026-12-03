@@ -1,0 +1,120 @@
+{
+ "_uitleg": "Reguliere uitdrukking (kleine letters) naar materiaalgroep, toegepast op materiaal_frame, materiaal_bekleding, de titel en bij ontbreken van een productbestand op tags en beschrijving. 'multiplex' telt alleen als Hout als het frame geen metaal noemt (zie tools/filterwaarden.py). Namen met 'look' (marmerlook, houtlook) tellen niet mee.",
+ "groepen": [
+  "Hout",
+  "Metaal",
+  "Keramiek",
+  "Steen",
+  "Glas",
+  "Stof",
+  "Bouclé",
+  "Rotan en riet",
+  "Bamboe",
+  "Kunststof",
+  "Leer",
+  "Schelp"
+ ],
+ "patronen": {
+  "Hout": [
+   "hout(?!look)",
+   "houten",
+   "fineer",
+   "eiken",
+   "walnoot(?!look)",
+   "walnot",
+   "teak",
+   "massief"
+  ],
+  "Metaal": [
+   "metaal",
+   "metalen",
+   "staal",
+   "stalen",
+   "aluminium",
+   "messing(?!kleur)",
+   "ijzer",
+   "verchroomd",
+   "gepoedercoat",
+   "poedergecoat",
+   "koper",
+   "brons(?!kleur)"
+  ],
+  "Keramiek": [
+   "keramiek",
+   "keramisch",
+   "ceramic",
+   "aardewerk",
+   "porselein"
+  ],
+  "Steen": [
+   "natuursteen",
+   "\\bsteen\\b",
+   "marmer(?!look)",
+   "onyx",
+   "microcement",
+   "beton",
+   "terrazzo",
+   "travertijn(?!look)"
+  ],
+  "Glas": [
+   "\\bglas",
+   "glazen",
+   "glasstukjes"
+  ],
+  "Stof": [
+   "\\bstof",
+   "stoffen",
+   "stoffering",
+   "polyester",
+   "viscose",
+   "katoen",
+   "linnen",
+   "corduroy",
+   "wafelbreisel",
+   "weefsel",
+   "fluweel",
+   "vilt",
+   "\\bhoes"
+  ],
+  "Bouclé": [
+   "bouclé",
+   "boucle"
+  ],
+  "Rotan en riet": [
+   "rotan",
+   "\\briet",
+   "raffia",
+   "\\bstro\\b",
+   "zeegras",
+   "wicker",
+   "hooi",
+   "\\bgras\\b",
+   "jute",
+   "handgevlochten"
+  ],
+  "Bamboe": [
+   "bamboe"
+  ],
+  "Kunststof": [
+   "kunststof",
+   "plastic",
+   "plexiglas",
+   "rubber",
+   "polyurethaan",
+   "\\bpvc\\b",
+   "nylon",
+   "opblaasbare",
+   "acrylglas"
+  ],
+  "Leer": [
+   "\\bleer\\b",
+   "leder",
+   "kunstleer"
+  ],
+  "Schelp": [
+   "schelp",
+   "\\bshell",
+   "parelmoer"
+  ]
+ }
+}

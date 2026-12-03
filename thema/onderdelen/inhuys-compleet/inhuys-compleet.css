@@ -1,0 +1,35 @@
+/* inhuys-compleet.css · blok "Maak het compleet" in de winkelwagenlade (spoor G).
+   Kleuren en maten uit brand-guide.md en afspraken.md: papier #faf8f5, rand #e4ddd3, knop #695b4d (hover #4f4338), tekst #222,
+   subtekst #4f4741 (contrast 8,6:1 op papier). Tekst minstens 14 px, tikdoel minstens 44 px. Selectoren beginnen met `body`
+   zodat ze winnen van thema-CSS zonder !important. */
+body .inhuys-compleet { --ic-bruin: #695b4d; --ic-bruin-donker: #4f4338; --ic-papier: #faf8f5; --ic-rand: #e4ddd3; --ic-tekst: #222222; --ic-sub: #4f4741;
+  margin: 8px 0 0; padding: 18px 20px 20px; background: var(--ic-papier); border-top: 1px solid var(--ic-rand); color: var(--ic-tekst); font-size: 14px; line-height: 1.4; }
+body .inhuys-compleet[hidden] { display: none; }
+body .inhuys-compleet__titel { margin: 0 0 12px; font-size: 22px; line-height: 1.2; font-weight: 500; color: var(--ic-tekst); }
+body .inhuys-compleet__rij { list-style: none; margin: 0; padding: 0 0 4px; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+body .inhuys-compleet__rij:focus-visible { outline: 2px solid var(--ic-bruin); outline-offset: 2px; }
+body .inhuys-compleet__kaart { flex: 0 0 150px; width: 150px; scroll-snap-align: start; display: flex; flex-direction: column; margin: 0; padding: 0; background: #fff; border: 1px solid var(--ic-rand); }
+body .inhuys-compleet__beeld { display: block; width: 100%; aspect-ratio: 1 / 1; background: #f1ece5; overflow: hidden; }
+body .inhuys-compleet__beeld img { display: block; width: 100%; height: 100%; object-fit: cover; }
+body .inhuys-compleet__tekst { display: flex; flex-direction: column; gap: 4px; flex: 1 1 auto; padding: 10px 10px 0; }
+body .inhuys-compleet__naam { margin: 0; font-size: 14px; line-height: 1.35; font-weight: 500; color: var(--ic-tekst); text-decoration: none;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: calc(2 * 1.35em); }
+body .inhuys-compleet__naam:hover { text-decoration: underline; }
+body .inhuys-compleet__prijs { margin: 0; font-size: 14px; line-height: 1.3; color: var(--ic-sub); }
+body .inhuys-compleet__knop { margin: 10px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; width: calc(100% - 20px); min-height: 44px; height: 44px; padding: 0 8px;
+  background: var(--ic-bruin); color: #ffffff; border: 1px solid var(--ic-bruin); border-radius: 0; font: inherit; font-size: 14px; font-weight: 500; letter-spacing: 0; text-transform: none; text-decoration: none; cursor: pointer; }
+body .inhuys-compleet__knop:hover { background: var(--ic-bruin-donker); border-color: var(--ic-bruin-donker); color: #ffffff; }
+body .inhuys-compleet__knop:focus-visible,
+body .inhuys-compleet__naam:focus-visible,
+body .inhuys-compleet__beeld:focus-visible { outline: 2px solid var(--ic-bruin); outline-offset: 2px; }
+body .inhuys-compleet__knop[aria-busy="true"] { opacity: .65; cursor: progress; }
+body .inhuys-compleet__knop--link { background: #ffffff; color: var(--ic-bruin); }
+body .inhuys-compleet__knop--link:hover { background: var(--ic-bruin-donker); color: #ffffff; }
+body .inhuys-compleet__melding { margin: 8px 0 0; min-height: 0; font-size: 14px; color: #9b2c2c; }
+body .inhuys-compleet__melding:empty { display: none; }
+/* Breed genoeg voor drie naast elkaar (lade op tablet en computer): geen veegrij meer. */
+@media (min-width: 480px) {
+  body .inhuys-compleet__rij { overflow-x: visible; }
+  body .inhuys-compleet__kaart { flex: 1 1 0; width: auto; min-width: 0; }
+}
+@media (prefers-reduced-motion: no-preference) { body .inhuys-compleet__rij { scroll-behavior: smooth; } }

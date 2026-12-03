@@ -585,10 +585,16 @@ LOC = {
  "sections.video.play": "Afspelen",
  "layout.back": "Terug",
  "cart.general.checkout": "Afrekenen",
+ "products.product.add_to_cart": "In winkelwagen",
+ "products.product.include_taxes": "Inclusief btw.",
+ "cart.general.taxes_included_but_shipping_at_checkout": "Inclusief btw en verzendkosten berekend bij het afrekenen",
+ "cart.general.taxes_included_and_shipping_policy_html": "Inclusief btw. <a href=\"{{ link }}\">Verzending</a> berekend bij het afrekenen.",
+ "general.breadcrumbs.home": "Home",
 }
 for _k, _v in LOC.items(): _set(_k, _v)
 log("locales/nl.json", "Spoor A: u-vorm vervangen door je-vorm en Engelse of foute vertalingen hersteld: 'Register' (nu 'Account aanmaken'), 'Dashboard' ('Overzicht'), demotekst over 'uitverkoop en nieuwkomers' bij registreren, 'Links' voor 'nog beschikbaar', 'in kar', 'In zoomen', 'Product kwantiteit', '/ea' ('/st'), 'Dichtbij' ('Sluiten'), 'Toneelstuk' ('Afspelen'), 'Rug' ('Terug'), 'uw' en 'u' in meldingen, XR-knop en winkelwagenteksten.")
 log("locales/nl.json", "Spoor C: knop in de winkelwagenlade en op de winkelwagenpagina 'Uitchecken' wordt 'Afrekenen' (cart.general.checkout).")
+log("locales/nl.json", "Spoor C ronde 2: 'Voeg toe aan winkelkar' wordt 'In winkelwagen' (products.product.add_to_cart, geldt voor pagina, vaste balk, kaart en lade), 'Inclusief belasting' wordt 'Inclusief btw' (prijsregel en winkelwagen), kruimelpad 'Thuis' wordt 'Home'.")
 dump("locales/nl.json", loc_head + json.dumps(loc_obj, ensure_ascii=False, indent=2) + "\n", as_json=False)
 
 # ---------------- kleurnamen (24 november): machinevertaalde optienamen en -waarden tonen vertaald ----------------
@@ -678,6 +684,184 @@ assert _scroll.count('aria-label="Scroll to Top"') == 1
 dump("snippets/scroll-top-button.liquid", _scroll.replace('aria-label="Scroll to Top"', 'aria-label="Terug naar boven"'), as_json=False)
 log("snippets/scroll-top-button.liquid", "Spoor C: aria-label 'Scroll to Top' wordt 'Terug naar boven'.")
 
+# ---------------- Spoor C · ronde 2 (3 december 2026) ----------------
+def _out(rel): return open(f"{OUT}/{rel}", encoding="utf-8").read()
+def _patch_out(rel, pairs):
+    s = _out(rel)
+    for old_, new_, n_ in pairs:
+        assert s.count(old_) == n_, f"{rel}: {old_!r} komt {s.count(old_)}x voor, verwacht {n_}x"
+        s = s.replace(old_, new_)
+    dump(rel, s, as_json=False)
+
+# --- nieuwe onderdelen uit thema/onderdelen
+dump("snippets/inhuys-categorie.liquid", _bron("inhuys-categorie", "inhuys-categorie.liquid"), as_json=False)
+log("snippets/inhuys-categorie.liquid", "Nieuw (ronde 2): handle van de hoofdcollectie bij het producttype (tabel A-structuur punt 9, twaalf typen); gebruikt door het kruimelpad en de BreadcrumbList.")
+dump("sections/inhuys-pagina.liquid", _bron("inhuys-pagina", "inhuys-pagina.liquid"), as_json=False)
+log("sections/inhuys-pagina.liquid", "Nieuw (ronde 2): rustige leespagina voor gewone pagina's: kruimelpad, één h1, optioneel beeld 3:2, tekst in leesbreedte, optioneel contactgegevens met iconen en plek voor een Shopify Forms-blok (app-blok) met tot dan een verwijzing naar e-mail.")
+dump("sections/inhuys-artikel.liquid", _bron("inhuys-artikel", "inhuys-artikel.liquid"), as_json=False)
+log("sections/inhuys-artikel.liquid", "Nieuw (ronde 2): artikelpagina met kruimelpad, beeld liggend 3:2 (object-fit cover), h1, datum, tekst in leesbreedte en 'Meer inspiratie'; vervangt sections/article.liquid van Minimog (dat een eigen Article-markup zonder dateModified meegaf).")
+dump("snippets/inhuys-schema.liquid", _bron("inhuys-schema", "inhuys-schema.liquid"), as_json=False)
+log("snippets/inhuys-schema.liquid", "Ronde 2: openingstijden en priceRange eruit (geen bevestigd feit); BreadcrumbList ook op blog en artikel (blog 'trends' heet Inspiratie) en op producten via het producttype; eigen Product-markup (name per offer, gtin als tekst, itemCondition, tot 6 beelden, korte description zonder aan elkaar geplakte koppen, hasMerchantReturnPolicy 14 dagen met kosten voor de klant, geen aggregateRating); FAQPage uit metaveld inhuys.faq en uit de pagina veelgestelde-vragen (vragen als h3); Article met dateModified en https.")
+
+# --- page-templates
+dump("templates/page.json", {"sections": {"main": {"type": "inhuys-pagina", "settings": {}}}, "order": ["main"]})
+log("templates/page.json", "Ronde 2: gewone pagina's (Werkwijze, Showroom, Over InHuys, Projecten, Veelgestelde vragen) gebruiken de leespagina inhuys-pagina met kruimelpad in plaats van Minimog 'page' met losse breadcrumb-sectie.")
+pc2 = load_json("templates/page.contact.json") if False else json.loads(_out("templates/page.contact.json"))
+pc2["sections"] = {"main": {"type": "inhuys-pagina", "settings": {"toon_contact": True}}, "contact-form": pc2["sections"]["contact-form"]}
+pc2["order"] = ["main", "contact-form"]
+dump("templates/page.contact.json", pc2)
+log("templates/page.contact.json", "Ronde 2: de contactpagina toont nu de tekst van de pagina (stond alleen in Shopify), daarna telefoon, e-mail, WhatsApp, adres en 'op afspraak' als tikbare regels met iconen (inhuys-pagina met toon_contact) en het formulier; de oude blokken van Minimog 'page-contact' zijn vervallen.")
+dump("templates/page.herroepen.json", {"sections": {"main": {"type": "inhuys-pagina", "settings": {"toon_formulier_plek": True}}}, "order": ["main"]})
+log("templates/page.herroepen.json", "Nieuw (ronde 2): sjabloon voor de herroepingspagina: tekst plus een plek voor het Shopify Forms-blok (app-blok in de sectie); zonder blok staat er een verwijzing naar info@in-huys.nl. De pagina krijgt dit sjabloon in Shopify (suffix herroepen) zodra de eigenaar of E dat zet.")
+dump("templates/article.json", {"sections": {"main": {"type": "inhuys-artikel", "settings": {}}}, "order": ["main"]})
+log("templates/article.json", "Ronde 2: artikelen gebruiken de eigen sectie inhuys-artikel (zie daar).")
+
+# --- layout/theme.liquid: titel, omschrijving, noindex voor lege blogs
+HEAD_PRE = """{%- liquid
+      assign inh_title = page_title
+      assign inh_desc = page_description
+      if template == '404'
+        assign inh_title = 'Pagina niet gevonden'
+      elsif template.name == 'blog'
+        assign inh_title = 'Inspiratie en woontips'
+        if inh_desc == blank
+          assign inh_desc = 'Inspiratie en woontips van InHuys: onderhoud, combineren en inrichten na een verbouwing, geschreven door een interieurstylist.'
+        endif
+      elsif template.name == 'list-collections'
+        assign inh_title = 'Collecties voor je woonkamer en inrichting'
+        if inh_desc == blank
+          assign inh_desc = 'Alle collecties van InHuys op een rij: banken, stoelen, fauteuils, barkrukken, tafels, vazen, decoratie en kinderkamer.'
+        endif
+      elsif template.name == 'collection'
+        if collection.handle == 'all'
+          assign inh_title = 'Alle meubels en decoratie'
+        endif
+        if inh_desc == blank
+          assign inh_desc = 'Bekijk alle banken, stoelen, tafels, vazen en decoratie van InHuys en kom ze zien in de showroom in Purmerend, op afspraak.'
+          if collection.handle != 'all'
+            assign inh_desc = collection.title | append: ' van InHuys: een selectie voor je woonkamer en inrichting, te zien in de showroom in Purmerend, op afspraak.'
+          endif
+        endif
+      endif
+    -%}
+    <title>"""
+_patch_out("layout/theme.liquid", [
+    ("    <title>", "    " + HEAD_PRE, 1),
+    ("      {{- page_title -}}\n      {%- if current_tags -%}", "      {{- inh_title -}}\n      {%- if current_tags -%}", 1),
+    ("{%- unless page_title contains shop.name %}", "{%- unless inh_title contains shop.name %}", 1),
+    ("{%- if page_description -%}\n      <meta name=\"description\" content=\"{{ page_description | escape }}\">", "{%- if inh_desc != blank -%}\n      <meta name=\"description\" content=\"{{ inh_desc | escape }}\">", 1),
+    ("render 'social-meta-tags'\n", "render 'social-meta-tags', inh_title: inh_title, inh_desc: inh_desc\n", 1),
+    ("{% if template contains 'cart' or template contains 'search' %}<meta name=\"robots\" content=\"noindex\">{% endif %}", "{% if template contains 'cart' or template contains 'search' %}<meta name=\"robots\" content=\"noindex\">{% endif %}{% if template.name == 'blog' and blog.articles_count == 0 %}<meta name=\"robots\" content=\"noindex\">{% endif %}", 1)])
+log("layout/theme.liquid", "Ronde 2 (F): Nederlandse titel op de 404-pagina ('Pagina niet gevonden'), 'Inspiratie en woontips' op het blogoverzicht, eigen titel en omschrijving voor /collections/all en de hub /collections, een omschrijving voor collecties zonder SEO-omschrijving (A's eigen SEO-veld gaat voor), en noindex op blogs zonder artikel (nieuws, woontips, woontips-1). Dezelfde waarden gaan naar og:title en og:description.")
+smt = open(f"{SRC}/snippets/social-meta-tags.liquid", encoding="utf-8").read()
+smt_pairs = [("assign og_title = page_title | default: shop.name", "assign og_title = inh_title | default: page_title | default: shop.name", 1),
+    ("assign og_description = page_description | default: shop.description | default: shop.name", "assign og_description = inh_desc | default: page_description | default: shop.description | default: shop.name", 1),
+    ('<meta property="og:image" content="http:{{ page_image | image_url }}">', '<meta property="og:image" content="https:{{ page_image | image_url }}">', 1)]
+for o_, n_, c_ in smt_pairs:
+    assert smt.count(o_) == c_, o_
+    smt = smt.replace(o_, n_)
+dump("snippets/social-meta-tags.liquid", smt, as_json=False)
+log("snippets/social-meta-tags.liquid", "Ronde 2 (F): og:image als https (stond als http:); og:title en og:description volgen de titel en omschrijving uit theme.liquid.")
+
+# --- product-data: het Product-blok in JSON-LD vervalt (eigen markup in inhuys-schema); de scriptgegevens voor het thema blijven
+pd = open(f"{SRC}/snippets/product-data.liquid", encoding="utf-8").read()
+pd2, n_ = re.subn(r'<script type="application/ld\+json">.*?</script>\s*', '', pd, count=1, flags=re.S)
+assert n_ == 1 and "ld+json" not in pd2
+dump("snippets/product-data.liquid", pd2, as_json=False)
+log("snippets/product-data.liquid", "Ronde 2 (F): Minimog-Product-markup (offers zonder name, gtin als getal, één beeld, aan elkaar geplakte omschrijving) verwijderd; snippet inhuys-schema levert de Product-markup. De window._themeProducts-gegevens voor de variantkiezer zijn ongewijzigd.")
+
+# --- breadcrumb: zonder merk, collectie via producttype, blog 'trends' heet Inspiratie
+bc3 = bc
+bc3 = bc3.replace(bc_old, """    assign current_collection = null
+    capture type_handle
+      render 'inhuys-categorie', product: product
+    endcapture
+    assign type_handle = type_handle | strip
+    if type_handle != blank and collections[type_handle].handle != blank
+      assign current_collection = collections[type_handle]
+    elsif collection and collection.handle != 'all'
+      assign current_collection = collection
+    endif
+""")
+VENDOR = """  {% if product.vendor != blank %}
+    {{ separator }}
+    <a href="{{ product.vendor | url_for_vendor }}" class="m-breadcrumb--item">
+      {{ product.vendor | escape }}
+    </a>
+  {% endif %}
+
+"""
+assert bc3.count(VENDOR) == 1 and bc3.count("{{ blog.title }}") == 3
+bc3 = bc3.replace(VENDOR, "")
+bc3 = bc3.replace("""          <a href="{{ blog.url }}" class="m-breadcrumb--item">{{ blog.title }}</a>
+
+        {% elsif template == 'customers/addresses' %}""", """          <a href="{{ blog.url }}" class="m-breadcrumb--item">{{ blog.title }}</a>
+          {{ separator }}
+          <span class="m-breadcrumb--item-current m-breadcrumb--item">{{ article.title }}</span>
+
+        {% elsif template == 'customers/addresses' %}""")
+bc3 = bc3.replace("{{ blog.title }}", "{% if blog.handle == 'trends' %}Inspiratie{% else %}{{ blog.title }}{% endif %}")
+assert "assign current_collection = null\n    capture type_handle" in bc3 and "<span class=\"m-breadcrumb--item-current m-breadcrumb--item\">{{ article.title }}</span>" in bc3
+dump("snippets/breadcrumb.liquid", bc3, as_json=False)
+log("snippets/breadcrumb.liquid", "Ronde 2: kruimelpad op de productpagina zonder merk ('Home > Stoelen > product'); de collectie volgt het producttype (snippet inhuys-categorie, ook Verlichting en Kunstplanten) en valt terug op de collectie uit de URL; 'Thuis' wordt 'Home' (locale); blog 'trends' heet Inspiratie; op een artikel staat de titel als laatste stap. Verfijning van de oorspronkelijke wijziging van 23 november (negen vaste handles).")
+
+# --- collectiepagina: verborgen h2 voor een kopreeks zonder sprong, en 'Lees meer' bij lange tekst op de telefoon
+cph = open(f"{SRC}/sections/collection-page-header.liquid", encoding="utf-8").read()
+cph_old = """              {{ collection_desc }}
+            </div>
+          {% endif %}
+"""
+assert cph.count(cph_old) == 1
+cph_new = """              {{ collection_desc }}
+            </div>
+            <button type="button" class="inhuys-meer" data-inhuys-meer aria-expanded="false">Lees meer</button>
+          {% endif %}
+          <h2 class="m:visually-hidden">Producten in {{ collection.title | escape }}</h2>
+"""
+dump("sections/collection-page-header.liquid", cph.replace(cph_old, cph_new), as_json=False)
+log("sections/collection-page-header.liquid", "Ronde 2: (F) onder de h1 een visueel verborgen h2 'Producten in <collectie>', zodat Filters en kaarttitels (h3) op de h1 volgen zonder sprong; (C) knop 'Lees meer' onder de collectietekst, door assets/inhuys.js getoond op de telefoon als de tekst langer is dan zes regels.")
+
+# --- /pages/collecties: de sectiekop 'Collectie' wordt de h1
+cl_src = open(f"{SRC}/sections/collection-list.liquid", encoding="utf-8").read()
+cl_old = """<h2 class="m-section__heading {{ section.settings.heading_size | default: 'h3' }}{% if animated %} m-scroll-trigger animate--{{ animation_effect }}{% endif %}">{{ section.settings.heading }}</h2>"""
+assert cl_src.count(cl_old) == 1
+cl_new = """{%- assign kop_tag = 'h2' -%}{%- if template == 'page.collecties' -%}{%- assign kop_tag = 'h1' -%}{%- endif -%}<{{ kop_tag }} class="m-section__heading {{ section.settings.heading_size | default: 'h3' }}{% if animated %} m-scroll-trigger animate--{{ animation_effect }}{% endif %}">{{ section.settings.heading }}</{{ kop_tag }}>"""
+dump("sections/collection-list.liquid", cl_src.replace(cl_old, cl_new), as_json=False)
+log("sections/collection-list.liquid", "Ronde 2 (F): op /pages/collecties is de sectiekop 'Collectie' een h1 (die pagina had er geen); elders blijft het een h2.")
+
+# --- slideshow: geen lus bij één slide (de lus kloonde de slide, met de h1 en het beeld, twee keer)
+ss = open(f"{SRC}/assets/slideshow.js", encoding="utf-8").read()
+assert ss.count("        loop: true,\n") == 1
+dump("assets/slideshow.js", ss.replace("        loop: true,\n", '        loop: this.sliderContainer.querySelectorAll(".swiper-slide").length > 1,\n'), as_json=False)
+log("assets/slideshow.js", "Ronde 2 (F, snelheid): lus alleen bij meer dan één slide. Bij één slide kloonde de lus de slide twee keer: drie h1's op de homepage en het beeld driemaal geladen. (Bron toegevoegd aan data/theme-origineel.)")
+_patch_out("sections/slider.liquid", [('aria-label="Previous"', 'aria-label="Vorige"', 1), ('aria-label="Next"', 'aria-label="Volgende"', 1)])
+log("sections/slider.liquid", "Ronde 2: aria-labels 'Previous' en 'Next' van de slider in de bron op 'Vorige' en 'Volgende' (stond in assets/inhuys.js).")
+cart_src = open(f"{SRC}/snippets/cart.liquid", encoding="utf-8").read()
+assert cart_src.count('aria-label="{{ cart.item_count }}"') == 1
+dump("snippets/cart.liquid", cart_src.replace('aria-label="{{ cart.item_count }}"', 'aria-label="{{ \'layout.cart.title\' | t }}"'), as_json=False)
+log("snippets/cart.liquid", "Ronde 2: winkelwagenknop heeft aria-label 'Winkelwagen' in plaats van het aantal ('0'); stond in assets/inhuys.js. Bron toegevoegd aan data/theme-origineel.")
+
+# --- product.json: koppen, volgorde (korte tekst onder de koopknop)
+pj2 = json.loads(_out("templates/product.json").split("*/", 1)[-1]) if _out("templates/product.json").lstrip().startswith("/*") else json.loads(_out("templates/product.json"))
+_m = pj2["sections"]["main"]
+for _bid, _b in _m["blocks"].items():
+    _cl = _b.get("settings", {}).get("custom_liquid")
+    if _cl:
+        _b["settings"]["custom_liquid"] = _cl.replace('<h3 class="h5">', '<h2 class="h5">').replace(".inhuys-specs h3", ".inhuys-specs h2").replace(".inhuys-advies h3", ".inhuys-advies h2").replace(".inhuys-uitvoeringen h3", ".inhuys-uitvoeringen h2")
+_m["block_order"] = ["badge_ChqgGj", "title", "price", "variant_picker", "uitvoeringen_inhuys", "inventory_status_wbzGXC", "buy_buttons", "short_description_inhuys", "vertrouwen_inhuys", "ai_room_preview_dygHXd", "specificaties_inhuys", "advies_inhuys"]
+dump("templates/product.json", pj2)
+log("templates/product.json", "Ronde 2: korte omschrijving staat nu onder de koopknop (koopknop hoger op de telefoon); kopjes 'Specificaties', 'Advies van InHuys' en 'Andere uitvoeringen' zijn h2 in plaats van h3 (kopreeks h1, h2, h3 zonder sprong).")
+_patch_out("snippets/inhuys-uitvoeringen.liquid", [('<h3 class="h5">Andere uitvoeringen</h3>', '<h2 class="h5">Andere uitvoeringen</h2>', 1), (".inhuys-uitv h3{margin-bottom:8px}", ".inhuys-uitv h2{margin-bottom:8px}", 1)])
+log("snippets/inhuys-uitvoeringen.liquid", "Ronde 2: kopje 'Andere uitvoeringen' is een h2 (was h3: sprong h1 naar h3).")
+
+# --- homepage, hub en /pages/collecties: elf collecties
+colls11 = colls + [("verlichting", "Verlichting"), ("kunstplanten", "Kunstplanten")]
+_lc = json.loads(_out("templates/list-collections.json").split("*/", 1)[-1]) if _out("templates/list-collections.json").lstrip().startswith("/*") else json.loads(_out("templates/list-collections.json"))
+_lc["sections"]["main"]["blocks"] = {f"col_{h.replace('-', '_')}": {"type": "collection_item", "settings": {"collection": h}} for h, t in colls11}
+_lc["sections"]["main"]["block_order"] = list(_lc["sections"]["main"]["blocks"].keys())
+dump("templates/list-collections.json", _lc)
+log("templates/list-collections.json", "Ronde 2: de hub /collections toont de elf collecties (Verlichting en Kunstplanten erbij); de tegels krijgen een vierkant beeld via assets/inhuys.css.")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
@@ -685,7 +869,8 @@ for rel in ["config/settings_data.json", "sections/header-group.json", "sections
             "sections/image-with-text-2.liquid", "sections/header.liquid", "templates/collection.json", "templates/collection.merk-collectie.json", "locales/nl.json",
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
             "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
-            "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid"]:
+            "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid",
+            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "sections/collection-list.liquid", "assets/slideshow.js", "snippets/cart.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],

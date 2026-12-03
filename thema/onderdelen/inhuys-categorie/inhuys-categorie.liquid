@@ -1,0 +1,17 @@
+{%- comment -%}
+  inhuys-categorie (spoor C, ronde 2): geeft de handle van de hoofdcollectie bij het producttype van een product (tabel in afspraken.md en A-structuur.md punt 9).
+  Aanroep: {% capture handle %}{% render 'inhuys-categorie', product: product %}{% endcapture %}. Leeg als het type niet in de tabel staat.
+{%- endcomment -%}
+{%- case product.type -%}
+  {%- when 'Banken' -%}banken
+  {%- when 'Stoelen' -%}stoelen
+  {%- when 'Fauteuils' -%}fauteuils
+  {%- when 'Barkrukken' -%}barkrukken
+  {%- when 'Tafels' -%}tafels
+  {%- when 'Vazen' -%}vazen
+  {%- when 'Windlichten' -%}windlichten-en-kaarsenhouders
+  {%- when 'Verlichting' -%}verlichting
+  {%- when 'Kunstplanten' -%}kunstplanten
+  {%- when 'Decoratie' -%}decoratie
+  {%- when 'Kinderkamer' -%}kinderkamer
+{%- endcase -%}

@@ -9,6 +9,10 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - 3 dec · Blog blijft `/blogs/trends` tot fase 4; links in teksten wijzen daarheen. De vier live pagina's (contact, inspiratie, collecties, interieuradvies) wijzigen pas na akkoord van de eigenaar.
 - 3 dec · Gestructureerde gegevens: openingstijden en `priceRange` gaan eruit tot de eigenaar ze bevestigt (geen feit in de repo). Blogs zonder artikel krijgen `noindex` in de werkversie. Het live thema zet de eigenaar zelf op 1:1.
 
+- 3 dec · Mandaat van de eigenaar (zie CLAUDE.md, "Wie keurt wat goed"): binnen het plan beslist de hoofdsessie zelf en meldt achteraf; vooraf vragen alleen nog bij prijzen, voorraad, verwijderen, fase 4, juridische en bedrijfsgegevens en betaald of gegenereerd beeld.
+- 3 dec · Agents gebruiken voor Shopify alleen `mcp__Shopify__graphql_query` en `mcp__Shopify__graphql_mutation`; andere Shopify-hulpmiddelen (schema, documentatie, skills) geven de eigenaar een melding in de app en zetten de agent stil.
+- 3 dec · Stil gepubliceerd: Verlichting en Kunstplanten (met beeld). Tafels heeft een nieuw collectiebeeld (ronde eettafel Urban Chique). Elf zichtbare collecties staan nu live.
+
 ## Vragen
 (spoor → spoor · vraag · stand)
 - A → C · Kruimelpad: collectie kiezen via producttype (tabel in A-structuur.md punt 9), handles `verlichting` en `kunstplanten` erbij; /collections wordt hub met elf tegels; homepage-tegels van negen naar elf · open
@@ -83,6 +87,12 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Deelbeeld (og:image): geen thema-instelling nodig; eenmalig door de eigenaar in Voorkeuren, D maakt de afbeelding (vraag 5). Telefoonuitsnede hoofdbeeld (4:5) is een verzoek aan C (`mb_background`).
 - Niets gegenereerd, gelicentieerd of geüpload; Stock/Firefly alleen na antwoord op vraag 1 (D-beeld.md, punt 7).
 - Vragen aan de eigenaar (5): gerenderde leveranciersbeelden als sfeer, aanleverdatum foto's, Tafels/Maatwerk-tegels, alt op de 5 lege beelden (regel 4), deelbeeld.
+- 3 dec (ronde 2) · Collectiebeelden gezet (`collectionUpdate(collection:)`, 0 userErrors, teruggelezen, collecties blijven ongepubliceerd): Verlichting = `tafellamp-sahara-loom` pos 1; Kunstplanten = `kunstplant-reizigerspalm` pos 1 (800 px, bronbestand niet groter). Alt en reden: D-beeld.md §9. De oude `input`-vorm van `collectionUpdate` is in API 2026-10 verouderd; gebruik `collection:` (voor A en E).
+- Voorstel voor de hoofdsessie (niet uitgevoerd): Tafels-tegel naar `ronde-eettafel-urban-chique` pos 1 (nu detail van `eettafel-ellipse`; art-deco is al artikelbeeld); Maatwerk-tegel uit de eigen schets (uitsnede 1:1 en upload kan alleen de hoofdsessie). Details en alt: D-beeld.md §9.
+- Uitsneden klaar in `thema/onderdelen/beeld/`: `hoofdbeeld-telefoon-4x5.jpg` (900 x 1125, 172 KB; 1080 x 1350 niet haalbaar zonder opschalen, bron is 1125 hoog) en `deelbeeld-1200x630.jpg` (118 KB, geen tekst of logo). Beide bekeken, onderwerp heel.
+- D → C · Zet het telefoonbeeld als `mb_background` van de slideshow (4:5). Het bestand moet eerst in Shopify Bestanden staan (`shopify://shop_images/...`) of als themabestand; uploaden doe ik niet. Beeldplekken voor Werkwijze, Interieuradvies en Inspiratie met url, alt en uitsnede: D-beeld.md §10 · open
+- D → hoofdsessie/eigenaar · Deelbeeld `deelbeeld-1200x630.jpg` zet de eigenaar zelf in Online winkel > Voorkeuren > Sociale deelafbeelding; upload van het telefoonbeeld en van een Maatwerk-uitsnede (hoofdsessie); lege alt barkruk umber (5 voorstellen, D-beeld.md §11, wacht op vraag 4) · open
+- Niet gelukt: telefoonuitsnede op 1080 x 1350 (bron te klein, niet opgeschaald); F vroeg het deelbeeld met logo, dit is alleen de foto zoals opgedragen.
 
 ## E · Inhoud en pagina's
 - 3 dec · Gereedschap klaar: `tools/md_naar_pagina.py` (pagina of artikel naar `pageUpdate`/`articleUpdate`-variabelen, weigert plaatshouders, open velden, dode links) en `check_tekst.py` uitgebreid (pagina's, artikelen, hedge-woorden; 0 van 246 productteksten vallen erop). Beide in `tools/README.md`.
