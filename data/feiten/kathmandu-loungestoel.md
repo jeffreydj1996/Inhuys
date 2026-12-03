@@ -33,3 +33,9 @@ Datum: 2026-11-04
 - data/raw/products-*.json (eigen export) · beschrijving, prijs en set-inhoud van de twee bronproducten · geraadpleegd op 2026-11-04
 - Zoekopdrachten (WebSearch): 5 stuks · geen toegestane-host-pagina voor de Amon gevonden vóór de Giga Meubel-koppeling
 - Letterlijke teksten: data/bron-teksten/kathmandu-loungestoel.txt
+
+## Tweede zoekronde specificaties (2026-12-03, spoor I, batch 5)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| gewicht (SKU 871917285910 / 871917285911) | niet opgegeven door de fabrikant (gezocht 2026-12-03: poletopole.nl SKU, niet in de sitemap; het enige getal op de dealerpagina, 33 kg, is ongelabeld en mogelijk verpakkingsgewicht, dus niet overgenomen) | https://www.gigameubel.nl/pole-to-pole-fauteuil-kathmandu-amon-naturel | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 2026-12-03: dealerpagina met alleen de menukop "Onderhoud") | https://www.gigameubel.nl/pole-to-pole-fauteuil-kathmandu-amon-naturel | 2026-12-03 |

@@ -34,3 +34,10 @@ Ontwerpvaststelling: één Orderchamp-concept (bank, 6 zits). Dit is een ander p
 - data/orderchamp/bank-cairo-6-zits-sand-boucle.json · titel, variant, SKU, prijs, voorraad, importtekst · geraadpleegd op 2026-11-30
 - https://www.gigameubel.nl/pole-to-pole-bank-cairo-6-zits-zand-boucle · maten, zithoogte, zitdiepte, rugleuning, materialen, montage · geraadpleegd op 2026-11-30
 - `bron_ophalen.py sku 871917285953 cairo` · niet op poletopole.nl; `dealer cairo` · gigameubel.nl vier Cairo-URL's (bank beige/zand, fauteuil beige/zand), huismerken en homka geen
+
+## Tweede zoekronde specificaties (2026-12-03, spoor I, batch 5)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| gewicht (SKU 871917285953) | niet opgegeven door de fabrikant (gezocht 2026-12-03: poletopole.nl SKU en zoek cairo, alleen de fauteuil staat erop; gigameubel.nl specificatietabel en paginagegevens bevatten geen gewicht; twee zoekopdrachten zonder treffer) | https://www.gigameubel.nl/pole-to-pole-bank-cairo-6-zits-zand-boucle | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 2026-12-03: gigameubel.nl, alleen de menukop "Onderhoud" zonder tekst) | https://www.gigameubel.nl/pole-to-pole-bank-cairo-6-zits-zand-boucle | 2026-12-03 |
+| herkomst | niet opgegeven door de fabrikant (gezocht 2026-12-03: gigameubel.nl noemt geen productieland; poletopole.nl heeft de SKU niet) | https://www.gigameubel.nl/pole-to-pole-bank-cairo-6-zits-zand-boucle | 2026-12-03 |

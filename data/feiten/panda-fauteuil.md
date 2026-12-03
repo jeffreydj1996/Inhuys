@@ -47,3 +47,9 @@ Bijzonderheden:
 - WebSearch `site:homka-living.de pole to pole panda` · geen resultaat van de host · 2026-11-04
 - WebSearch `site:huismerken.nl panda` · geen Panda-productpagina · 2026-11-04
 - Eerder (2026-10-26): WebSearch-zoekopdrachten zonder Pole To Pole-productpagina; www.faire.com en www.feriahabitatvalencia.com gaven DNS-fout (ENOTFOUND) · 2026-10-26
+
+## Tweede zoekronde specificaties (2026-12-03, spoor I, batch 5)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| zitdiepte | blijft open: de enige opgave (Giga Meubel, 56,5 cm) is gelijk aan de totale diepte van 57 cm en niet overgenomen; poletopole.nl heeft de SKU's (871917285782, …783) niet | https://www.gigameubel.nl/pole-to-pole-armstoel-panda-beige | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 2026-12-03: dealerpagina's met alleen de menukop "Onderhoud") | https://www.gigameubel.nl/pole-to-pole-armstoel-panda-beige | 2026-12-03 |

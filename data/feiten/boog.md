@@ -47,3 +47,16 @@ Geen concept in `data/orderchamp/` voor deze handles; de oude beschrijving uit `
 - https://poletopole.nl/en/product/871974353094/arc-chair-caramel/ · fabrikant, karamel: zelfde gegevens als crème, kleur Caramel · geraadpleegd op 2026-11-19
 - https://www.in-huys.nl/products/boogstoelcreme-set-van-2 · eigen export (beschrijving, gewicht, levering, retour; updatedAt 2026-06-03, export data/raw/products-1.json) · export 2026-11-19
 - https://www.in-huys.nl/products/boogstoel-karamel-set-van-2 · eigen export (beschrijving, gewicht, levering, retour; updatedAt 2026-08-12) · export 2026-11-19
+
+## Tweede zoekronde specificaties (2026-12-03, spoor I, batch 5)
+Geen nieuwe zoekopdracht nodig: de feiten van 19 november 2026 hierboven (SKU 871974353091 en 871974353094, poletopole.nl) dekken de vijf open velden; de pagina van SKU …091 is op 2026-12-03 opnieuw met `bron_ophalen.py sku` geopend en gaf dezelfde waarden.
+
+| feit | waarde in de tabel | bron | datum |
+|---|---|---|---|
+| afmetingen | 82,5 × 51 × 58 cm (h × b × d) | https://poletopole.nl/en/product/871974353091/arc-chair-cream/ | 2026-12-03 |
+| zithoogte | 48 cm | idem | 2026-12-03 |
+| zitdiepte | 42 cm | idem | 2026-12-03 |
+| gewicht | 6 kg per stoel (opgave fabrikant; doos met 2 stoelen weegt 15,3 kg; Orderchamp en de eigen export noemen 6,0 kg zonder "per stoel") | idem | 2026-12-03 |
+| materiaal bekleding | Stof, 100% polyester; schuimvulling 25 kg/m³ ("Cream 100% Polyester", "Foam 25KG / M3") | idem | 2026-12-03 |
+
+Opmerking: de tabel van het productbestand noemt als herkomst "Pole To Pole, Nederland"; de fabrikant noemt China (land van herkomst). Dat veld stond niet open en is niet gewijzigd; de eigenaar of hoofdsessie beslist. Het onderhoud in de tabel (stofzuigen, deppen met lauw water) wijkt af van de fabrikant (vochtige, niet natte doek); ook niet gewijzigd.

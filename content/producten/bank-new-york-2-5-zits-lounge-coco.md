@@ -34,12 +34,12 @@ Zet de Cairo loungestoel in beige naast de bank als je stoel en bank in kleur wi
 |---|---|
 | afmetingen | 67 × 204 × 172 cm (h × b × d) |
 | zithoogte | 37 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 70 cm; lounge-element 142 cm |
 | gewicht | 66 kg |
 | materiaal_frame | Beukenhout en multiplex |
 | materiaal_bekleding | Stof, 93% polyester en 7% viscose; schuimvulling (38 kg/m³) |
 | afwerking | Coco |
-| set_inhoud | [AANVULLEN] |
+| set_inhoud | 1 bank, 2,5-zits met lounge-element rechts, geleverd in 2 dozen |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
 | herkomst | Pole To Pole; gemaakt in China |
 | levertijd | [AANVULLEN] |
@@ -67,8 +67,8 @@ De 4 beelden (800 px breed) komen van het Orderchamp-concept `bank-new-york-2-5-
 
 ## Opmerking
 
-Afmetingen, zithoogte, gewicht, frame, vulling, stofsamenstelling, onderhoud en herkomst komen van de productpagina van Pole To Pole (poletopole.nl, SKU 871917285934, geopend op 5 november 2026). De zitdiepte staat in de bron als "70 Lounge: 142 cm"; die lezing is onduidelijk en daarom niet overgenomen. Het aantal delen is niet af te leiden: de bron noemt doosinhoud 1 en daarnaast twee verpakkingsmaten. Volgens Pole To Pole is de bank niet brandvertragend. De Orderchamp-importtekst noemt geen levertijd als getal, alleen dat die per item kan verschillen. Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp.
+Afmetingen, zithoogte, gewicht, frame, vulling, stofsamenstelling, onderhoud en herkomst komen van de productpagina van Pole To Pole (poletopole.nl, SKU 871917285934, geopend op 5 november 2026). De zitdiepte staat in de bron als "70 Lounge: 142 cm" en is gelezen als 70 cm voor de gewone zitplaatsen en 142 cm voor het lounge-element; die lezing sluit aan op de totale diepte van 172 cm en op het losse rechter loungedeel en het middendeel van dezelfde bank. Het aantal dozen (2) komt uit de bron: doosinhoud 1 en hoeveelheid 2, met twee verpakkingsmaten. Volgens Pole To Pole is de bank niet brandvertragend. De Orderchamp-importtekst noemt geen levertijd als getal, alleen dat die per item kan verschillen. Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp.
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (zitdiepte, set_inhoud, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

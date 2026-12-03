@@ -41,3 +41,10 @@ Beide: één variant (Default Title), 3 beelden, productType Banken, vendor Pole
 - data/orderchamp/bank-marbella-4-zits-safiya-terracotta.json · idem · 2026-11-30
 - https://www.gigameubel.nl/pole-to-pole-bank-marbella-safiya-4-zits-naturel · maten, zithoogte, zitdiepte, materialen, montage · geraadpleegd op 2026-11-30
 - https://www.gigameubel.nl/pole-to-pole-bank-marbella-safiya-4-zits-terra · idem, terracotta · geraadpleegd op 2026-11-30
+
+## Tweede zoekronde specificaties (2026-12-03, spoor I, batch 5)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| gewicht (SKU 871917285959) | niet opgegeven door de fabrikant (gezocht 2026-12-03: poletopole.nl SKU en zoek marbella, 0 treffers; dealerpagina zonder gewicht; zoekopdracht zonder treffer) | https://www.gigameubel.nl/pole-to-pole-bank-marbella-safiya-4-zits-naturel | 2026-12-03 |
+| onderhoud | niet opgegeven door de fabrikant (gezocht 2026-12-03: gigameubel.nl, geen onderhoudstekst) | https://www.gigameubel.nl/pole-to-pole-bank-marbella-safiya-4-zits-naturel | 2026-12-03 |
+| herkomst | niet opgegeven door de fabrikant (gezocht 2026-12-03: gigameubel.nl noemt geen productieland; model staat niet op poletopole.nl) | https://www.gigameubel.nl/pole-to-pole-bank-marbella-safiya-4-zits-naturel | 2026-12-03 |

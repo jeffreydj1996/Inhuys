@@ -121,3 +121,13 @@ Orderchamp = data/orderchamp/<handle>.json (importtekst). Fabrikant = poletopole
 - zitdiepte A en B: de paginagegevens van poletopole.nl (veld "Seat Depth", SKU 871917285938, 871917285952 en 871917285936) geven "70 Lounge: 142 cm"; geen dealer geeft een andere waarde (gezocht: kunstplaza.de, stil-ambiente.de, homka-living.de, zoekopdrachten op artikelcode). Gevuld in de tabel van `bank-new-york`, `bank-new-york-4-zits-lounge-beige` en `bank-new-york-4-zits-lounge-coco`.
 - set-inhoud B: "Original Box Quantity 3" bij SKU 871917285952 en 871917285936 (A: 2 dozen, niet in de tabel nodig). Gevuld voor de twee 4-zits.
 - levertijd en garantie: niet opgegeven door de fabrikant (gezocht 3 december 2026: de vier productpagina's op poletopole.nl, zonder levertijd of garantie in de gegevens; "Ordered before 15:00, shipment arranged within one working day" is een verzendbelofte, geen levertijd).
+
+## Tweede zoekronde specificaties (2026-12-03, spoor I, batch 5)
+Opgehaald met `tools/bron_ophalen.py sku 871917285934` en de ruwe paginabron van poletopole.nl (3 december 2026).
+
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| zitdiepte 2,5-zits lounge rechts coco (SKU 871917285934) | "70 Lounge: 142 cm"; gelezen als 70 cm voor de zitplaatsen en 142 cm voor het lounge-element (zelfde lezing als batch 2, totale diepte 172 cm). Tabel: "70 cm; lounge-element 142 cm" | https://poletopole.nl/en/product/871917285934/new-york-25-seater-right-lounge-sofa-coco/ | 2026-12-03 |
+| set-inhoud (SKU 871917285934) | doosinhoud 1, "Original Box Quantity" 2; twee verpakkingsmaten (104 × 102 × 65 cm, 30 kg en 104 × 174 × 65 cm, 40 kg). Tabel: "1 bank, 2,5-zits met lounge-element rechts, geleverd in 2 dozen" | https://poletopole.nl/en/product/871917285934/new-york-25-seater-right-lounge-sofa-coco/ | 2026-12-03 |
+
+Opmerking: Orderchamp noemt geen zitdiepte of dozen voor dit concept; geen tegenspraak.

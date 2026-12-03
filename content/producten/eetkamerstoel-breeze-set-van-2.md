@@ -35,12 +35,12 @@ Bij een ronde tafel in eiken of travertijn werkt de Breeze in beige of latte als
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | [AANVULLEN] |
-| zithoogte | [AANVULLEN] |
-| zitdiepte | [AANVULLEN] |
-| gewicht | [AANVULLEN] |
+| afmetingen | 80 × 71 × 62 cm (h × b × d) |
+| zithoogte | 49,5 cm |
+| zitdiepte | 62 cm |
+| gewicht | 10 kg |
 | materiaal_frame | Gepoedercoat staal |
-| materiaal_bekleding | [AANVULLEN] (stof) |
+| materiaal_bekleding | Stof; schuim in de zitting |
 | afwerking | Beige, latte, pastelroze of pistache |
 | set_inhoud | 2 stoelen |
 | onderhoud | Stofzuigen met zachte borstel; vlekken deppen met lauw water en een neutraal reinigingsmiddel |
@@ -98,4 +98,4 @@ Het huidige product 'Breeze Stoel Beige' bevat een afwijkende variant 'Pastelroz
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (afmetingen, zithoogte, zitdiepte, gewicht, materiaal) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Geen open velden meer in de specificaties: afmetingen, zithoogte, zitdiepte, gewicht en bekleding komen van de dealerpagina van Giga Meubel (gezocht 3 december 2026).

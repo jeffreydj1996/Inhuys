@@ -54,3 +54,8 @@ Niet in dit model: `mars-tweezitsbank-beige` (tweezitsbank, andere productsoort;
 - https://mom.maison-objet.com/en/product/1405044/mars-lounge-chair-beige · zoekfragment (eerdere ronde): product niet meer beschikbaar, prijs 349,95 €; pagina niet geopend · 2026-11-04
 - https://mom.maison-objet.com/en/product/1379798/chaise-elephant · zoekfragment, ander model; mogelijke bron van de prijsvermelding 349,95 € (onduidelijk, niet als productfeit gebruikt) · 2026-11-04
 - https://homka-living.de/en/products/pole-to-pole-cairo-lounge-sessel-beige · alleen in zoekresultaten gezien, niet gebruikt (ander model) · 2026-11-04
+
+## Tweede zoekronde specificaties (2026-12-03, spoor I, batch 5)
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| onderhoud (SKU 871917285522 / 871917285726) | niet opgegeven door de fabrikant (gezocht 2026-12-03: poletopole.nl SKU, niet in de sitemap; dealerpagina met alleen de menukop "Onderhoud") | https://www.gigameubel.nl/pole-to-pole-fauteuil-mars-beige | 2026-12-03 |

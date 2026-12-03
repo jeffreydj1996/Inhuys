@@ -34,14 +34,14 @@ Een Kathmandu loungestoel met houten frame aan de korte kant brengt hout terug i
 |---|---|
 | afmetingen | 67 × 392 × 106 cm (h × b × d); zitbreedte 327 cm; armleuninghoogte 56 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 84 cm |
 | gewicht | 130 kg (opgave fabrikant) |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | MDF |
 | materiaal_bekleding | Stof |
 | afwerking | Umber |
 | set_inhoud | 1 bank, 6-zits |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | [AANVULLEN] |
+| herkomst | Pole To Pole; gemaakt in China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-londen |
@@ -71,4 +71,4 @@ Dit product is het door Orderchamp geïmporteerde concept `londen-6-zitter-umber
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (zitdiepte, materiaal frame, herkomst, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

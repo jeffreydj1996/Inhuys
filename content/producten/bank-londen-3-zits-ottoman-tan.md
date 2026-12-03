@@ -34,14 +34,14 @@ Zet een Craft salontafel in keramiek met travertijnlook naast de ottoman, dan he
 |---|---|
 | afmetingen | 67 × 282 × 212 cm (h × b × d); armleuninghoogte 56 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 190 cm, inclusief ottoman |
 | gewicht | 125 kg (opgave fabrikant) |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | MDF |
 | materiaal_bekleding | Stof |
 | afwerking | Tan |
 | set_inhoud | 3-zits bank met ottoman |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | [AANVULLEN] |
+| herkomst | Pole To Pole; gemaakt in China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-londen |
@@ -71,4 +71,4 @@ Dit product is het door Orderchamp geïmporteerde concept `londen-3-zits-ottoman
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (zitdiepte, materiaal frame, herkomst, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
