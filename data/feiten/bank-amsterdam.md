@@ -94,3 +94,14 @@ Bronnen: OC = data/orderchamp/<handle>.json (Orderchamp, 2026-11-30); PTP = pole
 - https://poletopole.nl/en/product/871917285992/amsterdam-ottoman-latte/ en https://poletopole.nl/en/product/871917285987/amsterdam-ottoman-white-glyphs/ · attributen · 2026-11-30
 - https://www.gigameubel.nl/pole-to-pole-hoekbank-amsterdam-6-zits-hocker-latte · dealerpagina 6-zits hoekbank (maten, materiaal, zithoogte, zitdiepte, montage) · 2026-11-30
 - Niet op poletopole.nl: SKU's 871974353042, 8719743530423, 871974353112, 8719743531123 (sitemap). Onbereikbare hosts: geen.
+
+## Tweede zoekronde specificaties (3 december 2026, spoor I, batch 1)
+Opgehaald met `tools/bron_ophalen.py sku` (poletopole.nl, HTTP 200, 3 december 2026) voor SKU 871974353039, 871974353041, 871917285988, 871917285989, 871917285991, 871917285986, 871917285992, 871917285987.
+
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| zitdiepte 2,5 zits + ottoman (871974353039) en 4 zits + ottoman (871974353041) | 66 cm in de tabel (Orderchamp noemt 66 cm bij dezelfde zit in bank-amsterdam-2-5-zits-latte en bank-amsterdam-4-zits-ottoman-latte; dealer gigameubel 66 cm). Fabrikant: 65 cm, zie Opmerking | data/orderchamp/bank-amsterdam-2-5-zits-latte.json; data/orderchamp/bank-amsterdam-4-zits-ottoman-latte.json; https://poletopole.nl/en/product/871974353039/amsterdam-25-seater-with-ottoman-sofa-latte/ ; https://poletopole.nl/en/product/871974353041/amsterdam-4-seater-with-ottoman-sofa-latte/ | 2026-12-03 |
+| zitdiepte linksarm (871917285988), rechtsarm (871917285989), middendeel (871917285991 latte, 871917285986 witte symbolen) | 65 cm (fabrikant; de Orderchamp-teksten van deze concepten noemen geen zitdiepte) | https://poletopole.nl/en/product/871917285988/amsterdam-left-arm-sofa-latte/ ; https://poletopole.nl/en/product/871917285989/amsterdam-right-arm-sofa-latte/ ; https://poletopole.nl/en/product/871917285991/amsterdam-middle-part-sofa-latte/ ; https://poletopole.nl/en/product/871917285986/amsterdam-middle-part-sofa-white-glyphs/ | 2026-12-03 |
+| zitdiepte ottoman (871917285992 latte, 871917285987 witte symbolen) | 102 cm (fabrikant; gelijk aan de diepte van het element) | https://poletopole.nl/en/product/871917285992/amsterdam-ottoman-latte/ ; https://poletopole.nl/en/product/871917285987/amsterdam-ottoman-white-glyphs/ | 2026-12-03 |
+
+Opmerking: de fabrikant geeft bij alle zitten 65 cm zitdiepte, Orderchamp 66 cm bij de grote concepten; Orderchamp gaat voor, dus 66 cm bij de twee banken met ottoman (waarvoor Orderchamp een waarde heeft via de gelijke zit). Bij de losse delen (arm, midden) zwijgt Orderchamp en staat de fabrikantwaarde 65 cm. Het verschil van 1 cm is te verifiëren.

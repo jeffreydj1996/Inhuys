@@ -34,7 +34,7 @@ Op een lichte eiken vloer of een wollen vloerkleed in zand blijft latte rustig, 
 |---|---|
 | afmetingen | 73 × 215 × 168 cm (h × b × d), met ottoman; zitbreedte 165 cm; armleuninghoogte 66 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 66 cm |
 | gewicht | 110 kg |
 | materiaal_frame | Multiplex en beukenhout |
 | materiaal_bekleding | Stof, 100% polyester; schuimvulling (38 kg/m³) |

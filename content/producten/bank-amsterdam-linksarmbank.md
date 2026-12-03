@@ -34,7 +34,7 @@ Met een [middendeel](/products/bank-amsterdam-middendeel) en de [rechtsarmbank](
 |---|---|
 | afmetingen | 73 × 108 × 102 cm (h × b × d); zitbreedte 57,5 cm; armleuninghoogte 66 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 65 cm |
 | gewicht | 38 kg |
 | materiaal_frame | Multiplex en beukenhout |
 | materiaal_bekleding | Stof, 100% polyester; schuimvulling (38 kg/m³) |

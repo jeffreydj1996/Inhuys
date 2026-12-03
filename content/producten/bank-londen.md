@@ -36,14 +36,14 @@ Zet de Craft salontafel in keramiek met travertijnlook voor de bank: het steenac
 |---|---|
 | afmetingen | 67 × 282 × 106 cm (h × b × d); zitbreedte 218 cm; armleuninghoogte 56 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 84 cm |
 | gewicht | 90 kg (opgave fabrikant) |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | MDF |
 | materiaal_bekleding | Stof |
 | afwerking | Umber |
 | set_inhoud | 1 bank, 3-zits |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | [AANVULLEN] |
+| herkomst | Pole To Pole; gemaakt in China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -149,3 +149,4 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Open: twee schone runs op rij (volgende run na ronde 3 en de filters), `--alles` (176 producten, geschat 60 tot 70 minuten), de eindronde door een verse agent als klant. Afdrukken: `analyse/schermafdrukken/2026-12-03/h-*.png`.
 
 ## I · Productgegevens
+- 3 december 2026, tweede zoekronde batch 1 (bank Amsterdam en Londen, 10 producten): 17 open velden (zitdiepte, materiaal_frame, herkomst), 17 gevonden, 0 niet gevonden; geplaatst via productUpdate op de 10 live_tekst-producten, teruggelezen gelijk, titel en status ongewijzigd. Amsterdam zitdiepte 66 cm bij de twee banken met ottoman (Orderchamp) en 65 cm bij arm- en middendelen (fabrikant), ottoman 102 cm; Londen 84 cm, met ottoman 190 cm, frame MDF, herkomst China. Details: data/tmp/spoor-i/batch-1-uitkomst.json.

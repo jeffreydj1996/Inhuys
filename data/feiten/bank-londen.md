@@ -108,3 +108,15 @@ Bron O = Orderchamp-uitlezing `data/orderchamp/<handle>.json` (30-11-2026); F = 
 ### Bronnen (nieuwe concepten)
 - data/orderchamp/londense-ottomaanse.json, london-linkerarmbank.json, london-middendeel-bank.json, london-rechterarmbank.json · titel, varianten, prijs, voorraad, importtekst met maten en gewicht · geraadpleegd 2026-11-30
 - De acht poletopole.nl-URL's hierboven · productpagina's per SKU · geraadpleegd 2026-11-30
+
+## Tweede zoekronde specificaties (3 december 2026, spoor I, batch 1)
+Opgehaald met `tools/bron_ophalen.py sku` (poletopole.nl, HTTP 200, 3 december 2026) voor de SKU's 871974353295 t/m 871974353301. Dit vervangt de regels "niet gevonden" van 5 november 2026 voor zitdiepte, materiaal frame en herkomst (de pagina's geven die velden nu wel).
+
+| feit | waarde | bron | datum |
+|---|---|---|---|
+| zitdiepte 3-zits umber (…295), 6-zits tan (…298), 6-zits umber (…299) | 84 cm | https://poletopole.nl/en/product/871974353295/london-3-seater-umber/ ; https://poletopole.nl/en/product/871974353298/london-6-seater-sofa-tan/ ; https://poletopole.nl/en/product/871974353299/london-6-seater-sofa-umber/ | 2026-12-03 |
+| zitdiepte met ottoman: 3-zits + ottoman tan/umber (…296, …297), 6-zits + ottoman tan/umber (…300, …301) | 190 cm (inclusief ottoman; totale diepte 212 cm) | https://poletopole.nl/en/product/871974353296/london-3-seater-with-ottoman-sofa-tan/ ; https://poletopole.nl/en/product/871974353297/london-3-seater-with-ottoman-sofa-umber/ ; https://poletopole.nl/en/product/871974353300/london-6-seater-with-ottoman-sofa-tan/ ; https://poletopole.nl/en/product/871974353301/london-6-seater-with-ottoman-sofa-umber/ | 2026-12-03 |
+| materiaal frame, alle zeven uitvoeringen | MDF (materialenlijst: Fabric, MDF; gelijk aan de nieuwe Londen-delen van 30 november 2026) | dezelfde zeven pagina's (…295 t/m …301) op poletopole.nl/en/product/<sku>/ | 2026-12-03 |
+| herkomst, alle zeven uitvoeringen | China (land van herkomst) | dezelfde zeven pagina's | 2026-12-03 |
+
+Opmerking: Orderchamp noemt geen zitdiepte, frame of herkomst voor deze concepten; geen tegenspraak. De fabrikant noemt bij Tan en Umber steeds de stofsamenstelling "100% Polyester".

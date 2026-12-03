@@ -35,9 +35,9 @@ Zet een Craft salontafel in keramiek met travertijnlook naast de ottoman, zodat 
 |---|---|
 | afmetingen | 67 × 392 × 212 cm (h × b × d), inclusief ottoman; armleuninghoogte 56 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 190 cm, inclusief ottoman |
 | gewicht | 165 kg (opgave fabrikant) |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | MDF |
 | materiaal_bekleding | Stof |
 | afwerking | Tan of umber |
 | set_inhoud | 1 bank, 6-zits, met ottoman |

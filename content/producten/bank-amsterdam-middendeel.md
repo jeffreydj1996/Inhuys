@@ -35,7 +35,7 @@ Tussen de [linksarmbank](/products/bank-amsterdam-linksarmbank) en de [rechtsarm
 |---|---|
 | afmetingen | 73 × 95 × 102 cm (h × b × d); zitbreedte 95 cm; geen armleuningen |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 65 cm |
 | gewicht | 34 kg |
 | materiaal_frame | Multiplex en beukenhout |
 | materiaal_bekleding | Stof; latte 100% polyester, witte symbolen 95% polyester en 5% acryl; schuimvulling (38 kg/m³) |

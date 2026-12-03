@@ -35,7 +35,7 @@ Zet de ottoman in latte voor een bank uit dezelfde serie, zoals de [Amsterdam 2,
 |---|---|
 | afmetingen | 42 × 102 × 102 cm (h × b × d); zitbreedte 102 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 102 cm |
 | gewicht | 34 kg |
 | materiaal_frame | Multiplex en beukenhout |
 | materiaal_bekleding | Stof; latte 100% polyester, witte symbolen 95% polyester en 5% acryl; schuimvulling (38 kg/m³) |

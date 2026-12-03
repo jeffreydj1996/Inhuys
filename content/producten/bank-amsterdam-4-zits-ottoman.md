@@ -34,7 +34,7 @@ Op een lichte eiken vloer of een groot wollen vloerkleed in zand oogt deze lange
 |---|---|
 | afmetingen | 73 × 300 × 168 cm (h × b × d), met ottoman; zitbreedte 250 cm; armleuninghoogte 66 cm |
 | zithoogte | 42 cm |
-| zitdiepte | [AANVULLEN] |
+| zitdiepte | 66 cm |
 | gewicht | 144 kg |
 | materiaal_frame | Multiplex en beukenhout |
 | materiaal_bekleding | Stof, 100% polyester; schuimvulling (38 kg/m³) |
