@@ -10,6 +10,10 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 (spoor → spoor · vraag · stand)
 
 ## Stap 0
+- 3 dec · Regel 2h staat in `tools/guard_shopify.py` (57 van 57 tests). Lijsten `stil_publiceren` en `stil_beleid` in `data/ids.json` vult alleen de hoofdsessie.
+- 3 dec · Twee kapotte links in live teksten hersteld (`eetkamerstoel-panda-blauw-van-coco`, `keukenbarkruk-japandi-set-van-2`); op de winkel nagelopen; gids weer van `live_tekst` af. Momentopnames in `data/snapshots/snapshot-2026-12-03-*-linkcorrectie.txt`.
+- 3 dec · Administratie gelijkgetrokken (`data/status.csv`, `plannen/stappen-eigenaar.md`, `plannen/fase-4.md`); `tools/orderchamp_ronde.py` toont nu 29 oude concepten met een artikelnummer dat ook bij een live product hoort.
+- Let op voor A en C: het metaveld `inhuys.hoofdproduct` van `eetkamerstoel-panda-blauw-van-coco` verwijst naar het concept `eetkamerstoel-panda-set-van-2`; toont het thema daar een link, dan is dat een 404. `tools/links_live.py` werkt alleen met een verse varianten-uitlezing (de laatste is van 19 november).
 
 ## A · Structuur, collecties en links
 
