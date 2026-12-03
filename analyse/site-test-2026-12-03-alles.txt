@@ -1,5 +1,5 @@
 SITE-TEST 2026-12-03 · voorvertoning thema 210233098579 · alle productpagina's
-Begin 2026-12-03T20:21:48; meettijd 60.7 minuten in 479 aanvragen; stand: KLAAR
+Begin 2026-12-03T21:49:43; meettijd 60.3 minuten in 479 aanvragen; stand: KLAAR
 Getoetst: 224 pagina's (224 metingen telefoon, 224 desktop), 0 extra interne links gecontroleerd (van 228 gevonden interne links zijn 223 zelf als pagina gemeten), 3 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
 
 soort                    blokkerend     moet nog       bekend     aanvaard
@@ -9,9 +9,9 @@ title-lengte                      0            6            0            0
 stroom-filter                     0            2            0            0
 stroom-koop                       0            1            0            0
 404-link                          0            0            0           30
-console                           0            0          334            0
+console                           0            0          335            0
 --------------------------------------------------------------------------
-totaal                            0          233          334           30
+totaal                            0          233          335           30
 
 Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
 
@@ -42,12 +42,14 @@ MOET NOG (233)
       pagina's (1): /products/cloud-stoel-safiya-terracotta-set-van-2; apparaat: desktop, telefoon
 
 ====================================================================================================
-BEKEND (334)
+BEKEND (335)
 ====================================================================================================
 
-[console] 334 meldingen op 167 pagina's
+[console] 335 meldingen op 167 pagina's
   - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/ (herhaald)
       pagina's (167): /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+  - Failed to load resource: the server responded with a status of 503 () @ https://www.in-huys.nl/.well-known/shopify/monorail/unstable/produce_batch
+      pagina's (1): /products/kom-shanghai-l-rotan; apparaat: desktop; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
 
 ====================================================================================================
 AANVAARD (30)
@@ -56,18 +58,18 @@ AANVAARD (30)
 [404-link] 30 meldingen op 9 pagina's
   - pagina geeft status 404
       pagina's (6): /pages/herroepen, /pages/over-inhuys, /pages/projecten, /pages/showroom, /pages/veelgestelde-vragen ...; apparaat: desktop, telefoon; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
-  - link /policies/refund-policy geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna beleid plaatsen
-  - link /pages/herroepen geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: herroepformulier in Shopify Forms
-  - link /pages/projecten geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: foto's van een project
-  - link /pages/over-inhuys geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: portretfoto, daarna stil publiceren
   - link /pages/showroom geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+  - link /policies/refund-policy geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna beleid plaatsen
+  - link /pages/projecten geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: foto's van een project
   - link /pages/veelgestelde-vragen geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna stil publiceren
+  - link /pages/over-inhuys geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: portretfoto, daarna stil publiceren
+  - link /pages/herroepen geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: herroepformulier in Shopify Forms
 
 ====================================================================================================
 STROMEN OP DE TELEFOON
@@ -145,7 +147,7 @@ GETOETSTE PAGINA'S
   200  /collections/windlichten-en-kaarsenhouders  <- home:menu-mobiel, home:kop
   200  /pages/contact  <- home:menu-mobiel, home:kop
   404  /pages/herroepen  <- home:voet
-  200  /pages/inspiratie  <- home:kop
+  200  /pages/inspiratie  <- home:kop, home:voet
   200  /pages/interieuradvies  <- home:kop, home:voet
   404  /pages/over-inhuys  <- home:kop, home:voet
   404  /pages/projecten  <- home:kop, home:voet

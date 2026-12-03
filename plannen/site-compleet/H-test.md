@@ -141,3 +141,52 @@ Blokkerend: 0 na herhaling, en de eerste doorloop is van 168 naar 14 gegaan (all
 ### Alleen de eigenaar
 Cookiebanner (Instellingen > Klantprivacy), filters Kleur en Materiaal aanzetten in Search & Discovery, homepagetitel in Voorkeuren, de zes aanvaarde 404's (pagina's en beleid publiceren), de twee Safiya-titels als F ze niet zelf mag wijzigen, en het live thema (kaart 1:1 en het nieuwe thema in fase 4).
 
+
+## Vierde run (thema-kopie, alle actieve productpagina's, na ronde 6) · `analyse/site-test-2026-12-03-alles.txt`
+Uitkomst van run 3 bewaard in `analyse/site-test-2026-12-03-run3.txt` en `-run3.json`; de eerste doorloop van deze run (vóór herhaling) staat in `analyse/site-test-2026-12-03-run4-eerste-doorloop.txt`. Gedraaid met `--nieuw --alles --budget 500`, daarna zeven aanroepen `--alles --budget 500`, één keer `--alles --herhaal` en `--alles --verslag`. Meettijd 60,3 minuten, 479 aanvragen (run 3: 60,7 minuten, 479). Logboeken `data/tmp/h/run4-*.log`.
+224 pagina's op telefoon en desktop (dezelfde 224 als in run 3), 3 stromen, 0 niet getoetst.
+| soort | run 3 | run 4 | opmerking |
+|---|---|---|---|
+| blokkerend, eerste doorloop | 14 | 14 | alleen Shop Pay op desktop (`frame-ancestors`, 403 `chrome-error`) op 7 pagina's; buiten ons bereik |
+| blokkerend, na herhaling | 0 (na één herhaling) | 0 (na één herhaling) | |
+| cookiebanner | 224 | 224 | elke pagina; eigenaar |
+| tikdoel, overloop, alt, kaartbeeld, koppen, meta, meta-lengte, contrast | 0 | 0 | blijft schoon |
+| title-lengte | 6 | 6 | homepage "InHuys" en twee Safiya-titels; eigenaar/F |
+| stroom-filter | 2 | 2 | Kleur en Materiaal niet aan; eigenaar |
+| stroom-koop | 1 | 1 | cookiebanner over "In winkelwagen" bij het eerste bezoek; eigenaar |
+| console bekend (monorail) | 334 | 335 | één extra monorail-melding (503) op `kom-shanghai-l-rotan`, desktop |
+| 404 aanvaard | 30 | 30 | gelijk |
+Per melding vergeleken (pagina, apparaat, tekst): geen enkele regel verdwenen, één regel erbij (de monorail-melding). Het script meet dus hetzelfde als in run 3. Wijziging aan `tools/site_test.py`: geen.
+
+### De vier punten van ronde 6 nagelopen (eigen meting `data/tmp/h/oog.py`, uitkomst `data/tmp/h/r4-ronde6.json`)
+1. Sluitkruis filterkolom, `/collections/banken`, 1280 px: het kruis is niet meer zichtbaar (breedte 0), de kop "Filters" staat alleen (`h-r4-filterkolom-1280.png`). Telefoon 390 px: de lade opent (350 px breed, koppen Prijs, Beschikbaarheid, "Toon 23 producten"), het kruis is 44 x 44 op x 290 en y 16, een tik erop sluit de lade (`h-r4-filterlade-390.png`, `h-r4-filterlade-dicht-390.png`). Weg.
+2. Hero-ondertitel, homepage, 1280 px: donkere laag achter de tekst; eigen meting met doorzichtige tekst en de lichtste pixel in het tekstvak: ondertitel 5,01:1, regel erboven 5,92:1, knoppen 6,55:1 en 10,9:1, kop van 60 px 4,16:1 (grens voor grote tekst 3:1, zoals het script hanteert). Telefoon: zwarte tekst onder de foto, 16,5:1 of meer (`h-r4-hero-1280.png`, `h-r4-hero-390.png`). Weg.
+3. Tegelnamen, homepage en `/collections`, 390 en 1280 px: verschil in beginhoogte van de naam per rij 0 px in alle rijen (zes rijen op de telefoon, drie op desktop), ook bij "Fauteuils en loungestoelen" naast "Barkrukken" (`h-r4-tegels-home-390.png`, `h-r4-tegels-hub-390.png`, `h-r4-tegels-home-1280.png`). Weg.
+4. Specificatietabel `bank-amsterdam`, 390 en 1280 px: de regel heet "Merk" met waarde "Pole To Pole"; het woord "Herkomst" staat niet meer op de pagina (`h-r4-spec-390.png`, `h-r4-spec-1280.png`). Weg.
+
+### Tien pagina's met het oog bekeken (niet eerder bekeken)
+`/collections/tafels` (telefoon), `/collections/verlichting` (desktop), `/pages/interieuradvies` (telefoon en desktop), `/pages/inspiratie` (telefoon), `/blogs/trends` (telefoon), artikel `travertijn-in-huis-onderhoud-en-combineren` (telefoon), `/cart` leeg (telefoon), `/search?q=bank` (telefoon), `/products/flitsadvies` (telefoon), `/products/kunstplant-olijfboom` (telefoon en desktop). Bladen `h-r4-<naam>-390-<n>.png` (hele pagina, vier stroken naast elkaar) en `h-r4-<naam>-1280-<n>.png`; de volle stroken op dubbele resolutie staan in `data/tmp/h/r4-vol/`. In de bladen staat de onderbalk één keer midden in de pagina en zijn hartjes op desktopkaarten zichtbaar: dat komt van de opname van de hele pagina, niet van het thema (nagekeken met `h-r4-verlichting-kaarten-1280.png`).
+In orde: collectie tafels en verlichting (kop, tekst, raster op één lijn, rijen 30 px uit elkaar), inspiratie, blogoverzicht, artikel, lege winkelwagen, 404's ongewijzigd. Nieuw of blijvend, zelf te herstellen:
+1. `/pages/interieuradvies`, 1280 px: de hero (`image-with-text-2`, 720 px hoog) bevat de hele paginatekst (1.266 px inhoud), dus 546 px wordt afgekapt; de tekst loopt over de gezichten op de foto, de koppen "Flitsadvies · gratis" en "3D-interieurontwerp compleet · prijs op aanvraag" staan donker op een donkere foto en zijn niet te lezen, en de laatste zichtbare zin breekt af onder de rand. Dezelfde tekst staat daarna nog een keer in het beige blok (`rich-text` met `{{ page.content }}`): zeven alinea's dubbel. Op 390 px wordt niets afgekapt, maar de tekst staat ook daar twee keer (y 140 tot 1720 en y 3357 tot 4782). Afdrukken `h-r4-interieuradvies-hero-1280.png`, `h-r4-interieuradvies-1280-1.png`, `-1280-2.png`, `h-r4-interieuradvies-390-1.png`. Spoor C (sjabloon `page.interieuradvies.json` in `tools/theme_build.py`), met E voor de keuze welke tekst in de hero hoort. Hoog.
+2. `/search?q=bank`, 390 px: het raster met resultaten heeft geen ruimte tussen de rijen (0 px, in een collectie 30 px); de prijs raakt het beeld van de volgende rij en de artikelen sluiten zonder ruimte aan op de producten (`h-r4-zoeken-rijen-390.png`, `h-r4-zoeken-390-1.png`). Spoor C. Middel.
+3. `/products/kunstplant-olijfboom`, 390 en 1280 px: de maatknoppen tonen "240 Cm", "150 Cm", "180 Cm"; de bron is "240 cm", de hoofdletter komt van `text-transform: capitalize` op `.m-product-option--node__label` (`h-r4-olijfboom-maat-390.png`, `h-r4-olijfboom-1280-1.png`). Geldt voor elke keuzeknop met een eenheid. Spoor C. Middel.
+4. Zelfde product, 390 px: in de vaste koopbalk onderaan staat de keuzelijst afgekapt als "240 cm - €599," (tekst 117 px breed, 102 px ruimte) (`h-r4-olijfboom-plakbalk-390.png`). Geldt voor elk product met meer dan één variant. Spoor C. Middel.
+5. `/products/flitsadvies`, 390 px: de omschrijving is een algemene productsjabloon die niet bij een adviesgesprek past ("Een modern en tijdloos item met een luxe, rustige uitstraling", "Levering: verzonden via een zorgvuldig geselecteerde partner", "de neutrale basis en de hoogwaardige afwerking maken dit een rustige finishing touch"); de pagina heeft geen eigen opbouw (geen advies, geen specificaties) (`h-r4-flitsadvies-390-1.png`). Spoor I of E (tekst onder regel 2a als het product onder `live_tekst` staat, anders eerst de eigenaar). Middel.
+6. Artikelpagina, 390 px: de regel onder de titel is "03-12-2026· Sylvana, InHuys", zonder spatie voor de punt (`h-r4-artikel-datum-390.png`). Spoor C. Laag.
+7. Telefoon, elke pagina: boven de onderbalk steekt rechts een wit afgerond randje uit; dat is de bovenkant van het venster "Gratis Adviesgesprek" (app), de rest ligt achter de balk (`h-r4-filterlade-dicht-390.png`, `h-r4-olijfboom-plakbalk-390.png`). Op desktop staat het venster rechtsonder in een ander lettertype (`h-r4-hero-1280.png`). Stond er in run 2 en 3 ook, toen niet gemeld. Spoor C (venster op de telefoon boven de balk zetten of verbergen) of de eigenaar (app). Laag.
+Opmerkingen zonder oordeel "fout": op de telefoon staat de naam onder een categorietegel even ver van zijn eigen beeld (30 px) als van het beeld eronder (31 px), waardoor de naam tussen twee rijen hangt (`h-r4-tegels-home-390.png`, C, laag); het blogoverzicht heeft de kop "Tags" en het artikel "Woontrends 2025" heeft als enige geen rubriek boven de titel (`h-r4-blog-390-1.png`, E, laag); de specificatieregel heet "Materiaal frame" bij een kunstplant (`h-r4-olijfboom-390-1.png`, I, laag).
+Alleen de eigenaar: het formulier "Startgesprek" onderaan `/pages/interieuradvies` (app) spreekt de bezoeker met u aan ("Weet u nog niet precies waar u aan toe bent?", "Wat is uw budget?") en staat in een ander lettertype (`h-r4-interieuradvies-1280-3.png`); de zwarte knop "Bekijk dit product in jouw kamer" (app) staat ook op Flitsadvies.
+
+### Aanvullende scan (dubbele en afgekapte tekst)
+Omdat punt 1 buiten het bereik van het script valt, zijn 40 pagina's (de 35 zonder product en zonder blogtag, plus `/pages/collecties`, één blogtag en drie producten) op 390 en 1280 px nagelopen op alinea's die twee keer zichtbaar zijn en op tekst die onder een rand met `overflow: hidden` verdwijnt (`data/tmp/h/r4-scan.py`, uitkomst `r4-scan-d.json` en `r4-scan-t.json`). Alleen `/pages/interieuradvies` valt uit; de collectieteksten op de telefoon zijn bewust ingekort met "Lees meer". Het script `tools/site_test.py` meet dit niet; voorstel voor de volgende ronde: deze twee controles opnemen, plus de ruimte tussen rijen en afgekapte keuzelijsten. Niet gewijzigd.
+
+### Oordeel: is deze run schoon?
+Nee. Het script is schoon (0 blokkerend na één herhaling, per melding gelijk aan run 3) en de vier punten van ronde 6 zijn alle vier weg, maar op de tien nieuw bekeken pagina's staan vier duidelijke zichtbare punten die wij zelf kunnen herstellen (adviespagina, zoekraster, "Cm", afgekapte keuzelijst), één inhoudelijk punt (Flitsadvies) en twee lage. Telling schone runs: 0 van 2. Run 5 is niet gestart.
+
+### Wat nog herstel vraagt per spoor
+- C: sjabloon `/pages/interieuradvies` (tekst één keer, niets afgekapt, koppen leesbaar op de foto); ruimte tussen de rijen in het zoekraster op de telefoon; `text-transform` op de keuzeknoppen ("cm"); breedte van de keuzelijst in de vaste koopbalk; spatie voor de punt in de artikelregel; venster "Gratis Adviesgesprek" op de telefoon; afstand van de tegelnaam tot het eigen beeld (laag).
+- I of E: tekst van `flitsadvies`; rubriek bij "Woontrends 2025"; label "Materiaal frame" bij planten.
+- F: de twee Safiya-titels (66 en 67 tekens).
+
+### Alleen de eigenaar
+Cookiebanner, filters Kleur en Materiaal, homepagetitel, de zes aanvaarde 404's, de twee Safiya-titels, Engelse Orderchamp-titels, en nieuw: de teksten van het app-formulier "Startgesprek" (u-vorm) en het app-venster "Gratis Adviesgesprek".
