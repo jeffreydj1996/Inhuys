@@ -340,3 +340,16 @@ body :is(.rte, .m-section__description) a:not([class])::before,
 body :is(.rte, .m-section__description) a:not([class])::after { bottom: 14px; left: 2px; width: calc(100% - 4px); }
 /* Kaart: een kleurkiezer zonder zichtbare rondjes (geen bekende tint) neemt geen ruimte in */
 body .m-product-card .m-product-option:not(:has(.m-product-option--node)) { display: none; }
+
+/* ---------- 19. Ronde 6 (testverslag H, run 3) ---------- */
+/* Filterkolom op desktop: het sluitkruis hoort bij de lade (tot 1279 px). Het thema verbergt het vanaf 1280 px (xl:m:hidden); onze regel voor het tikdoel (display: flex, sectie 17) zette het terug naast de kop. */
+@media (min-width: 1280px) {
+  body .m-sidebar--close { display: none; }
+}
+/* Hero met witte tekst over de foto (vanaf 768 px; op de telefoon staat de tekst donker onder de foto): een rustige donkere laag achter de tekst die naar rechts uitloopt. Wit op de lichtste plek van de foto komt zo boven 4,5:1. */
+@media (min-width: 768px) {
+  body .m-slideshow-section .m-slide:has(.m-slide__content .m\:text-white) .m-slide__overlay::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(90deg, rgba(31, 26, 21, 0.52) 0, rgba(31, 26, 21, 0.52) max(72%, 760px), rgba(31, 26, 21, 0) 100%); }
+}
+/* Tegels (homepage, /collections, /pages/collecties): de naam begint in elke tegel op dezelfde hoogte. De link centreerde de tekst in zijn tikvlak van 44 px, waardoor een naam van één regel 8,5 px lager stond dan de eerste regel van een naam van twee regels. */
+body a.m-collection-card__link { box-sizing: border-box; align-items: flex-start; padding: 8px 0; }

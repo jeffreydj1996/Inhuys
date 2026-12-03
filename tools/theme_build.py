@@ -1164,6 +1164,18 @@ _patch_out("snippets/product-card-option.liquid", [
 log("snippets/product-card-option.liquid", "Ronde 5 (hoofdsessie): een kleurrondje op de productkaart zonder bekende tint (zelfde regels als inhuys-kleurtint) wordt niet getoond (geen leeg rondje); met tint wordt die gebruikt.")
 log("snippets/inhuys-kleurtint.liquid", "Ronde 5 (hoofdsessie): eigen tinten voor namen van materiaal of kleur zonder CSS-naam (Marmer, Travertijn, Naturel, Karamel, Kameel, Taupe, Espresso, Latte, Umber, Oatly, Onyx, Coco, Reddish, Pastelroze, Mink, Multiplex, Wit met symbolen, Zand bouclé), rustige waarden in het palet.")
 
+# ---------------- Spoor C · ronde 6 (3 december 2026, bron: testverslag H run 3) ----------------
+# 4: het metaveld `herkomst` bevat bij 75 producten alleen de merknaam (bijv. "Pole To Pole"). Is de waarde gelijk aan product.vendor (hoofdletterongevoelig, spaties eraf),
+# dan heet de regel "Merk"; bij elke andere waarde ("Indonesië", "Pole To Pole; gemaakt in China") blijft het "Herkomst". De productgegevens blijven ongewijzigd.
+_patch_out("templates/product.json", [
+    ("{%- if v != blank -%}<tr><th>{{ labels[forloop.index0] }}</th>",
+     "{%- if v != blank -%}{%- assign inh_label = labels[forloop.index0] -%}"
+     "{%- if k == 'herkomst' -%}{%- assign inh_hk = v.value | downcase | strip -%}{%- assign inh_merk = product.vendor | downcase | strip -%}"
+     "{%- if inh_hk == inh_merk -%}{%- assign inh_label = 'Merk' -%}{%- endif -%}{%- endif -%}"
+     "<tr><th>{{ inh_label }}</th>", 1)])
+log("templates/product.json", "Ronde 6 (H run 3, punt 4): de specificatieregel 'Herkomst' heet 'Merk' als de waarde van het metaveld inhuys.herkomst precies de merknaam is (gelijk aan product.vendor, hoofdletterongevoelig, spaties eraf); bij 75 producten staat in dat veld alleen het merk (bijv. 'Pole To Pole' op bank-amsterdam). Elke andere waarde ('Indonesië', 'Pole To Pole; gemaakt in China') houdt het label 'Herkomst'. De productgegevens zijn niet gewijzigd.")
+log("assets/inhuys.css", "Ronde 6 (H run 3): (1) het sluitkruis van de filterlade is vanaf 1280 px verborgen (de kolom is daar geen lade; onze regel voor het tikdoel zette het kruis terug naast de kop 'Filters'), in de lade tot 1279 px blijft het 44 x 44; (2) hero met witte tekst over de foto (vanaf 768 px): donkere laag rgba(31, 26, 21, 0.52) achter de tekst die naar rechts uitloopt, wit op de lichtste plek van de foto komt boven 4,5:1; (3) tegels: de naam begint in elke tegel op dezelfde hoogte (de link centreerde een naam van één regel in het tikvlak van 44 px, 8,5 px lager dan de eerste regel van een naam van twee regels).")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
