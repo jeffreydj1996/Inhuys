@@ -1,0 +1,40 @@
+{
+ "_opmerking": "Inline teruggelezen; body met het oog vergeleken met het variabelenbestand.",
+ "stukken": {
+  "gid://shopify/Page/185596346707": {
+   "handle": "werkwijze",
+   "title": "Werkwijze",
+   "isPublished": true,
+   "templateSuffix": null,
+   "updatedAt": "2026-12-03T15:27:30Z"
+  },
+  "gid://shopify/Page/185596477779": {
+   "handle": "veelgestelde-vragen",
+   "title": "Veelgestelde vragen",
+   "isPublished": false,
+   "templateSuffix": null,
+   "updatedAt": "2026-12-03T15:27:40Z"
+  },
+  "gid://shopify/Page/160583745875": {
+   "handle": "interieuradvies",
+   "title": "Interieuradvies",
+   "isPublished": true,
+   "templateSuffix": "interieuradvies",
+   "updatedAt": "2026-12-03T15:27:45Z"
+  },
+  "gid://shopify/Page/160458670419": {
+   "handle": "contact",
+   "title": "Contact",
+   "isPublished": true,
+   "templateSuffix": "contact",
+   "updatedAt": "2026-12-03T15:27:51Z"
+  },
+  "gid://shopify/Page/160578011475": {
+   "handle": "collecties",
+   "title": "Collecties",
+   "isPublished": true,
+   "templateSuffix": "collecties",
+   "updatedAt": "2026-12-03T15:27:59Z"
+  }
+ }
+}

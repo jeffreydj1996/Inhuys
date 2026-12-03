@@ -838,7 +838,7 @@ _m = pj2["sections"]["main"]
 for _bid, _b in _m["blocks"].items():
     _cl = _b.get("settings", {}).get("custom_liquid")
     if _cl:
-        _b["settings"]["custom_liquid"] = _cl.replace('<h3 class="h5">', '<h2 class="h5">').replace(".inhuys-specs h3", ".inhuys-specs h2").replace(".inhuys-advies h3", ".inhuys-advies h2").replace(".inhuys-uitvoeringen h3", ".inhuys-uitvoeringen h2")
+        _b["settings"]["custom_liquid"] = _cl.replace('<h3 class="h5">', '<h2 class="h5">').replace('</h3>', '</h2>').replace(".inhuys-specs h3", ".inhuys-specs h2").replace(".inhuys-advies h3", ".inhuys-advies h2").replace(".inhuys-uitvoeringen h3", ".inhuys-uitvoeringen h2")
 _m["block_order"] = ["badge_ChqgGj", "title", "price", "variant_picker", "uitvoeringen_inhuys", "inventory_status_wbzGXC", "buy_buttons", "short_description_inhuys", "vertrouwen_inhuys", "ai_room_preview_dygHXd", "specificaties_inhuys", "advies_inhuys"]
 dump("templates/product.json", pj2)
 log("templates/product.json", "Ronde 2: korte omschrijving staat nu onder de koopknop (koopknop hoger op de telefoon); kopjes 'Specificaties', 'Advies van InHuys' en 'Andere uitvoeringen' zijn h2 in plaats van h3 (kopreeks h1, h2, h3 zonder sprong).")
