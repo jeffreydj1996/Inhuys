@@ -69,3 +69,11 @@ Lege alt: alle 5 beelden van `keukenbarkruk-japandi-umber-set-van-2`. Wij kunnen
 3. Mag het collectiebeeld van Tafels worden vervangen door een sfeerbeeld met een tafel (voorstel: ja, `eetkamerstoel-art-deco` positie 2) en Maatwerk de eigen schets krijgen?
 4. Mag de lege alt op de 5 beelden van `keukenbarkruk-japandi-umber-set-van-2` worden gevuld als uitzondering op regel 4 (voorstel: ja, alleen waar de alt nu leeg is)?
 5. Mag D het standaarddeelbeeld (1200 x 630, Keizersgracht-foto met merknaam en tagline) maken en jij zet het in Voorkeuren (voorstel: ja)?
+
+## 8 · Artikelbeelden gezet (3 december 2026, besluit eigenaar: Pole To Pole-sfeerbeelden mogen)
+Via `articleUpdate` (alleen `image`), artikelen blijven ongepubliceerd; teruggelezen: beeld en alt staan er, 0 userErrors. Beelden zijn vierkant (1200 of 1024 px); het thema moet bijsnijden naar 3:2.
+- boucle-onderhouden-zo-blijft-je-bank-mooi: `fauteuil-plancha`, positie 1 (`a00e894b-...jpg`). Alt: "Lage loungestoel in grijsbeige stof naast een tafeltje, een staande lamp en een raam met linnen gordijn".
+- eetkamerstoelen-bij-een-ronde-tafel: `eetkamerstoel-art-deco`, positie 2 (`24ef7336-...png`). Alt: "Ronde eettafel met glazen blad en messing voet, met een gestoffeerde stoel ervoor, in een warm interieur".
+- interieur-inrichten-na-een-verbouwing: `eetkamerstoel-oak`, positie 11 (`b981cf46-...png`), afwijking van het voorstel (japandi). Alt: "Eethoek met stucwand, spiegelwand en glazen bouwstenen, een eettafel met bruine stoel en een groene hanglamp".
+- travertijn-in-huis-onderhoud-en-combineren: `eetkamerstoel-japandi`, positie 17 (`37a026ac-...png`), afwijking van het voorstel (oak/ritz). Alt: "Eetkamer met een achterwand van travertijn, een houten kast, een houten eettafel en een crèmekleurige stoel".
+Reden afwijking: bekeken op 800 px blijkt de oak-foto geen steenwand te hebben (stucwand, spiegelwand, glazen bouwstenen) en ritz ook niet; alleen japandi toont echt travertijn. Oak past wel bij een verbouwing (nieuwe vloer, stuc, spiegel). Geen beeld twee keer. Geen tekst of logo; de gerenderde sfeer vraagt om "Foto: leverancier" (vraag 1) in het thema.
