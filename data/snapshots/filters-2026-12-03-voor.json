@@ -1,0 +1,2977 @@
+[
+{
+"id": "gid://shopify/Product/10447092547923",
+"handle": "bank-new-york-4-zits-lounge-coco",
+"status": "ACTIVE",
+"title": "Bank New York · 4-zits met lounge rechts, coco",
+"productType": "Banken",
+"updatedAt": "2026-11-19T19:13:39Z",
+"totalInventory": 11,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447092646227",
+"handle": "fauteuil-cairo",
+"status": "ACTIVE",
+"title": "Cairo loungestoel, royaal en laag",
+"productType": "Fauteuils",
+"updatedAt": "2026-11-19T19:13:37Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447094186323",
+"handle": "schaal-babi",
+"status": "ACTIVE",
+"title": "Babi schaal van aluminium in brons, groot",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:25Z",
+"totalInventory": 24,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447094219091",
+"handle": "vaas-bubble",
+"status": "ACTIVE",
+"title": "Bubble vaas van aluminium in brons",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T03:02:47Z",
+"totalInventory": 17,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447094284627",
+"handle": "vaas-swoop-set-van-6",
+"status": "ACTIVE",
+"title": "Swoop vaas van aluminium in brons (set van 6)",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:55:01Z",
+"totalInventory": 7,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447094317395",
+"handle": "vaas-meduse",
+"status": "ACTIVE",
+"title": "Meduse lage vaas van aluminium in brons",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:54:46Z",
+"totalInventory": 78,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447095398739",
+"handle": "schelpenketting-j63",
+"status": "ACTIVE",
+"title": "J63 schelpenketting",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:26Z",
+"totalInventory": 49,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447095660883",
+"handle": "schelpenketting-j69",
+"status": "ACTIVE",
+"title": "J69 schelpenketting",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:22Z",
+"totalInventory": 35,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447095759187",
+"handle": "schelpenketting-j47",
+"status": "ACTIVE",
+"title": "J47 schelpenketting op standaard",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:25Z",
+"totalInventory": 61,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447096316243",
+"handle": "cloud-kitchen-barstoel-creme",
+"status": "ACTIVE",
+"title": "Cloud keukenbarkruk in crème, met rugleuning",
+"productType": "Barkrukken",
+"updatedAt": "2026-12-03T12:27:29Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 14
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447096447315",
+"handle": "cloud-barstoel-creme",
+"status": "ACTIVE",
+"title": "Cloud barkruk · crème, met rugleuning",
+"productType": "Barkrukken",
+"updatedAt": "2026-12-03T12:28:01Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 14
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447096840531",
+"handle": "eettafel-urban-chique",
+"status": "ACTIVE",
+"title": "Urban Chique eettafel met keramisch blad in marmerlook",
+"productType": "Tafels",
+"updatedAt": "2026-12-02T03:04:36Z",
+"totalInventory": 32,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447097037139",
+"handle": "eettafel-ellipse",
+"status": "ACTIVE",
+"title": "Ellipse ovale eettafel met keramisch blad in marmerlook",
+"productType": "Tafels",
+"updatedAt": "2026-11-24T02:53:42Z",
+"totalInventory": 30,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447097102675",
+"handle": "salontafel-craft",
+"status": "ACTIVE",
+"title": "Craft salontafel in keramiek met travertijnlook, maat S en L",
+"productType": "Tafels",
+"updatedAt": "2026-12-03T01:47:56Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447097463123",
+"handle": "lantaarn-raffles",
+"status": "ACTIVE",
+"title": "Raffles lantaarn van rotan, maat S en L",
+"productType": "Windlichten",
+"updatedAt": "2026-12-03T15:20:50Z",
+"totalInventory": 28,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447097725267",
+"handle": "schelpentoren-pearl",
+"status": "ACTIVE",
+"title": "Pearl schelpentoren L",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T15:12:57Z",
+"totalInventory": 385,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447098184019",
+"handle": "lantaarn-peninsula",
+"status": "ACTIVE",
+"title": "Peninsula lantaarn in naturel",
+"productType": "Windlichten",
+"updatedAt": "2026-12-03T12:28:12Z",
+"totalInventory": 49,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447098216787",
+"handle": "schelpenketting-j65",
+"status": "ACTIVE",
+"title": "J65 kleine schelpenketting",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:55:06Z",
+"totalInventory": 199,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447098282323",
+"handle": "schelpenketting-j66",
+"status": "ACTIVE",
+"title": "J66 kleine schelpenketting in grijs",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:46Z",
+"totalInventory": 229,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447098413395",
+"handle": "boogstoelcreme-set-van-2",
+"status": "ACTIVE",
+"title": "Boog eetkamerstoel in crème of karamel, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-01T23:43:34Z",
+"totalInventory": 17,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 14
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180322521427",
+"handle": "vaas-mars",
+"status": "ACTIVE",
+"title": "Mars vaas van beige glas",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T14:09:44Z",
+"totalInventory": 120,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180322554195",
+"handle": "vaas-kristal",
+"status": "ACTIVE",
+"title": "Vaas Kristal van wit glas in drie maten",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T15:20:44Z",
+"totalInventory": 171,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180323111251",
+"handle": "schaal-sheru",
+"status": "ACTIVE",
+"title": "Sheru keramieken schaal in beige",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T03:19:36Z",
+"totalInventory": 47,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180323275091",
+"handle": "schaal-sharu",
+"status": "ACTIVE",
+"title": "Sharu keramische schaal",
+"productType": "Decoratie",
+"updatedAt": "2026-12-02T02:41:06Z",
+"totalInventory": 11,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180324454739",
+"handle": "fauteuil-plancha",
+"status": "ACTIVE",
+"title": "Plancha fauteuil zonder frame in beige",
+"productType": "Fauteuils",
+"updatedAt": "2026-12-03T03:04:49Z",
+"totalInventory": 81,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 7
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180324487507",
+"handle": "bistrotafel-rond",
+"status": "ACTIVE",
+"title": "Ronde bistrotafel op eethoogte met keramisch blad",
+"productType": "Tafels",
+"updatedAt": "2026-12-01T01:23:05Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180324553043",
+"handle": "kunstplant-olijfboom",
+"status": "ACTIVE",
+"title": "Olijfboom kunstplant in 150, 180 en 240 cm",
+"productType": "Kunstplanten",
+"updatedAt": "2026-12-03T12:28:17Z",
+"totalInventory": 95,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 16
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180324585811",
+"handle": "tafellamp-tierra-gloed",
+"status": "ACTIVE",
+"title": "Tierra Gloed tafellamp met keramische voet en stoffen kap",
+"productType": "Verlichting",
+"updatedAt": "2026-12-03T12:28:21Z",
+"totalInventory": 108,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 15
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180324749651",
+"handle": "kaarsenhouder-tame",
+"status": "ACTIVE",
+"title": "Tame kaarsenhouder van keramiek in wit",
+"productType": "Windlichten",
+"updatedAt": "2026-12-03T12:28:24Z",
+"totalInventory": 64,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180325962067",
+"handle": "bistrotafel-vierkant",
+"status": "ACTIVE",
+"title": "Vierkante bistrotafel op eethoogte met keramisch blad",
+"productType": "Tafels",
+"updatedAt": "2026-12-02T02:41:02Z",
+"totalInventory": 89,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180325994835",
+"handle": "bistrotafel-rond-keuken",
+"status": "ACTIVE",
+"title": "Bistrotafel rond · keukenhoogte",
+"productType": "Tafels",
+"updatedAt": "2026-11-30T21:29:17Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180326060371",
+"handle": "bistrotafel-rond-bar",
+"status": "ACTIVE",
+"title": "Bistrotafel rond · barhoogte",
+"productType": "Tafels",
+"updatedAt": "2026-11-30T21:29:19Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180326093139",
+"handle": "kunstplant-uiengras-pampas",
+"status": "ACTIVE",
+"title": "Kunstplant uiengras met pampaspluimen in beige",
+"productType": "Kunstplanten",
+"updatedAt": "2026-12-03T12:28:27Z",
+"totalInventory": 24,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180326125907",
+"handle": "kunstplant-bananenboom",
+"status": "ACTIVE",
+"title": "Bananenboom kunstplant in 120, 180 en 240 cm",
+"productType": "Kunstplanten",
+"updatedAt": "2026-12-03T12:28:30Z",
+"totalInventory": 96,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 11
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180326158675",
+"handle": "bistrotafel-vierkant-keuken",
+"status": "ACTIVE",
+"title": "Bistrotafel vierkant · keukenhoogte",
+"productType": "Tafels",
+"updatedAt": "2026-12-01T01:23:15Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180326191443",
+"handle": "vaas-sen",
+"status": "ACTIVE",
+"title": "Keramische vaas Sen in beige met organische vorm",
+"productType": "Vazen",
+"updatedAt": "2026-12-02T02:43:01Z",
+"totalInventory": 10,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180327403859",
+"handle": "kussen-sunset",
+"status": "ACTIVE",
+"title": "Kussen Sunset in wit katoen, 60x40",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:25Z",
+"totalInventory": 26,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180327534931",
+"handle": "wanddecoratie-keramiek-ster",
+"status": "ACTIVE",
+"title": "Wanddecoratie keramiek ster in bruin en brons",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:46Z",
+"totalInventory": 11,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180327666003",
+"handle": "beeld-mosaic-body",
+"status": "ACTIVE",
+"title": "Mosaic Body glasmozaïek beeld",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:53:52Z",
+"totalInventory": 7,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180327862611",
+"handle": "bank-amsterdam-2-5-zits",
+"status": "ACTIVE",
+"title": "Bank Amsterdam · 2,5-zits",
+"productType": "Banken",
+"updatedAt": "2026-11-30T21:29:34Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180328517971",
+"handle": "bank-zeegras-klein",
+"status": "ACTIVE",
+"title": "Bank Zeegras klein, 120 cm",
+"productType": "Banken",
+"updatedAt": "2026-12-02T02:45:40Z",
+"totalInventory": 4,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180328583507",
+"handle": "vaas-rome",
+"status": "ACTIVE",
+"title": "Vaas Rome van keramiek in wit, 58 cm",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:54:25Z",
+"totalInventory": 8,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180328616275",
+"handle": "deurgreep-octopus-set-van-2",
+"status": "ACTIVE",
+"title": "Deurgreep Octopus messing, set van 2",
+"productType": "Decoratie",
+"updatedAt": "2026-12-02T02:45:06Z",
+"totalInventory": 6,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180328649043",
+"handle": "bureau-urban-chique",
+"status": "ACTIVE",
+"title": "Bureau Urban Chique in keramiek marmerlook en walnoot",
+"productType": "Tafels",
+"updatedAt": "2026-12-03T02:54:16Z",
+"totalInventory": 3,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180329304403",
+"handle": "plaid-dune-linnen",
+"status": "ACTIVE",
+"title": "Dune plaid van linnen in beige, 145 × 200 cm",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:15Z",
+"totalInventory": 35,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180329337171",
+"handle": "eettafel-dubrovnik-travertijn",
+"status": "ACTIVE",
+"title": "Eettafel Dubrovnik, keramiek in travertijnlook",
+"productType": "Tafels",
+"updatedAt": "2026-12-01T03:52:58Z",
+"totalInventory": 19,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180329566547",
+"handle": "schelpentoren-standaard-wit",
+"status": "ACTIVE",
+"title": "Schelpentoren op standaard · wit",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:55:15Z",
+"totalInventory": 19,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180330156371",
+"handle": "schelpenketting-j89",
+"status": "ACTIVE",
+"title": "J89 schelpenketting in beige",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:15Z",
+"totalInventory": 163,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180330189139",
+"handle": "eettafel-scandi-microcement",
+"status": "ACTIVE",
+"title": "Scandi eettafel in naturel microcement",
+"productType": "Tafels",
+"updatedAt": "2026-12-02T03:04:30Z",
+"totalInventory": 6,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180331073875",
+"handle": "schelpenketting-j81",
+"status": "ACTIVE",
+"title": "J81 schelpenketting op standaard",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:55:15Z",
+"totalInventory": 35,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180331401555",
+"handle": "kom-shanghai-l-rotan",
+"status": "ACTIVE",
+"title": "Kom Shanghai L, rotan schaal van 45 cm",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T03:02:46Z",
+"totalInventory": 38,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180331467091",
+"handle": "wanddecoratie-hooi-j29",
+"status": "ACTIVE",
+"title": "Hooi wanddecoratie J29 van stro en metaal",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:47Z",
+"totalInventory": 24,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180331565395",
+"handle": "tafellamp-sahara-loom",
+"status": "ACTIVE",
+"title": "Sahara Loom lamp met geweven kap en keramische voet",
+"productType": "Verlichting",
+"updatedAt": "2026-12-03T12:28:33Z",
+"totalInventory": 130,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 14
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180332712275",
+"handle": "lampvoet-keramiek-wit-zand",
+"status": "ACTIVE",
+"title": "Keramische lampvoet in zandwit",
+"productType": "Verlichting",
+"updatedAt": "2026-12-03T12:28:38Z",
+"totalInventory": 155,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180337529171",
+"handle": "wanddecoratie-keramiek-dots",
+"status": "ACTIVE",
+"title": "Dots wanddecoratie van keramiek",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:55:15Z",
+"totalInventory": 21,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180337561939",
+"handle": "salontafel-scandi-microcement",
+"status": "ACTIVE",
+"title": "Scandi salontafel in beige microcement",
+"productType": "Tafels",
+"updatedAt": "2026-12-02T03:05:05Z",
+"totalInventory": 30,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180337594707",
+"handle": "vaas-santorini",
+"status": "ACTIVE",
+"title": "Santorini vaas van keramiek in wit",
+"productType": "Vazen",
+"updatedAt": "2026-12-02T02:43:45Z",
+"totalInventory": 9,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180337627475",
+"handle": "kussen-stuco-roze",
+"status": "ACTIVE",
+"title": "Stuco sierkussen in roze",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:55:15Z",
+"totalInventory": 71,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180337660243",
+"handle": "schelpentoren-standaard-roze",
+"status": "ACTIVE",
+"title": "Schelpentoren op standaard · roze",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:46Z",
+"totalInventory": 16,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180338643283",
+"handle": "parasol-amalfi-wit",
+"status": "ACTIVE",
+"title": "Amalfi parasol in wit",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:53:56Z",
+"totalInventory": 327,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 7
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180338676051",
+"handle": "beeld-wild-zwijn-messing",
+"status": "ACTIVE",
+"title": "Wild zwijn beeld van messing",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:55:01Z",
+"totalInventory": 8,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180338708819",
+"handle": "decoratie-opiumpijp-messing",
+"status": "ACTIVE",
+"title": "Opiumpijp van messing op standaard",
+"productType": "Decoratie",
+"updatedAt": "2026-12-02T02:48:51Z",
+"totalInventory": 1,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180338741587",
+"handle": "vaas-pulpo",
+"status": "ACTIVE",
+"title": "Pulpo keramische vaas met octopus in blauw",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:53:56Z",
+"totalInventory": 53,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180338774355",
+"handle": "vaas-vuasu-b",
+"status": "ACTIVE",
+"title": "Vaas Vuasu B van beige keramiek",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:54:16Z",
+"totalInventory": 40,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180339822931",
+"handle": "bank-new-york-middendeel",
+"status": "ACTIVE",
+"title": "New York bank · middendeel",
+"productType": "Banken",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 300,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180339921235",
+"handle": "bank-londen-ottomaan",
+"status": "ACTIVE",
+"title": "Londen · ottomaan",
+"productType": "Banken",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180339954003",
+"handle": "bank-londen-linkerarmdeel",
+"status": "ACTIVE",
+"title": "Londen · linkerarmdeel",
+"productType": "Banken",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180339986771",
+"handle": "bank-new-york-linkerarm",
+"status": "ACTIVE",
+"title": "New York bank · linkerarm",
+"productType": "Banken",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180340052307",
+"handle": "bank-amsterdam-linksarmbank",
+"status": "ACTIVE",
+"title": "Bank Amsterdam · linksarmbank",
+"productType": "Banken",
+"updatedAt": "2026-11-30T21:31:28Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180341068115",
+"handle": "lamp-lume-ridge",
+"status": "ACTIVE",
+"title": "Lume Ridge keramische lamp met geribbelde voet",
+"productType": "Verlichting",
+"updatedAt": "2026-12-03T12:28:43Z",
+"totalInventory": 107,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 15
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180341100883",
+"handle": "eetkamerstoel-oak",
+"status": "ACTIVE",
+"title": "Oak eetkamerstoel met pocketvering",
+"productType": "Stoelen",
+"updatedAt": "2026-11-30T21:31:40Z",
+"totalInventory": 464,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 16
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180341133651",
+"handle": "eetkamerstoel-ritz-met-armleuningen",
+"status": "ACTIVE",
+"title": "Ritz eetkamerstoel · met armleuningen",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 387,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 15
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180341199187",
+"handle": "eettafel-japandi-laag",
+"status": "ACTIVE",
+"title": "Japandi lage eettafel in microcement en walnoot",
+"productType": "Tafels",
+"updatedAt": "2026-11-30T21:31:40Z",
+"totalInventory": 20,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180341297491",
+"handle": "vaas-athens",
+"status": "ACTIVE",
+"title": "Athens vaas van keramiek in blauw",
+"productType": "Vazen",
+"updatedAt": "2026-12-02T03:04:41Z",
+"totalInventory": 13,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180342116691",
+"handle": "beeld-hond-messing-xl",
+"status": "ACTIVE",
+"title": "Brass Dog XL hondenbeeld van messing",
+"productType": "Decoratie",
+"updatedAt": "2026-12-02T02:45:58Z",
+"totalInventory": 1,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180342149459",
+"handle": "vaas-trotol-wit",
+"status": "ACTIVE",
+"title": "Witte keramische vaas Trotol",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T12:28:45Z",
+"totalInventory": 80,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180342280531",
+"handle": "vloerbeschermer-stoelpoot-zwart",
+"status": "ACTIVE",
+"title": "Vloerbeschermer stoelpoot zwart, 14-21 mm",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:15Z",
+"totalInventory": 925,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 1
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180342313299",
+"handle": "bank-amsterdam-ottoman",
+"status": "ACTIVE",
+"title": "Bank Amsterdam · ottoman",
+"productType": "Banken",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180343099731",
+"handle": "vaas-sagres",
+"status": "ACTIVE",
+"title": "Sagres vaas van wit keramiek",
+"productType": "Vazen",
+"updatedAt": "2026-12-02T03:04:41Z",
+"totalInventory": 82,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180343263571",
+"handle": "schelpenketting-j71",
+"status": "ACTIVE",
+"title": "J71 schelpenketting met veer",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:55:02Z",
+"totalInventory": 31,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180343296339",
+"handle": "pot-lobi-keramiek-wit",
+"status": "ACTIVE",
+"title": "Pot Lobi van keramiek in wit",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:54:46Z",
+"totalInventory": 126,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180344574291",
+"handle": "bijzettafel-urban-chique",
+"status": "ACTIVE",
+"title": "Urban Chique bijzettafel in keramisch marmerlook en walnoot",
+"productType": "Tafels",
+"updatedAt": "2026-12-02T03:04:36Z",
+"totalInventory": 9,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180344607059",
+"handle": "vaas-jelly",
+"status": "ACTIVE",
+"title": "Vaas Jelly van aluminium in brons",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:54:25Z",
+"totalInventory": 154,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180344639827",
+"handle": "eetkamerstoel-panda-blauw-van-coco",
+"status": "ACTIVE",
+"title": "Panda eetkamerstoel · Blauw van Coco",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T11:32:18Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180344672595",
+"handle": "bank-new-york-rechter-lounge",
+"status": "ACTIVE",
+"title": "New York bank · rechter lounge",
+"productType": "Banken",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180344738131",
+"handle": "schelpenketting-j78",
+"status": "ACTIVE",
+"title": "Schelpenketting J78 op standaard in grijs",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:42Z",
+"totalInventory": 98,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180344770899",
+"handle": "bank-amsterdam-2-5-zits-ottoman",
+"status": "ACTIVE",
+"title": "Bank Amsterdam · 2,5-zits met ottoman",
+"productType": "Banken",
+"updatedAt": "2026-11-30T21:32:18Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180344803667",
+"handle": "vaas-anyar",
+"status": "ACTIVE",
+"title": "Anyar witte keramische vaas, handgemaakt",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T02:55:15Z",
+"totalInventory": 68,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180346048851",
+"handle": "hanglamp-bamboe-natural",
+"status": "ACTIVE",
+"title": "Natural Bamboo hanglamp van handgeweven bamboe",
+"productType": "Verlichting",
+"updatedAt": "2026-12-03T12:28:46Z",
+"totalInventory": 13,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180346081619",
+"handle": "bank-londen-middendeel",
+"status": "ACTIVE",
+"title": "Londen · middendeel",
+"productType": "Banken",
+"updatedAt": "2026-12-02T18:59:53Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180346114387",
+"handle": "bank-amsterdam-4-zits-ottoman",
+"status": "ACTIVE",
+"title": "Bank Amsterdam · 4-zits met ottoman",
+"productType": "Banken",
+"updatedAt": "2026-11-30T21:32:36Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180346147155",
+"handle": "bank-amsterdam-rechtsarmbank",
+"status": "ACTIVE",
+"title": "Bank Amsterdam · rechtsarmbank",
+"productType": "Banken",
+"updatedAt": "2026-11-30T21:32:36Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 1
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180346179923",
+"handle": "bank-londen-rechterarmdeel",
+"status": "ACTIVE",
+"title": "Londen · rechterarmdeel",
+"productType": "Banken",
+"updatedAt": "2026-12-02T19:00:23Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11031555244371",
+"handle": "eetkamerstoel-fuji",
+"status": "ACTIVE",
+"title": "Fuji eetkamerstoel met armleuningen",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T14:53:23Z",
+"totalInventory": 91,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 25
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180321898835",
+"handle": "kaarsenhouder-pebble",
+"status": "ACTIVE",
+"title": "Pebble kaarsenhouder van aluminium",
+"productType": "Windlichten",
+"updatedAt": "2026-12-03T15:20:34Z",
+"totalInventory": 368,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180321931603",
+"handle": "decoratieve-veer-hay-plume",
+"status": "ACTIVE",
+"title": "Hay Plume decoratieve veer van bamboe",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:22:22Z",
+"totalInventory": 149,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180321964371",
+"handle": "kandelaar-lumiere",
+"status": "ACTIVE",
+"title": "Kandelaar Lumiére van aluminium in brons, maat S en L",
+"productType": "Windlichten",
+"updatedAt": "2026-12-03T15:07:41Z",
+"totalInventory": 46,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180322128211",
+"handle": "wandhaak-messing",
+"status": "ACTIVE",
+"title": "Wandhaak van messing in twee vormen",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T15:12:58Z",
+"totalInventory": 45,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180322423123",
+"handle": "kaarsenhouder-cairn",
+"status": "ACTIVE",
+"title": "Cairn kaarsenhouder van aluminium",
+"productType": "Windlichten",
+"updatedAt": "2026-12-03T12:28:52Z",
+"totalInventory": 40,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099003219",
+"handle": "eetkamerstoel-egg-set-van-2",
+"status": "ACTIVE",
+"title": "Egg eetkamerstoel in goud of mink, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T23:57:52Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 13
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099068755",
+"handle": "luna-stoelcreme-set-van-2",
+"status": "ACTIVE",
+"title": "Luna eetkamerstoel · crème of goud, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T01:47:56Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 19
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099134291",
+"handle": "octo-ketting-black-tiger",
+"status": "ACTIVE",
+"title": "Octo-ketting Black Tiger L",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T03:03:53Z",
+"totalInventory": 117,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099167059",
+"handle": "luna-chair-mink-set-van-2",
+"status": "ACTIVE",
+"title": "Luna Chair Mink (set van 2)",
+"productType": "Stoelen",
+"updatedAt": "2026-09-23T08:58:30Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099265363",
+"handle": "octo-ketting-zwart-wit-s",
+"status": "ACTIVE",
+"title": "Octo-ketting zwart-wit S",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T03:03:56Z",
+"totalInventory": 12,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099330899",
+"handle": "eetkamerstoel-edo-reddish-set-van-2",
+"status": "ACTIVE",
+"title": "EDO eetkamerstoel met armleuningen, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T23:54:35Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 14
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099363667",
+"handle": "barkruk-japandi-tan-set-van-2",
+"status": "ACTIVE",
+"title": "Japandi barkruk · tan, oatly, umber en okura",
+"productType": "Barkrukken",
+"updatedAt": "2026-12-03T15:21:09Z",
+"totalInventory": 400,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 21
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099560275",
+"handle": "eetkamerstoel-mera-set-van-2",
+"status": "ACTIVE",
+"title": "Mera eetkamerstoel in mink, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-28T02:25:15Z",
+"totalInventory": 111,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099625811",
+"handle": "keukenbarkruk-japandi-set-van-2",
+"status": "ACTIVE",
+"title": "Japandi keukenbarkruk in okura, set van 2",
+"productType": "Barkrukken",
+"updatedAt": "2026-12-03T12:28:56Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099887955",
+"handle": "eetkamerstoel-mera-karamel-set-van-2",
+"status": "ACTIVE",
+"title": "Mera eetkamerstoel · karamel of crème, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-29T23:18:06Z",
+"totalInventory": 322,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 10
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447099920723",
+"handle": "eetkamerstoel-nox-umber-set-van-2",
+"status": "ACTIVE",
+"title": "Nox eetkamerstoel · umber of tan, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T23:22:53Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 10
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447100019027",
+"handle": "ronde-eettafel-urban-chique",
+"status": "ACTIVE",
+"title": "Urban Chique ronde eettafel van 120 cm in marmerlook",
+"productType": "Tafels",
+"updatedAt": "2026-12-02T03:04:36Z",
+"totalInventory": 3,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447101985107",
+"handle": "bank-londen-6-zits-ottoman",
+"status": "ACTIVE",
+"title": "Bank Londen · 6-zits met ottoman",
+"productType": "Banken",
+"updatedAt": "2026-11-23T11:39:24Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447102017875",
+"handle": "bank-londen-6-zits-tan",
+"status": "ACTIVE",
+"title": "Bank Londen · 6-zits, tan of umber",
+"productType": "Banken",
+"updatedAt": "2026-11-23T11:28:55Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447102837075",
+"handle": "schelpenketting-h1",
+"status": "ACTIVE",
+"title": "H1 kleine schelpenketting · maat M",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T15:06:55Z",
+"totalInventory": 38,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 9
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447103000915",
+"handle": "schelpenketting-j37",
+"status": "ACTIVE",
+"title": "J37 kleine schelpenketting in wit",
+"productType": "Decoratie",
+"updatedAt": "2026-11-19T19:12:23Z",
+"totalInventory": 19,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10490276741459",
+"handle": "zwembad",
+"status": "ACTIVE",
+"title": "Zwembad van Jupiduu met stevige dropstitch-wand",
+"productType": "Kinderkamer",
+"updatedAt": "2026-12-01T09:35:48Z",
+"totalInventory": 300,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180332777811",
+"handle": "lampvoet-luz",
+"status": "ACTIVE",
+"title": "Luz keramische lampvoet in wit",
+"productType": "Verlichting",
+"updatedAt": "2026-12-03T12:28:58Z",
+"totalInventory": 98,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180332876115",
+"handle": "vaas-kiko",
+"status": "ACTIVE",
+"title": "Kiko vaas van keramiek in beige",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T03:19:56Z",
+"totalInventory": 33,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180332908883",
+"handle": "hanglamp-raffia-resort",
+"status": "ACTIVE",
+"title": "Hanglamp Raffia Resort",
+"productType": "Verlichting",
+"updatedAt": "2026-12-03T12:29:03Z",
+"totalInventory": 14,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180332941651",
+"handle": "eetkamerstoel-art-deco",
+"status": "ACTIVE",
+"title": "Art Deco eetkamerstoel met armleuningen",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T19:00:23Z",
+"totalInventory": 768,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 31
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180332974419",
+"handle": "kunstplant-reizigerspalm",
+"status": "ACTIVE",
+"title": "Reizigerspalm kunstplant in 90, 150 en 180 cm",
+"productType": "Kunstplanten",
+"updatedAt": "2026-12-03T12:29:06Z",
+"totalInventory": 171,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 10
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180334088531",
+"handle": "bank-amsterdam-middendeel",
+"status": "ACTIVE",
+"title": "Bank Amsterdam · middendeel",
+"productType": "Banken",
+"updatedAt": "2026-12-02T19:00:23Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180334186835",
+"handle": "eettafel-danish",
+"status": "ACTIVE",
+"title": "Danish keramische eettafel op walnootfineer",
+"productType": "Tafels",
+"updatedAt": "2026-12-03T02:53:56Z",
+"totalInventory": 42,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180334219603",
+"handle": "vaas-sorano",
+"status": "ACTIVE",
+"title": "Sorano vaas van keramiek in twee maten",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T03:19:56Z",
+"totalInventory": 35,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180334252371",
+"handle": "eetkamerstoel-ritz",
+"status": "ACTIVE",
+"title": "Ritz eetkamerstoel, rondom gestoffeerd",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T19:00:23Z",
+"totalInventory": 731,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 16
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180334317907",
+"handle": "vaas-hana",
+"status": "ACTIVE",
+"title": "Hana keramische vaas in bruin, drie maten",
+"productType": "Vazen",
+"updatedAt": "2026-12-03T03:19:31Z",
+"totalInventory": 44,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 12
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180334350675",
+"handle": "wanddecoratie-fatima-hand-xl",
+"status": "ACTIVE",
+"title": "Wanddecoratie Fatima-hand XL van messing",
+"productType": "Decoratie",
+"updatedAt": "2026-12-02T02:44:19Z",
+"totalInventory": 8,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180335595859",
+"handle": "bistrotafel-vierkant-bar",
+"status": "ACTIVE",
+"title": "Bistrotafel vierkant · barhoogte",
+"productType": "Tafels",
+"updatedAt": "2026-11-30T21:30:49Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180335628627",
+"handle": "fauteuil-japandi",
+"status": "ACTIVE",
+"title": "Japandi fauteuil met lage rug",
+"productType": "Fauteuils",
+"updatedAt": "2026-12-03T03:19:57Z",
+"totalInventory": 422,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 20
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180335661395",
+"handle": "kaarsenhouder-kawdera",
+"status": "ACTIVE",
+"title": "Kawdera kaarsenhouder van keramiek, maat S en L",
+"productType": "Windlichten",
+"updatedAt": "2026-12-03T12:29:08Z",
+"totalInventory": 12,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180335694163",
+"handle": "draaistoel-atlas",
+"status": "ACTIVE",
+"title": "Draaistoel Atlas met pocketveren in vier kleuren",
+"productType": "Fauteuils",
+"updatedAt": "2026-12-03T12:29:10Z",
+"totalInventory": 400,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 21
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180335759699",
+"handle": "beeld-walvis-messing",
+"status": "ACTIVE",
+"title": "Walvisbeeld van messing op standaard",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T02:54:15Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180337070419",
+"handle": "hooibundel-small",
+"status": "ACTIVE",
+"title": "Hooibundel Small · handgemaakt decoratief hooi in drie kleuren",
+"productType": "Decoratie",
+"updatedAt": "2026-12-03T03:04:42Z",
+"totalInventory": 398,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11180337496403",
+"handle": "pot-bokito-keramiek-zwart",
+"status": "ACTIVE",
+"title": "Pot Bokito van keramiek in zwart",
+"productType": "Vazen",
+"updatedAt": "2026-12-02T02:43:06Z",
+"totalInventory": 10,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447100248403",
+"handle": "scandi-stoel-tan-set-van-2",
+"status": "ACTIVE",
+"title": "Scandi eetkamerstoel in vier kleuren, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T01:47:56Z",
+"totalInventory": 496,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 20
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447100510547",
+"handle": "eetkamerstoel-rock-set-van-2",
+"status": "ACTIVE",
+"title": "Rock eetkamerstoel, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T15:20:50Z",
+"totalInventory": 603,
+"variantsCount": {
+"count": 5
+},
+"mediaCount": {
+"count": 30
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447101395283",
+"handle": "eetkamerstoel-avena-set-van-2",
+"status": "ACTIVE",
+"title": "Avena eetkamerstoel, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T01:02:35Z",
+"totalInventory": 449,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 15
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447101460819",
+"handle": "bank-new-york",
+"status": "ACTIVE",
+"title": "Bank New York, 2,5-zits met lounge rechts in beige of coco",
+"productType": "Banken",
+"updatedAt": "2026-12-02T00:04:50Z",
+"totalInventory": 25,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 9
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447101526355",
+"handle": "bank-new-york-4-zits-lounge-beige",
+"status": "ACTIVE",
+"title": "Bank New York · 4-zits met lounge rechts, beige",
+"productType": "Banken",
+"updatedAt": "2026-11-19T19:13:39Z",
+"totalInventory": 11,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447101624659",
+"handle": "cloud-stoel-safiya-naturel-set-van-2",
+"status": "ACTIVE",
+"title": "Cloud Stoel Safiya Naturel (Set van 2)",
+"productType": "Stoelen",
+"updatedAt": "2026-11-03T15:59:27Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447101755731",
+"handle": "bank-londen-3-zits-ottoman-umber",
+"status": "ACTIVE",
+"title": "Bank Londen · 3-zits met ottoman, umber",
+"productType": "Banken",
+"updatedAt": "2026-11-27T23:45:21Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447101788499",
+"handle": "bank-londen",
+"status": "ACTIVE",
+"title": "Bank Londen, 3-zits in umber",
+"productType": "Banken",
+"updatedAt": "2026-12-03T01:47:52Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447090975059",
+"handle": "eetkamerstoel-rainbow-coco-set-van-2",
+"status": "ACTIVE",
+"title": "Rainbow eetkamerstoel · coco of zandwit, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-24T23:55:48Z",
+"totalInventory": 233,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 14
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447091663187",
+"handle": "eetkamerstoel-fjord-set-van-2",
+"status": "ACTIVE",
+"title": "Fjord eetkamerstoel in taupe, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-19T19:14:00Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447091892563",
+"handle": "eetkamerstoel-wave-set-van-2",
+"status": "ACTIVE",
+"title": "Wave eetkamerstoel in beige, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-19T19:13:58Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 6
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447091958099",
+"handle": "eetkamerstoel-high-five-set-van-2",
+"status": "ACTIVE",
+"title": "High Five eetkamerstoel in beige, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T02:40:46Z",
+"totalInventory": 208,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447092056403",
+"handle": "eetkamerstoel-wing-set-van-2",
+"status": "ACTIVE",
+"title": "Wing eetkamerstoel in parelwit, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-20T07:13:01Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447089566035",
+"handle": "cloud-stoel-creme-set-van-2",
+"status": "ACTIVE",
+"title": "Cloud eetkamerstoel in crème, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T02:22:26Z",
+"totalInventory": 1,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447089598803",
+"handle": "cloud-stoel-karamel-set-van-2",
+"status": "ACTIVE",
+"title": "Cloud eetkamerstoel · karamel, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-20T04:38:35Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447089664339",
+"handle": "cloud-stoel-beige-set-van-2",
+"status": "ACTIVE",
+"title": "Cloud eetkamerstoel · beige, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-11-20T04:38:51Z",
+"totalInventory": 86,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447089697107",
+"handle": "cloud-stoel-safiya-terracotta-set-van-2",
+"status": "ACTIVE",
+"title": "Cloud Stoel Safiya Terracotta (Set van 2)",
+"productType": "Stoelen",
+"updatedAt": "2026-10-26T12:38:44Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447089828179",
+"handle": "whale-stoel-coco-set-van-2",
+"status": "ACTIVE",
+"title": "Whale eetkamerstoel in coco of beige, set van 2",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T01:47:56Z",
+"totalInventory": 11,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 20
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447090057555",
+"handle": "breeze-stoel-beige-set-van-2",
+"status": "ACTIVE",
+"title": "Breeze Stoel Beige (Set van 2)",
+"productType": "Stoelen",
+"updatedAt": "2026-11-23T11:28:58Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 9
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447090090323",
+"handle": "breeze-stoel-latte-set-van-2",
+"status": "ACTIVE",
+"title": "Breeze Stoel Latte (Set van 2)",
+"productType": "Stoelen",
+"updatedAt": "2026-11-03T15:53:01Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447090155859",
+"handle": "breeze-stoel-pistache-set-van-2",
+"status": "ACTIVE",
+"title": "Breeze Stoel Pistache (Set van 2)",
+"productType": "Stoelen",
+"updatedAt": "2026-10-26T12:38:44Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447090254163",
+"handle": "draaistoel-pebble",
+"status": "ACTIVE",
+"title": "Pebble draaistoel, per stuk",
+"productType": "Fauteuils",
+"updatedAt": "2026-12-03T12:29:13Z",
+"totalInventory": 200,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 10
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10447090286931",
+"handle": "draaistoel-storm",
+"status": "ACTIVE",
+"title": "Storm draaistoel in beige, per stuk",
+"productType": "Fauteuils",
+"updatedAt": "2026-12-03T12:29:15Z",
+"totalInventory": 185,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 14
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388933312851",
+"handle": "holzrutsche-binnen",
+"status": "ACTIVE",
+"title": "Houten glijbaan voor binnen",
+"productType": "Kinderkamer",
+"updatedAt": "2026-12-03T00:01:27Z",
+"totalInventory": 1767,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 7
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388933345619",
+"handle": "springplek-binnen",
+"status": "ACTIVE",
+"title": "Jumpspot voor binnen, ronde springplek met katoenen hoes",
+"productType": "Kinderkamer",
+"updatedAt": "2026-12-03T15:22:42Z",
+"totalInventory": 1229,
+"variantsCount": {
+"count": 5
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388933476691",
+"handle": "ballenbak",
+"status": "ACTIVE",
+"title": "Ballenbak met overtrek van katoen",
+"productType": "Kinderkamer",
+"updatedAt": "2026-12-01T00:01:42Z",
+"totalInventory": 400,
+"variantsCount": {
+"count": 5
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935213395",
+"handle": "jumpspot-buiten",
+"status": "ACTIVE",
+"title": "Jumpspot voor buiten, ronde springplek voor het gras",
+"productType": "Kinderkamer",
+"updatedAt": "2026-11-20T04:39:00Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935311699",
+"handle": "glijbaan-white-dolphin",
+"status": "ACTIVE",
+"title": "White Dolphin glijbaan voor buiten",
+"productType": "Kinderkamer",
+"updatedAt": "2026-11-20T04:14:29Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 9
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935377235",
+"handle": "schommel-play-chill",
+"status": "ACTIVE",
+"title": "Play & Chill schommel van katoenen wafelbreisel",
+"productType": "Kinderkamer",
+"updatedAt": "2026-12-03T15:22:42Z",
+"totalInventory": 500,
+"variantsCount": {
+"count": 5
+},
+"mediaCount": {
+"count": 13
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935410003",
+"handle": "hoes-jumpspot-buiten",
+"status": "ACTIVE",
+"title": "Transformeerhoes voor de Jumpspot buiten, voor gebruik binnen",
+"productType": "Kinderkamer",
+"updatedAt": "2026-12-03T00:01:31Z",
+"totalInventory": 300,
+"variantsCount": {
+"count": 3
+},
+"mediaCount": {
+"count": 9
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935442771",
+"handle": "hoes-jumpspot-binnen",
+"status": "ACTIVE",
+"title": "Verwisselbare hoes voor de Jumpspot binnen, van katoen",
+"productType": "Kinderkamer",
+"updatedAt": "2026-12-03T15:22:40Z",
+"totalInventory": 293,
+"variantsCount": {
+"count": 5
+},
+"mediaCount": {
+"count": 9
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935541075",
+"handle": "klimkoepel-climb-jump",
+"status": "ACTIVE",
+"title": "Climb & Jump klim- en springkoepel voor de tuin",
+"productType": "Kinderkamer",
+"updatedAt": "2026-11-20T04:14:11Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935573843",
+"handle": "slide-surf-way",
+"status": "ACTIVE",
+"title": "Slide & Surf Way, glijbaan en surfbaan voor de tuin",
+"productType": "Kinderkamer",
+"updatedAt": "2026-11-20T04:14:13Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 2
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935672147",
+"handle": "artboard",
+"status": "ACTIVE",
+"title": "Artboard tekenbord van multiplex",
+"productType": "Kinderkamer",
+"updatedAt": "2026-11-29T23:17:14Z",
+"totalInventory": 0,
+"variantsCount": {
+"count": 2
+},
+"mediaCount": {
+"count": 8
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935770451",
+"handle": "flip-play-bank",
+"status": "ACTIVE",
+"title": "Flip & Play bank van fijn corduroy",
+"productType": "Kinderkamer",
+"updatedAt": "2026-11-20T04:14:23Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 4
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/10388935803219",
+"handle": "surfboard",
+"status": "ACTIVE",
+"title": "Surfboard van multiplexhout voor de Slide & Surf Way",
+"productType": "Kinderkamer",
+"updatedAt": "2026-11-28T08:47:55Z",
+"totalInventory": 27,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11031554851155",
+"handle": "bank-amsterdam",
+"status": "ACTIVE",
+"title": "Bank Amsterdam, 4-zits in latte",
+"productType": "Banken",
+"updatedAt": "2026-11-23T12:02:57Z",
+"totalInventory": 100,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 3
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11031554949459",
+"handle": "eetkamerstoel-japandi",
+"status": "ACTIVE",
+"title": "Japandi eetkamerstoel in vier kleuren",
+"productType": "Stoelen",
+"updatedAt": "2026-12-02T23:26:05Z",
+"totalInventory": 1276,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 41
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11031555014995",
+"handle": "eetkamerstoel-sake",
+"status": "ACTIVE",
+"title": "Sake eetkamerstoel in tan, umber of oatly",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T01:47:51Z",
+"totalInventory": 535,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 25
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11031555047763",
+"handle": "keukenbarkruk-japandi-umber-set-van-2",
+"status": "ACTIVE",
+"title": "Japandi keukenbarkruk · umber, set van 2",
+"productType": "Barkrukken",
+"updatedAt": "2026-12-03T12:29:24Z",
+"totalInventory": 189,
+"variantsCount": {
+"count": 1
+},
+"mediaCount": {
+"count": 5
+},
+"k": null,
+"m": null
+},
+{
+"id": "gid://shopify/Product/11031555080531",
+"handle": "eetkamerstoel-osaka",
+"status": "ACTIVE",
+"title": "Osaka eetkamerstoel in tan, okura of oatly",
+"productType": "Stoelen",
+"updatedAt": "2026-12-03T14:49:27Z",
+"totalInventory": 576,
+"variantsCount": {
+"count": 4
+},
+"mediaCount": {
+"count": 25
+},
+"k": null,
+"m": null
+}
+]

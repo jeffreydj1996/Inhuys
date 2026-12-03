@@ -37,6 +37,7 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - E → C · Sjabloon `page.herroepen` met Shopify Forms-blok; beeldplek op pagina's zonder beeld; footer-service met links naar retour-, verzend- en voorwaardenbeleid zodra die bestaan · open
 - E → F · FAQPage-markup voor veelgestelde-vragen (vragen als h3), Article-markup, SEO-titel op contact, collecties, interieuradvies, herroepen; redirectregels voor demo-artikel, `woontips-1`, `/blogs/nieuws`, `/blogs/woontips` · open
 - E → hoofdsessie · Opening voor de vier live pagina's; blogbesluit; `tools/md_naar_pagina.py`; vijf gids in `ids.json`; `check_tekst.py` uitzondering voor beleid en "ongeveer" vangen · open
+- G → C · Pop-up inbouwen uit `thema/onderdelen/inhuys-compleet/` (stappen en toetsen in `LEESMIJ.md`): twee snippets (`inhuys-compleet`, `inhuys-compleet-data`) en twee assets (`inhuys-compleet.js`, `.css`); in `layout/theme.liquid` de css in de head en voor `</body>` de data-snippet en het script; in `snippets/cart-drawer.liquid` na `</form>` (regel 66, binnen `#MinimogCartDrawerBody`) `{% render 'inhuys-compleet' %}`, niet in de voet. De tabel wordt bij elke zondagse ronde opnieuw gegenereerd (`python3 -I tools/combinaties.py --ophalen`): de data-snippet dan opnieuw uploaden · open
 
 ## Stap 0
 - 3 dec · Regel 2h staat in `tools/guard_shopify.py` (57 van 57 tests). Lijsten `stil_publiceren` en `stil_beleid` in `data/ids.json` vult alleen de hoofdsessie.
@@ -120,6 +121,10 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Open: uitvoering volgt na keuring; 5 vragen aan de eigenaar onderaan `F-seo.md`.
 
 ## G · Pop-up "Maak het compleet"
+- 3 dec · Tabel af: `data/combinaties.json` (script `tools/combinaties.py`): 175 van 176 actieve producten met minstens twee suggesties (163 met vier), Flitsadvies bewust zonder; 30 producten nagelopen op beeld, regels bijgesteld; verslag, tien voorbeelden en dekking in `plannen/site-compleet/G-popup.md`.
+- 3 dec · Signaal van Minimog gelezen: `product-ajax:added` (document, `detail.product.handle`) na `cart-update`, en `cart:updated` na elke verversing van de lade; de lade wist `#MinimogCartDrawerHeader`, Body en Footer bij elke wijziging, dus het blok staat als snippet in de body (G-popup.md punt 5 met regelnummers).
+- 3 dec · Onderdeel in `thema/onderdelen/inhuys-compleet/` (snippet, data-snippet, js, css, `LEESMIJ.md`); proef met nagebootste lade en echte productgegevens op 390 px: `analyse/schermafdrukken/2026-12-03/g-compleet-proef-390*.png`; 0 verzoeken vóór openen, knoppen 44 px, tekst 14 px, geen overloop, "Afrekenen" in beeld.
+- Open: inbouwen en testen in het thema (C, zie Vragen); tabel verversen na elke zondagse ronde; vraag aan de eigenaar of Flitsadvies als laatste suggestie bij banken en tafels mag; vazen en plaid hebben als eerste beeld soms een detail (D).
 
 ## H · Test en eindoordeel
 
