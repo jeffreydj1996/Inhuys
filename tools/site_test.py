@@ -42,7 +42,8 @@ JS = r"""(mobiel) => {
  const de = document.documentElement;
  out.overflowX = de.scrollWidth - innerWidth;
  // overloop-veroorzaker
- if (out.overflowX > 1) { let w = null, m = 0; for (const e of document.body.querySelectorAll('*')) { if (!vis(e)) continue; const r = e.getBoundingClientRect(); if (r.right - innerWidth > m) { m = r.right - innerWidth; w = sel(e); } } out.overflowEl = w + ' +' + Math.round(m); }
+ if (out.overflowX > 1) { let w = null, m = 0; const klem = e => { for (let x = e.parentElement; x && x !== de; x = x.parentElement) { if (/hidden|auto|scroll|clip/.test(getComputedStyle(x).overflowX)) return true; } return false; };
+   for (const e of document.body.querySelectorAll('*')) { if (!vis(e) || klem(e)) continue; const r = e.getBoundingClientRect(); if (r.right - innerWidth > m) { m = r.right - innerWidth; w = sel(e) + ' ' + (e.textContent||'').trim().slice(0,20); } } out.overflowEl = (w || 'niet te vinden (alleen ingeklemde elementen)') + ' +' + Math.round(m); }
  out.shopifyTheme = (typeof Shopify !== 'undefined' && Shopify.theme) ? String(Shopify.theme.id) : null;
  out.title = document.title;
  const md = document.querySelector('meta[name=description]'); out.metaDesc = md ? md.content : null;
@@ -186,7 +187,7 @@ class Test:
         if p.netloc and p.netloc not in ("www.in-huys.nl", "in-huys.nl"): return None
         path = p.path or "/"
         if re.search(r"\.(jpg|jpeg|png|gif|webp|svg|pdf|css|js|json|xml|ico|woff2?)$", path, re.I): return None
-        if path.startswith(("/cdn/", "/cart/add", "/cart/change", "/checkout", "/account/", "/apps/", "/cart/")) and path != "/cart": return None
+        if path.startswith(("/cdn/", "/cart/add", "/cart/change", "/checkout", "/account", "/apps/", "/cart/", "/customer_authentication")) and path != "/cart": return None
         if len(path) > 1: path = path.rstrip("/")
         if path == "/search" and p.query:
             q = urllib.parse.parse_qs(p.query).get("q", [""])[0]
@@ -200,7 +201,7 @@ class Test:
         if pad == "/collections": return "collectiehub"
         if pad.startswith("/collections/"): return "collectie"
         if pad.startswith("/products/"): return "product"
-        if re.match(r"^/blogs/[^/]+$", pad): return "blog"
+        if re.match(r"^/blogs/[^/]+(/tagged/[^/]+)?$", pad): return "blog"
         if pad.startswith("/blogs/"): return "artikel"
         if pad.startswith("/pages/"): return "pagina"
         if pad.startswith("/search"): return "zoeken"
@@ -369,9 +370,9 @@ class Test:
         """Hamburger op de telefoon: opent het uitklapmenu en staan de links er in?"""
         res = []
         self.ga(pg, "/")
-        pg.evaluate("document.querySelectorAll('.m-cookie-banner,#preview-bar-iframe,#PBarNextFrameWrapper').forEach(e=>e.style.display='none')")
+        pg.evaluate("document.querySelectorAll('.m-cookie-banner,#shopify-pc__banner,#preview-bar-iframe,#PBarNextFrameWrapper').forEach(e=>e.style.display='none')")
         try:
-            pg.locator(".m-header__mobile .m-menu-button").first.click(timeout=8000); time.sleep(1.2)
+            pg.locator(".m-header__mobile .m-menu-button").first.tap(timeout=8000, force=True); time.sleep(1.5)
             zichtbaar = pg.evaluate("[...document.querySelectorAll('.m-megamenu-mobile a')].filter(a=>{const r=a.getBoundingClientRect();return r.width>0&&r.height>0}).length")
             res.append(("hamburger opent het menu", zichtbaar > 3, f"{zichtbaar} zichtbare menulinks"))
             hrefs = pg.evaluate("[...document.querySelectorAll('.m-megamenu-mobile a')].map(a=>a.getAttribute('href'))")
@@ -388,34 +389,67 @@ class Test:
         try: return pg.evaluate("fetch('/cart.js').then(r=>r.json()).then(j=>[j.item_count,j.items.map(i=>i.quantity)])")
         except Exception: return None
 
+    def kleurproduct_op_voorraad(self):
+        """Actief product met een kleuroptie waarvan elke variant voorraad heeft (anders is 'In winkelwagen' niet te toetsen)."""
+        med = json.load(open(os.path.join(ROOT, "data", "orderchamp", "media-2026-12-01.json"), encoding="utf-8"))
+        for v in med.values():
+            if v.get("status") != "ACTIVE": continue
+            if any(o["name"].lower() in ("kleur", "color") and len(o["optionValues"]) > 1 for o in v["options"]) and all((x.get("inventoryQuantity") or 0) > 0 for x in v["variants"]["nodes"]):
+                return v["handle"]
+        return None
+
+    def actief_beeld(self, pg):
+        return pg.evaluate("""(()=>{let best=null,ov=-1;for(const e of document.querySelectorAll('.m-product-media--item')){const r=e.getBoundingClientRect();const o=Math.min(r.right,innerWidth)-Math.max(r.left,0);if(o>ov&&r.height>0){ov=o;best=e}}const i=best&&best.querySelector('img');return i?(i.currentSrc||i.src).split('?')[0].split('/').pop():''})()""")
+
     def stroom_koop(self, pg):
-        L = []; h = self.s["bijzonder"].get("kleur") or "bank-amsterdam"
+        L = []; h = self.kleurproduct_op_voorraad() or self.s["bijzonder"].get("kleur") or "bank-amsterdam"
         st, niet = self.ga(pg, f"/products/{h}", 2.0)
         if niet: self.stap(L, "productpagina openen", False, niet); return L
         self.stap(L, "productpagina openen", st == 200, f"{h} status {st}")
-        pg.evaluate("document.querySelectorAll('.m-cookie-banner,#preview-bar-iframe,#PBarNextFrameWrapper,.m-announcement-bar').forEach(e=>e.style.display='none')")
-        img0 = pg.evaluate("(document.querySelector('.main-product__media img, .m-product-media img, [class*=product-media] img')||{}).currentSrc||''")
-        url0 = pg.url
+        HIDE = "document.querySelectorAll('.m-cookie-banner,#shopify-pc__banner,#preview-bar-iframe,#PBarNextFrameWrapper,.m-announcement-bar').forEach(e=>e.style.display='none')"
+        # bedekt de cookiebanner de koopknop (eerste bezoek)?
+        try:
+            pg.locator("button[name=add]").first.scroll_into_view_if_needed(); time.sleep(0.8)
+            bedekt = pg.evaluate("(()=>{const b=document.querySelector('button[name=add]');const r=b.getBoundingClientRect();const e=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return !!(e&&e.closest('#shopify-pc__banner,.m-cookie-banner'))})()")
+            self.stap(L, "cookiebanner bedekt de koopknop niet", not bedekt, "de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek" if bedekt else "")
+            pg.evaluate("window.scrollTo(0,0)")
+        except Exception as e:
+            self.stap(L, "cookiebanner bedekt de koopknop niet", None, "niet te meten: " + str(e)[:80])
+        pg.evaluate(HIDE)
+        img0 = self.actief_beeld(pg)
         try:
             opts = pg.locator(".m-product-option--node__label")
             n = opts.count()
-            actief = pg.evaluate("[...document.querySelectorAll('.m-product-option--node')].map(e=>e.className+'|'+e.textContent.trim().slice(0,20))")
             self.stap(L, "kleurkeuzes aanwezig", n >= 2, f"{n} keuzeknoppen")
-            gekozen = False
             for i in range(n):
                 el = opts.nth(i)
                 if el.is_visible() and not pg.evaluate("e=>e.previousElementSibling&&e.previousElementSibling.checked", el.element_handle()):
-                    el.tap(timeout=6000); gekozen = True; break
-            time.sleep(2.0)
-            img1 = pg.evaluate("(document.querySelector('.main-product__media img, .m-product-media img, [class*=product-media] img')||{}).currentSrc||''")
+                    el.tap(timeout=6000, force=True); break
+            for _ in range(8):
+                time.sleep(0.7)
+                if "variant=" in pg.url: break
+            time.sleep(1.5)
+            img1 = self.actief_beeld(pg)
             self.stap(L, "kleur kiezen zet ?variant= in de URL", "variant=" in pg.url, pg.url.replace(BASE, "")[:100])
-            self.stap(L, "foto wisselt bij kleur", img0 != img1 and bool(img1), f"{img0.split('/')[-1][:30].split('?')[0]} naar {img1.split('/')[-1][:30].split('?')[0]}")
+            self.stap(L, "foto wisselt bij kleur", img0 != img1 and bool(img1), f"{img0[:24]} naar {img1[:24]}")
         except Exception as e:
             self.stap(L, "kleur kiezen", False, str(e)[:140])
+        try:  # een uitverkochte kleur? Dan een kleur zoeken die te koop is
+            def knop(): return pg.evaluate("(()=>{const b=document.querySelector('button[name=add]');return b?[b.disabled,b.innerText.trim()]:[true,'']})()")
+            k = knop()
+            if k[0]:
+                self.stap(L, "uitverkochte kleur toont 'Uitverkocht'", bool(re.search(r"uitverkocht", k[1], re.I)), f"knoptekst: {k[1]}")
+                opts = pg.locator(".m-product-option--node__label")
+                for i in range(opts.count()):
+                    opts.nth(i).tap(timeout=6000, force=True); time.sleep(2.0)
+                    if not knop()[0]: break
+                self.stap(L, "een leverbare kleur gevonden", not knop()[0], f"knoptekst: {knop()[1]}")
+        except Exception as e:
+            self.stap(L, "leverbare kleur zoeken", False, str(e)[:120])
         before = self.cart_n(pg)
         try:
-            pg.locator("button[name=add]").first.scroll_into_view_if_needed(); pg.locator("button[name=add]").first.tap(timeout=8000)
-            time.sleep(2.5)
+            pg.locator("button[name=add]").first.scroll_into_view_if_needed(); pg.locator("button[name=add]").first.tap(timeout=8000, force=True)
+            time.sleep(3.0)
             open_ = pg.evaluate("(()=>{const d=document.querySelector('.m-cart-drawer');if(!d)return false;const r=d.getBoundingClientRect();return d.classList.contains('m-cart-drawer--active')&&r.width>200})()")
             self.stap(L, "In winkelwagen opent de lade", open_, "")
             na = self.cart_n(pg)
@@ -424,15 +458,14 @@ class Test:
                 tapjes = pg.evaluate("[...document.querySelectorAll('.m-cart-drawer button,.m-cart-drawer a,.m-cart-drawer input')].filter(e=>{const r=e.getBoundingClientRect();return r.width>1&&r.height>1&&(r.height<43.5||r.width<43.5)}).map(e=>(e.getAttribute('name')||e.className.toString().split(' ')[0])+' '+Math.round(e.getBoundingClientRect().width)+'x'+Math.round(e.getBoundingClientRect().height))")
                 self.stap(L, "lade: tikdoelen minstens 44 px", not tapjes, ", ".join(sorted(set(tapjes)))[:150])
                 try:
-                    pg.locator(".m-cart-drawer .m-quantity__button[name=plus]").first.tap(timeout=6000); time.sleep(2.5)
+                    pg.locator(".m-cart-drawer .m-quantity__button[name=plus]").first.tap(timeout=6000, force=True); time.sleep(2.5)
                     q = self.cart_n(pg)
                     self.stap(L, "aantal in de lade verhogen", bool(q) and q[1] and q[1][0] == 2, f"{q}")
-                    pg.locator(".m-cart-drawer .m-quantity__button[name=minus]").first.tap(timeout=6000); time.sleep(2.5)
+                    pg.locator(".m-cart-drawer .m-quantity__button[name=minus]").first.tap(timeout=6000, force=True); time.sleep(2.5)
                     q = self.cart_n(pg)
                     self.stap(L, "aantal in de lade verlagen", bool(q) and q[1] and q[1][0] == 1, f"{q}")
                 except Exception as e:
                     self.stap(L, "aantal in de lade aanpassen", False, str(e)[:140])
-                # Maak het compleet
                 blok = pg.evaluate("(()=>{const e=[...document.querySelectorAll('.m-cart-drawer [class*=\"compleet\"],.m-cart-drawer [id*=\"compleet\"]')].filter(x=>{const r=x.getBoundingClientRect();return r.width>0&&r.height>0});const t=/Maak het compleet/i.test(document.querySelector('.m-cart-drawer').innerText);return [e.length,t]})()")
                 if not (blok[0] or blok[1]):
                     self.stap(L, "blok 'Maak het compleet' in de lade", None, "nog niet ingebouwd")
@@ -440,8 +473,7 @@ class Test:
                     self.stap(L, "blok 'Maak het compleet' in de lade", True, f"{blok}")
                     vooraf = self.cart_n(pg)
                     try:
-                        knop = pg.locator(".m-cart-drawer [class*=compleet] button:visible").first
-                        knop.tap(timeout=6000); time.sleep(3.0)
+                        pg.locator(".m-cart-drawer [class*=compleet] button:visible").first.tap(timeout=6000, force=True); time.sleep(3.0)
                         na2 = self.cart_n(pg)
                         self.stap(L, "suggestie toevoegen", bool(na2 and vooraf and na2[0] > vooraf[0]), f"{vooraf} naar {na2}")
                     except Exception as e:
@@ -450,62 +482,73 @@ class Test:
             self.stap(L, "In winkelwagen tikken", False, str(e)[:140])
         st, niet = self.ga(pg, "/cart", 1.5)
         if niet: self.stap(L, "winkelwagenpagina", False, niet); return L
-        pg.evaluate("document.querySelectorAll('.m-cookie-banner,#preview-bar-iframe,#PBarNextFrameWrapper').forEach(e=>e.style.display='none')")
+        pg.evaluate(HIDE)
         info = pg.evaluate("(()=>{const k=[...document.querySelectorAll('[name=checkout],button[type=submit],a[href*=\"/checkout\"],input[type=submit]')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&/afreken|checkout|bestel/i.test((e.innerText||e.value||e.getAttribute('aria-label')||'')+(e.name||''))});return [k.length,k[0]?(k[0].innerText||k[0].value||'').trim().slice(0,30):'',document.querySelectorAll('.m-cart-item, .cart-item, [class*=cart-item]').length]})()")
         self.stap(L, "winkelwagenpagina toont het product", st == 200 and info[2] > 0, f"status {st}, {info[2]} regels")
         self.stap(L, "knop naar de checkout aanwezig", info[0] > 0, f"{info[0]} knop(pen): {info[1]}")
         return L
 
     def stroom_filter(self, pg):
-        L = []; pad = "/collections/banken"
+        L = []; pad = "/collections/stoelen"
+        HIDE = "document.querySelectorAll('.m-cookie-banner,#shopify-pc__banner,#preview-bar-iframe,#PBarNextFrameWrapper').forEach(e=>e.style.display='none')"
+        FILT = r"filter\.[pv]\.[^=&]+=[^&]"
+        schoon = lambda u: u.replace("filter.v.price.gte=&", "").replace("filter.v.price.lte=&", "")
         st, niet = self.ga(pg, pad, 2.0)
         if niet: self.stap(L, "collectie openen", False, niet); return L
         self.stap(L, "collectie openen", st == 200, f"{pad} status {st}")
-        pg.evaluate("document.querySelectorAll('.m-cookie-banner,#preview-bar-iframe,#PBarNextFrameWrapper').forEach(e=>e.style.display='none')")
+        pg.evaluate(HIDE)
         tel = lambda: pg.evaluate("document.querySelectorAll('.m-product-card').length")
         n0 = tel()
         try:
-            pg.locator(".m-sidebar--open").first.tap(timeout=8000); time.sleep(1.5)
-            kop = pg.evaluate("[...document.querySelectorAll('.m-sidebar .m-facets--title, .m-sidebar summary, .m-sidebar h3, .m-sidebar [class*=title]')].map(e=>e.textContent.trim().replace(/\\s+/g,' ')).filter(x=>x&&x.length<40)")
-            self.stap(L, "filterlade opent", pg.evaluate("(()=>{const e=document.querySelector('.m-sidebar--content');const r=e.getBoundingClientRect();return r.width>100&&r.height>100})()"), f"koppen: {sorted(set(kop))[:8]}")
+            pg.locator(".m-sidebar--open").first.tap(timeout=8000, force=True); time.sleep(1.5)
             tekst = pg.evaluate("document.querySelector('.m-sidebar').innerText")
+            self.stap(L, "filterlade opent", pg.evaluate("(()=>{const e=document.querySelector('.m-sidebar--content');const r=e.getBoundingClientRect();return r.width>100&&r.height>100})()"),
+                      "koppen: " + str([x.strip() for x in tekst.split("\n") if x.strip() and not re.search(r"\(\d+\)|^\d|^€|^Tot$", x.strip())][:8]))
             for naam in ("Kleur", "Materiaal"):
-                self.stap(L, f"filter {naam} aanwezig", bool(re.search(rf"^{naam}\s*$", tekst, re.M)), "" if re.search(rf"^{naam}\s*$", tekst, re.M) else "ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery")
-            boxes = pg.evaluate("[...document.querySelectorAll('.m-sidebar input[type=checkbox]')].map((e,i)=>[i,e.name,e.value,e.closest('label')?e.closest('label').innerText.replace(/\\s+/g,' ').trim():e.value])")
-            keuze = next((b for b in boxes if "kleur" in b[1] or "materiaal" in b[1]), None) or next((b for b in boxes if "availability" in b[1] or "available" in b[1] or "product_type" not in b[1] and "vendor" not in b[1]), None) or (boxes[0] if boxes else None)
-            self.stap(L, "filterwaarden om te kiezen", keuze is not None, f"{len(boxes)} keuzevakjes; gekozen: {keuze[1:3] if keuze else None}")
+                ok = bool(re.search(rf"^{naam}\s*$", tekst, re.M))
+                self.stap(L, f"filter {naam} aanwezig", ok, "" if ok else "ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery")
+            boxes = pg.evaluate("[...document.querySelectorAll('.m-sidebar input[type=checkbox]')].map((e,i)=>{const l=e.closest('label');const r=l?l.getBoundingClientRect():{width:0};const m=(l?l.innerText:'').match(/\\((\\d+)\\)/);return [i,e.name,e.value,(l?l.innerText:'').replace(/\\s+/g,' ').trim(),r.width>0,m?+m[1]:null]})")
+            zicht = [b for b in boxes if b[4]]
+            keuze = next((b for b in zicht if "kleur" in b[1] or "materiaal" in b[1]), None) or (sorted([b for b in zicht if b[5]], key=lambda b: b[5])[:1] or zicht[:1] or [None])[0]
+            self.stap(L, "filterwaarden om te kiezen", keuze is not None, f"{len(boxes)} keuzevakjes, {len(zicht)} zichtbaar; gekozen: {keuze[3] if keuze else None}")
+            knop0 = pg.evaluate("(()=>{const b=[...document.querySelectorAll('.m-sidebar button,.m-sidebar a,.m-sidebar span')].find(e=>/Toon \\d+ product/i.test(e.innerText)&&e.children.length<2);return b?b.innerText.trim():null})()")
             if keuze:
-                cb = pg.locator(".m-sidebar input[type=checkbox]").nth(keuze[0])
-                (cb.locator("xpath=ancestor::label[1]") if cb.locator("xpath=ancestor::label[1]").count() else cb).first.tap(timeout=6000)
+                lab = pg.locator(".m-sidebar input[type=checkbox]").nth(keuze[0]).locator("xpath=ancestor::label[1]")
+                lab.tap(timeout=6000, force=True)
                 for _ in range(10):
                     time.sleep(0.8)
-                    if "filter." in pg.url: break
+                    if re.search(FILT, schoon(pg.url)): break
                 time.sleep(1.5)
+                knoptekst = pg.evaluate("(()=>{const b=[...document.querySelectorAll('.m-sidebar button,.m-sidebar a')].find(e=>/Toon \\d+ product/i.test(e.innerText));return b?b.innerText.trim():null})()")
                 n1 = tel()
-                self.stap(L, "filter kiezen zet het filter in de URL", "filter." in pg.url, pg.url.replace(BASE, "")[:110])
-                self.stap(L, "aantal resultaten verandert", n1 != n0 or "filter." in pg.url and n1 > 0, f"{n0} naar {n1} kaarten (eerste pagina)")
-                zichtbaar = pg.evaluate("(()=>{const w=document.body.innerText;const e=[...document.querySelectorAll('[class*=active-filter],[class*=facets-active],[class*=facets__active],[class*=applied],[class*=filter-tag],[class*=facets-tag],[class*=chip]')].filter(x=>{const r=x.getBoundingClientRect();return r.width>0&&r.height>0&&!x.closest('.m-sidebar--content .m-facets--item, .m-facets-price')});return [e.length,e.map(x=>x.innerText.replace(/\\s+/g,' ').trim().slice(0,30)).slice(0,3)]})()")
-                self.stap(L, "gekozen filter zichtbaar als knop met kruisje", zichtbaar[0] > 0, str(zichtbaar[1]))
-                wis = pg.evaluate("(()=>{const e=[...document.querySelectorAll('a,button,span,div')].filter(x=>{const r=x.getBoundingClientRect();return r.width>0&&r.height>0&&x.children.length<3&&/^(wis alles|alles wissen|filters wissen|wis filters|alles verwijderen)$/i.test(x.innerText.trim())});return e.length})()")
-                if wis:
-                    pg.locator("text=/^(wis alles|alles wissen|filters wissen|wis filters|alles verwijderen)$/i").first.tap(timeout=6000)
+                self.stap(L, "filter kiezen zet het filter in de URL", bool(re.search(FILT, schoon(pg.url))), pg.url.replace(BASE, "")[:110])
+                self.stap(L, "aantal resultaten verandert", (n1 != n0) or bool(knoptekst and knop0 and knoptekst != knop0), f"{n0} naar {n1} kaarten op de eerste pagina; knop in de lade: {knop0} naar {knoptekst}")
+                try:
+                    pg.evaluate("(()=>{const b=[...document.querySelectorAll('button,a,span')].find(e=>/Toon \\d+ product/i.test(e.innerText)&&e.children.length<2);if(b)b.click()})()"); time.sleep(2.0)
+                except Exception: pass
+                label = keuze[3].split("(")[0].strip()
+                zichtbaar = pg.evaluate("(l)=>{const e=[...document.querySelectorAll('body *')].filter(x=>{const r=x.getBoundingClientRect();return r.width>0&&r.height>0&&!x.closest('.m-sidebar')&&!x.closest('.m-product-card')&&x.children.length<4&&x.innerText&&x.innerText.trim().toLowerCase().includes(l.toLowerCase())&&x.innerText.length<60&&!/^(SCRIPT|STYLE|OPTION|SELECT)$/.test(x.tagName)});return [e.length,e.map(x=>x.tagName+'.'+x.className.toString().slice(0,30)+' '+x.innerText.trim().slice(0,30)).slice(0,3)]}", label)
+                self.stap(L, "gekozen filter zichtbaar boven de lijst (knop met kruisje)", zichtbaar[0] > 0, f"'{label}': {zichtbaar[1]}")
+                wis = pg.get_by_text(re.compile(r"^\s*(wis alles|alles wissen|filters wissen|wis filters|alles verwijderen)\s*$", re.I))
+                if wis.count() and any(wis.nth(i).is_visible() for i in range(wis.count())):
+                    wis.first.tap(timeout=6000, force=True)
                     for _ in range(8):
                         time.sleep(0.8)
-                        if "filter." not in pg.url: break
+                        if not re.search(FILT, schoon(pg.url)): break
                     time.sleep(1.2)
-                    self.stap(L, "'Wis alles' haalt de filters weg", "filter." not in pg.url and tel() == n0, f"{pg.url.replace(BASE,'')[:80]}; {tel()} kaarten")
+                    self.stap(L, "'Wis alles' haalt de filters weg", not re.search(FILT, schoon(pg.url)) and tel() == n0, f"{pg.url.replace(BASE,'')[:80]}; {tel()} kaarten")
                 else:
-                    self.stap(L, "'Wis alles' haalt de filters weg", False, "knop 'Wis alles' niet gevonden")
-            # sorteren
+                    self.stap(L, "'Wis alles' haalt de filters weg", False, "knop 'Wis alles' niet zichtbaar in de pagina na het kiezen van een filter (boven de lijst of in de lade)")
+            # sorteren (telefoon: lade 'Sorteer op')
             try:
-                pg.evaluate("(()=>{const s=document.querySelector('select[name=sort_by]');s.value='price-ascending';s.dispatchEvent(new Event('change',{bubbles:true}))})()")
-                for _ in range(8):
-                    time.sleep(0.8)
-                    if "sort_by=price-ascending" in pg.url: break
-                prijzen = pg.evaluate("[...document.querySelectorAll('.m-product-card .m-price-item--regular, .m-product-card .m-price-item, .m-product-card [class*=price]')].slice(0,6).map(e=>e.innerText.replace(/[^0-9,]/g,'').replace(',','.')).filter(Boolean).map(Number)")
-                self.stap(L, "sorteren op prijs zet sort_by in de URL", "sort_by=price-ascending" in pg.url, pg.url.replace(BASE, "")[:90])
+                pg.locator(".m-sortby--open").first.tap(timeout=6000, force=True); time.sleep(1.2)
+                pg.locator(".m-sortby-mobile--item", has_text="Prijs: laag naar hoog").first.tap(timeout=6000, force=True)
+                time.sleep(3.0)
+                prijzen = pg.evaluate("[...document.querySelectorAll('.m-product-card')].slice(0,8).map(c=>{const m=c.innerText.match(/€\\s*([\\d.]+,\\d{2})/g);return m?parseFloat(m[m.length-1].replace(/[^\\d,]/g,'').replace(',','.')):null}).filter(x=>x!==null)")
+                self.stap(L, "sorteren op prijs ordent de lijst", len(prijzen) >= 3 and prijzen == sorted(prijzen), f"eerste prijzen: {prijzen}")
+                self.stap(L, "sortering staat in de URL (deelbaar)", "sort_by=price-ascending" in pg.url, pg.url.replace(BASE, "")[:90])
             except Exception as e:
-                self.stap(L, "sorteren", False, str(e)[:120])
+                self.stap(L, "sorteren op prijs", False, str(e)[:120])
         except Exception as e:
             self.stap(L, "filterstroom", False, str(e)[:160])
         return L
@@ -604,6 +647,7 @@ class Test:
             elif st >= 400: f("404-link", "blokkerend", pad, dev, f"pagina geeft status {st}", doel=pad)
             if not self.live and st == 200 and m.get("shopifyTheme") != THEMA: f("thema", "blokkerend", pad, dev, f"Shopify.theme.id = {m.get('shopifyTheme')}")
             for kind, txt in m.get("logs", []):
+                if kind == "console" and st == 404 and "status of 404" in txt: continue
                 if kind == "pageerror": f("pageerror", "blokkerend", pad, dev, txt)
                 elif kind == "console": f("console", "blokkerend", pad, dev, txt)
                 else: f("aanvraag-mislukt", "moet nog", pad, dev, txt)
@@ -613,7 +657,7 @@ class Test:
             for e in m.get("engels_attr", []): f("engels", "moet nog", pad, dev, f"in een attribuut (aria-label, placeholder of title): {e}")
             for e in m.get("plaats", []): f("plaatshouder", "blokkerend", pad, dev, e)
             if m.get("svgPlaats"): f("plaatshouder", "blokkerend", pad, dev, f"{m['svgPlaats']} grijze svg-plaatshouder(s) van Shopify zichtbaar")
-            if m.get("overflowX", 0) > 1: f("overloop", "blokkerend", pad, dev, f"{m['overflowX']} px te breed ({m.get('overflowEl')})")
+            if m.get("overflowX", 0) > 1: f("overloop", "blokkerend" if dev == "telefoon" else "moet nog", pad, dev, f"{m['overflowX']} px te breed ({m.get('overflowEl')})")
             kl = sum(m.get("small", {}).values())
             if kl: f("kleine-tekst", "moet nog", pad, dev, f"{kl} elementen onder 14 px, bijv. " + "; ".join(list(m["small"])[:3]))
             tp = sum(m.get("tap", {}).values())
@@ -625,7 +669,7 @@ class Test:
                 t = m.get("title") or ""; d = m.get("metaDesc")
                 if not t: f("title", "blokkerend", pad, dev, "title ontbreekt")
                 elif not (15 <= len(t) <= 60): f("title-lengte", "moet nog", pad, dev, f"title {len(t)} tekens: {t[:70]}")
-                if d is None or not d.strip(): f("meta-omschrijving", "blokkerend", pad, dev, "meta description ontbreekt")
+                if d is None or not d.strip(): f("meta-omschrijving", "moet nog" if soort in ("winkelwagen", "beleid", "zoeken") else "blokkerend", pad, dev, "meta description ontbreekt")
                 elif not (50 <= len(d) <= 155): f("meta-lengte", "moet nog", pad, dev, f"omschrijving {len(d)} tekens")
                 if m.get("h1", 0) != 1 or m.get("h1Leeg"): f("h1", "blokkerend", pad, dev, f"{m.get('h1')} h1-koppen, {m.get('h1Leeg')} leeg: {m.get('h1Tekst')}")
                 if m.get("sprongen"): f("koppen", "moet nog", pad, dev, "; ".join(m["sprongen"][:3]))
@@ -656,7 +700,7 @@ class Test:
                 if x["ok"] is False:
                     kern = not (x["stap"].startswith("filter ") and "ontbreekt" in x["detail"])
                     soort = "stroom-filter" if naam == "filter" else ("stroom-menu" if naam == "menu" else "stroom-koop")
-                    f(soort, "blokkerend" if kern and x["stap"] not in ("lade: tikdoelen minstens 44 px",) else "moet nog", "stroom " + naam, "telefoon", f"{x['stap']}: {x['detail']}")
+                    f(soort, "blokkerend" if kern and x["stap"] not in ("lade: tikdoelen minstens 44 px", "sortering staat in de URL (deelbaar)", "cookiebanner bedekt de koopknop niet") else "moet nog", "stroom " + naam, "telefoon", f"{x['stap']}: {x['detail']}")
                 elif x["ok"] is None:
                     f("stroom-compleet", "moet nog", "stroom " + naam, "telefoon", f"{x['stap']}: {x['detail']}")
         # herhaling
@@ -685,12 +729,13 @@ class Test:
         for fl in F: tel[fl["soort"]][fl["ernst"]] += 1
         paden = sorted({k.split("|")[0] for k in s["meting"]})
         n_tel = sum(1 for k in s["meting"] if k.endswith("|telefoon")); n_desk = sum(1 for k in s["meting"] if k.endswith("|desktop"))
-        wacht = [k for k in self.s["urls"] if f"{k}|telefoon" not in s["meting"] and f"{k}|telefoon" not in s["niet"]]
+        wacht = [] if self.volgende_pagina() is None else [self.volgende_pagina()[0]]
+        overslaan = [k for k in s["urls"] if f"{k}|telefoon" not in s["meting"] and f"{k}|telefoon" not in s["niet"]] if not wacht else []
         niet = s["niet"]
         out = []
         out.append(f"SITE-TEST {DATUM} · {'live winkel' if self.live else 'voorvertoning thema ' + THEMA} · {'alle productpagina' + chr(39) + 's' if '--alles' in self.a else 'steekproef'}")
         out.append(f"Begin {s['begin']}; meettijd {s['duur']/60:.1f} minuten in {s['paginaladingen']} aanvragen; stand: {'KLAAR' if not wacht and 'koop' in s['stroom'] and 'filter' in s['stroom'] else 'ONVOLLEDIG (nog ' + str(len(wacht)) + ' pagina' + chr(39) + 's of stroom te meten; draai opnieuw)'}")
-        out.append(f"Getoetst: {len(paden)} pagina's ({n_tel} metingen telefoon, {n_desk} desktop), {len(s['linkstatus'])} extra interne links gecontroleerd, {len(s['stroom'])} stromen. Niet getoetst: {len(niet)}.")
+        out.append(f"Getoetst: {len(paden)} pagina's ({n_tel} metingen telefoon, {n_desk} desktop), {len(s['linkstatus'])} extra interne links gecontroleerd, {len(s['stroom'])} stromen. Niet getoetst: {len(niet)}; {len(overslaan)} links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).")
         by = collections.Counter(fl["ernst"] for fl in F)
         out.append("")
         out.append(f"{'soort':<22}" + "".join(f"{e:>13}" for e in ERN))

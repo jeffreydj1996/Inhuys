@@ -1,48 +1,48 @@
 {
  "datum": "2026-12-03",
  "modus": "voorvertoning",
- "paginas": 32,
+ "paginas": 74,
  "tellingen": {
   "contrast": {
-   "moet nog": 31
+   "moet nog": 36
   },
   "cookiebanner": {
-   "moet nog": 32
+   "moet nog": 74
   },
   "title-lengte": {
-   "moet nog": 2
+   "moet nog": 6
   },
   "alt": {
-   "moet nog": 5
-  },
-  "koppen": {
-   "moet nog": 8
+   "moet nog": 20
   },
   "meta-omschrijving": {
-   "blokkerend": 2
+   "moet nog": 6
+  },
+  "koppen": {
+   "moet nog": 6
   },
   "console": {
-   "blokkerend": 4,
-   "bekend": 28
+   "bekend": 49,
+   "blokkerend": 4
   },
   "kleine-tekst": {
-   "moet nog": 46
+   "moet nog": 57
   },
   "overloop": {
-   "blokkerend": 15
+   "moet nog": 25
   },
   "kaartbeeld": {
-   "moet nog": 15
+   "moet nog": 14
   },
   "404-link": {
-   "aanvaard": 5
+   "aanvaard": 30
   }
  },
  "totaal": {
-  "moet nog": 139,
-  "blokkerend": 21,
-  "bekend": 28,
-  "aanvaard": 5
+  "moet nog": 244,
+  "bekend": 49,
+  "blokkerend": 4,
+  "aanvaard": 30
  },
  "stromen": {},
  "niet_getoetst": {},
@@ -120,43 +120,11 @@
    "doel": null
   },
   {
-   "soort": "koppen",
-   "ernst": "moet nog",
-   "pagina": "/blogs/trends",
-   "apparaat": "telefoon",
-   "voorbeeld": "h1 > h3 (Travertijn in huis: hoe je het)",
-   "doel": null
-  },
-  {
-   "soort": "koppen",
-   "ernst": "moet nog",
-   "pagina": "/blogs/trends",
-   "apparaat": "desktop",
-   "voorbeeld": "h1 > h3 (Travertijn in huis: hoe je het)",
-   "doel": null
-  },
-  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/search?q=bank",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "koppen",
-   "ernst": "moet nog",
-   "pagina": "/search?q=bank",
-   "apparaat": "telefoon",
-   "voorbeeld": "h1 > h3 (Bank New York · 4-zits met lou)",
-   "doel": null
-  },
-  {
-   "soort": "koppen",
-   "ernst": "moet nog",
-   "pagina": "/search?q=bank",
-   "apparaat": "desktop",
-   "voorbeeld": "h1 > h3 (Bank New York · 4-zits met lou)",
    "doel": null
   },
   {
@@ -169,7 +137,7 @@
   },
   {
    "soort": "meta-omschrijving",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/cart",
    "apparaat": "telefoon",
    "voorbeeld": "meta description ontbreekt",
@@ -185,7 +153,7 @@
   },
   {
    "soort": "meta-omschrijving",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/cart",
    "apparaat": "desktop",
    "voorbeeld": "meta description ontbreekt",
@@ -200,27 +168,11 @@
    "doel": null
   },
   {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/pagina-bestaat-niet-h-test",
-   "apparaat": "telefoon",
-   "voorbeeld": "Failed to load resource: the server responded with a status of 404 () @ https://www.in-huys.nl/pagina-bestaat-niet-h-test",
-   "doel": null
-  },
-  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/pagina-bestaat-niet-h-test",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/pagina-bestaat-niet-h-test",
-   "apparaat": "desktop",
-   "voorbeeld": "Failed to load resource: the server responded with a status of 404 () @ https://www.in-huys.nl/pagina-bestaat-niet-h-test",
    "doel": null
   },
   {
@@ -259,10 +211,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/cloud-kitchen-barstoel-creme",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (div.m-product-media--item.media-type-image +7175)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -317,10 +269,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/salontafel-craft",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (div.m-product-media--item.media-type-image +3815)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -341,10 +293,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/luna-chair-mink-set-van-2",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (div.m-product-media--item.media-type-image +3815)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -399,10 +351,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/flitsadvies",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -465,10 +417,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/bank-amsterdam",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -523,10 +475,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/bistrotafel-rond-bar",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -589,10 +541,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/bank-londen-3-zits-ottoman-umber",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (div.m-product-media--item.media-type-image +3815)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -608,7 +560,7 @@
    "ernst": "moet nog",
    "pagina": "/products/bank-londen-3-zits-ottoman-umber",
    "apparaat": "desktop",
-   "voorbeeld": "1 van 22 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "3 van 27 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -637,14 +589,6 @@
    "doel": null
   },
   {
-   "soort": "kaartbeeld",
-   "ernst": "moet nog",
-   "pagina": "/products/cloud-stoel-beige-set-van-2",
-   "apparaat": "telefoon",
-   "voorbeeld": "1 van 12 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
-   "doel": null
-  },
-  {
    "soort": "console",
    "ernst": "bekend",
    "pagina": "/products/cloud-stoel-beige-set-van-2",
@@ -655,10 +599,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/cloud-stoel-beige-set-van-2",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -703,14 +647,6 @@
    "doel": null
   },
   {
-   "soort": "kaartbeeld",
-   "ernst": "moet nog",
-   "pagina": "/products/eettafel-japandi-laag",
-   "apparaat": "telefoon",
-   "voorbeeld": "1 van 13 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
-   "doel": null
-  },
-  {
    "soort": "console",
    "ernst": "bekend",
    "pagina": "/products/eettafel-japandi-laag",
@@ -721,10 +657,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/eettafel-japandi-laag",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -740,7 +676,7 @@
    "ernst": "moet nog",
    "pagina": "/products/eettafel-japandi-laag",
    "apparaat": "desktop",
-   "voorbeeld": "1 van 22 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "3 van 29 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -787,10 +723,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (div.m-product-media--item.media-type-image +7175)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -806,7 +742,7 @@
    "ernst": "moet nog",
    "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
    "apparaat": "desktop",
-   "voorbeeld": "2 van 31 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "2 van 24 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -853,10 +789,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/bank-new-york-linkerarm",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -889,7 +825,7 @@
    "ernst": "moet nog",
    "pagina": "/products/schelpenketting-j81",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "5 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -897,7 +833,7 @@
    "ernst": "moet nog",
    "pagina": "/products/schelpenketting-j81",
    "apparaat": "telefoon",
-   "voorbeeld": "3 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
    "doel": null
   },
   {
@@ -906,6 +842,14 @@
    "pagina": "/products/schelpenketting-j81",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "kaartbeeld",
+   "ernst": "moet nog",
+   "pagina": "/products/schelpenketting-j81",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 van 13 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -919,10 +863,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/schelpenketting-j81",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -938,7 +882,7 @@
    "ernst": "moet nog",
    "pagina": "/products/schelpenketting-j81",
    "apparaat": "desktop",
-   "voorbeeld": "2 van 29 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "2 van 22 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -985,10 +929,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/hooibundel-small",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -1051,10 +995,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/bistrotafel-rond-keuken",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -1108,6 +1052,22 @@
   },
   {
    "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bank-new-york-rechter-lounge",
+   "apparaat": "desktop",
+   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bank-new-york-rechter-lounge",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
+   "doel": null
+  },
+  {
+   "soort": "console",
    "ernst": "bekend",
    "pagina": "/products/bank-new-york-rechter-lounge",
    "apparaat": "desktop",
@@ -1117,10 +1077,10 @@
   },
   {
    "soort": "overloop",
-   "ernst": "blokkerend",
+   "ernst": "moet nog",
    "pagina": "/products/bank-new-york-rechter-lounge",
    "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (button.m-tooltip.m-button--icon +1875)",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -1149,14 +1109,6 @@
    "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
   },
   {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/pages/showroom",
-   "apparaat": "telefoon",
-   "voorbeeld": "Failed to load resource: the server responded with a status of 404 () @ https://www.in-huys.nl/pages/showroom",
-   "doel": null
-  },
-  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/pages/showroom",
@@ -1172,14 +1124,6 @@
    "voorbeeld": "pagina geeft status 404",
    "doel": "/pages/showroom",
    "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
-  },
-  {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/pages/showroom",
-   "apparaat": "desktop",
-   "voorbeeld": "Failed to load resource: the server responded with a status of 404 () @ https://www.in-huys.nl/pages/showroom",
-   "doel": null
   },
   {
    "soort": "kleine-tekst",
@@ -1562,7 +1506,7 @@
    "ernst": "moet nog",
    "pagina": "/collections/decoratie",
    "apparaat": "telefoon",
-   "voorbeeld": "14 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -1570,7 +1514,7 @@
    "ernst": "moet nog",
    "pagina": "/collections/decoratie",
    "apparaat": "telefoon",
-   "voorbeeld": "5 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
    "doel": null
   },
   {
@@ -1586,7 +1530,7 @@
    "ernst": "moet nog",
    "pagina": "/collections/decoratie",
    "apparaat": "desktop",
-   "voorbeeld": "17 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "13 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -1594,8 +1538,1182 @@
    "ernst": "moet nog",
    "pagina": "/collections/decoratie",
    "apparaat": "desktop",
-   "voorbeeld": "7 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "6 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
    "doel": null
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/collections/kinderkamer",
+   "apparaat": "telefoon",
+   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "contrast",
+   "ernst": "moet nog",
+   "pagina": "/collections/kinderkamer",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/collections/kinderkamer",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/collections/kinderkamer",
+   "apparaat": "desktop",
+   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "contrast",
+   "ernst": "moet nog",
+   "pagina": "/collections/kinderkamer",
+   "apparaat": "desktop",
+   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "doel": null
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/collections/all",
+   "apparaat": "telefoon",
+   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "contrast",
+   "ernst": "moet nog",
+   "pagina": "/collections/all",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\")",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/collections/all",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/collections/all",
+   "apparaat": "desktop",
+   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "contrast",
+   "ernst": "moet nog",
+   "pagina": "/collections/all",
+   "apparaat": "desktop",
+   "voorbeeld": "1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\")",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/interieuradvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/pages/interieuradvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 beelden zonder alt-attribuut, bijv. ['Foto_Syl.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/pages/interieuradvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['Broers_PNG_1_e4b12141-9843-45e2-8875-8355589fd08b.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/pages/interieuradvies",
+   "apparaat": "desktop",
+   "voorbeeld": "1 beelden zonder alt-attribuut, bijv. ['Foto_Syl.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/pages/interieuradvies",
+   "apparaat": "desktop",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['Broers_PNG_1_e4b12141-9843-45e2-8875-8355589fd08b.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/projecten",
+   "apparaat": "telefoon",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/projecten",
+   "reden": "wacht op de eigenaar: foto's van een project"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/projecten",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/projecten",
+   "apparaat": "desktop",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/projecten",
+   "reden": "wacht op de eigenaar: foto's van een project"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/inspiratie",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "contrast",
+   "ernst": "moet nog",
+   "pagina": "/pages/inspiratie",
+   "apparaat": "desktop",
+   "voorbeeld": "4 teksten onder 4,5:1, bijv. div.m-article-card__excerpt.m:hidden 3.96 (\"Travertijn is zacht, war\"); div.m-article-card__excerpt.m:hidden 3.96 (\"De muren staan, de vloer\"); div.m-article-card__excerpt",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/over-inhuys",
+   "apparaat": "telefoon",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/over-inhuys",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/over-inhuys",
+   "apparaat": "desktop",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/werkwijze",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/contact",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/veelgestelde-vragen",
+   "apparaat": "telefoon",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/veelgestelde-vragen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/veelgestelde-vragen",
+   "apparaat": "desktop",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/herroepen",
+   "apparaat": "telefoon",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/herroepen",
+   "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/pages/herroepen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/pages/herroepen",
+   "apparaat": "desktop",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/pages/herroepen",
+   "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/policies/privacy-policy",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "meta-omschrijving",
+   "ernst": "moet nog",
+   "pagina": "/policies/privacy-policy",
+   "apparaat": "telefoon",
+   "voorbeeld": "meta description ontbreekt",
+   "doel": null
+  },
+  {
+   "soort": "meta-omschrijving",
+   "ernst": "moet nog",
+   "pagina": "/policies/privacy-policy",
+   "apparaat": "desktop",
+   "voorbeeld": "meta description ontbreekt",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/policies/contact-information",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "meta-omschrijving",
+   "ernst": "moet nog",
+   "pagina": "/policies/contact-information",
+   "apparaat": "telefoon",
+   "voorbeeld": "meta description ontbreekt",
+   "doel": null
+  },
+  {
+   "soort": "koppen",
+   "ernst": "moet nog",
+   "pagina": "/policies/contact-information",
+   "apparaat": "telefoon",
+   "voorbeeld": "h1 > h3 (Eens per maand)",
+   "doel": null
+  },
+  {
+   "soort": "meta-omschrijving",
+   "ernst": "moet nog",
+   "pagina": "/policies/contact-information",
+   "apparaat": "desktop",
+   "voorbeeld": "meta description ontbreekt",
+   "doel": null
+  },
+  {
+   "soort": "koppen",
+   "ernst": "moet nog",
+   "pagina": "/policies/contact-information",
+   "apparaat": "desktop",
+   "voorbeeld": "h1 > h3 (Eens per maand)",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/travertijn-in-huis-onderhoud-en-combineren",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/travertijn-in-huis-onderhoud-en-combineren",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png', '24ef7336-7ce3-43f5-8de4-078fb7a0ffad_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/travertijn-in-huis-onderhoud-en-combineren",
+   "apparaat": "desktop",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png', '24ef7336-7ce3-43f5-8de4-078fb7a0ffad_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/interieur-inrichten-na-een-verbouwing",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/interieur-inrichten-na-een-verbouwing",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', '24ef7336-7ce3-43f5-8de4-078fb7a0ffad_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/interieur-inrichten-na-een-verbouwing",
+   "apparaat": "desktop",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', '24ef7336-7ce3-43f5-8de4-078fb7a0ffad_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel",
+   "apparaat": "desktop",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi",
+   "apparaat": "desktop",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/woontrends-2025-van-greige-tot-bold-seventies",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/woontrends-2025-van-greige-tot-bold-seventies",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/woontrends-2025-van-greige-tot-bold-seventies",
+   "apparaat": "desktop",
+   "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/banken",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/boucle",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/eetkamerstoelen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/eetkamerstoelen",
+   "apparaat": "telefoon",
+   "voorbeeld": "title 62 tekens: Inspiratie en woontips – Getagd met 'eetkamerstoelen' – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/eetkamerstoelen",
+   "apparaat": "desktop",
+   "voorbeeld": "title 62 tekens: Inspiratie en woontips – Getagd met 'eetkamerstoelen' – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/indeling",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/interieuradvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/interieuradvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "title 62 tekens: Inspiratie en woontips – Getagd met 'interieuradvies' – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/interieuradvies",
+   "apparaat": "desktop",
+   "voorbeeld": "title 62 tekens: Inspiratie en woontips – Getagd met 'interieuradvies' – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/natuursteen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/onderhoud",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/stoelen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/tafels",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/travertijn",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/vazen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/verbouwing",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/werkwijze",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "desktop",
+   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "desktop",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "8 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "22 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/policies/refund-policy",
+   "apparaat": "telefoon",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/policies/refund-policy",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/policies/refund-policy",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/policies/refund-policy",
+   "apparaat": "desktop",
+   "voorbeeld": "pagina geeft status 404",
+   "doel": "/policies/refund-policy",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "desktop",
+   "voorbeeld": "22 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "kleine-tekst",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/",
+   "apparaat": "beide",
+   "voorbeeld": "link /policies/refund-policy geeft 404",
+   "doel": "/policies/refund-policy",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/collections",
+   "apparaat": "beide",
+   "voorbeeld": "link /policies/refund-policy geeft 404",
+   "doel": "/policies/refund-policy",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/blogs/trends",
+   "apparaat": "beide",
+   "voorbeeld": "link /policies/refund-policy geeft 404",
+   "doel": "/policies/refund-policy",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/collections",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/blogs/trends",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/projecten geeft 404",
+   "doel": "/pages/projecten",
+   "reden": "wacht op de eigenaar: foto's van een project"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/collections",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/projecten geeft 404",
+   "doel": "/pages/projecten",
+   "reden": "wacht op de eigenaar: foto's van een project"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/blogs/trends",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/projecten geeft 404",
+   "doel": "/pages/projecten",
+   "reden": "wacht op de eigenaar: foto's van een project"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/herroepen geeft 404",
+   "doel": "/pages/herroepen",
+   "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/collections",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/herroepen geeft 404",
+   "doel": "/pages/herroepen",
+   "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/blogs/trends",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/herroepen geeft 404",
+   "doel": "/pages/herroepen",
+   "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/over-inhuys geeft 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/collections",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/over-inhuys geeft 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
+  },
+  {
+   "soort": "404-link",
+   "ernst": "aanvaard",
+   "pagina": "/blogs/trends",
+   "apparaat": "beide",
+   "voorbeeld": "link /pages/over-inhuys geeft 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
   },
   {
    "soort": "404-link",
@@ -1625,34 +2743,76 @@
    "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
   }
  ],
- "paginaladingen": 66,
- "meettijd_minuten": 7.7,
+ "paginaladingen": 151,
+ "meettijd_minuten": 16.1,
  "onvolledig": true,
  "getoetst": [
   "/",
   "/blogs/trends",
+  "/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi",
+  "/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel",
+  "/blogs/trends/interieur-inrichten-na-een-verbouwing",
+  "/blogs/trends/tagged/banken",
+  "/blogs/trends/tagged/boucle",
+  "/blogs/trends/tagged/eetkamerstoelen",
+  "/blogs/trends/tagged/indeling",
+  "/blogs/trends/tagged/interieuradvies",
+  "/blogs/trends/tagged/natuursteen",
+  "/blogs/trends/tagged/onderhoud",
+  "/blogs/trends/tagged/stoelen",
+  "/blogs/trends/tagged/tafels",
+  "/blogs/trends/tagged/travertijn",
+  "/blogs/trends/tagged/vazen",
+  "/blogs/trends/tagged/verbouwing",
+  "/blogs/trends/tagged/werkwijze",
+  "/blogs/trends/travertijn-in-huis-onderhoud-en-combineren",
+  "/blogs/trends/woontrends-2025-van-greige-tot-bold-seventies",
   "/cart",
   "/collections",
+  "/collections/all",
   "/collections/banken",
   "/collections/barkrukken",
   "/collections/decoratie",
   "/collections/fauteuils",
+  "/collections/kinderkamer",
   "/collections/kunstplanten",
   "/collections/stoelen",
   "/collections/tafels",
   "/collections/vazen",
   "/collections/verlichting",
   "/collections/windlichten-en-kaarsenhouders",
+  "/pages/contact",
+  "/pages/herroepen",
+  "/pages/inspiratie",
+  "/pages/interieuradvies",
+  "/pages/over-inhuys",
+  "/pages/projecten",
   "/pages/showroom",
+  "/pages/veelgestelde-vragen",
+  "/pages/werkwijze",
   "/pagina-bestaat-niet-h-test",
+  "/policies/contact-information",
+  "/policies/privacy-policy",
+  "/policies/refund-policy",
   "/products/bank-amsterdam",
+  "/products/bank-amsterdam-2-5-zits",
+  "/products/bank-amsterdam-2-5-zits-ottoman",
+  "/products/bank-amsterdam-4-zits-ottoman",
+  "/products/bank-amsterdam-linksarmbank",
+  "/products/bank-amsterdam-middendeel",
+  "/products/bank-amsterdam-ottoman",
+  "/products/bank-amsterdam-rechtsarmbank",
+  "/products/bank-londen",
   "/products/bank-londen-3-zits-ottoman-umber",
   "/products/bank-new-york-linkerarm",
   "/products/bank-new-york-rechter-lounge",
+  "/products/bistrotafel-rond",
   "/products/bistrotafel-rond-bar",
   "/products/bistrotafel-rond-keuken",
+  "/products/cloud-barstoel-creme",
   "/products/cloud-kitchen-barstoel-creme",
   "/products/cloud-stoel-beige-set-van-2",
+  "/products/cloud-stoel-creme-set-van-2",
   "/products/eetkamerstoel-rainbow-coco-set-van-2",
   "/products/eettafel-japandi-laag",
   "/products/flitsadvies",

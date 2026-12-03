@@ -872,6 +872,150 @@ dump("templates/index.json", _ixx)
 log("templates/index.json", "Ronde 2 (A-verzoek): de collectietegels op de homepage van negen naar elf (Verlichting en Kunstplanten erbij).")
 log("templates/list-collections.json", "Ronde 2: de hub /collections toont de elf collecties (Verlichting en Kunstplanten erbij); de tegels krijgen een vierkant beeld via assets/inhuys.css.")
 
+# ---------------- Spoor C · ronde 3 (3 december 2026) ----------------
+# --- "Maak het compleet" (spoor G): twee snippets, twee assets; blok in de lade, script en stijl in de layout
+for _s, _d, _l in (("inhuys-compleet-data.liquid", "snippets/inhuys-compleet-data.liquid", "De tabel data/combinaties.json als compacte JSON voor de pop-up (gegenereerd door tools/combinaties.py; opnieuw uploaden na elke zondagse ronde)."),
+                   ("inhuys-compleet.liquid", "snippets/inhuys-compleet.liquid", "Het blok 'Maak het compleet' in de winkelwagenlade (hoogstens drie suggesties, verborgen tot het script het vult)."),
+                   ("inhuys-compleet.js", "assets/inhuys-compleet.js", "Script van de pop-up: haalt de suggesties op bij het laatst toegevoegde product, tekent de kaarten, voegt toe en ververst de lade; doet niets bij het laden van een pagina."),
+                   ("inhuys-compleet.css", "assets/inhuys-compleet.css", "Stijl van de pop-up (alle selectoren beginnen met body .inhuys-compleet).")):
+    dump(_d, _bron("inhuys-compleet", _s), as_json=False)
+    log(_d, "Nieuw (spoor G, ingebouwd door C in ronde 3): " + _l)
+_patch_out("layout/theme.liquid", [
+    ("    {{ 'inhuys.css' | asset_url | stylesheet_tag }}\n", "    {{ 'inhuys.css' | asset_url | stylesheet_tag }}\n    {{ 'inhuys-compleet.css' | asset_url | stylesheet_tag }}\n", 1),
+    ("    <template id=\"inhuys-vertrouwen-lade\">{% render 'inhuys-vertrouwen', compact: true %}</template>\n    <script src=\"{{ 'inhuys.js' | asset_url }}\" defer=\"defer\"></script>\n",
+     "    {% render 'inhuys-compleet-data' %}\n    <script src=\"{{ 'inhuys.js' | asset_url }}\" defer=\"defer\"></script>\n    <script src=\"{{ 'inhuys-compleet.js' | asset_url }}\" defer=\"defer\"></script>\n", 1)])
+log("layout/theme.liquid", "Ronde 3: stijl en script van 'Maak het compleet' en de data-snippet erbij; het <template> voor de vertrouwensregel in de lade vervalt (de regel staat nu in snippets/cart-drawer.liquid).")
+cd_src = open(f"{SRC}/snippets/cart-drawer.liquid", encoding="utf-8").read()
+_cd_pairs = [('aria-label="Close"', 'aria-label="Sluiten"', 1),
+    ("        </form>\n      </m-cart-items>", "        </form>\n        {% render 'inhuys-compleet' %}\n      </m-cart-items>", 1),
+    ("          <div class=\"m:flex m:flex-col m:items-center\">\n            {% assign show_terms = false %}", "          {% render 'inhuys-vertrouwen', compact: true %}\n          <div class=\"m:flex m:flex-col m:items-center\">\n            {% assign show_terms = false %}", 1)]
+for o_, n_, c_ in _cd_pairs:
+    assert cd_src.count(o_) == c_, o_
+    cd_src = cd_src.replace(o_, n_)
+dump("snippets/cart-drawer.liquid", cd_src, as_json=False)
+log("snippets/cart-drawer.liquid", "Ronde 3: (G) blok 'Maak het compleet' direct na het formulier, binnen de scrollende body (de voet met 'Afrekenen' blijft staan); (C) de vertrouwensregel staat nu in de bron vóór de afrekenknop in plaats van via assets/inhuys.js; aria-label 'Close' wordt 'Sluiten'.")
+
+# --- galerij: beelden vanaf de tweede pas laden als de slide bijna in beeld komt
+pt = open(f"{SRC}/snippets/product-thumbnail.liquid", encoding="utf-8").read()
+pt_old = """      {% else %}
+        {{
+          media.preview_image
+          | image_url: width: 1946
+          | image_tag:
+            loading: loading,
+            fetchpriority: fetchpriority,
+            sizes: sizes,
+            widths: '400, 620, 690, 810, 980, 1240, 1380, 1620, 1960',
+            alt: media_alt
+        }}
+      {% endif %}"""
+assert pt.count(pt_old) == 1
+pt_new = """      {% else %}
+        {%- capture galerij_beeld -%}
+          {{
+            media.preview_image
+            | image_url: width: 1946
+            | image_tag:
+              loading: loading,
+              fetchpriority: fetchpriority,
+              sizes: sizes,
+              widths: '400, 620, 690, 810, 980, 1240, 1380, 1620, 1960',
+              alt: media_alt
+          }}
+        {%- endcapture -%}
+        {%- if index > 0 -%}
+          {{ galerij_beeld | replace: ' srcset=', ' data-srcset=' | replace: ' src=', ' data-src=' | replace: '<img ', '<img data-inhuys-lazy ' }}
+          <noscript>{{ galerij_beeld }}</noscript>
+        {%- else -%}
+          {{ galerij_beeld }}
+        {%- endif -%}
+      {% endif %}"""
+_pt_load_old = """  assign loading = 'lazy'
+  assign fetchpriority = 'low'
+  if index < 1
+    assign loading = 'eager'
+    assign fetchpriority = 'high'
+  endif
+"""
+assert pt.count(_pt_load_old) == 1
+_pt_load_new = """  assign start_media = product.selected_or_first_available_variant.featured_media.id | default: product.media.first.id
+  assign loading = 'lazy'
+  assign fetchpriority = 'low'
+  if thumbnail
+    if index < 1
+      assign loading = 'eager'
+      assign fetchpriority = 'high'
+    endif
+  elsif media.id == start_media or index < 1
+    assign loading = 'eager'
+    assign fetchpriority = 'high'
+  endif
+"""
+pt_new = pt_new.replace("{%- if index > 0 -%}", "{%- if media.id != start_media and index > 0 -%}")
+GALERIJ_LAZY = False   # Gemeten in ronde 3: bytes -29% (product 2576 naar 1836 KB) maar LCP +1,9 s (4,2 naar 6,1 s): het thema toont de galerij pas als alle slide-beelden geladen zijn. Daarom uit; zet op True om het opnieuw te proberen.
+dump("snippets/product-thumbnail.liquid", pt.replace(pt_old, pt_new).replace(_pt_load_old, _pt_load_new) if GALERIJ_LAZY else pt, as_json=False)
+log("snippets/product-thumbnail.liquid", "Ronde 3 (F, snelheid) UITGESCHAKELD (GALERIJ_LAZY = False, bestand gelijk aan het origineel; reden: LCP +1,9 s bij -29% bytes): het eerste galerijbeeld en het beeld van de gekozen (of eerste beschikbare) variant zijn eager met fetchpriority high (de galerij toont eerst beeld 1 en springt daarna naar het variantbeeld); de overige galerijbeelden krijgen data-srcset en data-src en worden door assets/inhuys.js pas geladen als de slide bijna in beeld komt (IntersectionObserver, een slide vooruit); met <noscript>-terugval. Bespaart de beelden van slides die niemand ziet.")
+
+# --- filterlade: teller in de actieve filters
+cf = open(f"{SRC}/snippets/collection-filters-facets.liquid", encoding="utf-8").read()
+cf_old = """{%- assign has_filters = false -%}\n"""
+assert cf.count(cf_old) == 1
+cf_new = """{%- assign inh_n = results.products_count | default: results.results_count -%}
+  <p class="inhuys-teller" role="status">{{ inh_n }} {% if inh_n == 1 %}product{% else %}producten{% endif %}</p>
+  {%- assign has_filters = false -%}\n"""
+cf_out = cf.replace("  " + cf_old, "  " + cf_new.lstrip("\n").replace("{%- assign inh_n", "{%- assign inh_n", 1)) if False else cf.replace(cf_old, cf_new, 1)
+assert cf_out.count("inhuys-teller") == 1
+dump("snippets/collection-filters-facets.liquid", cf_out, as_json=False)
+log("snippets/collection-filters-facets.liquid", "Ronde 3 (B, filterlade): teller 'N producten' bovenaan de actieve filters (de teller telt de gefilterde lijst en wordt met de filters ververst); 'Wis alles' en de filterknoppen staan op 44 px in assets/inhuys.css.")
+
+# --- locale: prijsveld en 'Wis alles'
+_loc3 = _out("locales/nl.json")
+_m3 = re.match(r"^(/\*.*?\*/\s*)?(.*)$", _loc3, flags=re.S)
+_h3, _o3 = (_m3.group(1) or ""), json.loads(_m3.group(2))
+assert _o3["sections"]["collection_template"]["to"] == "Naar" and _o3["sidebar"]["clear_all"] == "WIS ALLES"
+_o3["sections"]["collection_template"]["to"] = "Tot"; _o3["sidebar"]["clear_all"] = "Wis alles"
+dump("locales/nl.json", _h3 + json.dumps(_o3, ensure_ascii=False, indent=2) + "\n", as_json=False)
+log("locales/nl.json", "Ronde 3: prijsfilter 'Van ... Naar ...' wordt 'Van ... Tot ...' (sections.collection_template.to); 'WIS ALLES' (sidebar.clear_all) wordt 'Wis alles'.")
+
+# --- hub, homepage en collectiepagina's
+_lc3 = json.loads(_out("templates/list-collections.json"))
+_lc3["sections"]["main"]["settings"]["card_style"] = "standard"
+dump("templates/list-collections.json", _lc3)
+log("templates/list-collections.json", "Ronde 3: hubtegels met de titel onder het beeld (kaartstijl 'standard' in plaats van 'inside-2', waar de titel als knop over de onderkant van het beeld lag); beeld 1:1 volledig zichtbaar via assets/inhuys.css; twee kolommen op de telefoon, vier op desktop.")
+_ix3 = json.loads(_out("templates/index.json"))
+_ix3["sections"]["collection_list_tjXYY7"]["settings"].update({"items_per_row": 4, "use_scroll_mobile": False, "mobile_gap": 16})
+dump("templates/index.json", _ix3)
+log("templates/index.json", "Ronde 3: homepage-tegels vier per rij op desktop en twee kolommen (geen zijwaarts scrollen) op de telefoon.")
+_pcl = json.loads(_out("templates/page.collecties.json"))
+_pcl["sections"]["collection_list_YpVbzr"]["settings"].update({"items_per_row": 4, "use_scroll_mobile": False, "mobile_gap": 16})
+dump("templates/page.collecties.json", _pcl)
+_cj3 = json.loads(_out("templates/collection.json"))
+_cj3["sections"]["main"]["settings"]["pagination_limit"] = 24
+dump("templates/collection.json", _cj3)
+log("templates/collection.json", "Ronde 3 (F, snelheid): 24 in plaats van 32 producten per pagina.")
+
+# --- blogoverzicht en zoekpagina: kopreeks zonder sprong
+bt = open(f"{SRC}/sections/blog-template.liquid", encoding="utf-8").read()
+_bt_pairs = [("{% render 'page-title', title: blog.title, size: 'large', container: section.settings.container %}",
+              "{%- assign blog_kop = blog.title -%}\n{%- if blog.handle == 'trends' -%}{%- assign blog_kop = 'Inspiratie' -%}{%- endif -%}\n{% render 'page-title', title: blog_kop, size: 'large', container: section.settings.container %}", 1),
+             ('          <div class="m-blog__list m:grid', '          <h2 class="m:visually-hidden">Artikelen</h2>\n          <div class="m-blog__list m:grid', 1)]
+for o_, n_, c_ in _bt_pairs:
+    assert bt.count(o_) == c_, o_
+    bt = bt.replace(o_, n_)
+dump("sections/blog-template.liquid", bt, as_json=False)
+log("sections/blog-template.liquid", "Ronde 3 (F): de h1 van het blogoverzicht is 'Inspiratie' voor blog trends (was 'Trends', het kruimelpad zei al Inspiratie); een visueel verborgen h2 'Artikelen' tussen h1 en de artikelkaarten (h3), dus geen sprong.")
+ps = open(f"{SRC}/sections/page-search.liquid", encoding="utf-8").read()
+_ps_old = """    {% if search.performed %}
+      <div class="{{ container }}">
+        <div class="m-collection--wrapper m-sidebar--leftColumn">"""
+assert ps.count(_ps_old) == 1
+ps = ps.replace(_ps_old, """    {% if search.performed %}
+      <div class="{{ container }}">
+        <h2 class="m:visually-hidden">{{ 'general.search.products' | t }}</h2>
+        <div class="m-collection--wrapper m-sidebar--leftColumn">""")
+dump("sections/page-search.liquid", ps, as_json=False)
+log("sections/page-search.liquid", "Ronde 3 (F): op de zoekpagina een visueel verborgen h2 'Producten' tussen de h1 en de filters en kaarten (h3), dus geen sprong.")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
@@ -880,7 +1024,7 @@ for rel in ["config/settings_data.json", "sections/header-group.json", "sections
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
             "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
             "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid",
-            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid"]:
+            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],

@@ -148,10 +148,11 @@
       body: JSON.stringify({ id: id, quantity: 1, sections: secties, sections_url: window.location.pathname })
     }).then(function (r) { return r.json(); }).then(function (antwoord) {
       if (antwoord.status) throw new Error(antwoord.description || antwoord.message || 'fout');
+      laatste = p.handle;   // /cart/add.js met 'sections' geeft geen handle terug: het zojuist toegevoegde product is bekend uit de kaart (ronde 3, gevonden bij het testen)
       var T = window.MinimogTheme, E = window.MinimogEvents;
       if (E && T && T.pubSubEvents && antwoord.sections) E.emit(T.pubSubEvents.cartUpdate, { cart: antwoord, productVariantId: id });
       else document.dispatchEvent(new CustomEvent('cart:refresh', { detail: { open: true } }));
-      document.dispatchEvent(new CustomEvent('product-ajax:added', { detail: { product: antwoord } }));
+      document.dispatchEvent(new CustomEvent('product-ajax:added', { detail: { product: Object.assign({ handle: p.handle }, antwoord) } }));
     }).catch(function () {
       knop.removeAttribute('aria-busy'); knop.disabled = false;
       melding('Toevoegen lukte niet. Probeer het opnieuw of kies het product op zijn eigen pagina.');

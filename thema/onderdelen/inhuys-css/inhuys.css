@@ -241,8 +241,13 @@ body .inhuys-meer { display: none; }
 
 /* ---------- 13. Hub /collections: tegels met vierkant beeld ---------- */
 body .m-collection-card responsive-image,
-body .m-collection-card .m-image { --aspect-ratio: 1; aspect-ratio: 1 / 1; }
-body .m-collection-card img { width: 100%; height: 100%; object-fit: cover; }
+body .m-collection-card .m-image { --aspect-ratio: 1; aspect-ratio: 1 / 1; background: #ffffff; }
+body .m-collection-card img { width: 100%; height: 100%; object-fit: contain; padding: 6%; box-sizing: border-box; }
+/* de hele tegel is één tikdoel: de titellink rekt over de tegel; titel onder het beeld */
+body .m-collection-card { position: relative; }
+body .m-collection-card__link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+body .m-collection-card__info { padding-top: 10px; }
+body .m-collection-card__title { margin: 0; }
 
 /* ---------- 14. Blog en artikel: beeld liggend 3:2 ---------- */
 body .m-article-card__image,
@@ -273,4 +278,28 @@ body .m-article-card img { width: 100%; height: 100%; object-fit: cover; }
   body .inhuys-pagina__tekst h2 { font-size: 25px; }
   body .inhuys-artikel__meer-lijst { grid-template-columns: 1fr; }
   body .inhuys-contact a, body .inhuys-contact__tekst { font-size: 16px; }
+}
+
+/* ---------- 17. Filterlade en actieve filters (ronde 3) ---------- */
+/* Merk en Producttype komen uit de app en blijven weg; volgorde Kleur, Materiaal, Prijs, Op voorraad; 'Niet op voorraad' is overbodig */
+body #CollectionFiltersForm { display: flex; flex-direction: column; }
+body #CollectionFiltersForm > .m-filter--widget { order: 6; }
+body #CollectionFiltersForm > .m-filter--widget:has(input[name^="filter.p.m.inhuys.kleurfamilie"]) { order: 1; }
+body #CollectionFiltersForm > .m-filter--widget:has(input[name^="filter.p.m.inhuys.materiaalgroep"]) { order: 2; }
+body #CollectionFiltersForm > .m-filter--widget:has(price-range) { order: 3; }
+body #CollectionFiltersForm > .m-filter--widget:has(input[name="filter.v.availability"]) { order: 4; }
+body #CollectionFiltersForm > .m-filter--widget:has(input[name="filter.p.vendor"]),
+body #CollectionFiltersForm > .m-filter--widget:has(input[name="filter.p.product_type"]) { display: none; }
+body .m-facet--item:has(input[name="filter.v.availability"][value="0"]) { display: none; }
+body .m-facet--checkbox { min-height: 44px; display: flex; align-items: center; }
+body .m-active-facets--item,
+body .m-active-facets--remove-all { text-transform: none; }
+body .m-active-facets { gap: 8px; }
+body .m-active-facets--item a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; }
+body .m-active-facets--item-remove-all a { padding: 0 6px; text-decoration: underline; }
+body .inhuys-teller { flex: 1 0 100%; margin: 0 0 8px; font-size: 14px; color: var(--ih-sub); }
+body .m-sidebar--close { min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+body .inhuys-toon { display: none; }
+@media (max-width: 1279px) {
+  body .m-sidebar--content .inhuys-toon { display: block; position: sticky; bottom: 16px; width: calc(100% - 40px); min-height: 48px; margin: 16px 20px 0; z-index: 2; }
 }
