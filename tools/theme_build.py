@@ -505,6 +505,10 @@ cc_new = "{%- liquid\n  if image == blank\n    assign image = collection.image\n
 log("snippets/collection-card.liquid", "Spoor A: een collectietegel zonder eigen beeld toont het collectiebeeld, en anders de hoofdfoto van het eerste product in de collectie, in plaats van de grijze plaatshouder. Het aria-label 'collection' is 'collectie'. De homepagetegels (collection-list) hadden alleen een eigen tegelbeeld en toonden daarom altijd de plaatshouder; ook de kaarten op /collections en de collectiepagina profiteren ervan.")
 cc_out = cc_src.replace(cc_old, cc_new).replace('default: "collection"  }}', 'default: "collectie"  }}')
 assert cc_out.count('default: "collectie"  }}') == 4
+cc_out = cc_out.replace("<h3 class=\"m-collection-card__title", "<{{ kt }} class=\"m-collection-card__title").replace("</h3>", "</{{ kt }}>")
+assert cc_out.count("{{ kt }}") == 8
+cc_out = "{%- assign kt = 'h3' -%}{%- if template.name == 'list-collections' -%}{%- assign kt = 'h2' -%}{%- endif -%}\n" + cc_out
+log("snippets/collection-card.liquid", "Ronde 2 (F): op de hub /collections staat de tegeltitel op h2 (direct onder de h1); op de homepage en op /pages/collecties blijft h3 onder de h2 'Collectie'.")
 dump("snippets/collection-card.liquid", cc_out, as_json=False)
 
 # header-logo: het logo is geen h1 meer (de homepage krijgt de h1 van de hero)

@@ -7,7 +7,9 @@ Meta-description (142): Artikelen van InHuys over inrichten na een verbouwing, s
 
 ---
 
-Een interieur dat klopt, begint met de juiste vragen: in welke volgorde je kiest, welke maat past en hoe een materiaal zich houdt in het dagelijks leven. In deze artikelen delen we wat we in onze inrichtingen steeds weer tegenkomen, met de vuistregels die we zelf aanhouden. Zo kies je met kennis van zaken, ook voordat we samen aan tafel zitten.
+In deze artikelen lees je in welke volgorde je inricht, welke maat past en hoe een materiaal zich houdt in het dagelijks leven. We delen wat we in onze inrichtingen steeds weer tegenkomen, met de vuistregels die we zelf aanhouden.
+
+Zo kies je met kennis van zaken, ook voordat we samen aan tafel zitten.
 
 ## Inrichten
 
@@ -21,4 +23,6 @@ Een interieur dat klopt, begint met de juiste vragen: in welke volgorde je kiest
 
 ## Advies voor jouw huis
 
-Een artikel geeft de vuistregels, maar jouw plattegrond en jouw lichtinval bepalen wat er echt klopt. Via [Interieuradvies](/pages/interieuradvies) kies je tussen een Flitsadvies en een compleet 3D-ontwerp, afgestemd op je eigen ruimte. Zoek je de meubels uit deze artikelen? Bekijk de [banken](/collections/banken) en [stoelen](/collections/stoelen), of kom de stoffen en materialen voelen in de [showroom in Purmerend](/pages/showroom), op afspraak.
+Een artikel geeft de vuistregels, maar jouw plattegrond en jouw lichtinval bepalen wat er echt klopt. Via [interieuradvies](/pages/interieuradvies) kies je tussen een Flitsadvies en een compleet 3D-ontwerp, afgestemd op je eigen ruimte.
+
+Zoek je de meubels uit deze artikelen? Bekijk de [banken](/collections/banken) en [stoelen](/collections/stoelen), of kom de stoffen en materialen op afspraak voelen in de [showroom in Purmerend](/pages/showroom).
