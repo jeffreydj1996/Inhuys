@@ -1,0 +1,145 @@
+SITE-TEST 2026-12-03 · voorvertoning thema 210233098579 · steekproef
+Begin 2026-12-03T15:35:00; meettijd 7.7 minuten in 66 aanvragen; stand: ONVOLLEDIG (nog 71 pagina's of stroom te meten; draai opnieuw)
+Getoetst: 32 pagina's (32 metingen telefoon, 32 desktop), 0 extra interne links gecontroleerd, 0 stromen. Niet getoetst: 0.
+
+soort                    blokkerend     moet nog       bekend     aanvaard
+--------------------------------------------------------------------------
+overloop                         15            0            0            0
+console                           4            0           28            0
+meta-omschrijving                 2            0            0            0
+kleine-tekst                      0           46            0            0
+cookiebanner                      0           32            0            0
+contrast                          0           31            0            0
+kaartbeeld                        0           15            0            0
+koppen                            0            8            0            0
+alt                               0            5            0            0
+title-lengte                      0            2            0            0
+404-link                          0            0            0            5
+--------------------------------------------------------------------------
+totaal                           21          139           28            5
+
+Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
+
+====================================================================================================
+BLOKKEREND (21)
+====================================================================================================
+
+[console] 4 meldingen op 2 pagina's
+  - Failed to load resource: the server responded with a status of 404 () @ https://www.in-huys.nl/pagina-bestaat-niet-h-test
+      pagina's (2): /pages/showroom, /pagina-bestaat-niet-h-test; apparaat: desktop, telefoon
+
+[meta-omschrijving] 2 meldingen op 1 pagina's
+  - meta description ontbreekt
+      pagina's (1): /cart; apparaat: desktop, telefoon
+
+[overloop] 15 meldingen op 15 pagina's
+  - 30 px te breed (div.m-product-media--item.media-type-image +7175)
+      pagina's (5): /products/bank-londen-3-zits-ottoman-umber, /products/cloud-kitchen-barstoel-creme, /products/eetkamerstoel-rainbow-coco-set-van-2, /products/luna-chair-mink-set-van-2, /products/salontafel-craft; apparaat: desktop
+  - 30 px te breed (button.m-tooltip.m-button--icon +1875)
+      pagina's (10): /products/bank-amsterdam, /products/bank-new-york-linkerarm, /products/bank-new-york-rechter-lounge, /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken ...; apparaat: desktop
+
+====================================================================================================
+MOET NOG (139)
+====================================================================================================
+
+[alt] 5 meldingen op 3 pagina's
+  - 1 beelden met lege alt, bijv. ['Foto_Syl_2.jpg']
+      pagina's (1): /; apparaat: desktop, telefoon
+  - 1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']
+      pagina's (2): /collections/barkrukken, /products/cloud-kitchen-barstoel-creme; apparaat: desktop, telefoon
+
+[contrast] 31 meldingen op 16 pagina's
+  - 2 teksten onder 4,5:1, bijv. p 3.96 ("Elke dag help ik mensen "); p 3.96 ("Wil je weten hoe ik werk")
+      pagina's (1): /; apparaat: desktop, telefoon
+  - 1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 ("Maze Brown")
+      pagina's (1): /products/flitsadvies; apparaat: desktop, telefoon
+  - 3 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 ("Zwart"); label.m-product-option--node__label 4.20 ("Koper")
+      pagina's (11): /collections/banken, /collections/barkrukken, /collections/decoratie, /collections/kunstplanten, /collections/tafels ...; apparaat: desktop, telefoon
+  - 1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 ("Zwart")
+      pagina's (1): /products/hooibundel-small; apparaat: desktop, telefoon
+  - 3 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 ("Maze Brown"); label.m-product-option--node__label 1.32 ("Zwart"); label.m-product-option--node__la
+      pagina's (2): /collections/fauteuils, /collections/stoelen; apparaat: desktop, telefoon
+
+[cookiebanner] 32 meldingen op 32 pagina's
+  - de cookiebanner bedekt 53% van het scherm
+      pagina's (32): /, /blogs/trends, /cart, /collections, /collections/banken ...; apparaat: telefoon
+
+[kaartbeeld] 15 meldingen op 8 pagina's
+  - 1 van 7 kaartbeelden verliezen meer dan 5%, bijv. ['34% Kopie_van_Schetsindeling_meubels.jpg']
+      pagina's (8): /products/bank-amsterdam, /products/bank-londen-3-zits-ottoman-umber, /products/bank-new-york-linkerarm, /products/bistrotafel-rond-bar, /products/cloud-stoel-beige-set-van-2 ...; apparaat: desktop, telefoon
+
+[kleine-tekst] 46 meldingen op 23 pagina's
+  - 4 elementen onder 14 px, bijv. label.m-product-option--node__label 0
+      pagina's (23): /collections/banken, /collections/barkrukken, /collections/decoratie, /collections/fauteuils, /collections/kunstplanten ...; apparaat: desktop, telefoon
+
+[koppen] 8 meldingen op 5 pagina's
+  - h1 > h3 (Travertijn in huis: hoe je het)
+      pagina's (1): /blogs/trends; apparaat: desktop, telefoon
+  - h1 > h3 (Bank New York · 4-zits met lou)
+      pagina's (1): /search?q=bank; apparaat: desktop, telefoon
+  - h1 > h3 (Je winkelwagen is momenteel le)
+      pagina's (1): /cart; apparaat: desktop, telefoon
+  - h1 > h3 (Luna Chair Mink (set van 2))
+      pagina's (1): /products/luna-chair-mink-set-van-2; apparaat: desktop
+  - h1 > h3 (Flitsadvies)
+      pagina's (1): /products/flitsadvies; apparaat: desktop
+
+[title-lengte] 2 meldingen op 1 pagina's
+  - title 6 tekens: InHuys
+      pagina's (1): /; apparaat: desktop, telefoon
+
+====================================================================================================
+BEKEND (28)
+====================================================================================================
+
+[console] 28 meldingen op 14 pagina's
+  - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/
+      pagina's (14): /products/bank-amsterdam, /products/bank-londen-3-zits-ottoman-umber, /products/bank-new-york-linkerarm, /products/bank-new-york-rechter-lounge, /products/bistrotafel-rond-bar ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+
+====================================================================================================
+AANVAARD (5)
+====================================================================================================
+
+[404-link] 5 meldingen op 4 pagina's
+  - pagina geeft status 404
+      pagina's (1): /pages/showroom; apparaat: desktop, telefoon; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+  - link /pages/showroom geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+
+====================================================================================================
+STROMEN OP DE TELEFOON
+====================================================================================================
+
+GETOETSTE PAGINA'S
+  200  /  <- seed, home:kop
+  200  /blogs/trends  <- seed
+  200  /cart  <- seed, home:kop
+  200  /collections  <- seed, home:kop
+  200  /collections/banken  <- home:menu-mobiel, home:kop
+  200  /collections/barkrukken  <- home:menu-mobiel, home:kop
+  200  /collections/decoratie  <- home:menu-mobiel, home:kop
+  200  /collections/fauteuils  <- home:menu-mobiel, home:kop
+  200  /collections/kunstplanten  <- home:menu-mobiel, home:kop
+  200  /collections/stoelen  <- home:menu-mobiel, home:kop
+  200  /collections/tafels  <- home:menu-mobiel, home:kop
+  200  /collections/vazen  <- home:menu-mobiel, home:kop
+  200  /collections/verlichting  <- home:menu-mobiel, home:kop
+  200  /collections/windlichten-en-kaarsenhouders  <- home:menu-mobiel, home:kop
+  404  /pages/showroom  <- home:kop, home:menu-mobiel
+  404  /pagina-bestaat-niet-h-test  <- seed
+  200  /products/bank-amsterdam  <- bijzonder:uitvoeringen
+  200  /products/bank-londen-3-zits-ottoman-umber  <- steekproef
+  200  /products/bank-new-york-linkerarm  <- steekproef
+  200  /products/bank-new-york-rechter-lounge  <- steekproef
+  200  /products/bistrotafel-rond-bar  <- steekproef
+  200  /products/bistrotafel-rond-keuken  <- steekproef
+  200  /products/cloud-kitchen-barstoel-creme  <- bijzonder:kleur
+  200  /products/cloud-stoel-beige-set-van-2  <- steekproef
+  200  /products/eetkamerstoel-rainbow-coco-set-van-2  <- steekproef
+  200  /products/eettafel-japandi-laag  <- steekproef, kaart:/collections/tafels
+  200  /products/flitsadvies  <- bijzonder:flitsadvies
+  200  /products/hooibundel-small  <- steekproef
+  200  /products/luna-chair-mink-set-van-2  <- bijzonder:uitverkocht
+  200  /products/salontafel-craft  <- bijzonder:maat
+  200  /products/schelpenketting-j81  <- steekproef
+  200  /search?q=bank  <- seed

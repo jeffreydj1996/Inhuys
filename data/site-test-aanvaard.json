@@ -1,0 +1,13 @@
+{
+  "_uitleg": "Bekende en aanvaarde punten van tools/site_test.py. Elke regel: soort (zoals in het verslag), optioneel doel, pagina (regex op de bronpagina) of patroon (regex op de melding), ernst (bekend of aanvaard) en reden. Een regel verbergt alleen wat hier staat; haal een regel weg zodra de oorzaak weg is.",
+  "aanvaard": [
+    {"soort": "console", "patroon": "monorail", "ernst": "bekend", "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"},
+    {"soort": "aanvraag-mislukt", "patroon": "monorail", "ernst": "bekend", "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"},
+    {"soort": "404-link", "doel": "/pages/showroom", "ernst": "aanvaard", "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"},
+    {"soort": "404-link", "doel": "/pages/veelgestelde-vragen", "ernst": "aanvaard", "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"},
+    {"soort": "404-link", "doel": "/pages/over-inhuys", "ernst": "aanvaard", "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"},
+    {"soort": "404-link", "doel": "/pages/projecten", "ernst": "aanvaard", "reden": "wacht op de eigenaar: foto's van een project"},
+    {"soort": "404-link", "doel": "/pages/herroepen", "ernst": "aanvaard", "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"},
+    {"soort": "404-link", "doel": "/policies/refund-policy", "ernst": "aanvaard", "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"}
+  ]
+}

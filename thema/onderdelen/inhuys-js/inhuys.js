@@ -19,18 +19,17 @@
       knop.parentElement.parentNode.insertBefore(tpl.content.cloneNode(true), knop.parentElement);
     });
   }
-  // Collectietekst op de telefoon: langer dan zes regels krijgt 'Lees meer' (ronde 2); de tekst staat in sections/collection-page-header.liquid
+  // Collectietekst op de telefoon: langer dan zes regels krijgt 'Lees meer' (ronde 2; het inkorten zelf staat in CSS, zodat er bij het laden niets verspringt); de tekst staat in sections/collection-page-header.liquid
   function meer() {
     document.querySelectorAll('.m-collection-page-header__description').forEach(function (d) {
       var knop = d.parentNode.querySelector('[data-inhuys-meer]');
       if (!knop || knop.dataset.klaar) return;
       knop.dataset.klaar = '1';
       if (!window.matchMedia('(max-width: 767px)').matches) return;
-      d.classList.add('is-ingekort');
-      if (d.scrollHeight - d.clientHeight < 4) { d.classList.remove('is-ingekort'); return; }
+      if (d.scrollHeight - d.clientHeight < 4) return;
       knop.classList.add('is-zichtbaar');
       knop.addEventListener('click', function () {
-        var open = d.classList.toggle('is-ingekort') === false;
+        var open = d.classList.toggle('is-open');
         knop.textContent = open ? 'Lees minder' : 'Lees meer';
         knop.setAttribute('aria-expanded', open ? 'true' : 'false');
       });

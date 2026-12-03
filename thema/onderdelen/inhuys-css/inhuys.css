@@ -234,7 +234,7 @@ body .inhuys-formulier__nu p { margin: 0; line-height: 1.6; }
 /* ---------- 12. Collectiepagina: tekst inkorten op de telefoon ---------- */
 body .inhuys-meer { display: none; }
 @media (max-width: 767px) {
-  body .m-collection-page-header__description.is-ingekort { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden; }
+  body .m-collection-page-header__description:not(.is-open) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden; }
   body .inhuys-meer { align-items: center; min-height: 44px; margin: 4px 0 0; padding: 0; border: 0; background: none; color: var(--ih-bruin); font: inherit; font-size: 16px; text-decoration: underline; cursor: pointer; }
   body .inhuys-meer.is-zichtbaar { display: inline-flex; }
 }
