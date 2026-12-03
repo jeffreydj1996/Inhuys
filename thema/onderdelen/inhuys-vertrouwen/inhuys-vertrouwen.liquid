@@ -1,0 +1,21 @@
+{%- comment -%}
+  inhuys-vertrouwen: vertrouwensregel bij de koopknop (spoor C). Drie regels met icoon: levering, retour, veilig betalen.
+  Aanroep: {% render 'inhuys-vertrouwen', product: product %} (op de productpagina) of {% render 'inhuys-vertrouwen', compact: true %} (winkelwagenlade).
+  Teksten komen uit wat al op de productpagina staat (tab 'Levering en retour', blok 'Veilig afrekenen'); levertijd uit metaveld inhuys.levertijd als dat gevuld is.
+  Link naar het retourbeleid blijft /policies/refund-policy.
+{%- endcomment -%}
+{%- assign levertijd = product.metafields.inhuys.levertijd -%}
+<ul class="inhuys-vertrouwen{% if compact %} inhuys-vertrouwen--compact{% endif %}">
+  <li class="inhuys-vertrouwen__item">
+    {%- render 'inhuys-icoon', naam: 'levering', maat: 20 -%}
+    <span>{% if levertijd != blank %}Levertijd {{ levertijd }}, geleverd via onze merkpartner{% else %}Levering via onze merkpartner{% endif %}</span>
+  </li>
+  <li class="inhuys-vertrouwen__item">
+    {%- render 'inhuys-icoon', naam: 'retour', maat: 20 -%}
+    <span>14 dagen bedenktijd na ontvangst, <a href="/policies/refund-policy">retourbeleid</a></span>
+  </li>
+  <li class="inhuys-vertrouwen__item">
+    {%- render 'inhuys-icoon', naam: 'betalen', maat: 20 -%}
+    <span>Veilig afrekenen met iDEAL, creditcard en meer</span>
+  </li>
+</ul>

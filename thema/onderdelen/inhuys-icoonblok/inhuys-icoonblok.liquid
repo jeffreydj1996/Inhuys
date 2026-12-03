@@ -1,0 +1,67 @@
+{%- comment -%}
+  inhuys-icoonblok (spoor C): rij met iconen uit snippet inhuys-icoon, titel en korte tekst; vervangt de grijze plaatshouders van het
+  Minimog-blok 'icon-box' ('Zo werken we' op de homepage, 'Waarom InHuys' op de productpagina).
+{%- endcomment -%}
+{%- liquid
+  assign aantal = section.blocks.size
+  assign kolommen = section.settings.kolommen
+  if kolommen > aantal and aantal > 0
+    assign kolommen = aantal
+  endif
+-%}
+<section class="inhuys-icoonblok" style="--ib-top: {{ section.settings.padding_top }}px; --ib-bottom: {{ section.settings.padding_bottom }}px; --ib-kolommen: {{ kolommen }};">
+  <div class="container-fluid inhuys-icoonblok__inner">
+    {%- if section.settings.heading != blank or section.settings.subheading != blank -%}
+      <div class="inhuys-icoonblok__kop">
+        {%- if section.settings.subheading != blank -%}<p class="inhuys-icoonblok__sub">{{ section.settings.subheading | escape }}</p>{%- endif -%}
+        {%- if section.settings.heading != blank -%}<h2 class="inhuys-icoonblok__titel h3">{{ section.settings.heading | escape }}</h2>{%- endif -%}
+      </div>
+    {%- endif -%}
+    <ul class="inhuys-icoonblok__lijst">
+      {%- for block in section.blocks -%}
+        <li class="inhuys-icoonblok__item" {{ block.shopify_attributes }}>
+          <span class="inhuys-icoonblok__icoon">{%- render 'inhuys-icoon', naam: block.settings.icoon, maat: 48 -%}</span>
+          <div class="inhuys-icoonblok__tekst">
+            {%- if block.settings.title != blank -%}<h3 class="inhuys-icoonblok__item-titel h5">{{ block.settings.title | escape }}</h3>{%- endif -%}
+            {%- if block.settings.text != blank -%}<div class="inhuys-icoonblok__omschrijving rte">{{ block.settings.text }}</div>{%- endif -%}
+            {%- if block.settings.link != blank and block.settings.link_label != blank -%}
+              <a class="inhuys-icoonblok__link" href="{{ block.settings.link }}">{{ block.settings.link_label | escape }}</a>
+            {%- endif -%}
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "InHuys iconenblok",
+  "settings": [
+    {"type": "text", "id": "subheading", "label": "Bovenregel"},
+    {"type": "text", "id": "heading", "label": "Kop", "default": "Waarom InHuys"},
+    {"type": "range", "id": "kolommen", "min": 2, "max": 4, "step": 1, "label": "Kolommen op desktop", "default": 3},
+    {"type": "range", "id": "padding_top", "min": 0, "max": 100, "step": 5, "unit": "px", "label": "Ruimte boven", "default": 50},
+    {"type": "range", "id": "padding_bottom", "min": 0, "max": 100, "step": 5, "unit": "px", "label": "Ruimte onder", "default": 40}
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Onderdeel",
+      "settings": [
+        {"type": "select", "id": "icoon", "label": "Icoon", "default": "advies", "options": [
+          {"value": "advies", "label": "Advies"}, {"value": "maatwerk", "label": "Maatwerk"}, {"value": "materiaal", "label": "Materiaal"},
+          {"value": "levering", "label": "Levering"}, {"value": "retour", "label": "Retour"}, {"value": "betalen", "label": "Betalen"},
+          {"value": "showroom", "label": "Showroom"}, {"value": "onderhoud", "label": "Onderhoud"}, {"value": "afmeting", "label": "Afmeting"},
+          {"value": "kalender", "label": "Kalender"}, {"value": "plaats", "label": "Plaats"}, {"value": "klok", "label": "Klok"}
+        ]},
+        {"type": "text", "id": "title", "label": "Titel"},
+        {"type": "richtext", "id": "text", "label": "Tekst"},
+        {"type": "url", "id": "link", "label": "Link"},
+        {"type": "text", "id": "link_label", "label": "Linktekst"}
+      ]
+    }
+  ],
+  "max_blocks": 8,
+  "presets": [{"name": "InHuys iconenblok"}]
+}
+{% endschema %}

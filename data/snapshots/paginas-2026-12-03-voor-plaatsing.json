@@ -1,0 +1,96 @@
+{
+ "_opmerking": "Resultaten kwamen inline terug; body niet overgetypt. Alleen titel, vlaggen, updatedAt en SEO-velden (uit het toolresultaat) vastgelegd; body_lengte alleen waar 0.",
+ "stukken": {
+  "gid://shopify/Page/185596477779": {
+   "handle": "veelgestelde-vragen",
+   "title": "Veelgestelde vragen",
+   "isPublished": false,
+   "templateSuffix": null,
+   "updatedAt": "2026-11-23T10:42:56Z",
+   "title_tag": "Veelgestelde vragen · advies, levering en retour · InHuys",
+   "description_tag": "Antwoorden op vragen over interieuradvies, het 3D-ontwerp, de showroom, levertijden, retourneren en maatwerk bij InHuys."
+  },
+  "gid://shopify/Article/617286107475": {
+   "handle": "boucle-onderhouden-zo-blijft-je-bank-mooi",
+   "title": "Boucle onderhouden: zo blijft je bank of stoel jaren mooi",
+   "isPublished": false,
+   "templateSuffix": null,
+   "updatedAt": "2026-11-23T13:32:13Z",
+   "title_tag": "Boucle onderhouden · zo blijft je bank mooi · InHuys",
+   "description_tag": "Boucle is zacht en sterk, maar vraagt een andere aanpak dan een gladde stof. Dit is wat wel en niet werkt, uit de praktijk van onze inrichtingen."
+  },
+  "gid://shopify/Article/617286140243": {
+   "handle": "eetkamerstoelen-bij-een-ronde-tafel",
+   "title": "Eetkamerstoelen bij een ronde tafel: hoeveel passen er en welke werken",
+   "isPublished": false,
+   "templateSuffix": null,
+   "updatedAt": "2026-11-23T12:46:27Z",
+   "title_tag": "Stoelen bij een ronde tafel · aantal en keuze · InHuys",
+   "description_tag": "Een ronde tafel is gezelliger, maar vergeeft minder. Dit zijn de maten die we in onze inrichtingen aanhouden en de stoelen die er goed bij staan."
+  },
+  "gid://shopify/Article/617286173011": {
+   "handle": "interieur-inrichten-na-een-verbouwing",
+   "title": "Je interieur inrichten na een verbouwing: wanneer je begint en wat je eerst kiest",
+   "isPublished": false,
+   "templateSuffix": null,
+   "updatedAt": "2026-11-23T12:46:33Z",
+   "title_tag": "Inrichten na een verbouwing · zo pak je het aan · InHuys",
+   "description_tag": "De muren staan, de vloer ligt, en dan? Dit is de volgorde die we aanhouden als we een verbouwd huis inrichten, en het moment waarop advies het meeste oplevert."
+  },
+  "gid://shopify/Article/617286205779": {
+   "handle": "travertijn-in-huis-onderhoud-en-combineren",
+   "title": "Travertijn in huis: hoe je het onderhoudt en waar het mooi staat",
+   "isPublished": false,
+   "templateSuffix": null,
+   "updatedAt": "2026-11-23T12:46:39Z",
+   "title_tag": "Travertijn onderhouden en combineren · InHuys",
+   "description_tag": "Travertijn is zacht, warm en poreus. Dat maakt het mooi en kwetsbaar tegelijk. Dit is wat we klanten vertellen bij een vaas of salontafel van travertijn."
+  },
+  "gid://shopify/Page/160458670419": {
+   "handle": "contact",
+   "title": "Contact",
+   "isPublished": true,
+   "templateSuffix": "contact",
+   "updatedAt": "2025-06-13T08:57:34Z",
+   "body_lengte": 0,
+   "title_tag": null,
+   "description_tag": null
+  },
+  "gid://shopify/Page/160583745875": {
+   "handle": "interieuradvies",
+   "title": "Interieuradvies",
+   "isPublished": true,
+   "templateSuffix": "interieuradvies",
+   "updatedAt": "2025-06-24T11:33:17Z",
+   "title_tag": null,
+   "description_tag": null
+  },
+  "gid://shopify/Page/160576635219": {
+   "handle": "inspiratie",
+   "title": "Inspiratie",
+   "isPublished": true,
+   "templateSuffix": "inspiratie",
+   "updatedAt": "2025-06-23T10:57:01Z",
+   "title_tag": null,
+   "description_tag": "Laat je inspireren door de nieuwste interieurtrends, stijltips en woonideeen van InHuys. Ontdek hoe je van jouw huis een stijlvol thuis maakt."
+  },
+  "gid://shopify/Page/160578011475": {
+   "handle": "collecties",
+   "title": "Collecties",
+   "isPublished": true,
+   "templateSuffix": "collecties",
+   "updatedAt": "2025-06-17T10:48:52Z",
+   "title_tag": null,
+   "description_tag": null
+  },
+  "gid://shopify/Page/185596346707": {
+   "handle": "werkwijze",
+   "title": "Werkwijze",
+   "isPublished": false,
+   "templateSuffix": null,
+   "updatedAt": "2026-12-03T11:47:16Z",
+   "title_tag": "Werkwijze interieuradvies · gesprek tot inrichting · InHuys",
+   "description_tag": "Zo werkt een interieurtraject bij InHuys: gesprek, 3D-ontwerp, materiaal- en kleuradvies, inrichting en begeleiding. Met doorlooptijd en tarieven."
+  }
+ }
+}
