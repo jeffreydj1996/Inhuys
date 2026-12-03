@@ -12,6 +12,7 @@ VERBODEN_RE = re.compile(r"(delete|publish|unpublish|archive|urlredirect|themepu
 THEMA_KOPIE = "gid://shopify/OnlineStoreTheme/210233098579"
 
 TESTMODUS = False
+STIL_KANALEN = {f"gid://shopify/Publication/{n}" for n in (295833895251, 295833928019, 295833993555, 329534734675, 329534996819)}   # kanalen van de bestaande live producten
 LIVE_TEKST_VELDEN = {"id", "title", "descriptionHtml", "seo", "productType", "tags", "category", "metafields", "collectionsToJoin"}
 
 def concept_ids():
@@ -29,7 +30,7 @@ def concept_ids():
         if k == "bestanden_eigen" and isinstance(v, list): files.update(v)
         elif k == "live_niet_aanraken": gids(v, live_blok)
         elif k == "live_tekst": gids(v, live_tekst)
-        elif k in ("media_varianten", "naar_live", "live_naar_concept", "live_actief"): continue   # uitzonderingslijsten en live producten, nooit concepten
+        elif k in ("media_varianten", "naar_live", "live_naar_concept", "live_actief", "stil_publiceren", "stil_beleid"): continue   # uitzonderingslijsten en live producten, nooit concepten
         else: gids(v, ids)
     # Besluit eigenaar 23 november 2026: elk actief product telt als live, ook als zijn gid nog onder 'producten' staat.
     ids -= set(d.get("live_actief", []))
@@ -99,6 +100,28 @@ def controleer(query, variables, env):
                 for x in o: yield from sleutels(x)
         if prod and prod <= mv and not (set(sleutels(variables or {})) & verboden_sleutels) and not re.search(r"(delete|archive|publish|inventory|discount)", query, re.I):
             return []
+    # Regel 2h (besluit eigenaar 3 december 2026, stille publicatie): alleen de gids onder 'stil_publiceren' in data/ids.json (pagina's, artikelen,
+    # collecties) mogen gepubliceerd worden, en shopPolicyUpdate alleen voor een type onder 'stil_beleid'. Precies één aanroep, alle argumenten als
+    # variabele, niets anders in dezelfde mutatie; depubliceren, verwijderen, thema, menu's en producten vallen hier nooit onder.
+    try: _d2h = json.load(open(IDS, encoding="utf-8"))
+    except Exception: _d2h = {}
+    stil, stil_beleid = set(_d2h.get("stil_publiceren", []) or []), set(_d2h.get("stil_beleid", []) or [])
+    if TESTMODUS: stil, stil_beleid = set(env.get("_TEST_STIL", "").split()), set(env.get("_TEST_STIL_BELEID", "").split())
+    if (stil or stil_beleid) and len(nm0) == 1 and not re.search(r"(delete|unpublish|archive|urlredirect|theme|menu|inventory|price|discount)", query, re.I):
+        naam = next(iter(nm0)); vs = list((variables or {}).values())
+        aanroepen = re.findall(r"\b" + re.escape(naam) + r"\s*\(([^)]*)\)", query)
+        alleen_variabelen = len(aanroepen) == 1 and re.fullmatch(r"\s*(\w+\s*:\s*\$\w+\s*,?\s*)+", aanroepen[0]) is not None
+        gids_in = set(re.findall(r"gid://shopify/[A-Za-z]+/\d+", json.dumps(variables or {}) + query))
+        strs, dicts, lijsten = [v for v in vs if isinstance(v, str)], [v for v in vs if isinstance(v, dict)], [v for v in vs if isinstance(v, list)]
+        if alleen_variabelen and naam in ("pageUpdate", "articleUpdate") and len(vs) == 2 and len(strs) == 1 and len(dicts) == 1:
+            soort = "Page" if naam == "pageUpdate" else "Article"
+            if strs[0].startswith(f"gid://shopify/{soort}/") and strs[0] in stil and dicts[0] == {"isPublished": True} and gids_in == {strs[0]}: return []
+        if alleen_variabelen and naam == "publishablePublish" and len(vs) == 2 and len(strs) == 1 and len(lijsten) == 1 and lijsten[0]:
+            if (strs[0].startswith("gid://shopify/Collection/") and strs[0] in stil
+                    and all(isinstance(x, dict) and set(x) == {"publicationId"} and x["publicationId"] in STIL_KANALEN for x in lijsten[0])
+                    and gids_in <= {strs[0]} | STIL_KANALEN): return []
+        if alleen_variabelen and naam == "shopPolicyUpdate" and len(vs) == 1 and len(dicts) == 1:
+            if set(dicts[0]) == {"type", "body"} and dicts[0]["type"] in stil_beleid and isinstance(dicts[0]["body"], str) and not gids_in: return []
     for t in set(re.findall(r"gid://shopify/OnlineStoreTheme/\d+", json.dumps(variables or {}) + query)):
         if t != THEMA_KOPIE: fouten.append(f"thema {t} is niet de werkkopie")
     for n in veldnamen(query):
@@ -166,6 +189,10 @@ def main():
         _act = [g for g in _d.get("live_actief", []) if g in set(_d.get("producten", {}).values()) and g not in set(_d.get("live_tekst", {}).values())]
         ACTIEF = _act[0] if _act else "gid://shopify/Product/333333333333"
         upd = 'mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id } userErrors { message } } }'
+        PGU = 'mutation($id: ID!, $p: PageUpdateInput!) { pageUpdate(id: $id, page: $p) { page { id } userErrors { message } } }'
+        ARU = 'mutation($id: ID!, $a: ArticleUpdateInput!) { articleUpdate(id: $id, article: $a) { article { id } userErrors { message } } }'
+        PUB = 'mutation($id: ID!, $in: [PublicationInput!]!) { publishablePublish(id: $id, input: $in) { userErrors { message } } }'
+        POL = 'mutation($p: ShopPolicyInput!) { shopPolicyUpdate(shopPolicy: $p) { userErrors { message } } }'
         proef = [("live tekst zo", upd, {"p": {"id": LIVE, "title": "x"}}, False, {}),
                  ("naar concept ok", upd, {"p": {"id": "gid://shopify/Product/888888888888", "status": "DRAFT"}}, False, {"_TEST_NAAR_CONCEPT": "gid://shopify/Product/888888888888"}),
                  ("naar concept actief", upd, {"p": {"id": "gid://shopify/Product/888888888888", "status": "ACTIVE"}}, True, {"_TEST_NAAR_CONCEPT": "gid://shopify/Product/888888888888"}),
@@ -187,6 +214,26 @@ def main():
                  ("media via update titel", 'mutation($p: ProductUpdateInput!, $m: [CreateMediaInput!]) { productUpdate(product: $p, media: $m) { product { id } userErrors { message } } }', {"p": {"id": "gid://shopify/Product/555555555555", "title": "x"}, "m": [{"originalSource": "https://cdn.shopify.com/x.jpg", "mediaContentType": "IMAGE", "alt": "x"}]}, True, {"_TEST_MEDIA_VARIANTEN": "gid://shopify/Product/555555555555"}),
                  ("losmaken ok", 'mutation($p: ID!, $v: [ProductVariantDetachMediaInput!]!) { productVariantDetachMedia(productId: $p, variantMedia: $v) { userErrors { message } } }', {"p": "gid://shopify/Product/555555555555", "v": [{"variantId": "gid://shopify/ProductVariant/1", "mediaIds": ["gid://shopify/MediaImage/1"]}]}, False, {"_TEST_MEDIA_VARIANTEN": "gid://shopify/Product/555555555555"}),
                  ("losmaken ander", 'mutation($p: ID!, $v: [ProductVariantDetachMediaInput!]!) { productVariantDetachMedia(productId: $p, variantMedia: $v) { userErrors { message } } }', {"p": "gid://shopify/Product/444444444444", "v": []}, True, {"_TEST_MEDIA_VARIANTEN": "gid://shopify/Product/555555555555"}),
+                 ("stil pagina ok", PGU, {"id": "gid://shopify/Page/111", "p": {"isPublished": True}}, False, {"_TEST_STIL": "gid://shopify/Page/111"}),
+                 ("stil pagina buiten lijst", PGU, {"id": "gid://shopify/Page/112", "p": {"isPublished": True}}, True, {"_TEST_STIL": "gid://shopify/Page/111"}),
+                 ("stil pagina zonder lijst", PGU, {"id": "gid://shopify/Page/111", "p": {"isPublished": True}}, True, {}),
+                 ("stil pagina verbergen", PGU, {"id": "gid://shopify/Page/111", "p": {"isPublished": False}}, True, {"_TEST_STIL": "gid://shopify/Page/111"}),
+                 ("stil pagina extra veld", PGU, {"id": "gid://shopify/Page/111", "p": {"isPublished": True, "handle": "x"}}, True, {"_TEST_STIL": "gid://shopify/Page/111"}),
+                 ("stil pagina letterlijk", 'mutation($id: ID!) { pageUpdate(id: $id, page: {isPublished: true, handle: "x"}) { page { id } } }', {"id": "gid://shopify/Page/111"}, True, {"_TEST_STIL": "gid://shopify/Page/111"}),
+                 ("stil pagina tweemaal", 'mutation($id: ID!, $p: PageUpdateInput!, $q: PageUpdateInput!) { a: pageUpdate(id: $id, page: $p) { page { id } } b: pageUpdate(id: $id, page: $q) { page { id } } }', {"id": "gid://shopify/Page/111", "p": {"isPublished": True}, "q": {"handle": "x"}}, True, {"_TEST_STIL": "gid://shopify/Page/111"}),
+                 ("stil pagina weg", 'mutation($id: ID!) { pageDelete(id: $id) { deletedPageId } }', {"id": "gid://shopify/Page/111"}, True, {"_TEST_STIL": "gid://shopify/Page/111"}),
+                 ("stil artikel ok", ARU, {"id": "gid://shopify/Article/222", "a": {"isPublished": True}}, False, {"_TEST_STIL": "gid://shopify/Article/222"}),
+                 ("stil artikel buiten lijst", ARU, {"id": "gid://shopify/Article/223", "a": {"isPublished": True}}, True, {"_TEST_STIL": "gid://shopify/Article/222"}),
+                 ("stil artikel als pagina", PGU, {"id": "gid://shopify/Article/222", "p": {"isPublished": True}}, True, {"_TEST_STIL": "gid://shopify/Article/222"}),
+                 ("stil collectie ok", PUB, {"id": "gid://shopify/Collection/333", "in": [{"publicationId": "gid://shopify/Publication/295833895251"}, {"publicationId": "gid://shopify/Publication/329534996819"}]}, False, {"_TEST_STIL": "gid://shopify/Collection/333"}),
+                 ("stil collectie vreemd kanaal", PUB, {"id": "gid://shopify/Collection/333", "in": [{"publicationId": "gid://shopify/Publication/1"}]}, True, {"_TEST_STIL": "gid://shopify/Collection/333"}),
+                 ("stil collectie leeg", PUB, {"id": "gid://shopify/Collection/333", "in": []}, True, {"_TEST_STIL": "gid://shopify/Collection/333"}),
+                 ("stil collectie datum", PUB, {"id": "gid://shopify/Collection/333", "in": [{"publicationId": "gid://shopify/Publication/295833895251", "publishDate": "2026-12-04T00:00:00Z"}]}, True, {"_TEST_STIL": "gid://shopify/Collection/333"}),
+                 ("stil product nooit", PUB, {"id": "gid://shopify/Product/444", "in": [{"publicationId": "gid://shopify/Publication/295833895251"}]}, True, {"_TEST_STIL": "gid://shopify/Product/444"}),
+                 ("stil collectie terug", 'mutation($id: ID!, $in: [PublicationInput!]!) { publishableUnpublish(id: $id, input: $in) { userErrors { message } } }', {"id": "gid://shopify/Collection/333", "in": [{"publicationId": "gid://shopify/Publication/295833895251"}]}, True, {"_TEST_STIL": "gid://shopify/Collection/333"}),
+                 ("stil beleid ok", POL, {"p": {"type": "REFUND_POLICY", "body": "<p>x</p>"}}, False, {"_TEST_STIL_BELEID": "REFUND_POLICY"}),
+                 ("stil beleid ander type", POL, {"p": {"type": "TERMS_OF_SERVICE", "body": "<p>x</p>"}}, True, {"_TEST_STIL_BELEID": "REFUND_POLICY"}),
+                 ("stil thema nooit", 'mutation { themePublish(id: "gid://shopify/OnlineStoreTheme/210233098579") { theme { id } } }', {}, True, {"_TEST_STIL": "gid://shopify/Page/111", "_TEST_STIL_BELEID": "REFUND_POLICY"}),
                  ("actief product", upd, {"p": {"id": ACTIEF, "title": "x"}}, True, {}),
                  ("live status", upd, {"p": {"id": LIVE, "status": "DRAFT"}}, True, {}),
                  ("live varianten", upd, {"p": {"id": LIVE, "variants": []}}, True, {}),
