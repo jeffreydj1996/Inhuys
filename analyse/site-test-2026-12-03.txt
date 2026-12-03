@@ -1,44 +1,37 @@
 SITE-TEST 2026-12-03 · voorvertoning thema 210233098579 · steekproef
-Begin 2026-12-03T16:19:46; meettijd 16.1 minuten in 151 aanvragen; stand: ONVOLLEDIG (nog 1 pagina's of stroom te meten; draai opnieuw)
-Getoetst: 74 pagina's (74 metingen telefoon, 73 desktop), 0 extra interne links gecontroleerd, 0 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
+Begin 2026-12-03T16:48:49; meettijd 28.5 minuten in 344 aanvragen; stand: KLAAR
+Getoetst: 104 pagina's (104 metingen telefoon, 104 desktop), 114 extra interne links gecontroleerd, 3 stromen. Niet getoetst: 0; 13 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
 
 soort                    blokkerend     moet nog       bekend     aanvaard
 --------------------------------------------------------------------------
-console                           4            0           49            0
-cookiebanner                      0           74            0            0
-kleine-tekst                      0           57            0            0
-contrast                          0           36            0            0
-overloop                          0           25            0            0
-alt                               0           20            0            0
+cookiebanner                      0          104            0            0
+tikdoel                           0          104            0            0
+overloop                          0           56            0            0
+alt                               0           36            0            0
 kaartbeeld                        0           14            0            0
 koppen                            0            6            0            0
 meta-omschrijving                 0            6            0            0
 title-lengte                      0            6            0            0
+meta-lengte                       0            4            0            0
+contrast                          0            3            0            0
+stroom-filter                     0            2            0            0
+stroom-koop                       0            2            0            0
 404-link                          0            0            0           30
+console                           0            0          110            0
 --------------------------------------------------------------------------
-totaal                            4          244           49           30
+totaal                            0          343          110           30
 
 Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
 
 ====================================================================================================
-BLOKKEREND (4)
+MOET NOG (343)
 ====================================================================================================
 
-[console] 4 meldingen op 2 pagina's
-  - Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ 
-      pagina's (2): /products/bank-new-york-rechter-lounge, /products/cloud-stoel-creme-set-van-2; apparaat: desktop
-  - Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/
-      pagina's (2): /products/bank-new-york-rechter-lounge, /products/cloud-stoel-creme-set-van-2; apparaat: desktop
-
-====================================================================================================
-MOET NOG (244)
-====================================================================================================
-
-[alt] 20 meldingen op 10 pagina's
+[alt] 36 meldingen op 19 pagina's
   - 1 beelden met lege alt, bijv. ['Foto_Syl_2.jpg']
       pagina's (1): /; apparaat: desktop, telefoon
   - 1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']
-      pagina's (3): /collections/barkrukken, /products/cloud-barstoel-creme, /products/cloud-kitchen-barstoel-creme; apparaat: desktop, telefoon
+      pagina's (8): /collections/barkrukken, /products/bijzettafel-urban-chique, /products/cloud-barstoel-creme, /products/cloud-kitchen-barstoel-creme, /products/kaarsenhouder-kawdera ...; apparaat: desktop, telefoon
   - 1 beelden zonder alt-attribuut, bijv. ['Foto_Syl.jpg']
       pagina's (1): /pages/interieuradvies; apparaat: desktop, telefoon
   - 1 beelden met lege alt, bijv. ['Broers_PNG_1_e4b12141-9843-45e2-8875-8355589fd08b.jpg']
@@ -49,32 +42,24 @@ MOET NOG (244)
       pagina's (1): /blogs/trends/interieur-inrichten-na-een-verbouwing; apparaat: desktop, telefoon
   - 3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']
       pagina's (3): /blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi, /blogs/trends/eetkamerstoelen-bij-een-ronde-tafel, /blogs/trends/woontrends-2025-van-greige-tot-bold-seventies; apparaat: desktop, telefoon
+  - 5 beelden met lege alt, bijv. ['880d3895-ab09-4752-b1c0-c4b1b58b0091_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']
+      pagina's (1): /products/keukenbarkruk-japandi-umber-set-van-2; apparaat: desktop, telefoon
+  - 2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']
+      pagina's (5): /products/hanglamp-bamboe-natural, /products/kaarsenhouder-tame, /products/keukenbarkruk-japandi-set-van-2, /products/lamp-lume-ridge, /products/vaas-anyar; apparaat: desktop, telefoon
 
-[contrast] 36 meldingen op 19 pagina's
+[contrast] 3 meldingen op 2 pagina's
   - 2 teksten onder 4,5:1, bijv. p 3.96 ("Elke dag help ik mensen "); p 3.96 ("Wil je weten hoe ik werk")
       pagina's (1): /; apparaat: desktop, telefoon
-  - 1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 ("Maze Brown")
-      pagina's (2): /collections/all, /products/flitsadvies; apparaat: desktop, telefoon
-  - 2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 ("Zwart"); label.m-product-option--node__label 4.20 ("Koper")
-      pagina's (12): /collections/banken, /collections/barkrukken, /collections/decoratie, /collections/kinderkamer, /collections/kunstplanten ...; apparaat: desktop, telefoon
-  - 1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 ("Zwart")
-      pagina's (1): /products/hooibundel-small; apparaat: desktop, telefoon
-  - 3 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 ("Maze Brown"); label.m-product-option--node__label 1.32 ("Zwart"); label.m-product-option--node__la
-      pagina's (2): /collections/fauteuils, /collections/stoelen; apparaat: desktop, telefoon
   - 4 teksten onder 4,5:1, bijv. div.m-article-card__excerpt.m:hidden 3.96 ("Travertijn is zacht, war"); div.m-article-card__excerpt.m:hidden 3.96 ("De muren staan, de vloer"
       pagina's (1): /pages/inspiratie; apparaat: desktop
 
-[cookiebanner] 74 meldingen op 74 pagina's
+[cookiebanner] 104 meldingen op 104 pagina's
   - de cookiebanner bedekt 53% van het scherm
-      pagina's (74): /, /blogs/trends, /blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi, /blogs/trends/eetkamerstoelen-bij-een-ronde-tafel, /blogs/trends/interieur-inrichten-na-een-verbouwing ...; apparaat: telefoon
+      pagina's (104): /, /blogs/trends, /blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi, /blogs/trends/eetkamerstoelen-bij-een-ronde-tafel, /blogs/trends/interieur-inrichten-na-een-verbouwing ...; apparaat: telefoon
 
 [kaartbeeld] 14 meldingen op 8 pagina's
   - 1 van 7 kaartbeelden verliezen meer dan 5%, bijv. ['34% Kopie_van_Schetsindeling_meubels.jpg']
       pagina's (8): /products/bank-amsterdam, /products/bank-londen-3-zits-ottoman-umber, /products/bank-new-york-linkerarm, /products/bistrotafel-rond-bar, /products/cloud-stoel-beige-set-van-2 ...; apparaat: desktop, telefoon
-
-[kleine-tekst] 57 meldingen op 29 pagina's
-  - 4 elementen onder 14 px, bijv. label.m-product-option--node__label 0
-      pagina's (29): /collections/all, /collections/banken, /collections/barkrukken, /collections/decoratie, /collections/fauteuils ...; apparaat: desktop, telefoon
 
 [koppen] 6 meldingen op 4 pagina's
   - h1 > h3 (Je winkelwagen is momenteel le)
@@ -86,13 +71,33 @@ MOET NOG (244)
   - h1 > h3 (Eens per maand)
       pagina's (1): /policies/contact-information; apparaat: desktop, telefoon
 
+[meta-lengte] 4 meldingen op 2 pagina's
+  - omschrijving 159 tekens
+      pagina's (2): /products/bank-new-york, /products/draaistoel-atlas; apparaat: desktop, telefoon
+
 [meta-omschrijving] 6 meldingen op 3 pagina's
   - meta description ontbreekt
       pagina's (3): /cart, /policies/contact-information, /policies/privacy-policy; apparaat: desktop, telefoon
 
-[overloop] 25 meldingen op 25 pagina's
+[overloop] 56 meldingen op 56 pagina's
   - 30 px te breed (svg  +18)
-      pagina's (25): /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman, /products/bank-amsterdam-linksarmbank ...; apparaat: desktop
+      pagina's (56): /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman, /products/bank-amsterdam-linksarmbank ...; apparaat: desktop
+
+[stroom-filter] 2 meldingen op 1 pagina's
+  - filter Kleur aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+      pagina's (1): stroom filter; apparaat: telefoon
+  - filter Materiaal aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+      pagina's (1): stroom filter; apparaat: telefoon
+
+[stroom-koop] 2 meldingen op 1 pagina's
+  - cookiebanner bedekt de koopknop niet: de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek
+      pagina's (1): stroom koop; apparaat: telefoon
+  - lade: tikdoelen minstens 44 px:  60x23, inhuys-compleet__naam 118x38, m-cart-drawer__close 40x40, updates[] 20x44
+      pagina's (1): stroom koop; apparaat: telefoon
+
+[tikdoel] 104 meldingen op 104 pagina's
+  - 2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28
+      pagina's (104): /, /blogs/trends, /blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi, /blogs/trends/eetkamerstoelen-bij-een-ronde-tafel, /blogs/trends/interieur-inrichten-na-een-verbouwing ...; apparaat: telefoon
 
 [title-lengte] 6 meldingen op 3 pagina's
   - title 6 tekens: InHuys
@@ -103,36 +108,71 @@ MOET NOG (244)
       pagina's (1): /blogs/trends/tagged/interieuradvies; apparaat: desktop, telefoon
 
 ====================================================================================================
-BEKEND (49)
+BEKEND (110)
 ====================================================================================================
 
-[console] 49 meldingen op 25 pagina's
-  - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/
-      pagina's (25): /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman, /products/bank-amsterdam-linksarmbank ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+[console] 110 meldingen op 55 pagina's
+  - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/ (herhaald)
+      pagina's (55): /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman, /products/bank-amsterdam-linksarmbank ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
 
 ====================================================================================================
 AANVAARD (30)
 ====================================================================================================
 
 [404-link] 30 meldingen op 9 pagina's
-  - pagina geeft status 404
+  - pagina geeft status 404 (eenmalig; opnieuw meten na ronde 2)
       pagina's (6): /pages/herroepen, /pages/over-inhuys, /pages/projecten, /pages/showroom, /pages/veelgestelde-vragen ...; apparaat: desktop, telefoon; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
   - link /policies/refund-policy geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna beleid plaatsen
-  - link /pages/veelgestelde-vragen geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna stil publiceren
+  - link /pages/over-inhuys geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: portretfoto, daarna stil publiceren
   - link /pages/projecten geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: foto's van een project
   - link /pages/herroepen geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: herroepformulier in Shopify Forms
-  - link /pages/over-inhuys geeft 404
-      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: portretfoto, daarna stil publiceren
   - link /pages/showroom geeft 404
       pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+  - link /pages/veelgestelde-vragen geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna stil publiceren
 
 ====================================================================================================
 STROMEN OP DE TELEFOON
 ====================================================================================================
+
+[menu]
+  ok   hamburger opent het menu: 17 zichtbare menulinks
+  ok   menulinks gevonden: 17 links
+
+[koop]
+  ok   productpagina openen: cloud-barstoel-creme status 200
+  FOUT cookiebanner bedekt de koopknop niet: de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek
+  ok   kleurkeuzes aanwezig: 2 keuzeknoppen
+  ok   kleur kiezen zet ?variant= in de URL: /products/cloud-barstoel-creme?variant=55762016076115
+  ok   foto wisselt bij kleur: ff848a33-1600-48b7-9206- naar fe65b6d3-1bb0-44f7-a9c0-
+  ok   uitverkochte kleur toont 'Uitverkocht': knoptekst: Uitverkocht
+  ok   een leverbare kleur gevonden: knoptekst: In winkelwagen
+  ok   In winkelwagen opent de lade: 
+  ok   product staat in de winkelwagen: [0, []] naar [1, [1]]
+  FOUT lade: tikdoelen minstens 44 px:  60x23, inhuys-compleet__naam 118x38, m-cart-drawer__close 40x40, updates[] 20x44
+  ok   aantal in de lade verhogen: [2, [2]]
+  ok   aantal in de lade verlagen: [1, [1]]
+  ok   blok 'Maak het compleet' in de lade: [21, True]
+  ok   suggestie toevoegen: [1, [1]] naar [2, [1, 1]]
+  ok   winkelwagenpagina toont het product: status 200, 40 regels
+  ok   knop naar de checkout aanwezig: 1 knop(pen): AFREKENEN
+
+[filter]
+  ok   collectie openen: /collections/stoelen status 200
+  ok   filterlade opent: koppen: ['Filters', 'Prijs', 'Van', 'Op voorraad', 'Op voorraad', 'Toon 34 producten']
+  FOUT filter Kleur aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+  FOUT filter Materiaal aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+  ok   filterwaarden om te kiezen: 4 keuzevakjes, 1 zichtbaar; gekozen: Op voorraad (27)
+  ok   filter kiezen zet het filter in de URL: /collections/stoelen?sort_by=created-descending&filter.v.price.gte=&filter.v.price.lte=&filter.v.availability=
+  ok   aantal resultaten verandert: 24 naar 24 kaarten op de eerste pagina; knop in de lade: Toon 34 producten naar Toon 27 producten
+  ok   gekozen filter zichtbaar boven de lijst (knop met kruisje): 'Op voorraad': ['DIV.m-active-facets m:flex m:flex- 27 producten\n\nOp voorraad\nWis ', 'FACET-REMOVE.m-active-facets--item Op voorraad', 'A. Op voorraad']
+  ok   'Wis alles' haalt de filters weg: /collections/stoelen; 24 kaarten
+  ok   sorteren op prijs ordent de lijst: eerste prijzen: [179.95, 179.95, 199.95, 219.95, 229.95, 229.95, 239.95, 249.95]
+  ok   sortering staat in de URL (deelbaar): /collections/stoelen?sort_by=price-ascending&filter.v.price.gte=&filter.v.price.lte=
 
 GETOETSTE PAGINA'S
   200  /  <- seed, home:kop
@@ -192,8 +232,19 @@ GETOETSTE PAGINA'S
   200  /products/bank-amsterdam-rechtsarmbank  <- inhoud:/products/bank-amsterdam, kaart:/collections/banken
   200  /products/bank-londen  <- inhoud:/products/bank-londen-3-zits-ottoman-umber
   200  /products/bank-londen-3-zits-ottoman-umber  <- steekproef
+  200  /products/bank-londen-6-zits-ottoman  <- inhoud:/products/bank-londen-3-zits-ottoman-umber
+  200  /products/bank-londen-6-zits-tan  <- inhoud:/products/bank-londen-3-zits-ottoman-umber
+  200  /products/bank-londen-linkerarmdeel  <- inhoud:/products/bank-londen-3-zits-ottoman-umber
+  200  /products/bank-londen-middendeel  <- inhoud:/products/bank-londen-3-zits-ottoman-umber
+  200  /products/bank-londen-ottomaan  <- inhoud:/products/bank-londen-3-zits-ottoman-umber
+  200  /products/bank-londen-rechterarmdeel  <- inhoud:/products/bank-londen-3-zits-ottoman-umber, kaart:/collections/banken
+  200  /products/bank-new-york  <- inhoud:/products/bank-new-york-linkerarm
+  200  /products/bank-new-york-4-zits-lounge-beige  <- inhoud:/products/bank-new-york-linkerarm
+  200  /products/bank-new-york-4-zits-lounge-coco  <- inhoud:/products/bank-new-york-linkerarm
   200  /products/bank-new-york-linkerarm  <- steekproef
+  200  /products/bank-new-york-middendeel  <- inhoud:/products/bank-new-york-linkerarm
   200  /products/bank-new-york-rechter-lounge  <- steekproef
+  200  /products/bijzettafel-urban-chique  <- kaart:/collections/tafels
   200  /products/bistrotafel-rond  <- inhoud:/products/bistrotafel-rond-bar
   200  /products/bistrotafel-rond-bar  <- steekproef
   200  /products/bistrotafel-rond-keuken  <- steekproef
@@ -201,11 +252,30 @@ GETOETSTE PAGINA'S
   200  /products/cloud-kitchen-barstoel-creme  <- bijzonder:kleur
   200  /products/cloud-stoel-beige-set-van-2  <- steekproef
   200  /products/cloud-stoel-creme-set-van-2  <- inhoud:/products/cloud-kitchen-barstoel-creme
+  200  /products/draaistoel-atlas  <- kaart:/collections/fauteuils
+  200  /products/eetkamerstoel-oak  <- kaart:/collections/stoelen
+  200  /products/eetkamerstoel-panda-blauw-van-coco  <- kaart:/collections/stoelen
   200  /products/eetkamerstoel-rainbow-coco-set-van-2  <- steekproef
   200  /products/eettafel-japandi-laag  <- steekproef, kaart:/collections/tafels
+  200  /products/fauteuil-japandi  <- kaart:/collections/fauteuils
   200  /products/flitsadvies  <- bijzonder:flitsadvies
+  200  /products/hanglamp-bamboe-natural  <- kaart:/collections/verlichting
   200  /products/hooibundel-small  <- steekproef
+  200  /products/kaarsenhouder-kawdera  <- kaart:/collections/windlichten-en-kaarsenhouders
+  200  /products/kaarsenhouder-tame  <- kaart:/collections/windlichten-en-kaarsenhouders
+  200  /products/keukenbarkruk-japandi-set-van-2  <- kaart:/collections/barkrukken
+  200  /products/keukenbarkruk-japandi-umber-set-van-2  <- kaart:/collections/barkrukken
+  200  /products/kunstplant-bananenboom  <- kaart:/collections/kunstplanten
+  200  /products/kunstplant-reizigerspalm  <- kaart:/collections/kunstplanten
+  200  /products/lamp-lume-ridge  <- kaart:/collections/verlichting
   200  /products/luna-chair-mink-set-van-2  <- bijzonder:uitverkocht
+  200  /products/parasol-amalfi-wit  <- kaart:/collections/all
   200  /products/salontafel-craft  <- bijzonder:maat
+  200  /products/schelpenketting-j71  <- kaart:/collections/decoratie
+  200  /products/schelpenketting-j78  <- kaart:/collections/decoratie
   200  /products/schelpenketting-j81  <- steekproef
+  200  /products/surfboard  <- kaart:/collections/kinderkamer
+  200  /products/vaas-anyar  <- kaart:/collections/vazen, kaart:/collections/all
+  200  /products/vaas-jelly  <- kaart:/collections/vazen
+  200  /products/zwembad  <- kaart:/collections/kinderkamer
   200  /search?q=bank  <- seed

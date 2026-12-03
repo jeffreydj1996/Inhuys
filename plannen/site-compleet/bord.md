@@ -40,6 +40,12 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - E → F · FAQPage-markup voor veelgestelde-vragen (vragen als h3), Article-markup, SEO-titel op contact, collecties, interieuradvies, herroepen; redirectregels voor demo-artikel, `woontips-1`, `/blogs/nieuws`, `/blogs/woontips` · open
 - E → hoofdsessie · Opening voor de vier live pagina's; blogbesluit; `tools/md_naar_pagina.py`; vijf gids in `ids.json`; `check_tekst.py` uitzondering voor beleid en "ongeveer" vangen · open
 - G → C · [gedaan 3 dec, ronde 3, getest; zie C-thema.md] Pop-up inbouwen uit `thema/onderdelen/inhuys-compleet/` (stappen en toetsen in `LEESMIJ.md`): twee snippets (`inhuys-compleet`, `inhuys-compleet-data`) en twee assets (`inhuys-compleet.js`, `.css`); in `layout/theme.liquid` de css in de head en voor `</body>` de data-snippet en het script; in `snippets/cart-drawer.liquid` na `</form>` (regel 66, binnen `#MinimogCartDrawerBody`) `{% render 'inhuys-compleet' %}`, niet in de voet. De tabel wordt bij elke zondagse ronde opnieuw gegenereerd (`python3 -I tools/combinaties.py --ophalen`): de data-snippet dan opnieuw uploaden · open
+- H → eigenaar · cookiebanner bedekt 53% van de telefoon en de koopknop (afdruk `h-cookiebanner-390.png`); filters Kleur en Materiaal staan nog niet aan (de filterlade toont alleen Prijs en Op voorraad); homepage-title is "InHuys" (6 tekens, Voorkeuren) · open
+- H → C · hamburger 90x28 op alle pagina's; lade: sluitknop 40x40, aantalveld 20x44, verwijderlink 60x23; desktop 30 px overloop op alle productpagina's (pijl van de slider "Anderen bekeken ook", x 1278-1298); contrast 3,96:1 op de homepage ("Elke dag help ik mensen") en op /pages/inspiratie; /cart en /policies: h1 naar h3 en geen meta description; sortering zet sort_by pas na enkele seconden in de URL · open
+- H → D · 36 lege of ontbrekende alt op 19 pagina's (`Foto_Syl_2.jpg`, `Foto_Syl.jpg`, vier artikelbeelden, `59e38816-...` op barkrukken en kaarsenhouders); kaartbeeld `Kopie_van_Schetsindeling_meubels.jpg` verliest 34% in "Anderen bekeken ook" · open
+- H → F · meta description 159 tekens op `bank-new-york` en `draaistoel-atlas`; twee blogtag-titels van 62 tekens; /cart en beleid zonder omschrijving (samen met C) · open
+- H → G · naam in "Maak het compleet" 118x38 (tikdoel onder 44 px); verder werkt de pop-up op de telefoon (toevoegen telt mee) · open
+- H → A, E · geen nieuwe punten; de zes 404's (showroom, veelgestelde-vragen, over-inhuys, projecten, herroepen, refund-policy) staan als aanvaard tot publicatie · info
 
 ## Stap 0
 - 3 dec · Regel 2h staat in `tools/guard_shopify.py` (57 van 57 tests). Lijsten `stil_publiceren` en `stil_beleid` in `data/ids.json` vult alleen de hoofdsessie.
@@ -135,5 +141,11 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Open: inbouwen en testen in het thema (C, zie Vragen); tabel verversen na elke zondagse ronde; vraag aan de eigenaar of Flitsadvies als laatste suggestie bij banken en tafels mag; vazen en plaid hebben als eerste beeld soms een detail (D).
 
 ## H · Test en eindoordeel
+- 3 dec · `tools/site_test.py` af (README-regel), aanvaarde punten in `data/site-test-aanvaard.json`; uitleg en bevindingen in `plannen/site-compleet/H-test.md`.
+- 3 dec · Eerste run op de thema-kopie (steekproef): 104 pagina's op telefoon en desktop, 114 extra links, 3 stromen; verslag `analyse/site-test-2026-12-03.txt` en `.json`.
+- Uitkomst: 0 blokkerend (de eerste run had er 9, door 429 van de winkel en een Shop-Pay-frame; bij herhaling schoon), 343 moet nog, 110 bekend (monorail), 30 aanvaard (zes 404's die op de eigenaar wachten).
+- Stromen op de telefoon slagen: kleur kiezen, foto wisselt, lade, aantal, "Maak het compleet" (toevoegen telt), winkelwagen, knop AFREKENEN; filter, Wis alles en sorteren werken.
+- Grootste punten: cookiebanner 53% (eigenaar), Kleur- en Materiaalfilter niet aan (eigenaar), tikdoelen onder 44 px in kop en lade (C), desktop-overloop 30 px (C), lege alt (D). Details per spoor staan onder Vragen.
+- Open: twee schone runs op rij (volgende run na ronde 3 en de filters), `--alles` (176 producten, geschat 60 tot 70 minuten), de eindronde door een verse agent als klant. Afdrukken: `analyse/schermafdrukken/2026-12-03/h-*.png`.
 
 ## I · Productgegevens

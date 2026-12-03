@@ -9,7 +9,7 @@ Gebruik (hervatbaar; elke aanroep stopt na --budget seconden en bewaart de stand
   python3 -I tools/site_test.py --alles                   # ook alle actieve productpagina's
   python3 -I tools/site_test.py --live                    # live winkel zonder voorvertoning
   python3 -I tools/site_test.py --herhaal                 # pagina's met blokkerende fouten opnieuw meten (bevestigt of weerlegt)
-  python3 -I tools/site_test.py --afdruk /pad naam [--desktop]   # schermafdruk analyse/schermafdrukken/<datum>/h-<naam>.png
+  python3 -I tools/site_test.py --afdruk /pad naam [--desktop] [--klik <css>] [--naar <css>] [--zonder-banner] [--hele]   # schermafdruk analyse/schermafdrukken/<datum>/h-<naam>.png
 Uitgang 0 zonder blokkerende fouten, 1 met, 2 bij een fout in het script zelf."""
 import os, sys, re, json, time, random, datetime, collections, urllib.parse
 
@@ -74,13 +74,14 @@ JS = r"""(mobiel) => {
    const own = [...e.childNodes].some(n => n.nodeType===3 && n.textContent.trim().length>0);
    if (!own) continue;
    const fs = parseFloat(getComputedStyle(e).fontSize);
-   if (fs < 13.99) { const k = sel(e)+' '+fs; out.small[k] = (out.small[k]||0)+1; }
+   if (fs >= 1 && fs < 13.99) { const k = sel(e)+' '+fs+' ("'+e.textContent.trim().slice(0,20)+'")'; out.small[k] = (out.small[k]||0)+1; }
  }
  if (mobiel) {
    const regio = {kop:'.m-header', filterbalk:'.m-collection-toolbar--wrapper', koopblok:'.main-product__block-buy_buttons,.main-product__block-variant_picker,.main-product__block-quantity', voet:'.m-footer', onderbalk:'.m-mobile-sticky-bar', vertrouwen:'.inhuys-vertrouwen'};
    for (const [naam, q] of Object.entries(regio)) {
      for (const root of document.querySelectorAll(q)) {
-       for (const e of root.querySelectorAll('a[href],button,input:not([type=hidden]),select,summary,[role=button]')) {
+       for (const e of root.querySelectorAll('a[href],button,input:not([type=hidden]),select,summary,[role=button],label,.m-menu-button,.m-hamburger-box')) {
+         out.tapGetest = (out.tapGetest||0) + (vis(e) ? 1 : 0);
          if (!vis(e) || banner(e)) continue;
          if (e.matches('.m\\:visually-hidden,.visually-hidden')) continue;
          const r = e.getBoundingClientRect(); if (r.width <= 1) continue;
@@ -109,6 +110,7 @@ JS = r"""(mobiel) => {
    if (op < 0.95) continue; const a = fg.a*op; const f2 = {r:fg.r*a+bg.r*(1-a), g:fg.g*a+bg.g*(1-a), b:fg.b*a+bg.b*(1-a)};
    const l1=lum(f2), l2=lum(bg); const cr=(Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
    const fs=parseFloat(getComputedStyle(e).fontSize), fw=parseInt(getComputedStyle(e).fontWeight);
+   if (fs < 1) continue;
    const need = (fs>=24 || (fs>=18.66 && fw>=700)) ? 3 : 4.5;
    if (cr < need) { const k = sel(e)+' '+cr.toFixed(2)+' ("'+e.textContent.trim().slice(0,24)+'")'; out.contrast[k]=(out.contrast[k]||0)+1; }
  }
@@ -357,7 +359,7 @@ class Test:
         for pad, u in self.s["urls"].items():
             for dev in ("telefoon", "desktop"):
                 if f"{pad}|{dev}" not in self.s["meting"] and f"{pad}|{dev}" not in self.s["niet"]:
-                    if u.get("diep"):
+                    if u.get("diep") and not any(f"{pad}|{d}" in self.s["meting"] for d in ("telefoon", "desktop")):
                         diep_gedaan = sum(1 for q, x in self.s["urls"].items() if x.get("diep") and (f"{q}|telefoon" in self.s["meting"] or f"{q}|telefoon" in self.s["niet"]))
                         if diep_gedaan >= 40 and "--alles" not in self.a: continue
                     return pad, dev
@@ -625,7 +627,6 @@ class Test:
             if key in self.s["meting"]:
                 self.s["eerder"][key] = [(f["soort"], f["voorbeeld"][:60]) for f in er if f["pagina"] == pad and f["apparaat"] == dev and f["ernst"] == "blokkerend"]
                 del self.s["meting"][key]
-        self.s["stroom"] = {}; self.s["linkstatus"] = {}
         print(f"herhaal: {len(slecht)} pagina's opnieuw te meten")
 
     # ---------- beoordelen
@@ -797,6 +798,12 @@ def afdruk(a):
         pg = c.new_page(); pg.goto(f"{BASE}/?preview_theme_id={THEMA}", wait_until="load"); time.sleep(2)
         pg.goto(BASE + pad, wait_until="load"); time.sleep(3)
         if "--zonder-banner" in a: pg.evaluate("document.querySelectorAll('#shopify-pc__banner,.m-cookie-banner').forEach(e=>e.style.display='none')")
+        if "--klik" in a:
+            pg.evaluate("document.querySelectorAll('#shopify-pc__banner,.m-cookie-banner').forEach(e=>e.style.display='none')")
+            pg.locator(a[a.index("--klik") + 1]).first.tap(force=True) if not desk else pg.locator(a[a.index("--klik") + 1]).first.click(force=True); time.sleep(1.8)
+        if "--naar" in a:
+            pg.evaluate("window.scrollTo(0,document.body.scrollHeight/2)"); time.sleep(1.5)
+            pg.evaluate("(s)=>{const e=document.querySelector(s);if(e)e.scrollIntoView({block:'center'})}", a[a.index("--naar") + 1]); time.sleep(1.5)
         if "--scroll" in a:
             pg.evaluate(f"window.scrollTo(0,{int(a[a.index('--scroll') + 1])})"); time.sleep(1.5)
         f = os.path.join(uitmap, f"h-{naam}.png"); pg.screenshot(path=f, full_page="--hele" in a); b.close()

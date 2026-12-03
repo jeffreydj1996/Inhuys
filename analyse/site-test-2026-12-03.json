@@ -1,19 +1,22 @@
 {
  "datum": "2026-12-03",
  "modus": "voorvertoning",
- "paginas": 74,
+ "paginas": 104,
  "tellingen": {
+  "tikdoel": {
+   "moet nog": 104
+  },
   "contrast": {
-   "moet nog": 36
+   "moet nog": 3
   },
   "cookiebanner": {
-   "moet nog": 74
+   "moet nog": 104
   },
   "title-lengte": {
    "moet nog": 6
   },
   "alt": {
-   "moet nog": 20
+   "moet nog": 36
   },
   "meta-omschrijving": {
    "moet nog": 6
@@ -22,31 +25,195 @@
    "moet nog": 6
   },
   "console": {
-   "bekend": 49,
-   "blokkerend": 4
-  },
-  "kleine-tekst": {
-   "moet nog": 57
+   "bekend": 110
   },
   "overloop": {
-   "moet nog": 25
+   "moet nog": 56
   },
   "kaartbeeld": {
    "moet nog": 14
   },
   "404-link": {
    "aanvaard": 30
+  },
+  "meta-lengte": {
+   "moet nog": 4
+  },
+  "stroom-koop": {
+   "moet nog": 2
+  },
+  "stroom-filter": {
+   "moet nog": 2
   }
  },
  "totaal": {
-  "moet nog": 244,
-  "bekend": 49,
-  "blokkerend": 4,
+  "moet nog": 343,
+  "bekend": 110,
   "aanvaard": 30
  },
- "stromen": {},
+ "stromen": {
+  "menu": [
+   {
+    "stap": "hamburger opent het menu",
+    "ok": true,
+    "detail": "17 zichtbare menulinks"
+   },
+   {
+    "stap": "menulinks gevonden",
+    "ok": true,
+    "detail": "17 links"
+   }
+  ],
+  "koop": [
+   {
+    "stap": "productpagina openen",
+    "ok": true,
+    "detail": "cloud-barstoel-creme status 200"
+   },
+   {
+    "stap": "cookiebanner bedekt de koopknop niet",
+    "ok": false,
+    "detail": "de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek"
+   },
+   {
+    "stap": "kleurkeuzes aanwezig",
+    "ok": true,
+    "detail": "2 keuzeknoppen"
+   },
+   {
+    "stap": "kleur kiezen zet ?variant= in de URL",
+    "ok": true,
+    "detail": "/products/cloud-barstoel-creme?variant=55762016076115"
+   },
+   {
+    "stap": "foto wisselt bij kleur",
+    "ok": true,
+    "detail": "ff848a33-1600-48b7-9206- naar fe65b6d3-1bb0-44f7-a9c0-"
+   },
+   {
+    "stap": "uitverkochte kleur toont 'Uitverkocht'",
+    "ok": true,
+    "detail": "knoptekst: Uitverkocht"
+   },
+   {
+    "stap": "een leverbare kleur gevonden",
+    "ok": true,
+    "detail": "knoptekst: In winkelwagen"
+   },
+   {
+    "stap": "In winkelwagen opent de lade",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "stap": "product staat in de winkelwagen",
+    "ok": true,
+    "detail": "[0, []] naar [1, [1]]"
+   },
+   {
+    "stap": "lade: tikdoelen minstens 44 px",
+    "ok": false,
+    "detail": " 60x23, inhuys-compleet__naam 118x38, m-cart-drawer__close 40x40, updates[] 20x44"
+   },
+   {
+    "stap": "aantal in de lade verhogen",
+    "ok": true,
+    "detail": "[2, [2]]"
+   },
+   {
+    "stap": "aantal in de lade verlagen",
+    "ok": true,
+    "detail": "[1, [1]]"
+   },
+   {
+    "stap": "blok 'Maak het compleet' in de lade",
+    "ok": true,
+    "detail": "[21, True]"
+   },
+   {
+    "stap": "suggestie toevoegen",
+    "ok": true,
+    "detail": "[1, [1]] naar [2, [1, 1]]"
+   },
+   {
+    "stap": "winkelwagenpagina toont het product",
+    "ok": true,
+    "detail": "status 200, 40 regels"
+   },
+   {
+    "stap": "knop naar de checkout aanwezig",
+    "ok": true,
+    "detail": "1 knop(pen): AFREKENEN"
+   }
+  ],
+  "filter": [
+   {
+    "stap": "collectie openen",
+    "ok": true,
+    "detail": "/collections/stoelen status 200"
+   },
+   {
+    "stap": "filterlade opent",
+    "ok": true,
+    "detail": "koppen: ['Filters', 'Prijs', 'Van', 'Op voorraad', 'Op voorraad', 'Toon 34 producten']"
+   },
+   {
+    "stap": "filter Kleur aanwezig",
+    "ok": false,
+    "detail": "ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery"
+   },
+   {
+    "stap": "filter Materiaal aanwezig",
+    "ok": false,
+    "detail": "ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery"
+   },
+   {
+    "stap": "filterwaarden om te kiezen",
+    "ok": true,
+    "detail": "4 keuzevakjes, 1 zichtbaar; gekozen: Op voorraad (27)"
+   },
+   {
+    "stap": "filter kiezen zet het filter in de URL",
+    "ok": true,
+    "detail": "/collections/stoelen?sort_by=created-descending&filter.v.price.gte=&filter.v.price.lte=&filter.v.availability="
+   },
+   {
+    "stap": "aantal resultaten verandert",
+    "ok": true,
+    "detail": "24 naar 24 kaarten op de eerste pagina; knop in de lade: Toon 34 producten naar Toon 27 producten"
+   },
+   {
+    "stap": "gekozen filter zichtbaar boven de lijst (knop met kruisje)",
+    "ok": true,
+    "detail": "'Op voorraad': ['DIV.m-active-facets m:flex m:flex- 27 producten\\n\\nOp voorraad\\nWis ', 'FACET-REMOVE.m-active-facets--item Op voorraad', 'A. Op voorraad']"
+   },
+   {
+    "stap": "'Wis alles' haalt de filters weg",
+    "ok": true,
+    "detail": "/collections/stoelen; 24 kaarten"
+   },
+   {
+    "stap": "sorteren op prijs ordent de lijst",
+    "ok": true,
+    "detail": "eerste prijzen: [179.95, 179.95, 199.95, 219.95, 229.95, 229.95, 239.95, 249.95]"
+   },
+   {
+    "stap": "sortering staat in de URL (deelbaar)",
+    "ok": true,
+    "detail": "/collections/stoelen?sort_by=price-ascending&filter.v.price.gte=&filter.v.price.lte="
+   }
+  ]
+ },
  "niet_getoetst": {},
  "fouten": [
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
   {
    "soort": "contrast",
    "ernst": "moet nog",
@@ -101,6 +268,14 @@
    "pagina": "/",
    "apparaat": "desktop",
    "voorbeeld": "1 beelden met lege alt, bijv. ['Foto_Syl_2.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/collections",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -112,11 +287,27 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/search?q=bank",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -128,6 +319,14 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/cart",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/cart",
@@ -165,6 +364,14 @@
    "pagina": "/cart",
    "apparaat": "desktop",
    "voorbeeld": "h1 > h3 (Je winkelwagen is momenteel le)",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pagina-bestaat-niet-h-test",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -185,11 +392,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/cloud-kitchen-barstoel-creme",
    "apparaat": "telefoon",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
    "doel": null
   },
   {
@@ -215,14 +422,6 @@
    "pagina": "/products/cloud-kitchen-barstoel-creme",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/cloud-kitchen-barstoel-creme",
-   "apparaat": "desktop",
-   "voorbeeld": "8 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -243,11 +442,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/salontafel-craft",
    "apparaat": "telefoon",
-   "voorbeeld": "8 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 51x24",
    "doel": null
   },
   {
@@ -276,11 +475,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
-   "pagina": "/products/salontafel-craft",
-   "apparaat": "desktop",
-   "voorbeeld": "18 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "pagina": "/products/luna-chair-mink-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -317,19 +516,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/flitsadvies",
    "apparaat": "telefoon",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/flitsadvies",
-   "apparaat": "telefoon",
-   "voorbeeld": "1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -358,22 +549,6 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/flitsadvies",
-   "apparaat": "desktop",
-   "voorbeeld": "8 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/flitsadvies",
-   "apparaat": "desktop",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\")",
-   "doel": null
-  },
-  {
    "soort": "koppen",
    "ernst": "moet nog",
    "pagina": "/products/flitsadvies",
@@ -389,6 +564,14 @@
    "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
    "doel": null,
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
   },
   {
    "soort": "cookiebanner",
@@ -441,11 +624,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/bistrotafel-rond-bar",
    "apparaat": "telefoon",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 94x24",
    "doel": null
   },
   {
@@ -461,7 +644,7 @@
    "ernst": "moet nog",
    "pagina": "/products/bistrotafel-rond-bar",
    "apparaat": "telefoon",
-   "voorbeeld": "1 van 4 kaartbeelden verliezen meer dan 5%, bijv. ['34% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "1 van 7 kaartbeelden verliezen meer dan 5%, bijv. ['34% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -479,14 +662,6 @@
    "pagina": "/products/bistrotafel-rond-bar",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond-bar",
-   "apparaat": "desktop",
-   "voorbeeld": "24 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -507,11 +682,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/bank-londen-3-zits-ottoman-umber",
    "apparaat": "telefoon",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
    "doel": null
   },
   {
@@ -520,14 +695,6 @@
    "pagina": "/products/bank-londen-3-zits-ottoman-umber",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "kaartbeeld",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-londen-3-zits-ottoman-umber",
-   "apparaat": "telefoon",
-   "voorbeeld": "1 van 11 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -545,14 +712,6 @@
    "pagina": "/products/bank-londen-3-zits-ottoman-umber",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-londen-3-zits-ottoman-umber",
-   "apparaat": "desktop",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -573,11 +732,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/cloud-stoel-beige-set-van-2",
    "apparaat": "telefoon",
-   "voorbeeld": "8 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -586,6 +745,14 @@
    "pagina": "/products/cloud-stoel-beige-set-van-2",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "kaartbeeld",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 van 12 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -603,14 +770,6 @@
    "pagina": "/products/cloud-stoel-beige-set-van-2",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/cloud-stoel-beige-set-van-2",
-   "apparaat": "desktop",
-   "voorbeeld": "12 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -631,11 +790,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/eettafel-japandi-laag",
    "apparaat": "telefoon",
-   "voorbeeld": "14 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -644,6 +803,14 @@
    "pagina": "/products/eettafel-japandi-laag",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "kaartbeeld",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-japandi-laag",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 van 13 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -661,14 +828,6 @@
    "pagina": "/products/eettafel-japandi-laag",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/eettafel-japandi-laag",
-   "apparaat": "desktop",
-   "voorbeeld": "30 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -689,11 +848,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
    "apparaat": "telefoon",
-   "voorbeeld": "6 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 83x24",
    "doel": null
   },
   {
@@ -709,7 +868,7 @@
    "ernst": "moet nog",
    "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
    "apparaat": "telefoon",
-   "voorbeeld": "1 van 14 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "1 van 18 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -730,19 +889,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
-   "apparaat": "desktop",
-   "voorbeeld": "14 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
    "soort": "kaartbeeld",
    "ernst": "moet nog",
    "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
    "apparaat": "desktop",
-   "voorbeeld": "2 van 24 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "2 van 34 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -755,11 +906,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/bank-new-york-linkerarm",
    "apparaat": "telefoon",
-   "voorbeeld": "2 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 86x24",
    "doel": null
   },
   {
@@ -768,14 +919,6 @@
    "pagina": "/products/bank-new-york-linkerarm",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "kaartbeeld",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-new-york-linkerarm",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 van 13 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -793,14 +936,6 @@
    "pagina": "/products/bank-new-york-linkerarm",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-new-york-linkerarm",
-   "apparaat": "desktop",
-   "voorbeeld": "6 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -821,19 +956,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/schelpenketting-j81",
    "apparaat": "telefoon",
-   "voorbeeld": "5 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/schelpenketting-j81",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -870,19 +997,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/schelpenketting-j81",
-   "apparaat": "desktop",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
    "soort": "kaartbeeld",
    "ernst": "moet nog",
    "pagina": "/products/schelpenketting-j81",
    "apparaat": "desktop",
-   "voorbeeld": "2 van 22 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
+   "voorbeeld": "2 van 29 kaartbeelden verliezen meer dan 5%, bijv. ['33% Kopie_van_Schetsindeling_meubels.jpg', '33% Kopie_van_Schetsindeling_meubels.jpg']",
    "doel": null
   },
   {
@@ -895,19 +1014,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/hooibundel-small",
    "apparaat": "telefoon",
-   "voorbeeld": "6 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/hooibundel-small",
-   "apparaat": "telefoon",
-   "voorbeeld": "1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\")",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 96x24",
    "doel": null
   },
   {
@@ -936,22 +1047,6 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/hooibundel-small",
-   "apparaat": "desktop",
-   "voorbeeld": "8 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/hooibundel-small",
-   "apparaat": "desktop",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\")",
-   "doel": null
-  },
-  {
    "soort": "console",
    "ernst": "bekend",
    "pagina": "/products/bistrotafel-rond-keuken",
@@ -961,19 +1056,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/bistrotafel-rond-keuken",
    "apparaat": "telefoon",
-   "voorbeeld": "20 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond-keuken",
-   "apparaat": "telefoon",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 94x24",
    "doel": null
   },
   {
@@ -1002,22 +1089,6 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond-keuken",
-   "apparaat": "desktop",
-   "voorbeeld": "34 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond-keuken",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
    "soort": "console",
    "ernst": "bekend",
    "pagina": "/products/bank-new-york-rechter-lounge",
@@ -1027,19 +1098,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/bank-new-york-rechter-lounge",
    "apparaat": "telefoon",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-new-york-rechter-lounge",
-   "apparaat": "telefoon",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 86x24",
    "doel": null
   },
   {
@@ -1048,55 +1111,6 @@
    "pagina": "/products/bank-new-york-rechter-lounge",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/products/bank-new-york-rechter-lounge",
-   "apparaat": "desktop",
-   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/products/bank-new-york-rechter-lounge",
-   "apparaat": "desktop",
-   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-new-york-rechter-lounge",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-new-york-rechter-lounge",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-new-york-rechter-lounge",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-new-york-rechter-lounge",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
    "doel": null
   },
   {
@@ -1107,6 +1121,14 @@
    "voorbeeld": "pagina geeft status 404",
    "doel": "/pages/showroom",
    "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/showroom",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
   },
   {
    "soort": "cookiebanner",
@@ -1126,19 +1148,11 @@
    "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/banken",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/banken",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1150,35 +1164,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/banken",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/banken",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/stoelen",
    "apparaat": "telefoon",
-   "voorbeeld": "29 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/stoelen",
-   "apparaat": "telefoon",
-   "voorbeeld": "3 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\"); label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1190,35 +1180,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/stoelen",
-   "apparaat": "desktop",
-   "voorbeeld": "32 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/stoelen",
-   "apparaat": "desktop",
-   "voorbeeld": "5 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\"); label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/fauteuils",
    "apparaat": "telefoon",
-   "voorbeeld": "13 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/fauteuils",
-   "apparaat": "telefoon",
-   "voorbeeld": "3 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\"); label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1230,35 +1196,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/fauteuils",
-   "apparaat": "desktop",
-   "voorbeeld": "16 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/fauteuils",
-   "apparaat": "desktop",
-   "voorbeeld": "5 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\"); label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/barkrukken",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/barkrukken",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1278,22 +1220,6 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/barkrukken",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/barkrukken",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
    "soort": "alt",
    "ernst": "moet nog",
    "pagina": "/collections/barkrukken",
@@ -1302,19 +1228,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/tafels",
    "apparaat": "telefoon",
-   "voorbeeld": "21 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/tafels",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1326,35 +1244,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/tafels",
-   "apparaat": "desktop",
-   "voorbeeld": "24 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/tafels",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/vazen",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/vazen",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1366,35 +1260,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/vazen",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/vazen",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/windlichten-en-kaarsenhouders",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/windlichten-en-kaarsenhouders",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1406,35 +1276,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/windlichten-en-kaarsenhouders",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/windlichten-en-kaarsenhouders",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/verlichting",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/verlichting",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1446,35 +1292,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/verlichting",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/verlichting",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/kunstplanten",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/kunstplanten",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1486,35 +1308,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/kunstplanten",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/kunstplanten",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/decoratie",
    "apparaat": "telefoon",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/decoratie",
-   "apparaat": "telefoon",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1526,35 +1324,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/decoratie",
-   "apparaat": "desktop",
-   "voorbeeld": "13 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/decoratie",
-   "apparaat": "desktop",
-   "voorbeeld": "6 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/kinderkamer",
    "apparaat": "telefoon",
-   "voorbeeld": "7 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/kinderkamer",
-   "apparaat": "telefoon",
-   "voorbeeld": "2 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1566,35 +1340,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/collections/kinderkamer",
-   "apparaat": "desktop",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/kinderkamer",
-   "apparaat": "desktop",
-   "voorbeeld": "4 teksten onder 4,5:1, bijv. label.m-product-option--node__label 1.32 (\"Zwart\"); label.m-product-option--node__label 4.20 (\"Koper\")",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/collections/all",
    "apparaat": "telefoon",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/all",
-   "apparaat": "telefoon",
-   "voorbeeld": "1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\")",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1606,19 +1356,11 @@
    "doel": null
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
-   "pagina": "/collections/all",
-   "apparaat": "desktop",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "contrast",
-   "ernst": "moet nog",
-   "pagina": "/collections/all",
-   "apparaat": "desktop",
-   "voorbeeld": "1 teksten onder 4,5:1, bijv. label.m-product-option--node__label 2.25 (\"Maze Brown\")",
+   "pagina": "/pages/interieuradvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1671,6 +1413,14 @@
    "reden": "wacht op de eigenaar: foto's van een project"
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/projecten",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/pages/projecten",
@@ -1686,6 +1436,14 @@
    "voorbeeld": "pagina geeft status 404",
    "doel": "/pages/projecten",
    "reden": "wacht op de eigenaar: foto's van een project"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/inspiratie",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
   },
   {
    "soort": "cookiebanner",
@@ -1713,6 +1471,14 @@
    "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/over-inhuys",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/pages/over-inhuys",
@@ -1730,11 +1496,27 @@
    "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/werkwijze",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/pages/werkwijze",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/contact",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1755,6 +1537,14 @@
    "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/veelgestelde-vragen",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/pages/veelgestelde-vragen",
@@ -1781,6 +1571,14 @@
    "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/pages/herroepen",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/pages/herroepen",
@@ -1798,6 +1596,14 @@
    "reden": "wacht op de eigenaar: herroepformulier in Shopify Forms"
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/policies/privacy-policy",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/policies/privacy-policy",
@@ -1819,6 +1625,14 @@
    "pagina": "/policies/privacy-policy",
    "apparaat": "desktop",
    "voorbeeld": "meta description ontbreekt",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/policies/contact-information",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1862,6 +1676,14 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/travertijn-in-huis-onderhoud-en-combineren",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/travertijn-in-huis-onderhoud-en-combineren",
@@ -1883,6 +1705,14 @@
    "pagina": "/blogs/trends/travertijn-in-huis-onderhoud-en-combineren",
    "apparaat": "desktop",
    "voorbeeld": "3 beelden met lege alt, bijv. ['b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png', '24ef7336-7ce3-43f5-8de4-078fb7a0ffad_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/interieur-inrichten-na-een-verbouwing",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1910,6 +1740,14 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel",
@@ -1931,6 +1769,14 @@
    "pagina": "/blogs/trends/eetkamerstoelen-bij-een-ronde-tafel",
    "apparaat": "desktop",
    "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1958,6 +1804,14 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/woontrends-2025-van-greige-tot-bold-seventies",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/woontrends-2025-van-greige-tot-bold-seventies",
@@ -1979,6 +1833,14 @@
    "pagina": "/blogs/trends/woontrends-2025-van-greige-tot-bold-seventies",
    "apparaat": "desktop",
    "voorbeeld": "3 beelden met lege alt, bijv. ['37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png', 'b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png']",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/banken",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -1990,11 +1852,27 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/boucle",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/tagged/boucle",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/eetkamerstoelen",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -2019,6 +1897,14 @@
    "pagina": "/blogs/trends/tagged/eetkamerstoelen",
    "apparaat": "desktop",
    "voorbeeld": "title 62 tekens: Inspiratie en woontips – Getagd met 'eetkamerstoelen' – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/indeling",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -2030,6 +1916,14 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/interieuradvies",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/tagged/interieuradvies",
@@ -2054,11 +1948,27 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/natuursteen",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/tagged/natuursteen",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/onderhoud",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -2070,11 +1980,27 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/stoelen",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/tagged/stoelen",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/tafels",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -2086,11 +2012,27 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/travertijn",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/tagged/travertijn",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/vazen",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -2102,11 +2044,27 @@
    "doel": null
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/verbouwing",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/blogs/trends/tagged/verbouwing",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/blogs/trends/tagged/werkwijze",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -2127,11 +2085,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/cloud-barstoel-creme",
    "apparaat": "telefoon",
-   "voorbeeld": "2 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
    "doel": null
   },
   {
@@ -2157,14 +2115,6 @@
    "pagina": "/products/cloud-barstoel-creme",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/cloud-barstoel-creme",
-   "apparaat": "desktop",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -2185,11 +2135,11 @@
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   },
   {
-   "soort": "kleine-tekst",
+   "soort": "tikdoel",
    "ernst": "moet nog",
    "pagina": "/products/cloud-stoel-creme-set-van-2",
    "apparaat": "telefoon",
-   "voorbeeld": "8 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
    "doel": null
   },
   {
@@ -2198,22 +2148,6 @@
    "pagina": "/products/cloud-stoel-creme-set-van-2",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/products/cloud-stoel-creme-set-van-2",
-   "apparaat": "desktop",
-   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "blokkerend",
-   "pagina": "/products/cloud-stoel-creme-set-van-2",
-   "apparaat": "desktop",
-   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
    "doel": null
   },
   {
@@ -2231,14 +2165,6 @@
    "pagina": "/products/cloud-stoel-creme-set-van-2",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/cloud-stoel-creme-set-van-2",
-   "apparaat": "desktop",
-   "voorbeeld": "22 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
    "doel": null
   },
   {
@@ -2251,11 +2177,1820 @@
    "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"
   },
   {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/policies/refund-policy",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
    "soort": "cookiebanner",
    "ernst": "moet nog",
    "pagina": "/policies/refund-policy",
    "apparaat": "telefoon",
    "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-linksarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-rechtsarmbank",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 78x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 78x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-amsterdam-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 111x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-tan",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 69x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-6-zits-ottoman",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-ottomaan",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-linkerarmdeel",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 92x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-londen-rechterarmdeel",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 83x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "meta-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "telefoon",
+   "voorbeeld": "omschrijving 159 tekens",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "meta-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york",
+   "apparaat": "desktop",
+   "voorbeeld": "omschrijving 159 tekens",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-beige",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-4-zits-lounge-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 86x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 82x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 130x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "meta-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "telefoon",
+   "voorbeeld": "omschrijving 156 tekens",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "meta-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "desktop",
+   "voorbeeld": "omschrijving 156 tekens",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 82x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "5 beelden met lege alt, bijv. ['880d3895-ab09-4752-b1c0-c4b1b58b0091_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "5 beelden met lege alt, bijv. ['880d3895-ab09-4752-b1c0-c4b1b58b0091_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "4 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/vaas-anyar",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-anyar",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-anyar",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-anyar",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/vaas-anyar",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-anyar",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-anyar",
+   "apparaat": "desktop",
+   "voorbeeld": "2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/vaas-jelly",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-jelly",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-jelly",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-jelly",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 53x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "desktop",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "telefoon",
+   "voorbeeld": "1 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "desktop",
+   "voorbeeld": "2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "desktop",
+   "voorbeeld": "2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/lamp-lume-ridge",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/lamp-lume-ridge",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 53x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/lamp-lume-ridge",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/lamp-lume-ridge",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/lamp-lume-ridge",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/lamp-lume-ridge",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "alt",
+   "ernst": "moet nog",
+   "pagina": "/products/lamp-lume-ridge",
+   "apparaat": "desktop",
+   "voorbeeld": "2 beelden met lege alt, bijv. ['59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg', '59e38816-608c-4dac-a9a5-11bd25792055_1200x1200_fill.jpg']",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 87x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 95x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/schelpenketting-j78",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/schelpenketting-j78",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/schelpenketting-j78",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/schelpenketting-j78",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/schelpenketting-j78",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/schelpenketting-j71",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/schelpenketting-j71",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/schelpenketting-j71",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/schelpenketting-j71",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/schelpenketting-j71",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/zwembad",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/zwembad",
+   "apparaat": "telefoon",
+   "voorbeeld": "3 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28; koopblok label.option-label 124x24",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/zwembad",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/zwembad",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/zwembad",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/surfboard",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/surfboard",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/surfboard",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/surfboard",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/surfboard",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/parasol-amalfi-wit",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/parasol-amalfi-wit",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. kop span.m-menu-button.m:flex 90x28; kop div.m-hamburger-box 20x28",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/parasol-amalfi-wit",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/parasol-amalfi-wit",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/parasol-amalfi-wit",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-rechter-lounge",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "herhaald": true,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-rechter-lounge",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "herhaald": true,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/vaas-jelly",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "herhaald": true,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "overloop",
+   "ernst": "moet nog",
+   "pagina": "/products/vaas-jelly",
+   "apparaat": "desktop",
+   "voorbeeld": "30 px te breed (svg  +18)",
    "doel": null
   },
   {
@@ -2265,29 +4000,13 @@
    "apparaat": "desktop",
    "voorbeeld": "pagina geeft status 404",
    "doel": "/policies/refund-policy",
+   "herhaald": false,
    "reden": "wacht op de eigenaar: akkoord retour, daarna beleid plaatsen"
   },
   {
    "soort": "console",
    "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-2-5-zits",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-2-5-zits",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "pagina": "/products/bank-new-york-middendeel",
    "apparaat": "desktop",
    "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
    "doel": null,
@@ -2296,288 +4015,9 @@
   {
    "soort": "overloop",
    "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-2-5-zits",
+   "pagina": "/products/bank-new-york-middendeel",
    "apparaat": "desktop",
    "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-2-5-zits-ottoman",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-4-zits-ottoman",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-linksarmbank",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-linksarmbank",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-linksarmbank",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-linksarmbank",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-rechtsarmbank",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-rechtsarmbank",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-rechtsarmbank",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-rechtsarmbank",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-middendeel",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-middendeel",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-middendeel",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-middendeel",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-ottoman",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-ottoman",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-amsterdam-ottoman",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-amsterdam-ottoman",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bistrotafel-rond",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond",
-   "apparaat": "telefoon",
-   "voorbeeld": "10 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bistrotafel-rond",
-   "apparaat": "desktop",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "overloop",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond",
-   "apparaat": "desktop",
-   "voorbeeld": "30 px te breed (svg  +18)",
-   "doel": null
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bistrotafel-rond",
-   "apparaat": "desktop",
-   "voorbeeld": "22 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "console",
-   "ernst": "bekend",
-   "pagina": "/products/bank-londen",
-   "apparaat": "telefoon",
-   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
-   "doel": null,
-   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
-  },
-  {
-   "soort": "kleine-tekst",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-londen",
-   "apparaat": "telefoon",
-   "voorbeeld": "4 elementen onder 14 px, bijv. label.m-product-option--node__label 0",
-   "doel": null
-  },
-  {
-   "soort": "cookiebanner",
-   "ernst": "moet nog",
-   "pagina": "/products/bank-londen",
-   "apparaat": "telefoon",
-   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
    "doel": null
   },
   {
@@ -2612,27 +4052,27 @@
    "ernst": "aanvaard",
    "pagina": "/",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
-   "doel": "/pages/veelgestelde-vragen",
-   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+   "voorbeeld": "link /pages/over-inhuys geeft 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
   },
   {
    "soort": "404-link",
    "ernst": "aanvaard",
    "pagina": "/collections",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
-   "doel": "/pages/veelgestelde-vragen",
-   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+   "voorbeeld": "link /pages/over-inhuys geeft 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
   },
   {
    "soort": "404-link",
    "ernst": "aanvaard",
    "pagina": "/blogs/trends",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
-   "doel": "/pages/veelgestelde-vragen",
-   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+   "voorbeeld": "link /pages/over-inhuys geeft 404",
+   "doel": "/pages/over-inhuys",
+   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
   },
   {
    "soort": "404-link",
@@ -2693,59 +4133,91 @@
    "ernst": "aanvaard",
    "pagina": "/",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/over-inhuys geeft 404",
-   "doel": "/pages/over-inhuys",
-   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
+   "voorbeeld": "link /pages/showroom geeft 404",
+   "doel": "/pages/showroom",
+   "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
   },
   {
    "soort": "404-link",
    "ernst": "aanvaard",
    "pagina": "/collections",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/over-inhuys geeft 404",
-   "doel": "/pages/over-inhuys",
-   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
+   "voorbeeld": "link /pages/showroom geeft 404",
+   "doel": "/pages/showroom",
+   "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
   },
   {
    "soort": "404-link",
    "ernst": "aanvaard",
    "pagina": "/blogs/trends",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/over-inhuys geeft 404",
-   "doel": "/pages/over-inhuys",
-   "reden": "wacht op de eigenaar: portretfoto, daarna stil publiceren"
+   "voorbeeld": "link /pages/showroom geeft 404",
+   "doel": "/pages/showroom",
+   "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
   },
   {
    "soort": "404-link",
    "ernst": "aanvaard",
    "pagina": "/",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/showroom geeft 404",
-   "doel": "/pages/showroom",
-   "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
+   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
   },
   {
    "soort": "404-link",
    "ernst": "aanvaard",
    "pagina": "/collections",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/showroom geeft 404",
-   "doel": "/pages/showroom",
-   "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
+   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
   },
   {
    "soort": "404-link",
    "ernst": "aanvaard",
    "pagina": "/blogs/trends",
    "apparaat": "beide",
-   "voorbeeld": "link /pages/showroom geeft 404",
-   "doel": "/pages/showroom",
-   "reden": "wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren"
+   "voorbeeld": "link /pages/veelgestelde-vragen geeft 404",
+   "doel": "/pages/veelgestelde-vragen",
+   "reden": "wacht op de eigenaar: akkoord retour, daarna stil publiceren"
+  },
+  {
+   "soort": "stroom-koop",
+   "ernst": "moet nog",
+   "pagina": "stroom koop",
+   "apparaat": "telefoon",
+   "voorbeeld": "cookiebanner bedekt de koopknop niet: de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek",
+   "doel": null
+  },
+  {
+   "soort": "stroom-koop",
+   "ernst": "moet nog",
+   "pagina": "stroom koop",
+   "apparaat": "telefoon",
+   "voorbeeld": "lade: tikdoelen minstens 44 px:  60x23, inhuys-compleet__naam 118x38, m-cart-drawer__close 40x40, updates[] 20x44",
+   "doel": null
+  },
+  {
+   "soort": "stroom-filter",
+   "ernst": "moet nog",
+   "pagina": "stroom filter",
+   "apparaat": "telefoon",
+   "voorbeeld": "filter Kleur aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery",
+   "doel": null
+  },
+  {
+   "soort": "stroom-filter",
+   "ernst": "moet nog",
+   "pagina": "stroom filter",
+   "apparaat": "telefoon",
+   "voorbeeld": "filter Materiaal aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery",
+   "doel": null
   }
  ],
- "paginaladingen": 151,
- "meettijd_minuten": 16.1,
- "onvolledig": true,
+ "paginaladingen": 344,
+ "meettijd_minuten": 28.5,
+ "onvolledig": false,
  "getoetst": [
   "/",
   "/blogs/trends",
@@ -2804,8 +4276,19 @@
   "/products/bank-amsterdam-rechtsarmbank",
   "/products/bank-londen",
   "/products/bank-londen-3-zits-ottoman-umber",
+  "/products/bank-londen-6-zits-ottoman",
+  "/products/bank-londen-6-zits-tan",
+  "/products/bank-londen-linkerarmdeel",
+  "/products/bank-londen-middendeel",
+  "/products/bank-londen-ottomaan",
+  "/products/bank-londen-rechterarmdeel",
+  "/products/bank-new-york",
+  "/products/bank-new-york-4-zits-lounge-beige",
+  "/products/bank-new-york-4-zits-lounge-coco",
   "/products/bank-new-york-linkerarm",
+  "/products/bank-new-york-middendeel",
   "/products/bank-new-york-rechter-lounge",
+  "/products/bijzettafel-urban-chique",
   "/products/bistrotafel-rond",
   "/products/bistrotafel-rond-bar",
   "/products/bistrotafel-rond-keuken",
@@ -2813,13 +4296,32 @@
   "/products/cloud-kitchen-barstoel-creme",
   "/products/cloud-stoel-beige-set-van-2",
   "/products/cloud-stoel-creme-set-van-2",
+  "/products/draaistoel-atlas",
+  "/products/eetkamerstoel-oak",
+  "/products/eetkamerstoel-panda-blauw-van-coco",
   "/products/eetkamerstoel-rainbow-coco-set-van-2",
   "/products/eettafel-japandi-laag",
+  "/products/fauteuil-japandi",
   "/products/flitsadvies",
+  "/products/hanglamp-bamboe-natural",
   "/products/hooibundel-small",
+  "/products/kaarsenhouder-kawdera",
+  "/products/kaarsenhouder-tame",
+  "/products/keukenbarkruk-japandi-set-van-2",
+  "/products/keukenbarkruk-japandi-umber-set-van-2",
+  "/products/kunstplant-bananenboom",
+  "/products/kunstplant-reizigerspalm",
+  "/products/lamp-lume-ridge",
   "/products/luna-chair-mink-set-van-2",
+  "/products/parasol-amalfi-wit",
   "/products/salontafel-craft",
+  "/products/schelpenketting-j71",
+  "/products/schelpenketting-j78",
   "/products/schelpenketting-j81",
+  "/products/surfboard",
+  "/products/vaas-anyar",
+  "/products/vaas-jelly",
+  "/products/zwembad",
   "/search?q=bank"
  ]
 }
