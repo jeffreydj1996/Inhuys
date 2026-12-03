@@ -29,3 +29,6 @@ Bestaand in data/raw: geen.
 ## Bronnen
 - data/orderchamp/seagrass-sofa.json · titel, variant, prijs, voorraad, importtekst · 2026-11-30
 - https://poletopole.nl/en/product/871974353144/seagrass-sofa/ · maten, gewicht, materiaal, onderhoud, herkomst, kleur · geraadpleegd op 2026-11-30
+
+## Zoekronde specificaties (3 december 2026)
+- zithoogte en zitdiepte: niet opgegeven door de fabrikant (gezocht 3 december 2026: de paginagegevens van https://poletopole.nl/en/product/871974353144/seagrass-sofa/ noemen alleen product breedte 120, diepte 49 en hoogte 50 cm, geen zithoogte of zitdiepte; dealer sportisgood.com noemt dezelfde 120 × 49 × 50 cm; zoekopdracht op artikelcode 871974353144 gaf geen andere bron).

@@ -41,3 +41,6 @@ Opmerking: de fabrikantpagina staat op https://jupiduu.com/products/jupiduu-ball
 - https://jupiduu.com/products/ballenbak · 404 (niet gevonden) · geraadpleegd 2026-11-19
 - https://jupiduu.com/en/products/ballenbak · 404 (niet gevonden) · geraadpleegd 2026-11-19
 - Zoekopdracht WebSearch `site:jupiduu.com ballenbak`: geen jupiduu.com-pagina in de resultaten (niet als bron gebruikt)
+
+## Zoekronde specificaties (3 december 2026)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/products/jupiduu-ballebad en de .json-gegevens; geen productieland genoemd).

@@ -31,3 +31,6 @@ Datum: 2026-11-19
 - https://jupiduu.com/products/outdoor-jumpspot-mit-cover · Transformcover, DE: varianten, gewicht, prijs, materiaal, onderhoud, passing, garantie · geraadpleegd 2026-11-19
 - https://jupiduu.com/en/products/outdoor-jumpspot-mit-cover · Transform cover, EN: garantie · geraadpleegd 2026-11-19
 - data/raw/products-4.json · Orderchamp-export, handle `transformeerhoes-voor-outdoor-jumpspot`: titel, varianten, SKU's, prijzen, beschrijving · export
+
+## Zoekronde specificaties (3 december 2026)
+- afmetingen, materiaal_frame, herkomst: niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/products/outdoor-jumpspot-mit-cover en .json, het maatblok is leeg; dealer kiddykind.com (jupiduu-transformcover-for-outdoor-jumpspot-indoor-cover) noemt geen maat of herkomst; materiaal: 100% katoen, wafelbreisel, OEKO-TEX Standard 100, blijft zo in de tekst en niet als frame).

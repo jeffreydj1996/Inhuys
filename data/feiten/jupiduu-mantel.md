@@ -38,3 +38,6 @@ Varianten (export, `data/raw/products-3.json`): "Multiplex" SKU `Art/Board-1` (v
 - https://jupiduu.com/products.json · productdata (body_html) van "artboard": Plexiglasscheibe, Maltafel · geraadpleegd 2026-11-19
 - https://jupiduu.com/products/mantel en https://jupiduu.com/en/products/mantel · HTTP 404, geen bronpagina onder deze handle · geraadpleegd 2026-11-19
 - data/raw/products-3.json · eigen export (Orderchamp-basis) · export 2026-11-19
+
+## Zoekronde specificaties (3 december 2026)
+- afmetingen, set_inhoud, onderhoud, herkomst: niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/products/artboard en artboard.json, het blok Abmessungen/Pflegehinweise toont geen tekst; dealer kiddykind.com noemt geen maten, gewicht of herkomst).

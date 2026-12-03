@@ -35,3 +35,6 @@ Opmerking: de export bevat vijf kleurvarianten, niet vier zoals in de opdracht. 
 - https://jupiduu.com/products/wechselcover-fur-indoor-jumpspot · Wechselcover, DE: varianten, gewicht, prijs, garantie, onderhoudsblok (de maatblok is leeg) · geraadpleegd 2026-11-19
 - https://jupiduu.com/en/products/wechselcover-fur-indoor-jumpspot · Replacement Cover, EN: garantie, voorraadmelding · geraadpleegd 2026-11-19
 - data/raw/products-4.json · Orderchamp-export, handle `verwisselbare-hoes-voor-indoor-jumpspot`: titel, varianten, SKU's, prijzen, beschrijving · export
+
+## Zoekronde specificaties (3 december 2026)
+- afmetingen, herkomst: niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/products/wechselcover-fur-indoor-jumpspot en .json, het maatblok is leeg; dealer kiddykind.com (jupiduu-interchangeable-cover-for-indoor-jumpspot) noemt geen maat of herkomst).

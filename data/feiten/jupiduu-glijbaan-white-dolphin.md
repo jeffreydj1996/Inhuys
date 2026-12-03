@@ -36,3 +36,6 @@ Fabrikant wijkt af: gewicht (export 6,0 kg; fabrikant 8 kg). Overige feiten kome
 - https://jupiduu.com/products/rutsche-white-dolphin-outdoor · HTTP 200 · productpagina (Duits): afmetingen, zithoogte, gewicht, materiaal, onderhoud, garantie, leeftijd, montage · geraadpleegd 2026-11-19
 - https://jupiduu.com/en/products/glijbaan-white-dolphin-buiten en https://jupiduu.com/products/glijbaan-white-dolphin-buiten · HTTP 404 · geraadpleegd 2026-11-19
 - https://jupiduu.com/en/products/outdoor-slide-white-dolphin, https://jupiduu.com/en/products/outdoor-rutsche-white-dolphin, https://jupiduu.com/products/outdoor-rutsche-white-dolphin · HTTP 404 · geraadpleegd 2026-11-19
+
+## Zoekronde specificaties (3 december 2026)
+- herkomst (productieland): niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/products/rutsche-white-dolphin-outdoor en .json; genoemd worden alleen het thermoformingproces en het materiaal, geen land).

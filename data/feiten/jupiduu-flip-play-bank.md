@@ -37,3 +37,6 @@ Variant (export, `data/raw/products-2.json`): "Default Title", SKU `Fli/bei`, pr
 - https://jupiduu.com/products.json · productdata (body_html) van "flip-play-couch", Feincord-tekst, afneembare bekleding, schuimkern, functie · geraadpleegd 2026-11-19
 - https://jupiduu.com/products/flip-play-bank en https://jupiduu.com/en/products/flip-play-bank · HTTP 404, geen bronpagina onder deze handle · geraadpleegd 2026-11-19
 - data/raw/products-2.json · eigen export (Orderchamp-basis) · export 2026-11-19
+
+## Zoekronde specificaties (3 december 2026)
+- afmetingen, afwerking, set_inhoud, herkomst: niet opgegeven door de fabrikant (gezocht 3 december 2026: https://jupiduu.com/products/flip-play-couch en .json, het blok Abmessungen toont geen tekst; dealer kiddykind.com (jupiduu-flip-play-sofa-foldable-kids-corduroy-couch) noemt geen maten of herkomst; zoeken op de productnaam gaf geen dealer met maten).
