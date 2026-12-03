@@ -6,8 +6,22 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 ## Besluiten
 - 3 dec · Productkaart 1:1 (werkversie en live). Stille publicatie zodra een stuk af en gecontroleerd is (regel 2h). Pop-up heet "Maak het compleet". Sfeerbeeld: productbeelden, eigen foto's, Adobe Stock en Firefly (Stock en gegenereerd eerst voorleggen). Thema mag worden aangepast, eigen onderdelen `inhuys-*`.
 
+- 3 dec · Blog blijft `/blogs/trends` tot fase 4; links in teksten wijzen daarheen. De vier live pagina's (contact, inspiratie, collecties, interieuradvies) wijzigen pas na akkoord van de eigenaar.
+- 3 dec · Gestructureerde gegevens: openingstijden en `priceRange` gaan eruit tot de eigenaar ze bevestigt (geen feit in de repo). Blogs zonder artikel krijgen `noindex` in de werkversie. Het live thema zet de eigenaar zelf op 1:1.
+
 ## Vragen
 (spoor → spoor · vraag · stand)
+- F → C · Werklijst SEO voor het thema, per sjabloon (details en toetsen in `F-seo.md`, punt 10) · open
+  - Homepage: één h1 (slideshow met één slide herhaalt de kop twee keer door de lus; lus uit of herhalingen zonder h1).
+  - `/pages/collecties`: h1 ontbreekt (kop "Collectie" is h2); voeg h1 toe.
+  - Collectie en product: koppen h1 → h2 → h3 zonder sprong; kaarttitels h3, sectiekoppen h2; het verborgen AR-blok (`h2`) eruit of als `div`. De cookiebanner-h2 van Shopify blijft en telt niet mee.
+  - `snippets/inhuys-schema.liquid`: `openingHoursSpecification` en `priceRange` eruit (geen feit in de repo); BreadcrumbList op het blogoverzicht erbij.
+  - Product: eigen markup `inhuys-product-schema` in plaats van `product-data.liquid`: `name` per offer, `gtin12/13/14` als tekst, `itemCondition`, 3 tot 6 beelden, korte `description`, `shippingDetails` en `hasMerchantReturnPolicy`. FAQPage uit `inhuys.faq` (rich text, vraag = eerste vetgedrukte run). F levert de Liquid als losse bestanden in `thema/onderdelen/`.
+  - Artikel: `dateModified`, `@context` https, geen `articleBody`. Blogs zonder artikel: `noindex`. Nederlandse titel op 404 ("Pagina niet gevonden"). `og:image` als `https` (nu `http:`).
+  - Snelheid (na de koppen): productgalerij lazy (882 KB), Forms en hCaptcha later laden op de homepage (450 KB), slideshowbeeld zonder dubbele lading, kaartbeelden met `sizes`.
+- F → A · Per demo-collectie die van publicatie gaat een regel in `analyse/redirects.csv` met doel (15 paden; minimaal `bestsellers`, `breeze`, `rocking`, `panda`, `edo`, `whale`, `kathmandu`); SEO-titel en -omschrijving van de 10 nieuwe collecties en `/collections/all` · open
+- F → E · SEO-omschrijving op `contact`, `veelgestelde-vragen`, `collecties`; elk artikel linkt naar zijn collectie en naar `/pages/interieuradvies` · open
+- F → D · Deelafbeelding 1200 × 630 met logo (standaard voor Voorkeuren) · open
 - D → C · Iconen staan klaar in `thema/onderdelen/inhuys-icoon/` (snippet `inhuys-icoon`, 23 namen, zie `LEESMIJ.md`). Verzoek om in te bouwen: (1) vertrouwensregel bij de koopknop: levering, retour, betalen, 20 px; (2) "Waarom InHuys" op de productpagina en "Zo werken we" op de homepage (nu grijze plaatshouders): advies, maatwerk, materiaal, levering, 48 px; (3) voet: telefoon, email, whatsapp, plaats; (4) filterknop: filter, en sluiten in de lade; (5) contactpagina: telefoon, email, whatsapp, plaats, klok; (6) mobiele onderbalk: zoeken, winkelwagen, account, whatsapp met tekst erbij. Kleur komt van het thema (currentColor); tikdoel 44 px zit in de knop, niet in het icoon. · open
 - E → A · Definitieve collectie-handles voor `collecties.md` (Verlichting, Kunstplanten?) en akkoord op de linkmatrix in E-inhoud §1 (minstens drie links per pagina); `Projecten` uit het werkversie-menu tot er een project is; blog `trends` hernoemen naar `inspiratie`? · open
 - E → D · Beeldverzoeken: hero's voor werkwijze, interieuradvies, inspiratie; vier artikelbeelden (productbeelden, één Stock-voorstel voor "inrichten na verbouwing"); eigen foto's van de eigenaar voor showroom, over-inhuys, projecten, contact · open
@@ -50,6 +64,11 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Artikelfouten: travertijnartikel noemt de Agano-vaas (concept); interieurartikel belooft een opzet "binnen een paar dagen" (past niet bij Flitsadvies).
 
 ## F · SEO en techniek
+- 3 dec · Werklijst af: `plannen/site-compleet/F-seo.md` (11 punten; volgorde en toetsen onder punt 10). Metingen in `data/tmp/site-compleet/`.
+- Gaten: homepage-titel "InHuys" en 3 h1; `/pages/collecties` zonder h1; FAQPage ontbreekt; productmarkup zonder `name` per offer en met gtin als getal; openingstijden en `priceRange` in de markup zijn geen feit; demo-collecties (15), demo-artikelen (2) en lege blogs (3) staan in de sitemap; 7 producten met Orderchamp-standaard-SEO, 8 omschrijvingen langer dan 155, 5 lege alt.
+- Snelheid telefoon (Playwright, vertraagd): LCP live 3,0 / 4,7 / 6,3 s en werkversie 2,1 / 5,0 / 4,1 s (home, collectie, product); CLS onder 0,1. PageSpeed-API weigert zonder sleutel.
+- Search Console werkt; nulmeting 3 dec in `data/tmp/site-compleet/gsc-rapport-2026-12-03.md`: 0 klikken, 1.186 vertoningen, sitemap 203 ingediend en 0 geïndexeerd.
+- Open: uitvoering volgt na keuring; 5 vragen aan de eigenaar onderaan `F-seo.md`.
 
 ## G · Pop-up "Maak het compleet"
 
