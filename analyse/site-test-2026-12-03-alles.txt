@@ -1,46 +1,90 @@
 SITE-TEST 2026-12-03 · voorvertoning thema 210233098579 · alle productpagina's
-Begin 2026-12-03T18:23:06; meettijd 8.0 minuten in 64 aanvragen; stand: ONVOLLEDIG (nog 1 pagina's of stroom te meten; draai opnieuw)
-Getoetst: 31 pagina's (31 metingen telefoon, 31 desktop), 0 extra interne links gecontroleerd, 0 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
+Begin 2026-12-03T18:23:06; meettijd 32.1 minuten in 238 aanvragen; stand: ONVOLLEDIG (nog 1 pagina's of stroom te meten; draai opnieuw)
+Getoetst: 115 pagina's (115 metingen telefoon, 115 desktop), 0 extra interne links gecontroleerd, 0 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
 
 soort                    blokkerend     moet nog       bekend     aanvaard
 --------------------------------------------------------------------------
-console                           2            0           46            0
-cookiebanner                      0           31            0            0
-title-lengte                      0            2            0            0
+console                         131            0          200            0
+pageerror                        31            0            0            0
+aanvraag-mislukt                  0          123            0            0
+cookiebanner                      0          115            0            0
+title-lengte                      0            6            0            0
+tikdoel                           0            4            0            0
 --------------------------------------------------------------------------
-totaal                            2           33           46            0
+totaal                          162          248          200            0
 
 Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
 
 ====================================================================================================
-BLOKKEREND (2)
+BLOKKEREND (162)
 ====================================================================================================
 
-[console] 2 meldingen op 1 pagina's
+[console] 131 meldingen op 26 pagina's
   - Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/
-      pagina's (1): /products/bank-londen-3-zits-ottoman-umber; apparaat: desktop
+      pagina's (4): /products/bank-londen-3-zits-ottoman-umber, /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-panda-blauw-van-coco, /products/kaarsenhouder-kawdera; apparaat: desktop
   - Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ 
-      pagina's (1): /products/bank-londen-3-zits-ottoman-umber; apparaat: desktop
+      pagina's (4): /products/bank-londen-3-zits-ottoman-umber, /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-panda-blauw-van-coco, /products/kaarsenhouder-kawdera; apparaat: desktop
+  - Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js
+      pagina's (23): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken ...; apparaat: desktop, telefoon
+
+[pageerror] 31 meldingen op 23 pagina's
+  - Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+      pagina's (23): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken ...; apparaat: desktop, telefoon
 
 ====================================================================================================
-MOET NOG (33)
+MOET NOG (248)
 ====================================================================================================
 
-[cookiebanner] 31 meldingen op 31 pagina's
+[aanvraag-mislukt] 123 meldingen op 23 pagina's
+  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js
+      pagina's (10): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js
+      pagina's (9): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js
+      pagina's (8): /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js
+      pagina's (8): /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js
+      pagina's (8): /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2, /products/breeze-stoel-beige-set-van-2 ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js
+      pagina's (9): /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2, /products/breeze-stoel-beige-set-van-2 ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js
+      pagina's (12): /products/boogstoelcreme-set-van-2, /products/breeze-stoel-beige-set-van-2, /products/breeze-stoel-latte-set-van-2, /products/breeze-stoel-pistache-set-van-2, /products/eetkamerstoel-egg-set-van-2 ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js
+      pagina's (3): /products/boogstoelcreme-set-van-2, /products/eetkamerstoel-mera-set-van-2, /products/eetkamerstoel-osaka; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/draaistoel-storm.js
+      pagina's (3): /products/breeze-stoel-beige-set-van-2, /products/eetkamerstoel-egg-set-van-2, /products/eetkamerstoel-fjord-set-van-2; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js
+      pagina's (7): /products/breeze-stoel-beige-set-van-2, /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-fuji, /products/eetkamerstoel-mera-karamel-set-van-2, /products/eetkamerstoel-osaka ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js
+      pagina's (6): /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-edo-reddish-set-van-2, /products/eetkamerstoel-egg-set-van-2, /products/eetkamerstoel-fuji, /products/eetkamerstoel-oak ...; apparaat: desktop, telefoon
+  - HTTP 429 https://www.in-huys.nl/products/eettafel-danish.js
+      pagina's (2): /products/bureau-urban-chique, /products/eettafel-dubrovnik-travertijn; apparaat: desktop
+  ... en 3 andere meldingen van deze soort (zie het JSON-bestand)
+
+[cookiebanner] 115 meldingen op 115 pagina's
   - de cookiebanner bedekt 53% van het scherm
-      pagina's (31): /, /blogs/trends, /cart, /collections, /pagina-bestaat-niet-h-test ...; apparaat: telefoon
+      pagina's (115): /, /blogs/trends, /cart, /collections, /pagina-bestaat-niet-h-test ...; apparaat: telefoon
 
-[title-lengte] 2 meldingen op 1 pagina's
+[tikdoel] 4 meldingen op 4 pagina's
+  - 2 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40
+      pagina's (4): /products/bistrotafel-vierkant, /products/eetkamerstoel-art-deco, /products/eetkamerstoel-japandi, /products/eettafel-danish; apparaat: telefoon
+
+[title-lengte] 6 meldingen op 3 pagina's
   - title 6 tekens: InHuys
       pagina's (1): /; apparaat: desktop, telefoon
+  - title 67 tekens: Cloud Stoel Safiya Naturel (Set van 2) design stoel | InH… – InHuys
+      pagina's (1): /products/cloud-stoel-safiya-naturel-set-van-2; apparaat: desktop, telefoon
+  - title 66 tekens: Cloud Stoel Safiya Terracotta (Set van 2) design stoel |… – InHuys
+      pagina's (1): /products/cloud-stoel-safiya-terracotta-set-van-2; apparaat: desktop, telefoon
 
 ====================================================================================================
-BEKEND (46)
+BEKEND (200)
 ====================================================================================================
 
-[console] 46 meldingen op 23 pagina's
+[console] 200 meldingen op 100 pagina's
   - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/
-      pagina's (23): /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+      pagina's (100): /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
 
 ====================================================================================================
 STROMEN OP DE TELEFOON
@@ -73,8 +117,92 @@ GETOETSTE PAGINA'S
   200  /products/bank-new-york  <- alles
   200  /products/bank-new-york-4-zits-lounge-beige  <- alles
   200  /products/bank-new-york-4-zits-lounge-coco  <- alles
+  200  /products/bank-new-york-linkerarm  <- alles
+  200  /products/bank-new-york-middendeel  <- alles
+  200  /products/bank-new-york-rechter-lounge  <- alles
+  200  /products/bank-zeegras-klein  <- alles
+  200  /products/barkruk-japandi-tan-set-van-2  <- alles
+  200  /products/beeld-hond-messing-xl  <- alles
+  200  /products/beeld-mosaic-body  <- alles
+  200  /products/beeld-walvis-messing  <- alles
+  200  /products/beeld-wild-zwijn-messing  <- alles
+  200  /products/bijzettafel-urban-chique  <- alles
+  200  /products/bistrotafel-rond  <- alles
+  200  /products/bistrotafel-rond-bar  <- alles
+  200  /products/bistrotafel-rond-keuken  <- alles
+  200  /products/bistrotafel-vierkant  <- alles
+  200  /products/bistrotafel-vierkant-bar  <- alles
+  200  /products/bistrotafel-vierkant-keuken  <- alles
+  200  /products/boogstoelcreme-set-van-2  <- alles
+  200  /products/breeze-stoel-beige-set-van-2  <- alles
+  200  /products/breeze-stoel-latte-set-van-2  <- alles
+  200  /products/breeze-stoel-pistache-set-van-2  <- alles
+  200  /products/bureau-urban-chique  <- alles
+  200  /products/cloud-barstoel-creme  <- alles
   200  /products/cloud-kitchen-barstoel-creme  <- bijzonder:kleur, alles
+  200  /products/cloud-stoel-beige-set-van-2  <- alles
+  200  /products/cloud-stoel-creme-set-van-2  <- alles
+  200  /products/cloud-stoel-karamel-set-van-2  <- alles
+  200  /products/cloud-stoel-safiya-naturel-set-van-2  <- alles
+  200  /products/cloud-stoel-safiya-terracotta-set-van-2  <- alles
+  200  /products/decoratie-opiumpijp-messing  <- alles
+  200  /products/decoratieve-veer-hay-plume  <- alles
+  200  /products/deurgreep-octopus-set-van-2  <- alles
+  200  /products/draaistoel-atlas  <- alles
+  200  /products/draaistoel-pebble  <- alles
+  200  /products/draaistoel-storm  <- alles
+  200  /products/eetkamerstoel-art-deco  <- alles
+  200  /products/eetkamerstoel-avena-set-van-2  <- alles
+  200  /products/eetkamerstoel-edo-reddish-set-van-2  <- alles
+  200  /products/eetkamerstoel-egg-set-van-2  <- alles
+  200  /products/eetkamerstoel-fjord-set-van-2  <- alles
+  200  /products/eetkamerstoel-fuji  <- alles
+  200  /products/eetkamerstoel-high-five-set-van-2  <- alles
+  200  /products/eetkamerstoel-japandi  <- alles
+  200  /products/eetkamerstoel-mera-karamel-set-van-2  <- alles
+  200  /products/eetkamerstoel-mera-set-van-2  <- alles
+  200  /products/eetkamerstoel-nox-umber-set-van-2  <- alles
+  200  /products/eetkamerstoel-oak  <- alles
+  200  /products/eetkamerstoel-osaka  <- alles
+  200  /products/eetkamerstoel-panda-blauw-van-coco  <- alles
+  200  /products/eetkamerstoel-rainbow-coco-set-van-2  <- alles
+  200  /products/eetkamerstoel-ritz  <- alles
+  200  /products/eetkamerstoel-ritz-met-armleuningen  <- alles
+  200  /products/eetkamerstoel-rock-set-van-2  <- alles
+  200  /products/eetkamerstoel-sake  <- alles
+  200  /products/eetkamerstoel-wave-set-van-2  <- alles
+  200  /products/eetkamerstoel-wing-set-van-2  <- alles
+  200  /products/eettafel-danish  <- alles
+  200  /products/eettafel-dubrovnik-travertijn  <- alles
+  200  /products/eettafel-ellipse  <- alles
+  200  /products/eettafel-japandi-laag  <- alles
+  200  /products/eettafel-scandi-microcement  <- alles
+  200  /products/eettafel-urban-chique  <- alles
+  200  /products/fauteuil-cairo  <- alles
+  200  /products/fauteuil-japandi  <- alles
+  200  /products/fauteuil-plancha  <- alles
+  200  /products/flip-play-bank  <- alles
   200  /products/flitsadvies  <- bijzonder:flitsadvies, alles
+  200  /products/glijbaan-white-dolphin  <- alles
+  200  /products/hanglamp-bamboe-natural  <- alles
+  200  /products/hanglamp-raffia-resort  <- alles
+  200  /products/hoes-jumpspot-binnen  <- alles
+  200  /products/hoes-jumpspot-buiten  <- alles
+  200  /products/holzrutsche-binnen  <- alles
+  200  /products/hooibundel-small  <- alles
+  200  /products/jumpspot-buiten  <- alles
+  200  /products/kaarsenhouder-cairn  <- alles
+  200  /products/kaarsenhouder-kawdera  <- alles
+  200  /products/kaarsenhouder-pebble  <- alles
+  200  /products/kaarsenhouder-tame  <- alles
+  200  /products/kandelaar-lumiere  <- alles
+  200  /products/keukenbarkruk-japandi-set-van-2  <- alles
+  200  /products/keukenbarkruk-japandi-umber-set-van-2  <- alles
+  200  /products/klimkoepel-climb-jump  <- alles
+  200  /products/kom-shanghai-l-rotan  <- alles
+  200  /products/kunstplant-bananenboom  <- alles
+  200  /products/kunstplant-olijfboom  <- alles
+  200  /products/kunstplant-reizigerspalm  <- alles
   200  /products/luna-chair-mink-set-van-2  <- bijzonder:uitverkocht, alles
   200  /products/salontafel-craft  <- bijzonder:maat, alles
   200  /search?q=bank  <- seed

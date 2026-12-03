@@ -1,23 +1,32 @@
 {
  "datum": "2026-12-03",
  "modus": "voorvertoning",
- "paginas": 31,
+ "paginas": 115,
  "tellingen": {
   "cookiebanner": {
-   "moet nog": 31
+   "moet nog": 115
   },
   "title-lengte": {
-   "moet nog": 2
+   "moet nog": 6
   },
   "console": {
-   "bekend": 46,
-   "blokkerend": 2
+   "bekend": 200,
+   "blokkerend": 131
+  },
+  "aanvraag-mislukt": {
+   "moet nog": 123
+  },
+  "pageerror": {
+   "blokkerend": 31
+  },
+  "tikdoel": {
+   "moet nog": 4
   }
  },
  "totaal": {
-  "moet nog": 33,
-  "bekend": 46,
-  "blokkerend": 2
+  "moet nog": 248,
+  "bekend": 200,
+  "blokkerend": 162
  },
  "stromen": {},
  "niet_getoetst": {},
@@ -715,10 +724,4396 @@
    "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
    "doel": null,
    "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-linkerarm",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-linkerarm",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-linkerarm",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-middendeel",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-middendeel",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-rechter-lounge",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-new-york-rechter-lounge",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-new-york-rechter-lounge",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-zeegras-klein",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bank-zeegras-klein",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bank-zeegras-klein",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/barkruk-japandi-tan-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/barkruk-japandi-tan-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/barkruk-japandi-tan-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/beeld-hond-messing-xl",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/beeld-hond-messing-xl",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/beeld-hond-messing-xl",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/beeld-mosaic-body",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/beeld-mosaic-body",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/beeld-mosaic-body",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/beeld-walvis-messing",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/beeld-wild-zwijn-messing",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/beeld-wild-zwijn-messing",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/beeld-wild-zwijn-messing",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bijzettafel-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-rond-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-bar",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bistrotafel-vierkant-keuken",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/boogstoelcreme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-latte-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/breeze-stoel-pistache-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eettafel-danish.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eettafel-danish.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/bureau-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-barstoel-creme",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-beige-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-stoel-beige-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/cloud-stoel-creme-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-karamel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-safiya-naturel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-safiya-naturel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "title 67 tekens: Cloud Stoel Safiya Naturel (Set van 2) design stoel | InH… – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-safiya-naturel-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "title 67 tekens: Cloud Stoel Safiya Naturel (Set van 2) design stoel | InH… – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-safiya-terracotta-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-safiya-terracotta-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "title 66 tekens: Cloud Stoel Safiya Terracotta (Set van 2) design stoel |… – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "title-lengte",
+   "ernst": "moet nog",
+   "pagina": "/products/cloud-stoel-safiya-terracotta-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "title 66 tekens: Cloud Stoel Safiya Terracotta (Set van 2) design stoel |… – InHuys",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/decoratie-opiumpijp-messing",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/decoratie-opiumpijp-messing",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/decoratie-opiumpijp-messing",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/decoratieve-veer-hay-plume",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/decoratieve-veer-hay-plume",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/decoratieve-veer-hay-plume",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/deurgreep-octopus-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/deurgreep-octopus-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/deurgreep-octopus-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-atlas",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-pebble",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-pebble",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-pebble",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-storm",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/draaistoel-storm",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/draaistoel-storm",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-art-deco",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-art-deco",
+   "apparaat": "telefoon",
+   "voorbeeld": "4 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-art-deco",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-art-deco",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-avena-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-avena-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-avena-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-edo-reddish-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-edo-reddish-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-edo-reddish-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-edo-reddish-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-edo-reddish-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-edo-reddish-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-egg-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/draaistoel-storm.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fjord-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-fuji",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-high-five-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "4 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-oak.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-oak.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-mera-karamel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-mera-karamel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-mera-karamel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-mera-karamel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-mera-karamel-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-mera-karamel-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-mera-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-nox-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-nox-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-nox-umber-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-oak",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-oak.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-oak.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-osaka",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-panda-blauw-van-coco",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-rainbow-coco-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-ritz",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-ritz",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-ritz",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-art-deco.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-ritz.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-ritz-met-armleuningen",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-rock-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-rock-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-rock-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-japandi.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-oak.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eetkamerstoel-sake",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eetkamerstoel-oak.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-wave-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-wave-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-wave-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-wing-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eetkamerstoel-wing-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eetkamerstoel-wing-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-danish",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "tikdoel",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-danish",
+   "apparaat": "telefoon",
+   "voorbeeld": "2 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40",
+   "doel": null
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-danish",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-danish",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/eettafel-danish.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/eettafel-danish.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "pageerror",
+   "ernst": "blokkerend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js",
+   "doel": null
+  },
+  {
+   "soort": "aanvraag-mislukt",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/eettafel-dubrovnik-travertijn",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-rond.js",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-ellipse",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-ellipse",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-ellipse",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-japandi-laag",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-japandi-laag",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-japandi-laag",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-scandi-microcement",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-scandi-microcement",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-scandi-microcement",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/eettafel-urban-chique",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/eettafel-urban-chique",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-cairo",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/fauteuil-cairo",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-cairo",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-japandi",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-plancha",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/fauteuil-plancha",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/fauteuil-plancha",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/flip-play-bank",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/flip-play-bank",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/flip-play-bank",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/glijbaan-white-dolphin",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/glijbaan-white-dolphin",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/glijbaan-white-dolphin",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hanglamp-bamboe-natural",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hanglamp-raffia-resort",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/hanglamp-raffia-resort",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hanglamp-raffia-resort",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hoes-jumpspot-binnen",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/hoes-jumpspot-binnen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hoes-jumpspot-binnen",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hoes-jumpspot-buiten",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/hoes-jumpspot-buiten",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hoes-jumpspot-buiten",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/holzrutsche-binnen",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/holzrutsche-binnen",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/holzrutsche-binnen",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hooibundel-small",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/hooibundel-small",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/hooibundel-small",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/jumpspot-buiten",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/jumpspot-buiten",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/jumpspot-buiten",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-cairn",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-cairn",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-cairn",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "desktop",
+   "voorbeeld": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ ",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "blokkerend",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "desktop",
+   "voorbeeld": "Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-kawdera",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-pebble",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-pebble",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-pebble",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kaarsenhouder-tame",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kandelaar-lumiere",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kandelaar-lumiere",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kandelaar-lumiere",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/keukenbarkruk-japandi-umber-set-van-2",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/klimkoepel-climb-jump",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/klimkoepel-climb-jump",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/klimkoepel-climb-jump",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kom-shanghai-l-rotan",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kom-shanghai-l-rotan",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kom-shanghai-l-rotan",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-bananenboom",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-olijfboom",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-olijfboom",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-olijfboom",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "telefoon",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
+  },
+  {
+   "soort": "cookiebanner",
+   "ernst": "moet nog",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "telefoon",
+   "voorbeeld": "de cookiebanner bedekt 53% van het scherm",
+   "doel": null
+  },
+  {
+   "soort": "console",
+   "ernst": "bekend",
+   "pagina": "/products/kunstplant-reizigerspalm",
+   "apparaat": "desktop",
+   "voorbeeld": "Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https://shopify-assets.shopifycdn.com",
+   "doel": null,
+   "reden": "Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik"
   }
  ],
- "paginaladingen": 64,
- "meettijd_minuten": 8.0,
+ "paginaladingen": 238,
+ "meettijd_minuten": 32.1,
  "onvolledig": true,
  "getoetst": [
   "/",
@@ -747,8 +5142,92 @@
   "/products/bank-new-york",
   "/products/bank-new-york-4-zits-lounge-beige",
   "/products/bank-new-york-4-zits-lounge-coco",
+  "/products/bank-new-york-linkerarm",
+  "/products/bank-new-york-middendeel",
+  "/products/bank-new-york-rechter-lounge",
+  "/products/bank-zeegras-klein",
+  "/products/barkruk-japandi-tan-set-van-2",
+  "/products/beeld-hond-messing-xl",
+  "/products/beeld-mosaic-body",
+  "/products/beeld-walvis-messing",
+  "/products/beeld-wild-zwijn-messing",
+  "/products/bijzettafel-urban-chique",
+  "/products/bistrotafel-rond",
+  "/products/bistrotafel-rond-bar",
+  "/products/bistrotafel-rond-keuken",
+  "/products/bistrotafel-vierkant",
+  "/products/bistrotafel-vierkant-bar",
+  "/products/bistrotafel-vierkant-keuken",
+  "/products/boogstoelcreme-set-van-2",
+  "/products/breeze-stoel-beige-set-van-2",
+  "/products/breeze-stoel-latte-set-van-2",
+  "/products/breeze-stoel-pistache-set-van-2",
+  "/products/bureau-urban-chique",
+  "/products/cloud-barstoel-creme",
   "/products/cloud-kitchen-barstoel-creme",
+  "/products/cloud-stoel-beige-set-van-2",
+  "/products/cloud-stoel-creme-set-van-2",
+  "/products/cloud-stoel-karamel-set-van-2",
+  "/products/cloud-stoel-safiya-naturel-set-van-2",
+  "/products/cloud-stoel-safiya-terracotta-set-van-2",
+  "/products/decoratie-opiumpijp-messing",
+  "/products/decoratieve-veer-hay-plume",
+  "/products/deurgreep-octopus-set-van-2",
+  "/products/draaistoel-atlas",
+  "/products/draaistoel-pebble",
+  "/products/draaistoel-storm",
+  "/products/eetkamerstoel-art-deco",
+  "/products/eetkamerstoel-avena-set-van-2",
+  "/products/eetkamerstoel-edo-reddish-set-van-2",
+  "/products/eetkamerstoel-egg-set-van-2",
+  "/products/eetkamerstoel-fjord-set-van-2",
+  "/products/eetkamerstoel-fuji",
+  "/products/eetkamerstoel-high-five-set-van-2",
+  "/products/eetkamerstoel-japandi",
+  "/products/eetkamerstoel-mera-karamel-set-van-2",
+  "/products/eetkamerstoel-mera-set-van-2",
+  "/products/eetkamerstoel-nox-umber-set-van-2",
+  "/products/eetkamerstoel-oak",
+  "/products/eetkamerstoel-osaka",
+  "/products/eetkamerstoel-panda-blauw-van-coco",
+  "/products/eetkamerstoel-rainbow-coco-set-van-2",
+  "/products/eetkamerstoel-ritz",
+  "/products/eetkamerstoel-ritz-met-armleuningen",
+  "/products/eetkamerstoel-rock-set-van-2",
+  "/products/eetkamerstoel-sake",
+  "/products/eetkamerstoel-wave-set-van-2",
+  "/products/eetkamerstoel-wing-set-van-2",
+  "/products/eettafel-danish",
+  "/products/eettafel-dubrovnik-travertijn",
+  "/products/eettafel-ellipse",
+  "/products/eettafel-japandi-laag",
+  "/products/eettafel-scandi-microcement",
+  "/products/eettafel-urban-chique",
+  "/products/fauteuil-cairo",
+  "/products/fauteuil-japandi",
+  "/products/fauteuil-plancha",
+  "/products/flip-play-bank",
   "/products/flitsadvies",
+  "/products/glijbaan-white-dolphin",
+  "/products/hanglamp-bamboe-natural",
+  "/products/hanglamp-raffia-resort",
+  "/products/hoes-jumpspot-binnen",
+  "/products/hoes-jumpspot-buiten",
+  "/products/holzrutsche-binnen",
+  "/products/hooibundel-small",
+  "/products/jumpspot-buiten",
+  "/products/kaarsenhouder-cairn",
+  "/products/kaarsenhouder-kawdera",
+  "/products/kaarsenhouder-pebble",
+  "/products/kaarsenhouder-tame",
+  "/products/kandelaar-lumiere",
+  "/products/keukenbarkruk-japandi-set-van-2",
+  "/products/keukenbarkruk-japandi-umber-set-van-2",
+  "/products/klimkoepel-climb-jump",
+  "/products/kom-shanghai-l-rotan",
+  "/products/kunstplant-bananenboom",
+  "/products/kunstplant-olijfboom",
+  "/products/kunstplant-reizigerspalm",
   "/products/luna-chair-mink-set-van-2",
   "/products/salontafel-craft",
   "/search?q=bank"
