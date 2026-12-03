@@ -11,7 +11,7 @@
       </div>
     {%- endif -%}
     <h1 class="inhuys-pagina__titel">{{ article.title | escape }}</h1>
-    <p class="inhuys-artikel__meta"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d-%m-%Y' }}</time>{%- if article.author != blank -%} · {{ article.author | escape }}{%- endif -%}</p>
+    <p class="inhuys-artikel__meta"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d-%m-%Y' }}</time>{%- if article.author != blank -%}{{ ' · ' }}{{ article.author | escape }}{%- endif -%}</p>
     <div class="inhuys-pagina__tekst rte">{{ article.content }}</div>
     {%- assign anderen = 0 -%}
     {%- capture meer -%}

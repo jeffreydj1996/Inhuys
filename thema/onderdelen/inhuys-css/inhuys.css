@@ -353,3 +353,19 @@ body .m-product-card .m-product-option:not(:has(.m-product-option--node)) { disp
 }
 /* Tegels (homepage, /collections, /pages/collecties): de naam begint in elke tegel op dezelfde hoogte. De link centreerde de tekst in zijn tikvlak van 44 px, waardoor een naam van één regel 8,5 px lager stond dan de eerste regel van een naam van twee regels. */
 body a.m-collection-card__link { box-sizing: border-box; align-items: flex-start; padding: 8px 0; }
+
+/* ---------- 20. Ronde 7 (testverslag H, run 4) ---------- */
+/* Zoekresultaten: zelfde ruimte tussen de rijen als in een collectie (30 px). Het thema gaf die alleen vanaf 768 px; op de telefoon raakte de prijs het beeld eronder. */
+body .m-search-result { row-gap: 30px; }
+/* Keuzeknoppen: de optiewaarde staat zoals hij is ingevoerd ("240 cm", niet "240 Cm"). Kleurnamen komen al met een hoofdletter uit inhuys-kleurnaam. */
+body .m-product-option--button .m-product-option--node__label { text-transform: none; }
+/* Vaste koopbalk op de telefoon: de keuzelijst is zo breed als zijn langste regel (variant en prijs), dus niets wordt afgekapt. Past de knop er niet meer naast, dan gaat hij naar een eigen regel eronder. */
+@media (max-width: 767px) {
+  body .m-sticky-addtocart .m-product-form__wrapper { flex-wrap: wrap; }
+  body .m-sticky-addtocart .m-product-option--dropdown-select { flex: 1 1 auto; min-width: auto; max-width: 100%; padding-left: 12px; text-overflow: ellipsis; }
+  body .m-sticky-addtocart .m-add-to-cart.show-dynamic-checkout { flex: 1 1 150px; }
+}
+/* Vaste koopbalk op desktop: keuzelijst, aantal en knop houden hun eigen hoogte; ze rekten mee met de kolom van Shop Pay (104 px hoog). */
+@media (min-width: 768px) {
+  body .m-sticky-addtocart .m-product-form__wrapper { align-items: center; }
+}

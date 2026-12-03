@@ -1176,6 +1176,56 @@ _patch_out("templates/product.json", [
 log("templates/product.json", "Ronde 6 (H run 3, punt 4): de specificatieregel 'Herkomst' heet 'Merk' als de waarde van het metaveld inhuys.herkomst precies de merknaam is (gelijk aan product.vendor, hoofdletterongevoelig, spaties eraf); bij 75 producten staat in dat veld alleen het merk (bijv. 'Pole To Pole' op bank-amsterdam). Elke andere waarde ('Indonesië', 'Pole To Pole; gemaakt in China') houdt het label 'Herkomst'. De productgegevens zijn niet gewijzigd.")
 log("assets/inhuys.css", "Ronde 6 (H run 3): (1) het sluitkruis van de filterlade is vanaf 1280 px verborgen (de kolom is daar geen lade; onze regel voor het tikdoel zette het kruis terug naast de kop 'Filters'), in de lade tot 1279 px blijft het 44 x 44; (2) hero met witte tekst over de foto (vanaf 768 px): donkere laag rgba(31, 26, 21, 0.52) achter de tekst die naar rechts uitloopt, wit op de lichtste plek van de foto komt boven 4,5:1; (3) tegels: de naam begint in elke tegel op dezelfde hoogte (de link centreerde een naam van één regel in het tikvlak van 44 px, 8,5 px lager dan de eerste regel van een naam van twee regels).")
 
+# ---------------- Spoor C · ronde 7 (3 december 2026, bron: testverslag H run 4) ----------------
+# 1: /pages/interieuradvies. De hero (image-with-text-2) en het tekstblok eronder (rich-text) kregen allebei de hele paginatekst ({{ page.content }}):
+# op desktop liep 546 px tekst onder de rand van de hero weg en stond alles twee keer. De hero toont nu alleen de inleiding (de eerste alinea),
+# het tekstblok de rest. Beide secties luisteren naar een eigen klasse in het bestaande veld custom_class; zonder die klasse doen ze wat ze deden.
+# Begint de paginatekst niet met een alinea, dan toont de hero geen tekst en het blok alles (nooit dubbel, nooit iets kwijt).
+_patch_out("sections/image-with-text-2.liquid", [
+    ("              {{ section.settings.text }}\n",
+     "              {%- if section.settings.custom_class contains 'inhuys-hero-inleiding' -%}\n"
+     "                {%- assign inh_eerste = section.settings.text | strip | split: '</p>' | first -%}\n"
+     "                {%- assign inh_begin = inh_eerste | slice: 0, 2 -%}\n"
+     "                {%- if inh_begin == '<p' -%}{{ inh_eerste }}</p>{%- endif -%}\n"
+     "              {%- else -%}\n"
+     "                {{ section.settings.text }}\n"
+     "              {%- endif -%}\n", 1)])
+log("sections/image-with-text-2.liquid", "Ronde 7 (H run 4, punt 1): met de klasse 'inhuys-hero-inleiding' in het veld custom_class toont de hero van de tekst alleen de eerste alinea (de inleiding); zonder die klasse ongewijzigd. Begint de tekst niet met een alinea, dan toont de hero geen tekst.")
+_rt = open(f"{SRC}/sections/rich-text.liquid", encoding="utf-8").read()
+_rt_oud = "                {{ block.settings.text }}\n"
+assert _rt.count(_rt_oud) == 1
+_rt = _rt.replace(_rt_oud,
+    "                {%- if section.settings.custom_class contains 'inhuys-zonder-inleiding' -%}\n"
+    "                  {%- assign inh_tekst = block.settings.text | strip -%}\n"
+    "                  {%- assign inh_eerste = inh_tekst | split: '</p>' | first -%}\n"
+    "                  {%- assign inh_begin = inh_eerste | slice: 0, 2 -%}\n"
+    "                  {%- if inh_begin == '<p' -%}{%- assign inh_weg = inh_eerste | append: '</p>' -%}{{ inh_tekst | remove_first: inh_weg }}{%- else -%}{{ inh_tekst }}{%- endif -%}\n"
+    "                {%- else -%}\n"
+    "                  {{ block.settings.text }}\n"
+    "                {%- endif -%}\n")
+dump("sections/rich-text.liquid", _rt, as_json=False)
+log("sections/rich-text.liquid", "Ronde 7 (H run 4, punt 1): met de klasse 'inhuys-zonder-inleiding' in het veld custom_class laat een tekstblok de eerste alinea weg (die staat dan in de hero erboven); zonder die klasse ongewijzigd. Bron gelijk aan de kopie (MD5 7267a442..., op de afsluitende regel na).")
+_pa7 = json.loads(_out("templates/page.interieuradvies.json"))
+assert _pa7["sections"]["image_with_text_2_pwc7gk"]["settings"]["text"] == "{{ page.content }}"
+_pa7["sections"]["image_with_text_2_pwc7gk"]["settings"]["custom_class"] = "inhuys-hero-inleiding"
+assert [b for b in _pa7["sections"]["rich_text_67JWrW"]["blocks"].values() if b["type"] == "text"][0]["settings"]["text"] == "{{ page.content }}"
+_pa7["sections"]["rich_text_67JWrW"]["settings"]["custom_class"] = "inhuys-zonder-inleiding"
+# geen ander sjabloon mag de paginatekst in twee ingeschakelde secties tonen
+for _rel in sorted(os.listdir(f"{OUT}/templates")):
+    if not _rel.startswith("page.") or not _rel.endswith(".json"): continue
+    _t = json.loads(re.sub(r"^/\*.*?\*/\s*", "", _out("templates/" + _rel), flags=re.S)) if _rel != "page.interieuradvies.json" else _pa7
+    _n = 0
+    for _sid in _t.get("order", []):
+        _s = _t["sections"][_sid]
+        if _s.get("disabled"): continue
+        _vol = "page.content" in json.dumps(_s) or _s["type"] == "page" or (_s["type"] == "inhuys-pagina" and _s.get("settings", {}).get("toon_tekst") is not False)
+        if _vol and "inhuys-zonder-inleiding" not in _s.get("settings", {}).get("custom_class", "") and "inhuys-hero-inleiding" not in _s.get("settings", {}).get("custom_class", ""): _n += 1
+    assert _n <= 1, f"{_rel}: paginatekst in {_n} secties"
+dump("templates/page.interieuradvies.json", _pa7)
+log("templates/page.interieuradvies.json", "Ronde 7 (H run 4, punt 1): hero met klasse 'inhuys-hero-inleiding' (bovenregel, h1 en alleen de eerste alinea van de paginatekst), tekstblok met klasse 'inhuys-zonder-inleiding' (de rest van de paginatekst, één keer). De paginatekst zelf is niet gewijzigd.")
+log("sections/inhuys-artikel.liquid", "Ronde 7 (H run 4, punt 5): spatie voor het middenpunt in de regel onder de titel ('03-12-2026 · Sylvana'); de Liquid-tag at de spatie op.")
+log("assets/inhuys.css", "Ronde 7 (H run 4): (1) adviespagina: hero en tekstblok, zie sectie 20; (2) zoekresultaten 30 px tussen de rijen op elke breedte; (3) keuzeknoppen zonder text-transform ('240 cm'); (4) vaste koopbalk op de telefoon: keuzelijst zo breed als zijn langste regel, de knop gaat naar een eigen regel als hij er niet naast past.")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
@@ -1184,7 +1234,7 @@ for rel in ["config/settings_data.json", "sections/header-group.json", "sections
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
             "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
             "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid",
-            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid"]:
+            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid", "sections/rich-text.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],
