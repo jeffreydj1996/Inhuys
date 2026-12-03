@@ -19,10 +19,10 @@ Zo kies je met kennis van zaken, ook voordat we samen aan tafel zitten.
 ## Materialen en onderhoud
 
 - [Bouclé onderhouden](/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi): wat je wekelijks doet, hoe je een vlek aanpakt en wat je met pillen en losse lusjes doet, zodat je bank of stoel jaren mooi blijft.
-- [Travertijn in huis](/blogs/trends/travertijn-in-huis-onderhoud-en-combineren): waarom de steen vocht opneemt, hoe je hem onderhoudt en wat je kiest als je de look wilt zonder de zorg.
+- [Travertijn in huis](/blogs/trends/travertijn-in-huis-onderhoud-en-combineren): waarom de steen vocht opneemt, hoe je hem onderhoudt en wat je kiest als je de look van travertijn in keramiek wilt.
 
 ## Advies voor jouw huis
 
 Een artikel geeft de vuistregels, maar jouw plattegrond en jouw lichtinval bepalen wat er echt klopt. Via [interieuradvies](/pages/interieuradvies) kies je tussen een Flitsadvies en een compleet 3D-ontwerp, afgestemd op je eigen ruimte.
 
-Zoek je de meubels uit deze artikelen? Bekijk de [banken](/collections/banken) en [stoelen](/collections/stoelen), of kom de stoffen en materialen op afspraak voelen in de [showroom in Purmerend](/pages/showroom).
+Zoek je meubels om in te richten? Bekijk de [banken](/collections/banken) en [stoelen](/collections/stoelen), of kom de stoffen en materialen op afspraak voelen in de [showroom in Purmerend](/pages/showroom).

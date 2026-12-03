@@ -3,11 +3,11 @@
 Handle: `/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi` · Status: concept (niet gepubliceerd) in blog Trends · Auteur: Sylvana, InHuys · Tekst van 3 december 2026. Feitenbasis voor het assortiment: `data/orderchamp/media-2026-12-01.json` (actief met bouclé: het middendeel van de New York bank in Sand Bouclé; de complete banken en de Cairo in bouclé zijn concept). De URL-handle blijft `boucle-...`; de blog heet voorlopig `trends` (hernoemen naar `inspiratie` is fase 4).
 
 Meta-titel (52): Bouclé onderhouden · zo blijft je bank mooi · InHuys  
-Samenvatting / meta-description: Bouclé is zacht en sterk, maar vraagt een andere aanpak dan een gladde stof. Dit werkt bij stofzuigen, vlekken en pillen, uit onze praktijk.
+Samenvatting / meta-description: Bouclé is zacht en vraagt een andere aanpak dan een gladde stof. Dit werkt bij stofzuigen, vlekken en pillen, uit onze praktijk.
 
 ---
 
-Bouclé is zacht en sterk, maar vraagt een andere aanpak dan een gladde stof. Hier lees je hoe je het wekelijks schoonhoudt, hoe je een vlek aanpakt en wat je doet met pillen en losse lusjes, zoals we het in onze inrichtingen doen.
+Bouclé is zacht en vraagt een andere aanpak dan een gladde stof. Hier lees je hoe je het wekelijks schoonhoudt, hoe je een vlek aanpakt en wat je doet met pillen en losse lusjes, zoals we het in onze inrichtingen doen.
 
 ## Wat bouclé is en waarom het warm aanvoelt
 
@@ -41,7 +41,7 @@ Een uitgetrokken lusje duw je met een stompe naald terug in het weefsel. Knip he
 
 Bouclé verkleurt een beetje in direct zonlicht, net als de meeste stoffen. Staat de bank voor een raam op het zuiden, draai de losse kussens dan elke twee weken en wissel ze van plek. Zo slijt en verkleurt alles gelijkmatig.
 
-Schud de kussens elke week op. Een bank met schuimvulling blijft dan diep en veerkrachtig, ook na jaren.
+Schud kussens met een vezelvulling elke week op. Een kussen van schuim schud je niet op; draai en verwissel het, dan slijt het gelijkmatig.
 
 ## Bouclé bij InHuys
 

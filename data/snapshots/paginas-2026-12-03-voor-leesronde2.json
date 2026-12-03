@@ -1,0 +1,36 @@
+{
+ "gid://shopify/Page/160576635219": {
+  "handle": "inspiratie",
+  "title": "Inspiratie",
+  "isPublished": true,
+  "updatedAt": "2026-12-03T12:13:07Z"
+ },
+ "gid://shopify/Article/617286107475": {
+  "handle": "boucle-onderhouden-zo-blijft-je-bank-mooi",
+  "title": "Bouclé onderhouden: zo blijft je bank of stoel jaren mooi",
+  "isPublished": true,
+  "updatedAt": "2026-12-03T12:19:41Z",
+  "image_url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/articles/a00e894b-268b-4d17-81d1-1c0de607b160_1200x1200_fill.jpg?v=1796300265"
+ },
+ "gid://shopify/Article/617286140243": {
+  "handle": "eetkamerstoelen-bij-een-ronde-tafel",
+  "title": "Eetkamerstoelen bij een ronde tafel: hoeveel passen er en welke werken",
+  "isPublished": true,
+  "updatedAt": "2026-12-03T12:19:46Z",
+  "image_url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/articles/24ef7336-7ce3-43f5-8de4-078fb7a0ffad_1200x1200_fill.png?v=1796300295"
+ },
+ "gid://shopify/Article/617286173011": {
+  "handle": "interieur-inrichten-na-een-verbouwing",
+  "title": "Je interieur inrichten na een verbouwing: wanneer je begint en wat je eerst kiest",
+  "isPublished": true,
+  "updatedAt": "2026-12-03T12:19:48Z",
+  "image_url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/articles/b981cf46-d2fe-43be-8bf0-a03d84e72efb_1200x1200_fill.png?v=1796300301"
+ },
+ "gid://shopify/Article/617286205779": {
+  "handle": "travertijn-in-huis-onderhoud-en-combineren",
+  "title": "Travertijn in huis: hoe je het onderhoudt en waar het mooi staat",
+  "isPublished": true,
+  "updatedAt": "2026-12-03T12:19:50Z",
+  "image_url": "https://cdn.shopify.com/s/files/1/0965/8128/8275/articles/37a026ac-d04b-4cce-bf28-ea56dc0bf164_1200x1200_fill.png?v=1796300318"
+ }
+}

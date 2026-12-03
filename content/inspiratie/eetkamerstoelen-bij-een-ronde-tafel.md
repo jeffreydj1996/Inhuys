@@ -17,7 +17,7 @@ Het nadeel: elke stoel is van alle kanten zichtbaar, en er passen er minder aan 
 
 ## Hoeveel stoelen passen er per tafelmaat
 
-Reken met de omtrek van de tafel en de breedte van de stoel. Een stoel zonder armleuning vraagt 55 cm aan de rand van het blad. Voor een stoel met armleuning reken je 65 cm. Deze aantallen houden we aan:
+Deze aantallen houden we aan als vuistregel:
 
 - Tafel Ø 100 cm: 3 tot 4 stoelen zonder armleuning.
 - Tafel Ø 120 cm: 4 stoelen, 5 als het moet.
@@ -41,7 +41,7 @@ Modellen mengen doen we liever aan een lange tafel, met een kopstoel aan beide e
 
 ## Zithoogte en tafelhoogte: zo sluiten ze aan
 
-De meeste eettafels zijn 75 tot 78 cm hoog. Daar hoort een stoel met een zithoogte van 46 tot 48 cm bij. Tussen zitting en blad blijft dan 28 tot 30 cm vrij, en die ruimte heb je nodig.
+De meeste eettafels zijn 75 tot 78 cm hoog. Daar hoort een stoel met een zithoogte van 46 tot 48 cm bij. Tussen de zitting en de bovenkant van het blad blijft dan 28 tot 30 cm vrij, en die ruimte heb je nodig.
 
 Controleer dit bij een lage of juist hoge designtafel. Meet bij een stoel met armleuning ook de hoogte van de armleuning, want die moet onder het blad kunnen schuiven.
 

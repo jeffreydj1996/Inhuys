@@ -3,11 +3,11 @@
 Handle: `/blogs/trends/travertijn-in-huis-onderhoud-en-combineren` · Status: concept (niet gepubliceerd) in blog Trends · Auteur: Sylvana, InHuys · Tekst van 3 december 2026. Fout uit de werklijst hersteld: er staat geen echte travertijn in de actieve collectie en de Agano-vaas is concept (besluit 2b); de actieve stukken zijn keramiek in travertijnlook (Craft salontafel, Dubrovnik eettafel; feiten uit `content/producten/`).
 
 Meta-titel (45): Travertijn onderhouden en combineren · InHuys  
-Samenvatting / meta-description: Travertijn is zacht, warm en poreus: mooi en kwetsbaar tegelijk. Zo onderhoud je de steen, en dit kies je als je de look wilt zonder de zorg.
+Samenvatting / meta-description: Travertijn is zacht, warm en poreus: mooi en kwetsbaar tegelijk. Zo onderhoud je de steen, en zo kies je de look in keramiek.
 
 ---
 
-Travertijn is zacht, warm en poreus, en daardoor mooi en kwetsbaar tegelijk. Hier lees je hoe je de steen onderhoudt, waar hij mooi staat en wat je kiest als je de look wilt zonder de zorg.
+Travertijn is zacht, warm en poreus, en daardoor mooi en kwetsbaar tegelijk. Hier lees je hoe je de steen onderhoudt, waar hij mooi staat en wat je kiest als je de look van travertijn in keramiek wilt.
 
 ## Wat travertijn is: kalksteen met open poriën
 
@@ -30,11 +30,11 @@ Gebruik daarom onderzetters op een travertijnen tafelblad en neem gemorste vloei
 
 ## Waar travertijn mooi staat
 
-Travertijn werkt het best als rustpunt in een ruimte met hout en textiel. Denk aan een salontafel met travertijnblad bij een bank in een gladde weefstof, een grote vaas op een eiken dressoir of twee kleine [kaarsenhouders](/collections/windlichten-en-kaarsenhouders) op een eettafel.
+Travertijn werkt het best als rustpunt in een ruimte met hout en textiel. Denk aan een salontafel met travertijnblad bij een bank in een gladde weefstof, een grote vaas op een eiken dressoir of kleine kaarsenhouders op een eettafel, zoals de [kaarsenhouders van keramiek of aluminium](/collections/windlichten-en-kaarsenhouders) in onze collectie.
 
 Combineer het niet met keramiek in marmerlook op dezelfde plek, want dan vechten de twee steenpatronen om aandacht. Zet een zware steen ook niet op een zwevende plank of een licht tafeltje.
 
-## De look zonder de zorg: keramiek in travertijnlook
+## Keramiek in travertijnlook
 
 Echte travertijn staat op dit moment niet in onze winkel. Wel hebben we tafels met een blad van keramiek in de warme beige tint en de fijne tekening van de steen.
 
