@@ -1,74 +1,42 @@
 SITE-TEST 2026-12-03 · voorvertoning thema 210233098579 · alle productpagina's
-Begin 2026-12-03T18:23:06; meettijd 32.1 minuten in 238 aanvragen; stand: ONVOLLEDIG (nog 1 pagina's of stroom te meten; draai opnieuw)
-Getoetst: 115 pagina's (115 metingen telefoon, 115 desktop), 0 extra interne links gecontroleerd, 0 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
+Begin 2026-12-03T18:23:06; meettijd 73.2 minuten in 575 aanvragen; stand: KLAAR
+Getoetst: 224 pagina's (224 metingen telefoon, 224 desktop), 0 extra interne links gecontroleerd, 3 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
 
 soort                    blokkerend     moet nog       bekend     aanvaard
 --------------------------------------------------------------------------
-console                         131            0          200            0
-pageerror                        31            0            0            0
-aanvraag-mislukt                  0          123            0            0
-cookiebanner                      0          115            0            0
+cookiebanner                      0          224            0            0
 title-lengte                      0            6            0            0
-tikdoel                           0            4            0            0
+tikdoel                           0            5            0            0
+stroom-filter                     0            2            0            0
+stroom-koop                       0            1            0            0
+404-link                          0            0            0           30
+console                           0            0          334            0
 --------------------------------------------------------------------------
-totaal                          162          248          200            0
+totaal                            0          238          334           30
 
 Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
 
 ====================================================================================================
-BLOKKEREND (162)
+MOET NOG (238)
 ====================================================================================================
 
-[console] 131 meldingen op 26 pagina's
-  - Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/
-      pagina's (4): /products/bank-londen-3-zits-ottoman-umber, /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-panda-blauw-van-coco, /products/kaarsenhouder-kawdera; apparaat: desktop
-  - Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ 
-      pagina's (4): /products/bank-londen-3-zits-ottoman-umber, /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-panda-blauw-van-coco, /products/kaarsenhouder-kawdera; apparaat: desktop
-  - Failed to load resource: the server responded with a status of 429 () @ https://www.in-huys.nl/products/bistrotafel-vierkant.js
-      pagina's (23): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken ...; apparaat: desktop, telefoon
-
-[pageerror] 31 meldingen op 23 pagina's
-  - Unexpected token '<', "<!DOCTYPE "... is not valid JSON
-      pagina's (23): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken ...; apparaat: desktop, telefoon
-
-====================================================================================================
-MOET NOG (248)
-====================================================================================================
-
-[aanvraag-mislukt] 123 meldingen op 23 pagina's
-  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant.js
-      pagina's (10): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-keuken.js
-      pagina's (9): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond.js
-      pagina's (8): /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-bar.js
-      pagina's (8): /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2 ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-vierkant-bar.js
-      pagina's (8): /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2, /products/breeze-stoel-beige-set-van-2 ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/bistrotafel-rond-keuken.js
-      pagina's (9): /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken, /products/boogstoelcreme-set-van-2, /products/breeze-stoel-beige-set-van-2 ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-rock-set-van-2.js
-      pagina's (12): /products/boogstoelcreme-set-van-2, /products/breeze-stoel-beige-set-van-2, /products/breeze-stoel-latte-set-van-2, /products/breeze-stoel-pistache-set-van-2, /products/eetkamerstoel-egg-set-van-2 ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-mera-karamel-set-van-2.js
-      pagina's (3): /products/boogstoelcreme-set-van-2, /products/eetkamerstoel-mera-set-van-2, /products/eetkamerstoel-osaka; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/draaistoel-storm.js
-      pagina's (3): /products/breeze-stoel-beige-set-van-2, /products/eetkamerstoel-egg-set-van-2, /products/eetkamerstoel-fjord-set-van-2; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-edo-reddish-set-van-2.js
-      pagina's (7): /products/breeze-stoel-beige-set-van-2, /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-fuji, /products/eetkamerstoel-mera-karamel-set-van-2, /products/eetkamerstoel-osaka ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/eetkamerstoel-art-deco.js
-      pagina's (6): /products/breeze-stoel-latte-set-van-2, /products/eetkamerstoel-edo-reddish-set-van-2, /products/eetkamerstoel-egg-set-van-2, /products/eetkamerstoel-fuji, /products/eetkamerstoel-oak ...; apparaat: desktop, telefoon
-  - HTTP 429 https://www.in-huys.nl/products/eettafel-danish.js
-      pagina's (2): /products/bureau-urban-chique, /products/eettafel-dubrovnik-travertijn; apparaat: desktop
-  ... en 3 andere meldingen van deze soort (zie het JSON-bestand)
-
-[cookiebanner] 115 meldingen op 115 pagina's
+[cookiebanner] 224 meldingen op 224 pagina's
   - de cookiebanner bedekt 53% van het scherm
-      pagina's (115): /, /blogs/trends, /cart, /collections, /pagina-bestaat-niet-h-test ...; apparaat: telefoon
+      pagina's (224): /, /blogs/trends, /blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi, /blogs/trends/eetkamerstoelen-bij-een-ronde-tafel, /blogs/trends/interieur-inrichten-na-een-verbouwing ...; apparaat: telefoon
 
-[tikdoel] 4 meldingen op 4 pagina's
-  - 2 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40
-      pagina's (4): /products/bistrotafel-vierkant, /products/eetkamerstoel-art-deco, /products/eetkamerstoel-japandi, /products/eettafel-danish; apparaat: telefoon
+[stroom-filter] 2 meldingen op 1 pagina's
+  - filter Kleur aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+      pagina's (1): stroom filter; apparaat: telefoon
+  - filter Materiaal aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+      pagina's (1): stroom filter; apparaat: telefoon
+
+[stroom-koop] 1 meldingen op 1 pagina's
+  - cookiebanner bedekt de koopknop niet: de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek
+      pagina's (1): stroom koop; apparaat: telefoon
+
+[tikdoel] 5 meldingen op 5 pagina's
+  - 4 tikdoelen onder 44x44 px, bijv. koopblok label.m-product-option--node__label 40x40
+      pagina's (5): /products/bistrotafel-vierkant, /products/eetkamerstoel-art-deco, /products/eetkamerstoel-japandi, /products/eettafel-danish, /products/wandhaak-messing; apparaat: telefoon
 
 [title-lengte] 6 meldingen op 3 pagina's
   - title 6 tekens: InHuys
@@ -79,23 +47,120 @@ MOET NOG (248)
       pagina's (1): /products/cloud-stoel-safiya-terracotta-set-van-2; apparaat: desktop, telefoon
 
 ====================================================================================================
-BEKEND (200)
+BEKEND (334)
 ====================================================================================================
 
-[console] 200 meldingen op 100 pagina's
-  - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/
-      pagina's (100): /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+[console] 334 meldingen op 167 pagina's
+  - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/ (herhaald)
+      pagina's (167): /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+
+====================================================================================================
+AANVAARD (30)
+====================================================================================================
+
+[404-link] 30 meldingen op 9 pagina's
+  - pagina geeft status 404
+      pagina's (6): /pages/herroepen, /pages/over-inhuys, /pages/projecten, /pages/showroom, /pages/veelgestelde-vragen ...; apparaat: desktop, telefoon; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+  - link /pages/herroepen geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: herroepformulier in Shopify Forms
+  - link /pages/projecten geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: foto's van een project
+  - link /policies/refund-policy geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna beleid plaatsen
+  - link /pages/veelgestelde-vragen geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: akkoord retour, daarna stil publiceren
+  - link /pages/showroom geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: adres en openingstijden bevestigen, daarna stil publiceren
+  - link /pages/over-inhuys geeft 404
+      pagina's (3): /, /blogs/trends, /collections; apparaat: beide; reden: wacht op de eigenaar: portretfoto, daarna stil publiceren
 
 ====================================================================================================
 STROMEN OP DE TELEFOON
 ====================================================================================================
 
+[menu]
+  ok   hamburger opent het menu: 17 zichtbare menulinks
+  ok   menulinks gevonden: 17 links
+
+[koop]
+  ok   productpagina openen: cloud-barstoel-creme status 200
+  FOUT cookiebanner bedekt de koopknop niet: de cookiebanner ligt over de knop 'In winkelwagen' bij het eerste bezoek
+  ok   kleurkeuzes aanwezig: 2 keuzeknoppen
+  ok   kleur kiezen zet ?variant= in de URL: /products/cloud-barstoel-creme?variant=55762016076115
+  ok   foto wisselt bij kleur: ff848a33-1600-48b7-9206- naar fe65b6d3-1bb0-44f7-a9c0-
+  ok   uitverkochte kleur toont 'Uitverkocht': knoptekst: Uitverkocht
+  ok   een leverbare kleur gevonden: knoptekst: In winkelwagen
+  ok   In winkelwagen opent de lade: 
+  ok   product staat in de winkelwagen: [0, []] naar [1, [1]]
+  ok   lade: tikdoelen minstens 44 px: 
+  ok   aantal in de lade verhogen: [2, [2]]
+  ok   aantal in de lade verlagen: [1, [1]]
+  ok   blok 'Maak het compleet' in de lade: [21, True]
+  ok   suggestie toevoegen: [1, [1]] naar [2, [1, 1]]
+  ok   winkelwagenpagina toont het product: status 200, 40 regels
+  ok   knop naar de checkout aanwezig: 1 knop(pen): AFREKENEN
+
+[filter]
+  ok   collectie openen: /collections/stoelen status 200
+  ok   filterlade opent: koppen: ['Filters', 'Prijs', 'Van', 'Op voorraad', 'Op voorraad', 'Toon 34 producten']
+  FOUT filter Kleur aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+  FOUT filter Materiaal aanwezig: ontbreekt: de eigenaar moet het filter aanzetten in Search & Discovery
+  ok   filterwaarden om te kiezen: 4 keuzevakjes, 1 zichtbaar; gekozen: Op voorraad (27)
+  ok   filter kiezen zet het filter in de URL: /collections/stoelen?sort_by=created-descending&filter.v.price.gte=&filter.v.price.lte=&filter.v.availability=
+  ok   aantal resultaten verandert: 24 naar 24 kaarten op de eerste pagina; knop in de lade: Toon 34 producten naar Toon 27 producten
+  ok   gekozen filter zichtbaar boven de lijst (knop met kruisje): 'Op voorraad': ['DIV.m-active-facets m:flex m:flex- 27 producten\n\nOp voorraad\nWis ', 'FACET-REMOVE.m-active-facets--item Op voorraad', 'A. Op voorraad']
+  ok   'Wis alles' haalt de filters weg: /collections/stoelen; 24 kaarten
+  ok   sorteren op prijs ordent de lijst: eerste prijzen: [179.95, 179.95, 199.95, 219.95, 229.95, 229.95, 239.95, 249.95]
+  ok   sortering staat in de URL (deelbaar): /collections/stoelen?sort_by=price-ascending&filter.v.price.gte=&filter.v.price.lte=
+
 GETOETSTE PAGINA'S
   200  /  <- seed, home:kop
   200  /blogs/trends  <- seed
+  200  /blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi  <- inhoud:/blogs/trends
+  200  /blogs/trends/eetkamerstoelen-bij-een-ronde-tafel  <- inhoud:/
+  200  /blogs/trends/interieur-inrichten-na-een-verbouwing  <- inhoud:/
+  200  /blogs/trends/tagged/banken  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/boucle  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/eetkamerstoelen  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/indeling  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/interieuradvies  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/natuursteen  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/onderhoud  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/stoelen  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/tafels  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/travertijn  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/vazen  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/verbouwing  <- inhoud:/blogs/trends
+  200  /blogs/trends/tagged/werkwijze  <- inhoud:/blogs/trends
+  200  /blogs/trends/travertijn-in-huis-onderhoud-en-combineren  <- inhoud:/
+  200  /blogs/trends/woontrends-2025-van-greige-tot-bold-seventies  <- inhoud:/blogs/trends
   200  /cart  <- seed, home:kop
   200  /collections  <- seed, home:kop
+  200  /collections/all  <- home:menu-mobiel, home:kop
+  200  /collections/banken  <- home:menu-mobiel, home:kop
+  200  /collections/barkrukken  <- home:menu-mobiel, home:kop
+  200  /collections/decoratie  <- home:menu-mobiel, home:kop
+  200  /collections/fauteuils  <- home:menu-mobiel, home:kop
+  200  /collections/kinderkamer  <- home:menu-mobiel, home:kop
+  200  /collections/kunstplanten  <- home:menu-mobiel, home:kop
+  200  /collections/stoelen  <- home:menu-mobiel, home:kop
+  200  /collections/tafels  <- home:menu-mobiel, home:kop
+  200  /collections/vazen  <- home:menu-mobiel, home:kop
+  200  /collections/verlichting  <- home:menu-mobiel, home:kop
+  200  /collections/windlichten-en-kaarsenhouders  <- home:menu-mobiel, home:kop
+  200  /pages/contact  <- home:menu-mobiel, home:kop
+  404  /pages/herroepen  <- home:voet
+  200  /pages/inspiratie  <- home:kop
+  200  /pages/interieuradvies  <- home:kop, home:voet
+  404  /pages/over-inhuys  <- home:kop, home:voet
+  404  /pages/projecten  <- home:kop, home:voet
+  404  /pages/showroom  <- home:kop, home:menu-mobiel
+  404  /pages/veelgestelde-vragen  <- home:voet
+  200  /pages/werkwijze  <- home:menu-mobiel, home:kop
   404  /pagina-bestaat-niet-h-test  <- seed
+  200  /policies/contact-information  <- home:voet
+  200  /policies/privacy-policy  <- home:voet
+  404  /policies/refund-policy  <- inhoud:/products/cloud-kitchen-barstoel-creme
   200  /products/artboard  <- alles
   200  /products/ballenbak  <- alles
   200  /products/bank-amsterdam  <- bijzonder:uitvoeringen, alles
@@ -105,7 +170,7 @@ GETOETSTE PAGINA'S
   200  /products/bank-amsterdam-linksarmbank  <- alles
   200  /products/bank-amsterdam-middendeel  <- alles
   200  /products/bank-amsterdam-ottoman  <- alles
-  200  /products/bank-amsterdam-rechtsarmbank  <- alles
+  200  /products/bank-amsterdam-rechtsarmbank  <- alles, kaart:/collections/banken
   200  /products/bank-londen  <- alles
   200  /products/bank-londen-3-zits-ottoman-umber  <- alles
   200  /products/bank-londen-6-zits-ottoman  <- alles
@@ -113,7 +178,7 @@ GETOETSTE PAGINA'S
   200  /products/bank-londen-linkerarmdeel  <- alles
   200  /products/bank-londen-middendeel  <- alles
   200  /products/bank-londen-ottomaan  <- alles
-  200  /products/bank-londen-rechterarmdeel  <- alles
+  200  /products/bank-londen-rechterarmdeel  <- alles, kaart:/collections/banken
   200  /products/bank-new-york  <- alles
   200  /products/bank-new-york-4-zits-lounge-beige  <- alles
   200  /products/bank-new-york-4-zits-lounge-coco  <- alles
@@ -126,7 +191,7 @@ GETOETSTE PAGINA'S
   200  /products/beeld-mosaic-body  <- alles
   200  /products/beeld-walvis-messing  <- alles
   200  /products/beeld-wild-zwijn-messing  <- alles
-  200  /products/bijzettafel-urban-chique  <- alles
+  200  /products/bijzettafel-urban-chique  <- alles, kaart:/collections/tafels
   200  /products/bistrotafel-rond  <- alles
   200  /products/bistrotafel-rond-bar  <- alles
   200  /products/bistrotafel-rond-keuken  <- alles
@@ -148,7 +213,7 @@ GETOETSTE PAGINA'S
   200  /products/decoratie-opiumpijp-messing  <- alles
   200  /products/decoratieve-veer-hay-plume  <- alles
   200  /products/deurgreep-octopus-set-van-2  <- alles
-  200  /products/draaistoel-atlas  <- alles
+  200  /products/draaistoel-atlas  <- alles, kaart:/collections/fauteuils
   200  /products/draaistoel-pebble  <- alles
   200  /products/draaistoel-storm  <- alles
   200  /products/eetkamerstoel-art-deco  <- alles
@@ -162,9 +227,9 @@ GETOETSTE PAGINA'S
   200  /products/eetkamerstoel-mera-karamel-set-van-2  <- alles
   200  /products/eetkamerstoel-mera-set-van-2  <- alles
   200  /products/eetkamerstoel-nox-umber-set-van-2  <- alles
-  200  /products/eetkamerstoel-oak  <- alles
+  200  /products/eetkamerstoel-oak  <- alles, kaart:/collections/stoelen
   200  /products/eetkamerstoel-osaka  <- alles
-  200  /products/eetkamerstoel-panda-blauw-van-coco  <- alles
+  200  /products/eetkamerstoel-panda-blauw-van-coco  <- alles, kaart:/collections/stoelen
   200  /products/eetkamerstoel-rainbow-coco-set-van-2  <- alles
   200  /products/eetkamerstoel-ritz  <- alles
   200  /products/eetkamerstoel-ritz-met-armleuningen  <- alles
@@ -175,16 +240,16 @@ GETOETSTE PAGINA'S
   200  /products/eettafel-danish  <- alles
   200  /products/eettafel-dubrovnik-travertijn  <- alles
   200  /products/eettafel-ellipse  <- alles
-  200  /products/eettafel-japandi-laag  <- alles
+  200  /products/eettafel-japandi-laag  <- alles, kaart:/collections/tafels
   200  /products/eettafel-scandi-microcement  <- alles
   200  /products/eettafel-urban-chique  <- alles
   200  /products/fauteuil-cairo  <- alles
-  200  /products/fauteuil-japandi  <- alles
+  200  /products/fauteuil-japandi  <- alles, kaart:/collections/fauteuils
   200  /products/fauteuil-plancha  <- alles
   200  /products/flip-play-bank  <- alles
   200  /products/flitsadvies  <- bijzonder:flitsadvies, alles
   200  /products/glijbaan-white-dolphin  <- alles
-  200  /products/hanglamp-bamboe-natural  <- alles
+  200  /products/hanglamp-bamboe-natural  <- alles, kaart:/collections/verlichting
   200  /products/hanglamp-raffia-resort  <- alles
   200  /products/hoes-jumpspot-binnen  <- alles
   200  /products/hoes-jumpspot-buiten  <- alles
@@ -192,17 +257,84 @@ GETOETSTE PAGINA'S
   200  /products/hooibundel-small  <- alles
   200  /products/jumpspot-buiten  <- alles
   200  /products/kaarsenhouder-cairn  <- alles
-  200  /products/kaarsenhouder-kawdera  <- alles
+  200  /products/kaarsenhouder-kawdera  <- alles, kaart:/collections/windlichten-en-kaarsenhouders
   200  /products/kaarsenhouder-pebble  <- alles
-  200  /products/kaarsenhouder-tame  <- alles
+  200  /products/kaarsenhouder-tame  <- alles, kaart:/collections/windlichten-en-kaarsenhouders
   200  /products/kandelaar-lumiere  <- alles
-  200  /products/keukenbarkruk-japandi-set-van-2  <- alles
-  200  /products/keukenbarkruk-japandi-umber-set-van-2  <- alles
+  200  /products/keukenbarkruk-japandi-set-van-2  <- alles, kaart:/collections/barkrukken
+  200  /products/keukenbarkruk-japandi-umber-set-van-2  <- alles, kaart:/collections/barkrukken
   200  /products/klimkoepel-climb-jump  <- alles
   200  /products/kom-shanghai-l-rotan  <- alles
-  200  /products/kunstplant-bananenboom  <- alles
+  200  /products/kunstplant-bananenboom  <- alles, kaart:/collections/kunstplanten
   200  /products/kunstplant-olijfboom  <- alles
-  200  /products/kunstplant-reizigerspalm  <- alles
+  200  /products/kunstplant-reizigerspalm  <- alles, kaart:/collections/kunstplanten
+  200  /products/kunstplant-uiengras-pampas  <- alles
+  200  /products/kussen-stuco-roze  <- alles
+  200  /products/kussen-sunset  <- alles
+  200  /products/lamp-lume-ridge  <- alles, kaart:/collections/verlichting
+  200  /products/lampvoet-keramiek-wit-zand  <- alles
+  200  /products/lampvoet-luz  <- alles
+  200  /products/lantaarn-peninsula  <- alles
+  200  /products/lantaarn-raffles  <- alles
   200  /products/luna-chair-mink-set-van-2  <- bijzonder:uitverkocht, alles
+  200  /products/luna-stoelcreme-set-van-2  <- alles
+  200  /products/octo-ketting-black-tiger  <- alles
+  200  /products/octo-ketting-zwart-wit-s  <- alles
+  200  /products/parasol-amalfi-wit  <- alles, kaart:/collections/all
+  200  /products/plaid-dune-linnen  <- alles
+  200  /products/pot-bokito-keramiek-zwart  <- alles
+  200  /products/pot-lobi-keramiek-wit  <- alles
+  200  /products/ronde-eettafel-urban-chique  <- alles
   200  /products/salontafel-craft  <- bijzonder:maat, alles
+  200  /products/salontafel-scandi-microcement  <- alles
+  200  /products/scandi-stoel-tan-set-van-2  <- alles
+  200  /products/schaal-babi  <- alles
+  200  /products/schaal-sharu  <- alles
+  200  /products/schaal-sheru  <- alles
+  200  /products/schelpenketting-h1  <- alles
+  200  /products/schelpenketting-j37  <- alles
+  200  /products/schelpenketting-j47  <- alles
+  200  /products/schelpenketting-j63  <- alles
+  200  /products/schelpenketting-j65  <- alles
+  200  /products/schelpenketting-j66  <- alles
+  200  /products/schelpenketting-j69  <- alles
+  200  /products/schelpenketting-j71  <- alles, kaart:/collections/decoratie
+  200  /products/schelpenketting-j78  <- alles, kaart:/collections/decoratie
+  200  /products/schelpenketting-j81  <- alles
+  200  /products/schelpenketting-j89  <- alles
+  200  /products/schelpentoren-pearl  <- alles
+  200  /products/schelpentoren-standaard-roze  <- alles
+  200  /products/schelpentoren-standaard-wit  <- alles
+  200  /products/schommel-play-chill  <- alles
+  200  /products/slide-surf-way  <- alles
+  200  /products/springplek-binnen  <- alles
+  200  /products/surfboard  <- alles, kaart:/collections/kinderkamer
+  200  /products/tafellamp-sahara-loom  <- alles
+  200  /products/tafellamp-tierra-gloed  <- alles
+  200  /products/vaas-anyar  <- alles, kaart:/collections/vazen
+  200  /products/vaas-athens  <- alles
+  200  /products/vaas-bubble  <- alles
+  200  /products/vaas-hana  <- alles
+  200  /products/vaas-jelly  <- alles, kaart:/collections/vazen
+  200  /products/vaas-kiko  <- alles
+  200  /products/vaas-kristal  <- alles
+  200  /products/vaas-mars  <- alles
+  200  /products/vaas-meduse  <- alles
+  200  /products/vaas-pulpo  <- alles
+  200  /products/vaas-rome  <- alles
+  200  /products/vaas-sagres  <- alles
+  200  /products/vaas-santorini  <- alles
+  200  /products/vaas-sen  <- alles
+  200  /products/vaas-sorano  <- alles
+  200  /products/vaas-swoop-set-van-6  <- alles
+  200  /products/vaas-trotol-wit  <- alles
+  200  /products/vaas-vuasu-b  <- alles
+  200  /products/vloerbeschermer-stoelpoot-zwart  <- alles
+  200  /products/wanddecoratie-fatima-hand-xl  <- alles
+  200  /products/wanddecoratie-hooi-j29  <- alles
+  200  /products/wanddecoratie-keramiek-dots  <- alles
+  200  /products/wanddecoratie-keramiek-ster  <- alles
+  200  /products/wandhaak-messing  <- alles
+  200  /products/whale-stoel-coco-set-van-2  <- alles
+  200  /products/zwembad  <- alles, kaart:/collections/kinderkamer
   200  /search?q=bank  <- seed

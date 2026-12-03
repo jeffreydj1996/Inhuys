@@ -46,6 +46,11 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - H → F · meta description 159 tekens op `bank-new-york` en `draaistoel-atlas`; twee blogtag-titels van 62 tekens; /cart en beleid zonder omschrijving (samen met C) · open
 - H → G · naam in "Maak het compleet" 118x38 (tikdoel onder 44 px); verder werkt de pop-up op de telefoon (toevoegen telt mee) · gedaan door C in `inhuys-compleet.css` (ronde 4, nu 44 hoog)
 - H → A, E · geen nieuwe punten; de zes 404's (showroom, veelgestelde-vragen, over-inhuys, projecten, herroepen, refund-policy) staan als aanvaard tot publicatie · info
+- H → C · run 2 (alles, 224 pagina's): kleurlabel 40x40 in het koopblok op vijf productpagina's; "Maak het compleet" op de telefoon: tweede kaart aan de rand afgesneden en titel afgekapt met een restje van een derde regel; collectiepagina kop 78 px ingesprongen tegenover raster 30 px en lege strook boven de broodkruimel; streep onder de laatste link in "Combineren" ligt los; filterlade toont "Op voorraad" als kop en als vakje; het thema haalt bij scrollen `/products/<handle>.js` drie keer per handle op en vangt een 429 niet af (JSON-fout) · open
+- H → I, D · run 2: kleurkeuze `bistrotafel-vierkant` heeft twee swatches zonder zichtbare kleur en de naam "Marble" (Engels); specificatietabel herhaalt de eenheid ("Afmetingen (h × b × d)" met waarde "104 × 56 × 54 cm (h × b × d)"); producttitel "Natural Bamboo hanglamp..." in de pop-up · open
+- H → F · run 2: title 67 en 66 tekens op `cloud-stoel-safiya-naturel-set-van-2` en `-terracotta-`; meta, koppen en alt zijn schoon · open
+- H → G · run 2: pop-up werkt (toevoegen, lade); naam is geen tikdoelprobleem meer; zie H → C voor de kaartrand en afgekapte titel · open
+- H → eigenaar · run 2: cookiebanner (224 pagina's), filters Kleur en Materiaal, homepagetitel, zes 404's; details `plannen/site-compleet/H-test.md` · open
 
 ## Stap 0
 - 3 dec · Regel 2h staat in `tools/guard_shopify.py` (57 van 57 tests). Lijsten `stil_publiceren` en `stil_beleid` in `data/ids.json` vult alleen de hoofdsessie.
@@ -151,6 +156,11 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Stromen op de telefoon slagen: kleur kiezen, foto wisselt, lade, aantal, "Maak het compleet" (toevoegen telt), winkelwagen, knop AFREKENEN; filter, Wis alles en sorteren werken.
 - Grootste punten: cookiebanner 53% (eigenaar), Kleur- en Materiaalfilter niet aan (eigenaar), tikdoelen onder 44 px in kop en lade (C), desktop-overloop 30 px (C), lege alt (D). Details per spoor staan onder Vragen.
 - Open: twee schone runs op rij (volgende run na ronde 3 en de filters), `--alles` (176 producten, geschat 60 tot 70 minuten), de eindronde door een verse agent als klant. Afdrukken: `analyse/schermafdrukken/2026-12-03/h-*.png`.
+- 3 dec · Run 2 (alle actieve productpagina's, thema na ronde 3 en 4): 224 pagina's, 3 stromen, 72 minuten; verslag `analyse/site-test-2026-12-03-alles.txt`, run 1 bewaard als `...-run1.txt`.
+- Uitkomst: 0 blokkerend na herhaling (eerst 168, door 429 op `/products/<handle>.js` bij scrollen; bij herhaling weg); overloop, alt, kaartbeeld, koppen, meta en contrast van run 1 zijn 0; tikdoel 104 naar 5; nieuw: twee title-lengtes (Safiya).
+- Niet schoon: drie nieuwe zichtbare punten (title Safiya, kleurkeuze "Marble" zonder swatch, dubbele eenheid in de specificatietabel). Telling schone runs: 0 van 2.
+- Afdrukken `analyse/schermafdrukken/2026-12-03/h-r2-*.png`; bevindingen per spoor onder "Vragen" (H → ...); geen wijziging aan `tools/site_test.py`.
+- Open: eindronde door een verse agent als klant; PageSpeed; live met nieuw thema (fase 4).
 
 ## I · Productgegevens
 - 3 december 2026, tweede zoekronde batch 1 (bank Amsterdam en Londen, 10 producten): 17 open velden (zitdiepte, materiaal_frame, herkomst), 17 gevonden, 0 niet gevonden; geplaatst via productUpdate op de 10 live_tekst-producten, teruggelezen gelijk, titel en status ongewijzigd. Amsterdam zitdiepte 66 cm bij de twee banken met ottoman (Orderchamp) en 65 cm bij arm- en middendelen (fabrikant), ottoman 102 cm; Londen 84 cm, met ottoman 190 cm, frame MDF, herkomst China. Details: data/tmp/spoor-i/batch-1-uitkomst.json.

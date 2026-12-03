@@ -44,3 +44,48 @@ Alles geslaagd behalve de punten hierboven: kleur kiezen zet `?variant=`, de fot
 
 ## Nog niet te testen
 Filters Kleur en Materiaal en hun waarden (niet aangezet); niet gepubliceerde pagina's (showroom, veelgestelde-vragen, over-inhuys, projecten, herroepen) en beleid refund; de live winkel met het nieuwe thema (`--live` meet nu het oude thema); PageSpeed; de eindronde door een verse agent als klant (alleen wij tikten tot de checkout, niet verder); alle 176 producten (`--alles` niet gedraaid); de extra tikdoelen in de filterlade zodra Kleur en Materiaal bestaan; 13 inhoudslinks boven de grens van 40.
+
+## Tweede run (thema-kopie, alle actieve productpagina's, na ronde 3 en 4) · `analyse/site-test-2026-12-03-alles.txt`
+Uitkomst van run 1 bewaard in `analyse/site-test-2026-12-03-run1.txt` en `-run1.json`. Gedraaid met `--nieuw --alles --budget 500`, daarna vijf aanroepen `--alles --budget 500` en vijf keer `--alles --herhaal` (aan het eind 0 blokkerend). Meettijd 72 minuten.
+224 pagina's op telefoon en desktop (alle 104 pagina's van run 1 plus 120 productpagina's), 3 stromen, 0 niet getoetst. Let op: met `--alles` controleert het script geen "extra interne links" apart (0 tegenover 114 in run 1); de 404-regels komen wel uit de pagina's zelf (30 aanvaard, gelijk aan run 1).
+| soort | run 1 (104 p.) | run 2 (224 p.) | opmerking |
+|---|---|---|---|
+| blokkerend, totaal | 0 na herhaling (9 eerst) | 0 na herhaling (168 eerst, zie hieronder) | |
+| cookiebanner | 104 | 224 | elke pagina; eigenaar |
+| tikdoel | 104 | 5 | kop, lade en onderbalk opgelost; over: kleurlabel 40x40 in het koopblok op vijf productpagina's |
+| overloop | 56 | 0 | opgelost (ronde 3) |
+| alt | 36 | 0 | opgelost |
+| kaartbeeld | 14 | 0 | opgelost |
+| koppen | 6 | 0 | opgelost |
+| meta-omschrijving | 6 | 0 | opgelost |
+| meta-lengte | 4 | 0 | opgelost |
+| title-lengte | 6 | 6 | homepage "InHuys" (6 tekens) en twee nieuwe: `cloud-stoel-safiya-naturel-set-van-2` (67) en `cloud-stoel-safiya-terracotta-set-van-2` (66) |
+| contrast | 3 | 0 | opgelost |
+| stroom-filter | 2 | 2 | Kleur en Materiaal niet aan (eigenaar) |
+| stroom-koop | 2 | 1 | alleen nog: cookiebanner ligt bij het eerste bezoek over "In winkelwagen" |
+| console bekend (monorail) | 110 | 334 | zelfde melding, meer pagina's |
+| 404 aanvaard | 30 | 30 | gelijk |
+Niet in run 1, nu wel: de twee title-lengtes (nieuwe producten Safiya) en, tijdelijk, 429-meldingen op productpagina's (zie hieronder). Verder geen nieuwe soort.
+
+### 429 op `/products/<handle>.js` (zelfde effect als in run 1, nu groter)
+Op productpagina's haalt het thema bij scrollen `/products/<handle>.js` van de aangrenzende producten op, per pagina twee tot drie handles en elke handle drie keer (gemeten op `eetkamerstoel-edo-reddish-set-van-2`: 6 aanvragen op desktop, 5 op telefoon, alleen na scrollen, niet bij laden). De winkel antwoordt bij een lange reeks met 429; de code geeft dan een onafgevangen fout ("Unexpected token '<', ... is not valid JSON") en een consolemelding. In de eerste doorloop 168 blokkerend op 29 pagina's, na elke `--herhaal` minder (114, 78, 52, 29) tot 0; bij een gewone bezoeker zijn het zes aanvragen per pagina en komt het niet voor. Dit is dus een belastingseffect van de meting, geen fout op de pagina, maar twee punten voor C: het dubbel ophalen (zelfde handle drie keer) en de onafgevangen JSON-fout (vang `response.ok` af). Daarnaast vijf desktopmeldingen van Shop Pay (`frame-ancestors`, 403 `chrome-error`) en twee Cloudflare-turnstile-meldingen bij `kaarsenhouder-kawdera` en `breeze-stoel-latte`, bij herhaling weg: buiten ons bereik.
+Wijziging aan `tools/site_test.py`: geen.
+
+### Ernstigste overgebleven zichtbare punten (afdrukken in `analyse/schermafdrukken/2026-12-03/h-r2-*.png`, telefoon 390 op 2x)
+1. Cookiebanner bedekt 53% van het scherm en ligt over de koopknop (`h-r2-prod-banner.png`). Eigenaar.
+2. Filterlade heeft alleen Prijs en Op voorraad; "Op voorraad" staat als kop en nog eens als vakje (`h-r2-filter.png`). Eigenaar (Kleur en Materiaal aanzetten); de dubbele kop is voor C.
+3. Kleurkeuze op `bistrotafel-vierkant`: twee ronde knoppen zonder zichtbare kleur of naam en het label eronder is "Marble", Engels (`h-r2-tik.png`). Spoor I of D (kleurnaam en swatch), C (swatch zonder kleur).
+4. Kleurlabel in het koopblok 40x40 op vijf productpagina's (`eetkamerstoel-art-deco`, `eetkamerstoel-japandi`, `eettafel-danish`, `wandhaak-messing`, `bistrotafel-vierkant`). Spoor C.
+5. Specificatietabel herhaalt de eenheid: "Afmetingen (h × b × d)" met waarde "104 × 56 × 54 cm (h × b × d)" (`h-r2-desk.png`, `h-r2-prod-s1.png`). Spoor I of E (veld), niet C.
+6. "Maak het compleet" op de telefoon: de tweede kaart wordt aan de rechterrand afgesneden (bedoeld als scrollhint, maar zonder opening), en de titel "Natural Bamboo hanglamp van..." wordt na twee regels afgekapt met een restje van een derde regel eronder zichtbaar (`h-r2-lade.png`). Spoor G en C.
+7. Collectiepagina: de kop en tekst staan 78 px ingesprongen, het raster eronder 30 px; boven de broodkruimel een grote lege strook (`h-r2-coll.png`). Spoor C.
+8. Productpagina: de link onderaan "Combineren" ("bij Cloud keukenbarkruk in crème.") heeft een streep die los onder de zin ligt en breder is dan de tekst (`h-r2-prod-s3.png`). Spoor C of E (markup van de link).
+9. Titel van twee Safiya-producten 66 en 67 tekens; homepagetitel "InHuys". Spoor F, eigenaar (Voorkeuren).
+10. Links naar `/pages/showroom`, `veelgestelde-vragen` en `over-inhuys` staan in de voetblokken van de productpagina en de homepage; ze geven nu 404 (aanvaard, wacht op de eigenaar), dus de eerste bezoeker na go-live ziet ze nog niet werken tot de pagina's stil gepubliceerd zijn.
+Wel in orde: volgorde van de productpagina (foto, titel, prijs, kleur, andere uitvoeringen, voorraad, koop, vertrouwensregel, specificaties, advies, omschrijving, combineren, veelgestelde vragen, bijpassende producten, "Waarom InHuys"), geen dubbele of lege sectie, geen overlappende tekst, kop met 44 px tikdoelen, lade met "Winkelwagen", "Maak het compleet", "Afrekenen". Engelse resten buiten de lijst van het script: alleen de kleurnaam "Marble" en de producttitel "Natural Bamboo hanglamp"; de Shopify-voorbeeldbalk onderin ("Draft", "Hide bar") hoort bij de voorvertoning.
+
+### Is deze run schoon?
+Blokkerend: 0 na herhaling. Nieuw zichtbaar probleem tegenover run 1: ja, drie (Safiya-titels, kleurkeuze "Marble" zonder swatch, dubbele eenheid in de specificatietabel; de laatste twee waren in run 1 niet gemeten of niet in de steekproef). Dus deze run telt niet als "schoon" in de zin van de regel (0 blokkerend en geen nieuw zichtbaar probleem). De volgende run telt als schone run 1 van 2 als C, I en F deze punten herstellen en de 429-fout is afgevangen.
+
+### Alleen de eigenaar
+Cookiebanner (Instellingen > Klantprivacy), filters Kleur en Materiaal aanzetten in Search & Discovery, homepagetitel in Voorkeuren, de zes aanvaarde 404's (pagina's en beleid publiceren), en het live thema (kaart 1:1 en het nieuwe thema in fase 4).
