@@ -24,7 +24,7 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - F → D · Deelafbeelding 1200 × 630 met logo (standaard voor Voorkeuren) · open
 - D → C · Iconen staan klaar in `thema/onderdelen/inhuys-icoon/` (snippet `inhuys-icoon`, 23 namen, zie `LEESMIJ.md`). Verzoek om in te bouwen: (1) vertrouwensregel bij de koopknop: levering, retour, betalen, 20 px; (2) "Waarom InHuys" op de productpagina en "Zo werken we" op de homepage (nu grijze plaatshouders): advies, maatwerk, materiaal, levering, 48 px; (3) voet: telefoon, email, whatsapp, plaats; (4) filterknop: filter, en sluiten in de lade; (5) contactpagina: telefoon, email, whatsapp, plaats, klok; (6) mobiele onderbalk: zoeken, winkelwagen, account, whatsapp met tekst erbij. Kleur komt van het thema (currentColor); tikdoel 44 px zit in de knop, niet in het icoon. · open
 - E → A · Definitieve collectie-handles voor `collecties.md` (Verlichting, Kunstplanten?) en akkoord op de linkmatrix in E-inhoud §1 (minstens drie links per pagina); `Projecten` uit het werkversie-menu tot er een project is; blog `trends` hernoemen naar `inspiratie`? · open
-- E → D · Beeldverzoeken: hero's voor werkwijze, interieuradvies, inspiratie; vier artikelbeelden (productbeelden, één Stock-voorstel voor "inrichten na verbouwing"); eigen foto's van de eigenaar voor showroom, over-inhuys, projecten, contact · open
+- E → D · Beeldverzoeken (vier artikelbeelden: bouclé = productbeeld New York middendeel in sand bouclé, eetkamerstoelen = Cloud of Whale, travertijn = Craft salontafel of Dubrovnik, interieur = Stock-voorstel ter goedkeuring; hero's werkwijze, interieuradvies, inspiratie; eigen foto's): hero's voor werkwijze, interieuradvies, inspiratie; vier artikelbeelden (productbeelden, één Stock-voorstel voor "inrichten na verbouwing"); eigen foto's van de eigenaar voor showroom, over-inhuys, projecten, contact · open
 - E → C · Sjabloon `page.herroepen` met Shopify Forms-blok; beeldplek op pagina's zonder beeld; footer-service met links naar retour-, verzend- en voorwaardenbeleid zodra die bestaan · open
 - E → F · FAQPage-markup voor veelgestelde-vragen (vragen als h3), Article-markup, SEO-titel op contact, collecties, interieuradvies, herroepen; redirectregels voor demo-artikel, `woontips-1`, `/blogs/nieuws`, `/blogs/woontips` · open
 - E → hoofdsessie · Opening voor de vier live pagina's; blogbesluit; `tools/md_naar_pagina.py`; vijf gids in `ids.json`; `check_tekst.py` uitzondering voor beleid en "ongeveer" vangen · open
@@ -53,15 +53,13 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Vragen aan de eigenaar (5): gerenderde leveranciersbeelden als sfeer, aanleverdatum foto's, Tafels/Maatwerk-tegels, alt op de 5 lege beelden (regel 4), deelbeeld.
 
 ## E · Inhoud en pagina's
-- 3 dec · Werklijst klaar: `plannen/site-compleet/E-inhoud.md` (alleen gelezen, niets gewijzigd). Body-vergelijking per zin, niet byte voor byte.
-- Vier pagina's staan al LIVE met oude tekst: contact (leeg), collecties ("lijst met collecties"), interieuradvies (u-vorm), inspiratie. Wijzigen vraagt een opening (eigenaarsvraag 1).
-- Alle tien pagina's en alle artikelen bekend; `ids.json` mist vijf pagina-gids (herroepen, contact, inspiratie, collecties, interieuradvies).
-- Plaatshouders: projecten (3 projectblokken) en herroepen (formulier). Beide wachten op de eigenaar; Projecten uit het menu tot er een project is.
-- Zonder eigenaar af, klein: werkwijze, veelgestelde-vragen, interieuradvies, contact, collecties, inspiratie, vier artikelen (beeld van D nodig), Flitsadvies voorbereiden.
-- Wacht op eigenaar: showroom (feiten), over-inhuys (goedkeuring Sylvana), projecten, herroepen, drie beleidsteksten (10 velden). Retourbeleid is volledig en kan stil via 2h (herstelt de 404 op elke productpagina).
-- Fout gevonden: `inspiratie.md` linkt naar `/blogs/inspiratie/...`, die blog bestaat niet (artikelen staan in `trends`). Blogbesluit nodig (E-inhoud §8, voorstel hernoemen).
-- Hedge-woord "ongeveer" in showroom, werkwijze, veelgestelde-vragen: schrijver haalt weg. Er is geen md-naar-pagina-omzetter (voorstel `tools/md_naar_pagina.py`, hoofdsessie).
-- Artikelfouten: travertijnartikel noemt de Agano-vaas (concept); interieurartikel belooft een opzet "binnen een paar dagen" (past niet bij Flitsadvies).
+- 3 dec · Gereedschap klaar: `tools/md_naar_pagina.py` (pagina of artikel naar `pageUpdate`/`articleUpdate`-variabelen, weigert plaatshouders, open velden, dode links) en `check_tekst.py` uitgebreid (pagina's, artikelen, hedge-woorden; 0 van 246 productteksten vallen erop). Beide in `tools/README.md`.
+- Teksten af, check_tekst en `md_naar_pagina.py --controle` zonder fouten: werkwijze, veelgestelde-vragen (zonder garantievraag), interieuradvies, contact, collecties, inspiratie en de vier artikelen. Zonder `ongeveer`; elk minstens drie interne links; SEO-titel hoogstens 60, omschrijving hoogstens 155.
+- Artikelfouten hersteld: travertijn (geen echte travertijn in het assortiment, Agano-vaas weg, nu keramiek in travertijnlook met Craft en Dubrovnik), interieur (geen "binnen een paar dagen"), bouclé (alleen het middendeel van de New York bank in sand bouclé is actief). Collecties herschreven naar de 176 actieve producten.
+- Geplaatst op het concept: werkwijze (momentopname `data/snapshots/paginas-2026-12-03-voor.json`, teruggelezen, body gelijk op de lijstopmaak van Shopify na). Veelgestelde-vragen en de vier artikelen staan klaar in `data/out/` maar de plaatsing is door de gebruiker geweigerd; wacht op een nieuw akkoord.
+- Wacht op de eigenaar: showroom, over-inhuys, projecten, herroepen (formulier), beleid, Flitsadvies; hedge-woorden en links zijn daar wel hersteld. De vier live pagina's zijn niet in Shopify gewijzigd.
+- Voor fase 4: blog `trends` hernoemen naar `inspiratie` (handle, redirect `/blogs/trends`); daarna links in inspiratie.md en de artikelen naar `/blogs/inspiratie/...`.
+- Links naar nog ongepubliceerde doelen (collecties, showroom, over-inhuys, herroepen, retourbeleid): geldig zodra A en de hoofdsessie die publiceren; publiceer werkwijze en FAQ pas samen met of na die doelen.
 
 ## F · SEO en techniek
 - 3 dec · Werklijst af: `plannen/site-compleet/F-seo.md` (11 punten; volgorde en toetsen onder punt 10). Metingen in `data/tmp/site-compleet/`.
