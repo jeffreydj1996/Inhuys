@@ -26,7 +26,7 @@ Een eethoek wordt rustiger als de stoelen een ronde vorm hebben die tegenwicht g
 Het frame is van metaal, met poedergecoat Q195-staal en multiplex, en draagt tot 120 kg, zodat de stoel stevig staat bij dagelijks gebruik aan tafel. De bekleding is een stof van 93% polyester en 7% viscose, die zacht aanvoelt als je aanschuift. Daaronder ligt schuim met een dichtheid van 25 kg/m³, een opgave waarmee je de zitting kunt vergelijken met die van andere gestoffeerde stoelen. Een vlek neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten doorweken. Met 6,6 kg per stoel til je hem makkelijk op als je onder de tafel schoonmaakt, en bij levering zet je hem zelf in elkaar; stapelen kan niet, dus geef hem een vaste plek aan tafel.
 
 ### Combineren
-Aan een eiken tafel op een lichte vloer geeft het hout deze stoel een warme ondergrond, en tegen een witte of zandkleurige wand komt de ronde vorm duidelijk naar voren. Wil je aan tafel afwisselen, zet hem dan aan de kopse kanten en vul de lange zijden met de Panda in beige, coco of witte parel, zodat de vorm gelijk blijft en alleen de kleur verschilt. Die kleuren en het volledige advies vind je bij de [Panda eetkamerstoel, set van 2](/products/eetkamerstoel-panda-set-van-2).
+Aan een eiken tafel op een lichte vloer geeft het hout deze stoel een warme ondergrond, en tegen een witte of zandkleurige wand komt de ronde vorm duidelijk naar voren. Wil je aan tafel afwisselen, zet hem dan aan de kopse kanten en vul de lange zijden met de Panda in beige, coco of witte parel, zodat de vorm gelijk blijft en alleen de kleur verschilt. Die kleuren en het volledige advies vind je bij de Panda eetkamerstoel, set van 2.
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -48,7 +48,7 @@ Aan een eiken tafel op een lichte vloer geeft het hout deze stoel een warme onde
 
 ## Advies van InHuys
 
-Ik kies de Panda in Blauw van Coco als je aan tafel een stoel wilt met een ronde, zachte vorm in een eigen kleur, naast of in plaats van de lichtere tinten uit de serie. Meet vooraf de ruimte rond je tafel, want met 60 cm diepte per stoel moet er achter de rij nog plek overblijven om langs te lopen. Wil je de kleuren naast elkaar zien, lees dan het advies bij de [Panda eetkamerstoel, set van 2](/products/eetkamerstoel-panda-set-van-2) of kom op afspraak naar de showroom in Purmerend.
+Ik kies de Panda in Blauw van Coco als je aan tafel een stoel wilt met een ronde, zachte vorm in een eigen kleur, naast of in plaats van de lichtere tinten uit de serie. Meet vooraf de ruimte rond je tafel, want met 60 cm diepte per stoel moet er achter de rij nog plek overblijven om langs te lopen. Wil je de kleuren naast elkaar zien, lees dan het advies bij de Panda eetkamerstoel, set van 2 of kom op afspraak naar de showroom in Purmerend.
 
 ## Veelgestelde vragen
 

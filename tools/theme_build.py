@@ -46,6 +46,8 @@ log("config/settings_data.json", "B5: zoeksuggesties 'T-Shirt, Blue, Jacket' ver
 # Spoor A 23 november: demo-instellingen
 cur.update({"cart_estimate_shipping": False, "show_delivery_days": False, "use_theme_currencies": False, "theme_currencies": "EUR"})
 log("config/settings_data.json", "Spoor A: verzendindicatie in het winkelwagentje (cart_estimate_shipping) en 'bezorgdagen' (show_delivery_days) uit: ze rekenen met tarieven die de eigenaar nog niet heeft bevestigd; de checkout toont de echte verzendkosten na het adres. Valutawisselaar (use_theme_currencies, was USD | EUR | GBP | VND) uit en theme_currencies op EUR, want InHuys rekent alleen in euro.")
+cur["pcard_image_ratio"] = "1/1"
+log("config/settings_data.json", "Productkaart: beeldverhouding 3/4 naar 1/1 (pcard_image_ratio); de productfoto's zijn vierkant en werden links en rechts samen 25% afgesneden (besluit eigenaar 3 december).")
 dump("config/settings_data.json", sd)
 
 # ---------------- sections/header-group.json ----------------
