@@ -1,5 +1,23 @@
 # Plan: de nieuwe InHuys-site compleet maken vóór go-live
 
+## Hervatten · 3 december 16:20 uur (na de gebruikslimiet)
+
+De limiet is vervallen. De sessie staat opnieuw in planmodus (zet de moduskeuze naast het invoerveld op **Auto**, dan gebeurt dit niet meer). Er is niets half live blijven staan: alle tijdelijke lijsten in `data/ids.json` zijn leeg en alleen de ongepubliceerde thema-kopie was in bewerking.
+
+**Sinds 15:30 uur af:** Verlichting en Kunstplanten met beeld stil live (elf zichtbare collecties bereikbaar), nieuw beeld voor Tafels, het mandaat van de eigenaar in `CLAUDE.md`, de uitsneden voor telefoon en deelbeeld.
+
+**Gestopt op de limiet, werk bewaard:**
+- Spoor B (filters): waardenlijsten, `tools/filterwaarden.py` en `data/filters/` staan er; nalopen van onzekere producten, definities en bestanden per product nog niet af.
+- Spoor G (pop-up): `tools/combinaties.py`, `data/combinaties.json` en het onderdeel `thema/onderdelen/inhuys-compleet/` staan er, met drie proefafdrukken; verslag en verzoek aan C nog niet.
+- Spoor C ronde 2 (thema): halverwege; `tools/theme_build.py` en twee onderdelen zijn gewijzigd, upload en meting nog niet bevestigd.
+
+**Nu, na akkoord:**
+1. De tussenstand vastleggen (commit en push).
+2. De drie agents laten doorgaan waar ze stopten (zelfde agent, zelfde opdracht), met de aanvulling dat ze voor Shopify alleen lezen en schrijven via de twee toegestane hulpmiddelen gebruiken.
+3. Hoogstens drie agents tegelijk, om de limiet niet opnieuw te raken; de zoekronde van 19:00 uur loopt met één batch tegelijk zolang thema, filters en pop-up nog lopen.
+4. Stopt het werk opnieuw op de limiet, dan staat er een herinnering klaar voor kort na het vervallen en gaat het werk dan vanzelf verder.
+5. Daarna volgt de rest van golf 2 en golf 3 zoals hieronder.
+
 ## Vervolg · stand 3 december 15:30 uur
 
 De sessie is herstart en staat weer in planmodus. Het goedgekeurde plan hieronder blijft gelden; dit deel zegt wat af is en wat er nu volgt.

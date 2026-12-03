@@ -1,8 +1,8 @@
 /* inhuys.js (spoor C): twee kleine hulpjes voor teksten die in thema-bestanden vastliggen.
-   1. Engelse aria-labels (alleen wat niet in een bronbestand kon: de lade en de onderbalk; 'Scroll to Top', 'Previous', 'Next' en het winkelwagenlabel staan nu in de bron) die Minimog hard in de HTML zet krijgen een Nederlandse tekst (alleen voor schermlezers).
+   1. Engelse aria-labels (alleen wat niet in een bronbestand kon: de lade en de onderbalk; 'Scroll to Top' en het winkelwagenlabel staan nu in de bron; 'Previous' en 'Next' van de slider blijven hier) die Minimog hard in de HTML zet krijgen een Nederlandse tekst (alleen voor schermlezers).
    2. Vertrouwensregel in de winkelwagenlade, voor de afreken-knop; de lade wordt bij elke wijziging opnieuw opgebouwd. */
 (function () {
-  var VERTAAL = { 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account' };
+  var VERTAAL = { 'Previous': 'Vorige', 'Next': 'Volgende', 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account' };
   function vertaal() {
     document.querySelectorAll('[aria-label]').forEach(function (e) {
       var a = e.getAttribute('aria-label');

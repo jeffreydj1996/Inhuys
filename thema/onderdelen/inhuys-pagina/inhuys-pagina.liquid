@@ -4,15 +4,15 @@
   en optioneel een plek voor het Shopify Forms-blok (app-blok) met tot die tijd een verwijzing naar e-mail.
 {%- endcomment -%}
 <section class="inhuys-pagina" data-section-id="{{ section.id }}">
-  {%- render 'breadcrumb', container: 'container', justify: 'start' -%}
+  {%- unless section.settings.toon_kruimel == false -%}{%- render 'breadcrumb', container: 'container', justify: 'start' -%}{%- endunless -%}
   <div class="container inhuys-pagina__binnen">
     {%- if section.settings.image != blank -%}
       <div class="inhuys-pagina__beeld">
         {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '600, 900, 1200, 1600', sizes: '(min-width: 1000px) 900px, 100vw', alt: section.settings.image.alt | default: page.title }}
       </div>
     {%- endif -%}
-    <h1 class="inhuys-pagina__titel">{{ page.title | escape }}</h1>
-    {%- if page.content != blank -%}
+    {%- unless section.settings.toon_kop == false -%}<h1 class="inhuys-pagina__titel">{{ page.title | escape }}</h1>{%- endunless -%}
+    {%- if page.content != blank and section.settings.toon_tekst != false -%}
       <div class="inhuys-pagina__tekst rte">{{ page.content }}</div>
     {%- endif -%}
     {%- if section.settings.toon_contact -%}
@@ -43,6 +43,9 @@
   "name": "InHuys pagina",
   "settings": [
     {"type": "image_picker", "id": "image", "label": "Beeld bovenaan (optioneel)"},
+    {"type": "checkbox", "id": "toon_kruimel", "label": "Kruimelpad tonen", "default": true},
+    {"type": "checkbox", "id": "toon_kop", "label": "Titel (h1) tonen", "default": true},
+    {"type": "checkbox", "id": "toon_tekst", "label": "Paginatekst tonen", "default": true},
     {"type": "checkbox", "id": "toon_contact", "label": "Contactgegevens tonen", "default": false},
     {"type": "checkbox", "id": "toon_formulier_plek", "label": "Plek voor een formulier tonen", "default": false, "info": "Voeg het Shopify Forms-blok toe als app-blok; zonder blok staat er een verwijzing naar e-mail."}
   ],

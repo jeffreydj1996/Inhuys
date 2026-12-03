@@ -821,21 +821,11 @@ cph_new = """              {{ collection_desc }}
 dump("sections/collection-page-header.liquid", cph.replace(cph_old, cph_new), as_json=False)
 log("sections/collection-page-header.liquid", "Ronde 2: (F) onder de h1 een visueel verborgen h2 'Producten in <collectie>', zodat Filters en kaarttitels (h3) op de h1 volgen zonder sprong; (C) knop 'Lees meer' onder de collectietekst, door assets/inhuys.js getoond op de telefoon als de tekst langer is dan zes regels.")
 
-# --- /pages/collecties: de sectiekop 'Collectie' wordt de h1
-cl_src = open(f"{SRC}/sections/collection-list.liquid", encoding="utf-8").read()
-cl_old = """<h2 class="m-section__heading {{ section.settings.heading_size | default: 'h3' }}{% if animated %} m-scroll-trigger animate--{{ animation_effect }}{% endif %}">{{ section.settings.heading }}</h2>"""
-assert cl_src.count(cl_old) == 1
-cl_new = """{%- assign kop_tag = 'h2' -%}{%- if template == 'page.collecties' -%}{%- assign kop_tag = 'h1' -%}{%- endif -%}<{{ kop_tag }} class="m-section__heading {{ section.settings.heading_size | default: 'h3' }}{% if animated %} m-scroll-trigger animate--{{ animation_effect }}{% endif %}">{{ section.settings.heading }}</{{ kop_tag }}>"""
-dump("sections/collection-list.liquid", cl_src.replace(cl_old, cl_new), as_json=False)
-log("sections/collection-list.liquid", "Ronde 2 (F): op /pages/collecties is de sectiekop 'Collectie' een h1 (die pagina had er geen); elders blijft het een h2.")
-
 # --- slideshow: geen lus bij één slide (de lus kloonde de slide, met de h1 en het beeld, twee keer)
 ss = open(f"{SRC}/assets/slideshow.js", encoding="utf-8").read()
 assert ss.count("        loop: true,\n") == 1
 dump("assets/slideshow.js", ss.replace("        loop: true,\n", '        loop: this.sliderContainer.querySelectorAll(".swiper-slide").length > 1,\n'), as_json=False)
 log("assets/slideshow.js", "Ronde 2 (F, snelheid): lus alleen bij meer dan één slide. Bij één slide kloonde de lus de slide twee keer: drie h1's op de homepage en het beeld driemaal geladen. (Bron toegevoegd aan data/theme-origineel.)")
-_patch_out("sections/slider.liquid", [('aria-label="Previous"', 'aria-label="Vorige"', 1), ('aria-label="Next"', 'aria-label="Volgende"', 1)])
-log("sections/slider.liquid", "Ronde 2: aria-labels 'Previous' en 'Next' van de slider in de bron op 'Vorige' en 'Volgende' (stond in assets/inhuys.js).")
 cart_src = open(f"{SRC}/snippets/cart.liquid", encoding="utf-8").read()
 assert cart_src.count('aria-label="{{ cart.item_count }}"') == 1
 dump("snippets/cart.liquid", cart_src.replace('aria-label="{{ cart.item_count }}"', 'aria-label="{{ \'layout.cart.title\' | t }}"'), as_json=False)
@@ -854,12 +844,28 @@ log("templates/product.json", "Ronde 2: korte omschrijving staat nu onder de koo
 _patch_out("snippets/inhuys-uitvoeringen.liquid", [('<h3 class="h5">Andere uitvoeringen</h3>', '<h2 class="h5">Andere uitvoeringen</h2>', 1), (".inhuys-uitv h3{margin-bottom:8px}", ".inhuys-uitv h2{margin-bottom:8px}", 1)])
 log("snippets/inhuys-uitvoeringen.liquid", "Ronde 2: kopje 'Andere uitvoeringen' is een h2 (was h3: sprong h1 naar h3).")
 
-# --- homepage, hub en /pages/collecties: elf collecties
+# --- /pages/collecties: h1 uit inhuys-pagina (kop en tekst los van elkaar), tegels met elf collecties
+_pcol = json.loads(_out("templates/page.collecties.json"))
+_pcol["sections"] = {"kop": {"type": "inhuys-pagina", "settings": {"toon_tekst": False}}, **{k: v for k, v in _pcol["sections"].items() if k.startswith("collection_list")}, "tekst": {"type": "inhuys-pagina", "settings": {"toon_kop": False, "toon_kruimel": False}}}
+_cl_id = [k for k in _pcol["sections"] if k.startswith("collection_list")][0]
+_pcol["sections"][_cl_id]["blocks"] = {f"col_{h.replace('-', '_')}": {"type": "collection_block", "settings": {"collection": h, "title": t_}} for h, t_ in colls11}
+_pcol["sections"][_cl_id]["block_order"] = list(_pcol["sections"][_cl_id]["blocks"].keys())
+_pcol["order"] = ["kop", _cl_id, "tekst"]
+dump("templates/page.collecties.json", _pcol)
+log("templates/page.collecties.json", "Ronde 2 (F): /pages/collecties krijgt een h1 ('Collecties', uit de paginatitel) met kruimelpad boven de tegels (inhuys-pagina met alleen de kop), de tegels met elf collecties (Verlichting en Kunstplanten erbij) en daaronder de paginatekst van E (inhuys-pagina met alleen de tekst); de sectiekop 'Collectie' blijft een h2.")
+
+# --- homepage, hub: elf collecties
 colls11 = colls + [("verlichting", "Verlichting"), ("kunstplanten", "Kunstplanten")]
 _lc = json.loads(_out("templates/list-collections.json").split("*/", 1)[-1]) if _out("templates/list-collections.json").lstrip().startswith("/*") else json.loads(_out("templates/list-collections.json"))
 _lc["sections"]["main"]["blocks"] = {f"col_{h.replace('-', '_')}": {"type": "collection_item", "settings": {"collection": h}} for h, t in colls11}
 _lc["sections"]["main"]["block_order"] = list(_lc["sections"]["main"]["blocks"].keys())
 dump("templates/list-collections.json", _lc)
+_ixx = json.loads(_out("templates/index.json"))
+_clx = _ixx["sections"]["collection_list_tjXYY7"]
+_clx["blocks"] = {f"col_{h.replace('-', '_')}": {"type": "collection_block", "settings": {"collection": h, "title": t_}} for h, t_ in colls11}
+_clx["block_order"] = list(_clx["blocks"].keys())
+dump("templates/index.json", _ixx)
+log("templates/index.json", "Ronde 2 (A-verzoek): de collectietegels op de homepage van negen naar elf (Verlichting en Kunstplanten erbij).")
 log("templates/list-collections.json", "Ronde 2: de hub /collections toont de elf collecties (Verlichting en Kunstplanten erbij); de tegels krijgen een vierkant beeld via assets/inhuys.css.")
 
 # ---------------- batches ----------------
@@ -870,7 +876,7 @@ for rel in ["config/settings_data.json", "sections/header-group.json", "sections
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
             "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
             "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid",
-            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "sections/collection-list.liquid", "assets/slideshow.js", "snippets/cart.liquid"]:
+            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],
