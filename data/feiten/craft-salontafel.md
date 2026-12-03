@@ -16,7 +16,7 @@ Datum: 2026-11-04
 | zitdiepte | niet van toepassing (salontafel) | - | - |
 | gewicht groot | 31,9 kg | https://poletopole.nl/en/product/871917285996/craft-coffee-table-large-ceramic-travertine/ | 2026-11-04 |
 | gewicht klein | 14 kg | https://poletopole.nl/en/product/871917285995/craft-coffee-table-small-ceramic-travertine/ | 2026-11-04 |
-| materiaal frame (onderstel) | niet gevonden | - | - |
+| materiaal frame (onderstel) | MDF (dealer, beide maten: materiaal tafelonderstel MDF, tafelblad keramiek) | https://www.gigameubel.nl/pole-to-pole-salontafel-craft-organisch-travertinlook ; https://www.gigameubel.nl/pole-to-pole-salontafel-craft-travertinlook-50cm | 2026-12-03 |
 | materiaal blad / bekleding | Ceramic, Paper, Medium-density fibreboard (MDF) (groot); Paper, Medium-density fibreboard (MDF), Ceramic (klein); bronomschrijving: "ceramic travertine look" | https://poletopole.nl/en/product/871917285996/craft-coffee-table-large-ceramic-travertine/ en https://poletopole.nl/en/product/871917285995/craft-coffee-table-small-ceramic-travertine/ | 2026-11-04 |
 | vorm | groot: bronomschrijving "smooth, round form"; klein: bronomschrijving "soft edges" (vorm niet als maat vermeld) | https://poletopole.nl/en/product/871917285996/craft-coffee-table-large-ceramic-travertine/ en https://poletopole.nl/en/product/871917285995/craft-coffee-table-small-ceramic-travertine/ | 2026-11-04 |
 | maximale belasting | niet gevonden | - | - |
@@ -31,7 +31,6 @@ Datum: 2026-11-04
 ## Opmerkingen
 - Tegenspraak: geen. Beide SKU's staan op poletopole.nl; de dealerstap is niet uitgevoerd.
 - Bron Pole To Pole levert "Ceramic, Paper, MDF" als materiaallijst; of het blad volledig van keramiek is of een keramische afwerking heeft, is niet vastgesteld: te verifiëren.
-- Het onderstel is in de bron niet apart beschreven; de rij materiaal frame blijft "niet gevonden".
 
 ## Bronnen
 - https://poletopole.nl/en/product/871917285996/craft-coffee-table-large-ceramic-travertine/ · productpagina groot (SKU 871917285996): afmetingen, gewicht, materialen, montage, onderhoud, herkomst, verpakking, kleur · geraadpleegd op 2026-11-04

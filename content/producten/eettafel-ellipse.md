@@ -34,7 +34,7 @@ Zes Luna-stoelen in mink langs de lange zijden houden het beeld licht, omdat de 
 |---|---|
 | afmetingen | 76 × 220 × 110 cm (h × b × d) |
 | gewicht | 96,3 kg |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | MDF |
 | materiaal_bekleding | Keramiek in marmerlook |
 | afwerking | [AANVULLEN] (marmerlook; kleur te verifiëren) |
 | set_inhoud | 1 eettafel |
@@ -70,8 +70,8 @@ De 4 beelden (1200 px breed) komen van het door Orderchamp geïmporteerde concep
 
 ## Opmerking
 
-Afmetingen, gewicht, het keramische blad, de ovale vorm, montage, onderhoud en herkomst (China) komen van de productpagina van Pole To Pole (poletopole.nl, SKU 871917285993, geopend op 4 november 2026). De paginatitel noemt "Ceramic Marble / Walnut Veneer", het kleurveld "White"; die tegenspraak is niet opgelost, daarom staat de afwerking op `[AANVULLEN]` en wordt walnoot niet in de tekst genoemd. De fabrikant noemt als materialen MDF, fineer en keramiek, zonder toewijzing per onderdeel; de opbouw van het blad (keramiek op een drager van MDF) en het materiaal van het onderstel zijn niet vastgesteld. De eigen export noemt "hout, marmer, keramiek"; massief marmer staat niet op de fabrikantpagina en is niet overgenomen. Het aantal personen staat niet in de bron; de FAQ rekent met de vuistregel van 60 cm per zitplaats. De prijs is ongewijzigd uit het bronproduct overgenomen.
+Afmetingen, gewicht, het keramische blad, de ovale vorm, montage, onderhoud en herkomst (China) komen van de productpagina van Pole To Pole (poletopole.nl, SKU 871917285993, geopend op 4 november 2026). De paginatitel noemt "Ceramic Marble / Walnut Veneer", het kleurveld "White"; die tegenspraak is niet opgelost, daarom staat de afwerking op `[AANVULLEN]` en wordt walnoot niet in de tekst genoemd. De fabrikant noemt als materialen MDF, fineer en keramiek, zonder toewijzing per onderdeel; de opbouw van het blad (keramiek op een drager van MDF) zijn niet vastgesteld; het onderstel is van MDF volgens Giga Meubel (gigameubel.nl, geopend op 3 december 2026). De eigen export noemt "hout, marmer, keramiek"; massief marmer staat niet op de fabrikantpagina en is niet overgenomen. Het aantal personen staat niet in de bron; de FAQ rekent met de vuistregel van 60 cm per zitplaats. De prijs is ongewijzigd uit het bronproduct overgenomen.
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (materiaal onderstel, afwerking, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (afwerking, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

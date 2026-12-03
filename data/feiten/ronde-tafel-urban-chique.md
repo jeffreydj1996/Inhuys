@@ -32,3 +32,4 @@ Datum: 2026-11-04
 ## Bronnen
 - https://poletopole.nl/en/product/871974353216/urban-chique-round-table-ceramic-marble-walnut-veneer/ · productpagina met afmetingen, gewicht, materialen, montage, onderhoud, herkomst en verpakkingsdata · geraadpleegd op 2026-11-04 (via `bron_ophalen.py sku 871974353216`)
 - https://poletopole.nl/en/product/871974353216/urban-chique-round-table-ceramic-marble-walnut-veneer/ · zoekresultaat `bron_ophalen.py zoek urban` en `zoek round` · geraadpleegd op 2026-11-04 (geen andere variant van deze tafel gevonden)
+Afwerking, gezocht 3 december 2026: niet opgegeven door de fabrikant (gezocht 3 december 2026: gigameubel.nl, huismerken.nl, homka-living.de; de ronde tafel staat daar niet).

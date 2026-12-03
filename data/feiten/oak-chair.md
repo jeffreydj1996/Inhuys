@@ -30,3 +30,4 @@ Geen product in data/raw (varianten.py leeg); basis is het Orderchamp-concept `o
 - https://poletopole.nl/en/product/872160652016/oak-chair-oatly/ · specificaties Oatly · 2026-11-30
 - https://poletopole.nl/en/product/872160652017/oak-chair-tan/ · idem Tan (maten identiek) · 2026-11-30
 - https://poletopole.nl/en/product/872160652018/oak-chair-umber/ · idem Umber (maten identiek) · 2026-11-30
+Set-inhoud (3 december 2026): niet opnieuw gezocht; de tegenstelling doosinhoud 2 (fabrikant) tegenover één prijs per variant (Orderchamp) ligt bij de eigenaar.

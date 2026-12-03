@@ -35,7 +35,7 @@ Bij Bank New York in beige sluit de travertijnlook aan op de stof, zodat de zith
 |---|---|
 | afmetingen | S: 51 × 50 × 50 cm; L: 39 × 118 × 60,5 cm (h × b × d) |
 | gewicht | S: 14 kg; L: 31,9 kg |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | MDF |
 | materiaal_bekleding | Keramiek in travertijnlook |
 | afwerking | Beige, travertijnlook |
 | set_inhoud | 1 salontafel |
@@ -71,10 +71,10 @@ De 4 beelden (1200 px breed) komen van het door Orderchamp geïmporteerde concep
 
 ## Opmerking
 
-Afmetingen, gewicht, materialen, kleur (beige), montage, onderhoud en herkomst (China) komen van de productpagina's van Pole To Pole (poletopole.nl, SKU 871917285996 voor L en 871917285995 voor S, geopend op 4 november 2026); de dealerstap is niet uitgevoerd. Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp. De fabrikant noemt als materialen keramiek, papier en MDF, zonder toewijzing per onderdeel; of het blad volledig van keramiek is of een keramische toplaag op MDF heeft, is niet vastgesteld en staat daarom niet in de lopende tekst. Het onderstel is in de bron niet apart beschreven. De afgeronde vorm volgt uit de bronomschrijving ("smooth, round form" voor L, "soft edges" voor S).
+Afmetingen, gewicht, materialen, kleur (beige), montage, onderhoud en herkomst (China) komen van de productpagina's van Pole To Pole (poletopole.nl, SKU 871917285996 voor L en 871917285995 voor S, geopend op 4 november 2026); de dealerstap is niet uitgevoerd. Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp. De fabrikant noemt als materialen keramiek, papier en MDF, zonder toewijzing per onderdeel; of het blad volledig van keramiek is of een keramische toplaag op MDF heeft, is niet vastgesteld en staat daarom niet in de lopende tekst. Het onderstel is van MDF volgens Giga Meubel (gigameubel.nl, geopend op 3 december 2026). De afgeronde vorm volgt uit de bronomschrijving ("smooth, round form" voor L, "soft edges" voor S).
 
 Varianten bijgewerkt naar de stand in Orderchamp op 30 november 2026: S en L, S voorraad 0; de Orderchamp-prijs van S is € 229,95 tegenover € 219,90 in de oude export, en het losse concept `craft-salontafel-klein-keramiek-travertijn` is daarmee een dubbel.
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (materiaal onderstel, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

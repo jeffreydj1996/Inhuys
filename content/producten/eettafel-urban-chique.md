@@ -34,7 +34,7 @@ De Whale in coco aan beide lange zijden geeft de lichte marmerlook een warm, don
 |---|---|
 | afmetingen | 76 × 220 × 100 cm (h × b × d) |
 | gewicht | 122,3 kg |
-| materiaal_frame | [AANVULLEN] |
+| materiaal_frame | MDF |
 | materiaal_bekleding | Keramiek in marmerlook |
 | afwerking | [AANVULLEN] (marmerlook; kleur te verifiëren) |
 | set_inhoud | 1 eettafel |
@@ -70,8 +70,8 @@ De 5 beelden (1200 px breed) komen van het door Orderchamp geïmporteerde concep
 
 ## Opmerking
 
-Afmetingen, gewicht, het keramische blad, montage, onderhoud en herkomst (China) komen van de productpagina van Pole To Pole (poletopole.nl, SKU 871917285994, geopend op 4 november 2026); een dealer is niet geraadpleegd. De paginatitel noemt "Ceramic Marble / Walnut Veneer", het kleurveld "White"; die tegenspraak is niet opgelost, daarom staat de afwerking op `[AANVULLEN]` en wordt walnoot niet in de tekst genoemd. De fabrikant noemt als materialen keramiek, papier en MDF, zonder toewijzing per onderdeel; de opbouw van het blad (keramiek op een drager van MDF) en het materiaal en de vorm van het onderstel zijn niet vastgesteld. De vorm van het blad staat niet in het feitenbestand en wordt in de tekst niet benoemd. De bron noemt doosinhoud 1, maar ook drie verpakkingsregels (één doos van 224 × 115 × 15 cm en twee identieke dozen van 69 × 41 × 80 cm); het aantal dozen is te verifiëren. Het aantal personen staat niet in de bron; de FAQ rekent met de vuistregel van 60 cm per zitplaats. De prijs is ongewijzigd uit het bronproduct overgenomen.
+Afmetingen, gewicht, het keramische blad, montage, onderhoud en herkomst (China) komen van de productpagina van Pole To Pole (poletopole.nl, SKU 871917285994, geopend op 4 november 2026); een dealer is niet geraadpleegd. De paginatitel noemt "Ceramic Marble / Walnut Veneer", het kleurveld "White"; die tegenspraak is niet opgelost, daarom staat de afwerking op `[AANVULLEN]` en wordt walnoot niet in de tekst genoemd. De fabrikant noemt als materialen keramiek, papier en MDF, zonder toewijzing per onderdeel; de opbouw van het blad (keramiek op een drager van MDF) en de vorm van het onderstel zijn niet vastgesteld; het onderstel is van MDF volgens Giga Meubel (gigameubel.nl, geopend op 3 december 2026). De vorm van het blad staat niet in het feitenbestand en wordt in de tekst niet benoemd. De bron noemt doosinhoud 1, maar ook drie verpakkingsregels (één doos van 224 × 115 × 15 cm en twee identieke dozen van 69 × 41 × 80 cm); het aantal dozen is te verifiëren. Het aantal personen staat niet in de bron; de FAQ rekent met de vuistregel van 60 cm per zitplaats. De prijs is ongewijzigd uit het bronproduct overgenomen.
 
 ## Aan te vullen door de eigenaar
 
-Alle velden met `[AANVULLEN]` in de specificaties (materiaal onderstel, afwerking, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.
+Alle velden met `[AANVULLEN]` in de specificaties (afwerking, levertijd, garantie) komen uit het specificatieblad van de leverancier. Zolang ze leeg zijn, toont de productpagina die rij niet.

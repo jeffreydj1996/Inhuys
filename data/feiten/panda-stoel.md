@@ -87,3 +87,4 @@ Ontwerp: hetzelfde ontwerp als de bestaande set-van-2-producten (Panda Chair, Po
 ### Bronnen
 - data/orderchamp/panda-stoel-blauw-van-coco.json · titel, varianten, importtekst · 2026-11-30
 - https://poletopole.nl/en/product/871917285795/panda-chair-blue-de-coco/ · specificaties via `tools/bron_ophalen.py sku` · 2026-11-30
+Set-inhoud (3 december 2026): niet opnieuw gezocht; de tegenstelling doosinhoud 2 (fabrikant) tegenover één prijs per variant (Orderchamp) ligt bij de eigenaar.

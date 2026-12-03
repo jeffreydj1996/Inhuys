@@ -38,3 +38,4 @@ Elk concept heeft één variant (Default Title).
 - https://poletopole.nl/en/product/871974353213/scandi-coffee-table-micro-cement/ · maten, gewicht, materiaal, montage, onderhoud, verpakking · geraadpleegd op 2026-11-30
 - https://poletopole.nl/en/product/871974353212/scandi-dining-table-micro-cement/ · idem voor eettafel · geraadpleegd op 2026-11-30
 - data/orderchamp/scandi-coffee-table-micro-cement.json en data/orderchamp/scandi-dining-table-micro-cement.json · importtekst, titel, prijs, voorraad · 2026-11-30
+Materiaal onderstel eettafel en salontafel: niet opgegeven door de fabrikant (gezocht 3 december 2026: gigameubel.nl, huismerken.nl, homka-living.de en een websearch op SKU 871974353212; geen dealerpagina gevonden).

@@ -13,7 +13,7 @@ Datum: 2026-11-04
 | zithoogte | niet gevonden (tafel, niet van toepassing op pagina) | https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ | 2026-11-04 |
 | zitdiepte | niet gevonden (tafel, niet van toepassing op pagina) | https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ | 2026-11-04 |
 | gewicht | 96,3 kg (product); doos 79 kg | https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ | 2026-11-04 |
-| materiaal frame | niet gevonden (onderstel niet vermeld; paginavermelding: MDF, fineer, keramiek, zonder onderdeel-indeling) | https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ | 2026-11-04 |
+| materiaal frame | MDF (dealer: materiaal tafelonderstel MDF, tafelblad keramiek; fabrikant noemt MDF, fineer, keramiek zonder indeling) | https://www.gigameubel.nl/pole-to-pole-eettafel-ellipse-ovaal-marmerlook-220cm | 2026-12-03 |
 | materiaal bekleding | niet van toepassing (tafel); bladmateriaal: keramiek (paginavermelding "Ceramic"); bladdikte niet gevonden | https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ | 2026-11-04 |
 | materiaal blad (overig) | Medium-density fibreboard (MDF), Veneer, Ceramic (paginavermelding "materialen"); paginatitel noemt "Ceramic Marble / Walnut Veneer" | https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ | 2026-11-04 |
 | kleuren / afwerkingen | Kleurveld: White. Paginatitel: "Ceramic Marble / Walnut Veneer". **Te verifiëren:** de titel noemt walnoot-fineer, het kleurveld noemt wit; marmerlook-kleur niet gevonden | https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ | 2026-11-04 |
@@ -33,3 +33,4 @@ Datum: 2026-11-04
 
 ## Bronnen
 - https://poletopole.nl/en/product/871917285993/ellipse-dining-220cm-table-ceramic-marble/ · productpagina fabrikant (specificatieblok en productbeschrijving, Engels) · geraadpleegd op 2026-11-04
+Opmerking (3 december 2026): Giga Meubel zet de kleur van deze tafel op beige, de fabrikant op White en de paginatitel op marmer met walnoot; de afwerking blijft daarom open. Gezocht 3 december 2026 voor afwerking: gigameubel.nl, niet opgelost.

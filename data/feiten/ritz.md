@@ -49,3 +49,4 @@ OC = Orderchamp-concept (importtekst), bron-pad: data/orderchamp/ritz-chair.json
 - data/orderchamp/ritz-fauteuil.json · idem voor fauteuil · uitgelezen 2026-11-30
 - https://poletopole.nl/en/product/872160652021/ritz-chair-oatly/ (ook 872160652019 ritz-chair-ivory, 872160652020 ritz-chair-espresso) · maten, materiaal, doos, onderhoud · 2026-11-30
 - https://poletopole.nl/en/product/872160652024/ritz-arm-chair-oatly/ (ook 872160652022 ritz-arm-chair-ivory, 872160652023 ritz-arm-chair-espresso) · idem fauteuil · 2026-11-30
+Set-inhoud (3 december 2026): niet opnieuw gezocht; de tegenstelling doosinhoud 2 (fabrikant) tegenover één prijs per variant (Orderchamp) ligt bij de eigenaar.

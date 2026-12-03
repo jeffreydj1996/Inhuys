@@ -13,7 +13,7 @@ Opmerking: de ronde Urban Chique-tafel (SKU 871974353216, bronhandle `urban-chiq
 |---|---|---|---|
 | afmetingen (l × b × h) | 220 × 100 × 76 cm (breedte 220 cm, diepte 100 cm, hoogte 76 cm) | https://poletopole.nl/en/product/871917285994/urban-chique-dining-table-ceramic-marble/ | 2026-11-04 |
 | bladmateriaal en afwerking | Ceramic (keramiek, marmerlook volgens bronhandle en paginatitel); materialenlijst: Ceramic, Paper, Medium-density fibreboard (MDF). Dikte blad: niet gevonden | https://poletopole.nl/en/product/871917285994/urban-chique-dining-table-ceramic-marble/ | 2026-11-04 |
-| onderstel (materiaal, vorm) | niet gevonden (materialenlijst noemt geen onderstel-materiaal; MDF zonder koppeling aan onderdeel) | https://poletopole.nl/en/product/871917285994/urban-chique-dining-table-ceramic-marble/ | 2026-11-04 |
+| onderstel (materiaal, vorm) | materiaal MDF (dealer: materiaal tafelonderstel MDF, tafelblad keramiek); vorm niet gevonden | https://www.gigameubel.nl/pole-to-pole-eettafel-urban-chique-marmerlook-220cm | 2026-12-03 |
 | gewicht | 122,3 kg (productgewicht); verpakking: 103 kg (doos 224 × 115 × 15 cm) | https://poletopole.nl/en/product/871917285994/urban-chique-dining-table-ceramic-marble/ | 2026-11-04 |
 | aantal personen | niet gevonden | https://poletopole.nl/en/product/871917285994/urban-chique-dining-table-ceramic-marble/ | 2026-11-04 |
 | kleuren / afwerkingen | Kleurveld: White. Paginatitel: "Ceramic Marble / Walnut Veneer". Tegenstrijdig: te verifiëren | https://poletopole.nl/en/product/871917285994/urban-chique-dining-table-ceramic-marble/ | 2026-11-04 |
@@ -32,3 +32,4 @@ Opmerking: "Original Box Packing 2" en "Original Box Packing 3" hebben identieke
 - https://poletopole.nl/en/product/871974353214/urban-chique-coffee-table-ceramic-marble-walnut-veneer/ · zoekresultaat "urban"; ander model (salontafel), niet gebruikt · geraadpleegd op 2026-11-04
 - https://poletopole.nl/en/product/871974353216/urban-chique-round-table-ceramic-marble-walnut-veneer/ · zoekresultaat "urban"; ronde tafel, buiten scope, niet gebruikt · geraadpleegd op 2026-11-04
 - https://poletopole.nl/en/product/871974353321/urban-chique-bureau-ceramic-marble-walnut-veneer/ · zoekresultaat "urban"; bureau, buiten scope, niet gebruikt · geraadpleegd op 2026-11-04
+Opmerking (3 december 2026): Giga Meubel zet de kleur van deze tafel op beige, de fabrikant op White en de paginatitel op marmer met walnoot; de afwerking blijft daarom open (gezocht 3 december 2026: gigameubel.nl, niet opgelost).

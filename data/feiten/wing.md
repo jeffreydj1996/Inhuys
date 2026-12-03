@@ -76,3 +76,4 @@ Afwijkingen: geen tegenspraak tussen Orderchamp en fabrikant (geen fabrikantpagi
 - data/orderchamp/oorfauteuil-coco-set-van-2.json en data/orderchamp/oorfauteuil-zandwit-set-van-2.json · titel, variant, prijs, importtekst · 2026-12-01
 - `python3 -I tools/bron_ophalen.py sku 871917285728 wing` en `... sku 871917285224 wing` · "niet op poletopole.nl" · 2026-12-01
 - `python3 -I tools/bron_ophalen.py dealer wing` · alleen gigameubel.nl wing grijs/wit/zwart (al gebruikt); huismerken.nl en homka-living.de geen treffers · 2026-12-01
+Gewicht: gezocht 3 december 2026 niet opnieuw; tegenstrijdigheid 6,6 kg (fabrikant) tegenover 17 kg (dealer) blijft voor de eigenaar.
