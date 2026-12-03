@@ -287,5 +287,5 @@ Bron: testverslag van spoor H, run 2 (`plannen/site-compleet/H-test.md`). Alles 
 | `assets/inhuys-compleet.css`, `assets/inhuys-compleet.js` | Telefoon: kaarten van 132 px, de rij loopt door tot de rand van de lade (derde kaart voor een deel zichtbaar, 16 px ruimte aan het eind); titel in een span met `line-clamp: 2`, het tikvlak van 44 px zit in de link (het restje van de derde regel zat in de padding van de link). |
 | `assets/inhuys.js` | Filterlade: de groep heet "Beschikbaarheid" in plaats van "Op voorraad" (het vakje heet al "Op voorraad"). |
 
-Niet gedaan: de kleurswatches op productkaarten (`snippets/product-card-option.liquid`) tonen voor kleuren zonder tint nog een leeg rondje; zie `C-thema.md`, uitkomst ronde 5.
+Ronde 5b (besluit hoofdsessie): `snippets/inhuys-kleurtint.liquid` kent eigen rustige tinten toe aan materiaal- en kleurnamen zonder CSS-naam (Marmer, Travertijn, Naturel, Karamel, Kameel, Taupe, Espresso, Latte, Umber, Oatly, Onyx, Coco, Reddish, Pastelroze, Mink, Multiplex, Wit met symbolen, Zand bouclé; waarden in `C-thema.md`). `snippets/product-card-option.liquid` (swatch_color/color en de standaardtak) gebruikt de tint en toont geen rondje zonder tint; `assets/inhuys.css` verbergt een kaartkiezer zonder rondjes. Teruggelezen, MD5 gelijk aan de build.
 

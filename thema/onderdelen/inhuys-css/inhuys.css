@@ -338,3 +338,5 @@ body .m-collection-page-header__inner { padding: 8px 0 16px; }
 /* Link in lopende tekst: het tikvlak van 44 px (padding) schoof de streep van het thema 11 px onder de tekst; de streep staat weer direct onder de tekst */
 body :is(.rte, .m-section__description) a:not([class])::before,
 body :is(.rte, .m-section__description) a:not([class])::after { bottom: 14px; left: 2px; width: calc(100% - 4px); }
+/* Kaart: een kleurkiezer zonder zichtbare rondjes (geen bekende tint) neemt geen ruimte in */
+body .m-product-card .m-product-option:not(:has(.m-product-option--node)) { display: none; }

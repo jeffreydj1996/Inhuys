@@ -1093,6 +1093,11 @@ _CSSKLEUREN = ("aliceblue antiquewhite aqua aquamarine azure beige bisque black 
     "slategrey snow springgreen steelblue tan teal thistle tomato turquoise violet wheat white whitesmoke yellow yellowgreen").split()
 _NL_KLEUR = [("wit", "white"), ("zwart", "black"), ("grijs", "gray"), ("bruin", "brown"), ("blauw", "blue"), ("lichtblauw", "lightblue"), ("groen", "green"), ("roze", "pink"), ("rood", "red"),
     ("geel", "yellow"), ("oranje", "orange"), ("paars", "purple"), ("zilver", "silver"), ("goud", "gold"), ("ivoor", "ivory"), ("olijf", "olive"), ("koper", "#b87333"), ("creme", "#f1f2e2")]
+# Tinten voor namen van materiaal of kleur zonder CSS-naam (besluit hoofdsessie 3 december): rustige waarden binnen het palet; de sleutel is het laatste woord van de (vertaalde) naam
+_EIGEN_TINT = [("marble", "#e6e8ea"), ("marmer", "#e6e8ea"), ("travertine", "#d8c6a6"), ("travertijn", "#d8c6a6"), ("natural", "#e0d3b8"), ("naturel", "#e0d3b8"),
+    ("karamel", "#b7814b"), ("caramel", "#b7814b"), ("kameel", "#c19a6b"), ("taupe", "#8c7b6b"), ("espresso", "#3d2c25"), ("latte", "#c9b59c"), ("umber", "#6f5742"), ("omber", "#6f5742"),
+    ("oatly", "#d9ccb5"), ("onyx", "#2e2d30"), ("kokos", "#8a6a50"), ("coco", "#8a6a50"), ("reddish", "#9a5b4b"), ("roodachtig", "#9a5b4b"), ("pastelroze", "#efd5da"), ("mink", "#a1907f"), ("multiplex", "#cdb48c"), ("symbolen", "#f3f0ea"), ("boucle", "#dccfb6")]
+_NL_KLEUR += _EIGEN_TINT
 _tint = ["{%- comment -%}Gegenereerd door tools/theme_build.py (ronde 5). Geeft de CSS-tint bij een kleurnaam: eerst de namen uit de thema-instelling product_colors (de hele naam, dan het laatste woord; zo wordt 'brown' het zachte bruin van het thema in plaats van het rode bruin van CSS), dan de Nederlandse basiskleuren, dan de kleurnamen die CSS kent; anders niets (de kleurkiezer toont dan de naam als tekstknop). Gebruik: render 'inhuys-kleurtint', naam: x.{%- endcomment -%}",
     "{%- liquid", "  assign alles = naam | downcase | strip", "  assign w = alles | split: ' ' | last | handle", "  assign tint = ''",
     "  assign pcs = settings.product_colors | split: ','", "  for pc in pcs", "    assign delen = pc | strip | split: ':'", "    assign pn = delen.first | downcase | strip",
@@ -1133,6 +1138,31 @@ log("assets/inhuys-compleet.css", "Ronde 5 (H punt 2): op de telefoon kaarten va
 log("assets/inhuys-compleet.js", "Ronde 5 (H punt 2): de productnaam staat in een span (inhuys-compleet__naam-tekst) binnen de link, zodat de afkapping op twee regels in de span zit en het tikvlak van 44 px in de link.")
 log("assets/inhuys.js", "Ronde 5 (H punt 5): de filtergroep 'Beschikbaarheid' heet niet meer 'Op voorraad' (het vakje heet al 'Op voorraad (27)'): één keer.")
 log("assets/inhuys.css", "Ronde 5 (H): kleurknop 44 x 44 (was 40 x 40; vak van 50 blijft), tekstknop voor kleuren zonder tint, collectiekop zonder extra inspringing (padding links en rechts 0: titel, tekst en raster op dezelfde lijn) en minder lege strook boven het kruimelpad en onder de tekst (padding 8 en 16 in plaats van 36 en 40), streep van het thema onder links in lopende tekst weer direct onder de tekst (de padding voor het tikvlak schoof hem 11 px omlaag).")
+
+_patch_out("snippets/product-card-option.liquid", [
+    ("                    assign style = 'background-color: ' | append: selected_color | append: ';'\n                  %}\n                  {%- if forloop.index0 < values_limit -%}\n                    <div class=\"m-product-option--node m-tooltip m-tooltip--top\">",
+     "                    assign style = 'background-color: ' | append: selected_color | append: ';'\n                  %}\n"
+     "                  {%- capture inh_tint -%}{%- render 'inhuys-kleurtint', naam: value -%}{%- endcapture -%}\n"
+     "                  {%- if inh_tint == blank -%}\n"
+     "                    {%- capture inh_vertaald -%}{%- render 'inhuys-kleurnaam', naam: value -%}{%- endcapture -%}\n"
+     "                    {%- capture inh_tint -%}{%- render 'inhuys-kleurtint', naam: inh_vertaald -%}{%- endcapture -%}\n"
+     "                  {%- endif -%}\n"
+     "                  {%- assign inh_tint = inh_tint | strip -%}\n"
+     "                  {%- if inh_tint != '' -%}{%- assign style = 'background-color: ' | append: inh_tint | append: ';' -%}{%- endif -%}\n"
+     "                  {%- if forloop.index0 < values_limit and inh_tint != '' -%}\n                    <div class=\"m-product-option--node m-tooltip m-tooltip--top\">", 1)])
+_patch_out("snippets/product-card-option.liquid", [
+    ("                      assign style = style | append: 'background-color: ' | append: selected_color | append: ';'\n                    endif\n                  %}\n                  {%- if forloop.index0 < values_limit -%}\n                    <div class=\"m-product-option--node m-tooltip m-tooltip--top\">\n                      <div class=\"m-product-option--swatch\">",
+     "                      assign style = style | append: 'background-color: ' | append: selected_color | append: ';'\n                    endif\n                  %}\n"
+     "                  {%- capture inh_tint -%}{%- render 'inhuys-kleurtint', naam: value -%}{%- endcapture -%}\n"
+     "                  {%- if inh_tint == blank -%}\n"
+     "                    {%- capture inh_vertaald -%}{%- render 'inhuys-kleurnaam', naam: value -%}{%- endcapture -%}\n"
+     "                    {%- capture inh_tint -%}{%- render 'inhuys-kleurtint', naam: inh_vertaald -%}{%- endcapture -%}\n"
+     "                  {%- endif -%}\n"
+     "                  {%- assign inh_tint = inh_tint | strip -%}\n"
+     "                  {%- if inh_tint != '' and selected_image == blank -%}{%- assign style = 'background-color: ' | append: inh_tint | append: ';' -%}{%- endif -%}\n"
+     "                  {%- if forloop.index0 < values_limit and inh_tint != '' -%}\n                    <div class=\"m-product-option--node m-tooltip m-tooltip--top\">\n                      <div class=\"m-product-option--swatch\">", 1)])
+log("snippets/product-card-option.liquid", "Ronde 5 (hoofdsessie): een kleurrondje op de productkaart zonder bekende tint (zelfde regels als inhuys-kleurtint) wordt niet getoond (geen leeg rondje); met tint wordt die gebruikt.")
+log("snippets/inhuys-kleurtint.liquid", "Ronde 5 (hoofdsessie): eigen tinten voor namen van materiaal of kleur zonder CSS-naam (Marmer, Travertijn, Naturel, Karamel, Kameel, Taupe, Espresso, Latte, Umber, Oatly, Onyx, Coco, Reddish, Pastelroze, Mink, Multiplex, Wit met symbolen, Zand bouclé), rustige waarden in het palet.")
 
 # ---------------- batches ----------------
 files = {}
