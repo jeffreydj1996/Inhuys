@@ -11,6 +11,9 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 
 ## Vragen
 (spoor → spoor · vraag · stand)
+- A → C · Kruimelpad: collectie kiezen via producttype (tabel in A-structuur.md punt 9), handles `verlichting` en `kunstplanten` erbij; /collections wordt hub met elf tegels; homepage-tegels van negen naar elf · open
+- A → E · Links in `content/paginas/inspiratie.md` naar `/blogs/trends/...`; tweede link per artikel in collectieteksten; Projecten en Contact vanuit Over InHuys en Showroom; beleid (refund, shipping, terms) ontbreekt in Shopify · open
+- A → H · Linkcontrole: `A-linkmatrix.py` als basis voor `tools/site_test.py` (elk doel vanaf minstens twee plekken) · open
 - F → C · Werklijst SEO voor het thema, per sjabloon (details en toetsen in `F-seo.md`, punt 10) · open
   - Homepage: één h1 (slideshow met één slide herhaalt de kop twee keer door de lus; lus uit of herhalingen zonder h1).
   - `/pages/collecties`: h1 ontbreekt (kop "Collectie" is h2); voeg h1 toe.
