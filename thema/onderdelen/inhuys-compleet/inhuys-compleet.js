@@ -83,7 +83,7 @@
     }
     li.appendChild(a);
     var t = document.createElement('div'); t.className = 'inhuys-compleet__tekst';
-    var n = document.createElement('a'); n.className = 'inhuys-compleet__naam'; n.href = url; n.textContent = p.title;
+    var n = document.createElement('a'); n.className = 'inhuys-compleet__naam'; n.href = url; var nt = document.createElement('span'); nt.className = 'inhuys-compleet__naam-tekst'; nt.textContent = p.title; n.appendChild(nt);
     var pr = document.createElement('p'); pr.className = 'inhuys-compleet__prijs'; pr.textContent = prijs;
     t.appendChild(n); t.appendChild(pr); li.appendChild(t);
     var knop;

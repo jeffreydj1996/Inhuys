@@ -319,3 +319,22 @@ body .m-product-recommendations { overflow-x: clip; }
 /* een kaartbeeld dat niet vierkant is toon je volledig, niet afgesneden */
 body .m-product-card .m-product-card__media img { object-fit: contain; }
 body .inhuys-sticky-titel { font-family: "EB Garamond", serif; font-weight: 500; font-size: 16px; line-height: 24px; margin: 0; }
+
+/* ---------- 18. Ronde 5 (testverslag H, run 2) ---------- */
+/* Kleurknop (cirkel) 44 x 44 in plaats van 40 x 40; het vak van 50 x 50 blijft gelijk (marge 3 in plaats van 5). De thema-regel heeft `variant-picker` en het attribuut in de selector. */
+body variant-picker .m-product-option--swatch .m-product-option--node__label[data-option-type="color"],
+body variant-picker .m-product-option--swatch .m-product-option--node__label[data-option-type="swatch_color"] { width: 44px; height: 44px; margin: 3px; }
+/* Kleur zonder bekende tint: de naam als tekstknop (zelfde vorm als de knoppen voor maat), geen leeg rondje */
+body variant-picker .inhuys-kleur-tekst { width: auto; height: auto; border-radius: 0; }
+body variant-picker .inhuys-kleur-tekst .m-product-option--swatch { width: auto; height: auto; }
+body variant-picker .inhuys-kleur-tekst .m-product-option--swatch .m-product-option--node__label[data-option-type="color"] { box-sizing: border-box; width: auto; min-width: 44px; height: 44px; margin: 3px 5px; padding: 0 14px; align-items: center; justify-content: center;
+  font-size: 14px; line-height: 1.2; text-transform: none; color: #222222; background: transparent; border: 1px solid #e4ddd3; border-radius: 5px; box-shadow: none; }
+body variant-picker .inhuys-kleur-tekst .m-product-option--node__label::before,
+body variant-picker .inhuys-kleur-tekst .m-product-option--node__label::after { display: none; }
+body variant-picker .inhuys-kleur-tekst .m-product-option__input:checked + .m-product-option--node__label[data-option-type="color"] { background: #4f4338; border-color: #4f4338; color: #ffffff; }
+body variant-picker .inhuys-kleur-tekst .m-tooltip__content { display: none; }
+/* Collectiekop: titel, tekst en kruimelpad op dezelfde linkerkant als het raster eronder (de kop had 24 px op de telefoon en 60 px op desktop extra inspringing; boven en onder minder lege ruimte) */
+body .m-collection-page-header__inner { padding: 8px 0 16px; }
+/* Link in lopende tekst: het tikvlak van 44 px (padding) schoof de streep van het thema 11 px onder de tekst; de streep staat weer direct onder de tekst */
+body :is(.rte, .m-section__description) a:not([class])::before,
+body :is(.rte, .m-section__description) a:not([class])::after { bottom: 14px; left: 2px; width: calc(100% - 4px); }

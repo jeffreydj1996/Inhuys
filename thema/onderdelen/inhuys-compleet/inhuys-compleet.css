@@ -12,8 +12,9 @@ body .inhuys-compleet__kaart { flex: 0 0 150px; width: 150px; scroll-snap-align:
 body .inhuys-compleet__beeld { display: block; width: 100%; aspect-ratio: 1 / 1; background: #f1ece5; overflow: hidden; }
 body .inhuys-compleet__beeld img { display: block; width: 100%; height: 100%; object-fit: cover; }
 body .inhuys-compleet__tekst { display: flex; flex-direction: column; gap: 4px; flex: 1 1 auto; padding: 10px 10px 0; }
-body .inhuys-compleet__naam { margin: 0; font-size: 14px; line-height: 1.35; font-weight: 500; color: var(--ic-tekst); text-decoration: none;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; box-sizing: border-box; min-height: 44px; padding: 3px 0; margin: -3px 0; }
+body .inhuys-compleet__naam { margin: -3px 0; font-size: 14px; line-height: 1.35; font-weight: 500; color: var(--ic-tekst); text-decoration: none;
+  display: flex; align-items: center; box-sizing: border-box; min-height: 44px; padding: 3px 0; }
+body .inhuys-compleet__naam-tekst { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 body .inhuys-compleet__naam:hover { text-decoration: underline; }
 body .inhuys-compleet__prijs { margin: 0; font-size: 14px; line-height: 1.3; color: var(--ic-sub); }
 body .inhuys-compleet__knop { margin: 10px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; width: calc(100% - 20px); min-height: 44px; height: 44px; padding: 0 8px;
@@ -39,7 +40,11 @@ body .inhuys-compleet__beeld img { object-fit: contain; padding: 4%; box-sizing:
 @media (max-width: 479px) {
   body .inhuys-compleet { padding: 12px 16px 12px; margin-top: 4px; }
   body .inhuys-compleet__titel { font-size: 20px; margin-bottom: 8px; }
-  body .inhuys-compleet__kaart { flex-basis: 140px; width: 140px; }
+  body .inhuys-compleet__kaart { flex-basis: 132px; width: 132px; }
+  /* Veegrij: de rij loopt door tot de rand van de lade, zodat de derde kaart voor een deel zichtbaar is en je ziet dat je zijwaarts kunt vegen (de opvulling van het blok en van de lade, samen 32 px, wordt overbrugd); rechts blijft aan het eind 16 px ruimte */
+  body .inhuys-compleet__rij { gap: 10px; margin-right: -32px; padding-right: 16px; }
+  body .inhuys-compleet__knop { margin: 8px; width: calc(100% - 16px); padding: 0 4px; }
+  body .inhuys-compleet__tekst { padding: 10px 8px 0; }
   body .inhuys-compleet__beeld { aspect-ratio: 4 / 3; }
   body .m-cart-drawer .inhuys-vertrouwen--compact { margin: 8px 0 10px; }
   body .m-cart-drawer .inhuys-vertrouwen--compact .inhuys-vertrouwen__item:last-child { display: none; }

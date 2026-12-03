@@ -1076,6 +1076,64 @@ log("assets/inhuys.js", "Ronde 4 (H, alt): beelden die het thema zelf plaatst (t
 log("assets/inhuys.css", "Ronde 4 (H): hamburger 44 x 44 (was 90 x 28 en 20 x 28), lade: sluitknop 44, aantalveld 44 x 44 (veld 44 breed), productbeeld- en titellink 44 hoog; sectie 'Anderen bekeken ook' knipt zijwaarts (de pijl stond in rust 80 px buiten de houder: 30 px overloop op desktop); kaartbeelden object-fit contain (niet-vierkante beelden volledig zichtbaar); .inhuys-sticky-titel.")
 log("assets/inhuys-compleet.css", "Ronde 4 (H, G): productnaam in 'Maak het compleet' minstens 44 px hoog (was 118 x 38).")
 
+# ---------------- Spoor C · ronde 5 (3 december 2026, bron: testverslag H run 2) ----------------
+# 9: specificatietabel. De waarde van het metaveld `afmetingen` noemt zelf de volgorde van de maten ("104 × 56 × 54 cm (h × b × d)", ook "(h × b × l)", "(b × d × h)");
+# het label met vaste "(h × b × d)" herhaalde dat en sprak bij 20 producten de waarde tegen. Het label is nu "Afmetingen".
+_patch_out("templates/product.json", [("Afmetingen (h × b × d)|Zithoogte", "Afmetingen|Zithoogte", 1)])
+log("templates/product.json", "Ronde 5 (H, punt 9): label 'Afmetingen (h × b × d)' in de specificatietabel wordt 'Afmetingen'. De waarde van het metaveld noemt zelf de volgorde van de maten (188 keer '(h × b × d)', 20 keer een andere volgorde zoals '(h × b × l)'); het vaste label herhaalde de eenheid en klopte bij die 20 niet.")
+
+# 7b: kleurknop met een tint die de browser kent blijft een rondje, anders staat de naam als tekstknop (geen leeg rondje).
+_CSSKLEUREN = ("aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond blue blueviolet brown burlywood cadetblue chartreuse chocolate coral cornflowerblue cornsilk crimson cyan "
+    "darkblue darkcyan darkgoldenrod darkgray darkgreen darkgrey darkkhaki darkmagenta darkolivegreen darkorange darkorchid darkred darksalmon darkseagreen darkslateblue darkslategray darkslategrey "
+    "darkturquoise darkviolet deeppink deepskyblue dimgray dimgrey dodgerblue firebrick floralwhite forestgreen fuchsia gainsboro ghostwhite gold goldenrod gray green greenyellow grey honeydew hotpink "
+    "indianred indigo ivory khaki lavender lavenderblush lawngreen lemonchiffon lightblue lightcoral lightcyan lightgoldenrodyellow lightgray lightgreen lightgrey lightpink lightsalmon lightseagreen "
+    "lightskyblue lightslategray lightslategrey lightsteelblue lightyellow lime limegreen linen magenta maroon mediumaquamarine mediumblue mediumorchid mediumpurple mediumseagreen mediumslateblue "
+    "mediumspringgreen mediumturquoise mediumvioletred midnightblue mintcream mistyrose moccasin navajowhite navy oldlace olive olivedrab orange orangered orchid palegoldenrod palegreen paleturquoise "
+    "palevioletred papayawhip peachpuff peru pink plum powderblue purple rebeccapurple red rosybrown royalblue saddlebrown salmon sandybrown seagreen seashell sienna silver skyblue slateblue slategray "
+    "slategrey snow springgreen steelblue tan teal thistle tomato turquoise violet wheat white whitesmoke yellow yellowgreen").split()
+_NL_KLEUR = [("wit", "white"), ("zwart", "black"), ("grijs", "gray"), ("bruin", "brown"), ("blauw", "blue"), ("lichtblauw", "lightblue"), ("groen", "green"), ("roze", "pink"), ("rood", "red"),
+    ("geel", "yellow"), ("oranje", "orange"), ("paars", "purple"), ("zilver", "silver"), ("goud", "gold"), ("ivoor", "ivory"), ("olijf", "olive"), ("koper", "#b87333"), ("creme", "#f1f2e2")]
+_tint = ["{%- comment -%}Gegenereerd door tools/theme_build.py (ronde 5). Geeft de CSS-tint bij een kleurnaam: eerst de namen uit de thema-instelling product_colors (de hele naam, dan het laatste woord; zo wordt 'brown' het zachte bruin van het thema in plaats van het rode bruin van CSS), dan de Nederlandse basiskleuren, dan de kleurnamen die CSS kent; anders niets (de kleurkiezer toont dan de naam als tekstknop). Gebruik: render 'inhuys-kleurtint', naam: x.{%- endcomment -%}",
+    "{%- liquid", "  assign alles = naam | downcase | strip", "  assign w = alles | split: ' ' | last | handle", "  assign tint = ''",
+    "  assign pcs = settings.product_colors | split: ','", "  for pc in pcs", "    assign delen = pc | strip | split: ':'", "    assign pn = delen.first | downcase | strip",
+    "    if pn == alles", "      assign tint = delen.last | strip", "      break", "    endif", "  endfor",
+    "  if tint == ''", "    for pc in pcs", "      assign delen = pc | strip | split: ':'", "      assign pn = delen.first | downcase | strip",
+    "      if pn == w", "        assign tint = delen.last | strip", "        break", "      endif", "    endfor", "  endif",
+    "  if tint == ''", "    case w"]
+for _nl, _en in _NL_KLEUR: _tint.append(f"      when '{_nl}'\n        assign tint = '{_en}'")
+_tint += ["      else", "        assign zoek = '|' | append: w | append: '|'", "        assign css = '|" + "|".join(_CSSKLEUREN) + "|'",
+          "        if css contains zoek", "          assign tint = w", "        endif", "    endcase", "  endif", "  echo tint", "-%}", ""]
+dump("snippets/inhuys-kleurtint.liquid", "\n".join(_tint), as_json=False)
+log("snippets/inhuys-kleurtint.liquid", "Nieuw (ronde 5, H punt 7b): geeft de CSS-tint bij een kleurnaam (thema-instelling product_colors, Nederlandse basiskleuren, de 148 kleurnamen van CSS); onbekende naam geeft niets terug.")
+_patch_out("snippets/product-variant-options.liquid", [
+    ("    {%- when 'color' -%}\n      {% liquid\n        assign style = 'background-color: ' | append: selected_color | append: ';'\n      %}\n      <div\n        class=\"m-product-option--node m-tooltip m-tooltip--top{% if option_disabled %} m-product-option--node__unavailable{% endif %}\"",
+     "    {%- when 'color' -%}\n"
+     "      {%- capture inh_tint -%}{%- render 'inhuys-kleurtint', naam: value -%}{%- endcapture -%}\n"
+     "      {%- if inh_tint == blank -%}\n"
+     "        {%- capture inh_vertaald -%}{%- render 'inhuys-kleurnaam', naam: value -%}{%- endcapture -%}\n"
+     "        {%- capture inh_tint -%}{%- render 'inhuys-kleurtint', naam: inh_vertaald -%}{%- endcapture -%}\n"
+     "      {%- endif -%}\n"
+     "      {% liquid\n        assign style = nil\n        assign inh_tint = inh_tint | strip\n        if inh_tint != ''\n          assign style = 'background-color: ' | append: inh_tint | append: ';'\n        endif\n      %}\n"
+     "      <div\n        class=\"m-product-option--node m-tooltip m-tooltip--top{% if option_disabled %} m-product-option--node__unavailable{% endif %}{% if inh_tint == '' %} inhuys-kleur-tekst{% endif %}\"", 1)])
+log("snippets/product-variant-options.liquid", "Ronde 5 (H punt 7b): een kleurknop zonder bekende tint (naam niet in product_colors, geen Nederlandse basiskleur, geen CSS-kleurnaam; ook niet de vertaalde naam) kreeg een leeg rondje (bijv. 'Marble': background-color: marble is ongeldig). Nu krijgt de knop de klasse inhuys-kleur-tekst en toont de (vertaalde) naam als tekstknop (stijl in inhuys.css); bekende tinten blijven een rondje, ook via de vertaalde naam (bijv. 'Beige (bestseller)' wordt 'Beige').")
+
+# 6: de kaartkiezer (Anderen bekeken ook, Recent bekeken) haalt /products/<handle>.js op voor elke kaart; de lus van de slider kloont kaarten, dus dezelfde handle kwam drie keer langs en een 429 gaf een onafgevangen JSON-fout.
+_swatch = open(os.path.join(_OND, "inhuys-kaartswatch", "product-card-swatch.cdn.js"), encoding="utf-8").read()
+_sw_pairs = [
+    ('return productUrl=productUrl.replace("//","/"),fetch(productUrl).then(function(response){return response.json()})',
+     'productUrl=productUrl.replace("//","/");const inhCache=window.__inhuysProductJson||(window.__inhuysProductJson={});return inhCache[productUrl]||(inhCache[productUrl]=fetch(productUrl).then(function(response){if(!response.ok)throw new Error("status "+response.status);return response.json()}).catch(function(){return void 0}))'),
+    ('this.productData=await this.fetchProductJson(),this.activeOptionNodeByPosition={}',
+     'this.productData=await this.fetchProductJson();if(!this.productData)return;this.activeOptionNodeByPosition={}')]
+for _o, _n in _sw_pairs:
+    assert _swatch.count(_o) == 1, _o
+    _swatch = _swatch.replace(_o, _n)
+dump("assets/product-card-swatch.js", _swatch, as_json=False)
+log("assets/product-card-swatch.js", "Ronde 5 (H punt 6): Minimog-script van de kleurkiezer op productkaarten (Anderen bekeken ook, Recent bekeken). Het haalde bij elke kaart /products/<handle>.js op, en de slider kloont kaarten, dus dezelfde handle drie keer; bij een 429 (geen JSON) gaf response.json() een onafgevangen fout in de console. Nu: elke handle hoogstens één keer per paginabezoek (antwoord of mislukking onthouden in window.__inhuysProductJson), een mislukt antwoord wordt stil afgevangen en niet opnieuw geprobeerd; de kaart blijft dan zoals hij is (zonder swatch-logica). Uitgangspunt is de door Shopify verkleinde versie van het bestand (thema/onderdelen/inhuys-kaartswatch/product-card-swatch.cdn.js), met twee vervangingen.")
+log("assets/inhuys-compleet.css", "Ronde 5 (H punt 2): op de telefoon kaarten van 132 px met een rij die doorloopt tot de rand van de lade (derde kaart voor een deel zichtbaar, 16 px ruimte aan het eind); titel in een span met line-clamp 2 zonder restje van een derde regel (het tikvlak van 44 px zit in de link, de afkapping in de span).")
+log("assets/inhuys-compleet.js", "Ronde 5 (H punt 2): de productnaam staat in een span (inhuys-compleet__naam-tekst) binnen de link, zodat de afkapping op twee regels in de span zit en het tikvlak van 44 px in de link.")
+log("assets/inhuys.js", "Ronde 5 (H punt 5): de filtergroep 'Beschikbaarheid' heet niet meer 'Op voorraad' (het vakje heet al 'Op voorraad (27)'): één keer.")
+log("assets/inhuys.css", "Ronde 5 (H): kleurknop 44 x 44 (was 40 x 40; vak van 50 blijft), tekstknop voor kleuren zonder tint, collectiekop zonder extra inspringing (padding links en rechts 0: titel, tekst en raster op dezelfde lijn) en minder lege strook boven het kruimelpad en onder de tekst (padding 8 en 16 in plaats van 36 en 40), streep van het thema onder links in lopende tekst weer direct onder de tekst (de padding voor het tikvlak schoof hem 11 px omlaag).")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",

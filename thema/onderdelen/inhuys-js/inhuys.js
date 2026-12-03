@@ -34,12 +34,12 @@
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); laad(e.target); } }); }, { rootMargin: '0px 100% 0px 100%' });
     imgs.forEach(function (i) { io.observe(i); });
   }
-  // Filterlade: 'Beschikbaarheid' heet 'Op voorraad' (de titel komt uit Search & Discovery), sluitknop toegankelijk, knop 'Toon N producten' onderaan op de telefoon
+  // Filterlade: de groep heet 'Beschikbaarheid' (de titel komt uit Search & Discovery; het vakje heet al 'Op voorraad', dus niet twee keer dezelfde tekst), sluitknop toegankelijk, knop 'Toon N producten' onderaan op de telefoon
   function filters() {
     document.querySelectorAll('#CollectionFiltersForm > .m-filter--widget').forEach(function (w) {
       if (w.querySelector('input[name="filter.v.availability"]')) {
         var s = w.querySelector('.m-filter--widget-title span');
-        if (s && s.textContent.trim() !== 'Op voorraad') s.textContent = 'Op voorraad';
+        if (s && s.textContent.trim() !== 'Beschikbaarheid') s.textContent = 'Beschikbaarheid';
       }
     });
     document.querySelectorAll('.m-sidebar--close').forEach(function (c) {
