@@ -97,21 +97,20 @@ col("Kinderkamer", "kinderkamer", "Kinderkamer · speelmeubels van Jupiduu · In
     rules=[("TYPE","EQUALS","Kinderkamer")], note="Regel TYPE EQUALS Kinderkamer (was: merk Jupiduu). Staat in het submenu Collectie; geen plek op de homepage.", beeld="Ballenbak in een rustige kinderkamer.")
 
 # ---- document ----
-L = ["# Collectiestructuur · fase 2", "", "Versie 1.0 · 26 oktober 2026 · bron van waarheid: `scripts/collections.py` in de scratchpad (teksten hieronder zijn identiek aan wat in Shopify als concept is aangemaakt).", "",
-     "Tien categoriecollecties vervangen de huidige modelcollecties als ingang voor bezoekers en Google. Ze zijn in Shopify aangemaakt als **ongepubliceerd** concept; ze verschijnen pas na akkoord. Producten zijn er niet voor gewijzigd: automatische collecties werken op het bestaande producttype of merk, handmatige collecties verwijzen naar product-ID's.", "",
-     "## Overzicht", "", "| Collectie | Handle | Vulling | Aantal nu | Menu |", "|---|---|---|---|---|"]
-menu = {"banken":"Collectie","stoelen":"Collectie","fauteuils":"Collectie","barkrukken":"Collectie","tafels":"Collectie","vazen":"Collectie","windlichten-en-kaarsenhouders":"Collectie","decoratie":"Collectie","maatwerk":"Collectie + Interieuradvies","kinderkamer":"alleen via Collectie-overzicht, niet in hoofdmenu"}
-count = {"banken":25,"stoelen":78,"fauteuils":"circa 12","barkrukken":3,"tafels":6,"vazen":4,"windlichten-en-kaarsenhouders":7,"decoratie":11,"maatwerk":0,"kinderkamer":14}
+L = ["# Collectiestructuur · site compleet", "", "Stand 3 december 2026 · bron van waarheid voor de collecties: dit script (teksten, SEO, regels) en `data/tmp/site-compleet/A-types.json` (producttypen).", "",
+     "Twaalf producttypen, één per collectie; elke collectie op regel `TYPE EQUALS <type>`, sortering nieuwste eerst (`CREATED_DESC`). Alleen Maatwerk is handmatig en leeg. Een product plaats je in een collectie door zijn producttype te zetten; de zondagse ronde (`tools/orderchamp_ronde.py`) meldt een actief product met een type buiten de twaalf. De collecties zijn ongepubliceerd; publiceren hoort bij go-live.", "",
+     "## Overzicht", "", "| Collectie | Handle | Vulling | Actief na typewijziging | Menu |", "|---|---|---|---|---|"]
+menu = {"banken":"Collectie > Meubels","stoelen":"Collectie > Meubels","fauteuils":"Collectie > Meubels","barkrukken":"Collectie > Meubels","tafels":"Collectie > Meubels","vazen":"Collectie > Wonen","windlichten-en-kaarsenhouders":"Collectie > Wonen","verlichting":"Collectie > Wonen","kunstplanten":"Collectie > Wonen","decoratie":"Collectie > Wonen","maatwerk":"geen menu tot gevuld","kinderkamer":"Collectie > Kinderkamer"}
+count = {"banken":23,"stoelen":34,"fauteuils":6,"barkrukken":5,"tafels":17,"vazen":20,"windlichten-en-kaarsenhouders":7,"verlichting":7,"kunstplanten":4,"decoratie":38,"maatwerk":0,"kinderkamer":14}
 for c in C:
-    vul = ("automatisch: " + (" OF " if c["disj"] else " EN ").join(f"{a} {b} '{v}'" for a,b,v in c["rules"])) if c["rules"] else f"handmatig: {len(c['products'])} producten"
+    vul = ("regel: " + " OF ".join(f"{a} {b} '{v}'" for a,b,v in c["rules"])) if c["rules"] else f"handmatig: {len(c['products'])} producten"
     L.append(f"| {c['title']} | `{c['handle']}` | {vul} | {count[c['handle']]} | {menu[c['handle']]} |")
-L += ["", "**Verlichting** is bewust nog niet aangemaakt: er zijn geen lampen in het assortiment. Zodra die er zijn, komt de collectie erbij volgens hetzelfde patroon.", "",
-      "## Wat er met de bestaande 15 collecties gebeurt (voorstel, nog niet uitgevoerd)", "",
-      "- De twaalf modelcollecties (Amsterdam, Bow, Breeze, Cloud, EDO, Egg, Kathmandu, Luna, Panda, Rainbow, rocking, Whale) blijven bestaan als hulpmiddel voor 'Anderen bekeken ook', maar verdwijnen uit elk menu en krijgen in fase 3 een Nederlandse titel en een korte eigen tekst in je-vorm.",
-      "- 'Bestsellers' (prijsfilter € 490 tot € 3.000) wordt gedepubliceerd zodra de categoriecollecties live zijn; een echte bestsellerlijst komt terug zodra er verkoopdata is.",
-      "- 'Adviezen' en 'Homepage' zijn hulpcollecties van het thema; ongewijzigd laten tot het nieuwe thema live is, daarna opruimen.", "",
-      "## Menu-voorstel (nieuw hoofdmenu, alleen in de thema-kopie)", "",
-      "Interieuradvies · Projecten · Collectie (Banken, Stoelen, Fauteuils en loungestoelen, Barkrukken, Tafels, Vazen, Windlichten en kaarsenhouders, Decoratie, Maatwerk) · Inspiratie · Over InHuys", "",
+L += ["", "Som 175 = alle actieve producten behalve Flitsadvies (type Advies, een dienst zonder collectie).", "",
+      "## Oude collecties (uitkomst werklijst spoor A, uitvoering bij go-live)", "",
+      "- Cloud en Amsterdam blijven als lijnpagina (titel, tekst, SEO en beeld volgen); ze staan niet in menu of `/collections`.",
+      "- De andere dertien (frontpage, bestsellers, adviezen, luna, breeze, whale, rocking, eier, boog, rainbow, panda, edo, kathmandu) gaan bij go-live uit het zicht met een regel in `analyse/redirects.csv`; verwijderen doen we niet.", "",
+      "## Menu (hoofdmenu-fase-2)", "",
+      "Collectie (Meubels: Banken, Stoelen, Fauteuils en loungestoelen, Barkrukken, Tafels; Wonen: Vazen, Windlichten en kaarsenhouders, Verlichting, Kunstplanten, Decoratie; Kinderkamer; Alle producten) · Interieuradvies · Projecten · Inspiratie · Over InHuys (Werkwijze, Showroom Purmerend, Contact). Maatwerk staat in geen menu.", "",
       "## Per collectie", ""]
 for c in C:
     L += [f"### {c['title']}", "", f"- Handle: `/collections/{c['handle']}`", f"- Vulling: {c['note']}", f"- Meta-titel ({len(c['seo_title'])} tekens): {c['seo_title']}", f"- Meta-description ({len(c['seo_desc'])} tekens): {c['seo_desc']}", f"- Beeldadvies: {c['beeld']}", "", "**Inleiding (boven het productraster):**", ""]
