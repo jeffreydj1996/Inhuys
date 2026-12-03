@@ -1,0 +1,178 @@
+/* inhuys.css · eigen stijl van InHuys bovenop Minimog 5.7.0 (spoor C).
+   Bron: thema/onderdelen/inhuys-css/inhuys.css; tools/theme_build.py zet dit bestand als assets/inhuys.css in het thema
+   en voegt de icoon-maskers voor de voet toe (blok "Gegenereerd" onderaan).
+   Maten: lopende tekst 16 px, kleinste tekst 14 px, tikdoel 44 px, contrast 4,5:1. Kleuren uit brand-guide.md.
+   Selectoren beginnen met `body` zodat ze winnen van CSS die sectie voor sectie later in de pagina wordt geladen, zonder !important. */
+
+:root {
+  --ih-bruin: #695b4d;
+  --ih-bruin-donker: #4f4338;
+  --ih-zand: #dfd5c7;
+  --ih-papier: #faf8f5;
+  --ih-tekst: #222222;
+  --ih-sub: #4f4741;
+  --ih-rand: #e4ddd3;
+}
+
+/* ---------- 1. Kleine tekst en contrast (alle schermen) ---------- */
+body .m-product-card__vendor { font-size: 14px; line-height: 1.4; margin-bottom: 4px; color: var(--ih-sub); }
+body .m-article-card__tags,
+body .m-article-card__date { font-size: 14px; }
+body .m-cart-count-bubble { font-size: 14px; min-width: 20px; height: 20px; line-height: 20px; background-color: var(--ih-bruin); color: #fff; }
+body .m-product-inventory .m-product-inventory__inner { color: #2f6b32; }
+body .m-product-inventory:not([data-status="normal"]) .m-product-inventory__inner { color: #8a4b00; }
+body .m-product-inventory[data-status*="out"] .m-product-inventory__inner { color: #9b2c2c; }
+body .m-product-inventory__pin { background-color: currentColor; }
+body .m-footer { --ih-voet-sub: #3f3933; }
+body .m-footer--block-newsletter-desc,
+body .m-footer--block-content,
+body .m-footer .rte,
+body .m-footer .rte p,
+body .m-footer .m-link { color: var(--ih-voet-sub); }
+body .m-footer .m-footer--bottom,
+body .m-footer .m-footer--bottom * { color: #ffffff; }
+body .m-section__description,
+body .m-section__description.rte { color: var(--ih-sub); }
+body .m-product-option--node__label .label-unavailable { text-transform: none; }
+
+/* ---------- 2. Tikdoelen van 44 px (alle schermen) ---------- */
+body .m-product-option--button .m-product-option--node__label { min-height: 44px; }
+body .m-article-card__readmore { display: inline-flex; align-items: center; min-height: 44px; }
+body .m-breadcrumb--item { display: inline-flex; align-items: center; min-height: 44px; }
+body a.m-button--plain,
+body a.m-button--link { display: inline-flex; align-items: center; min-height: 44px; }
+body a.m-product-card__name { display: inline-block; padding: 10px 0; margin: -10px 0; }
+body a.m-collection-card__link { display: inline-flex; align-items: center; min-height: 44px; }
+body #more-payment-options-link,
+body .shopify-payment-button__more-options { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+body .m-footer a.m-link,
+body .m-footer .block-text a { display: inline-flex; align-items: center; min-height: 44px; }
+body .m-footer .m-footer--bottom a { display: inline-flex; align-items: center; min-height: 44px; }
+body .m-footer .m-accordion--item-button { min-height: 44px; }
+body .m-sidebar--open,
+body .m-sortby--open { min-height: 44px; min-width: 44px; padding-top: 0; padding-bottom: 0; }
+body .m-cart-icon-bubble,
+body .m-header__search,
+body .m-header__account { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+body .m-slider-controls__button { min-width: 44px; min-height: 44px; }
+body .m-cart-drawer .m-button--link,
+body .m-cart-drawer__link-to-cart { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+body .m-cart-drawer .m-cart-addon--trigger-button { min-width: 44px; min-height: 44px; }
+body .m-cart-drawer .m-quantity__button { min-width: 44px; min-height: 44px; }
+body .m-cart-drawer .m-cart-item__remove,
+body .m-cart-drawer .m-link-underline { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Andere uitvoeringen: knoppen van 44 px hoog (de regels in de snippet zelf staan in een <style> bij het blok). */
+body .inhuys-uitv .inhuys-uitv-knop { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; }
+
+/* Knop 'Voeg toe aan winkelkar': huisstijlknop (merkbruin) in plaats van de omlijnde standaardknop. */
+body .m-product-form--main .m-add-to-cart,
+body .m-sticky-addtocart .m-add-to-cart {
+  background-color: var(--ih-bruin); color: #ffffff; border-color: var(--ih-bruin); min-height: 48px;
+}
+body .m-product-form--main .m-add-to-cart:hover,
+body .m-sticky-addtocart .m-add-to-cart:hover { background-color: var(--ih-bruin-donker); border-color: var(--ih-bruin-donker); color: #ffffff; }
+
+/* Zwevend 'Gratis Adviesgesprek' (Shopify Forms): onder de koopbalk, de winkelwagenlade en de onderbalk, niet erover. */
+shopify-forms-embed { position: relative; z-index: 1; }
+
+body .m-pagination > span { width: 44px; height: 44px; }
+body .m-button--scroll-top { width: 44px; height: 44px; }
+
+/* ---------- 3. Vertrouwensregel ---------- */
+.inhuys-vertrouwen { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; font-size: 14px; line-height: 1.45; color: var(--ih-tekst); }
+.inhuys-vertrouwen__item { display: flex; align-items: flex-start; gap: 10px; }
+.inhuys-vertrouwen .inhuys-icoon { flex: none; color: var(--ih-bruin); margin-top: 1px; }
+.inhuys-vertrouwen a { text-decoration: underline; display: inline-block; padding: 12px 2px; margin: -12px -2px; color: inherit; }
+.inhuys-vertrouwen--compact { margin: 12px 0 14px; gap: 6px; }
+
+/* ---------- 4. Iconenblok ('Zo werken we', 'Waarom InHuys') ---------- */
+.inhuys-icoonblok { padding: var(--ib-top, 50px) 0 var(--ib-bottom, 40px); }
+.inhuys-icoonblok__kop { text-align: center; margin-bottom: 28px; }
+.inhuys-icoonblok__sub { margin: 0 0 6px; font-size: 16px; color: var(--ih-sub); }
+.inhuys-icoonblok__titel { margin: 0; }
+.inhuys-icoonblok__lijst { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px 32px; grid-template-columns: repeat(var(--ib-kolommen, 3), minmax(0, 1fr)); }
+.inhuys-icoonblok__item { display: flex; flex-direction: column; gap: 14px; }
+.inhuys-icoonblok__icoon { color: var(--ih-bruin); display: inline-flex; }
+.inhuys-icoonblok__item-titel { margin: 0 0 6px; }
+.inhuys-icoonblok__omschrijving { font-size: 16px; line-height: 1.55; color: var(--ih-sub); }
+.inhuys-icoonblok__omschrijving p { margin: 0; }
+.inhuys-icoonblok__link { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; color: var(--ih-bruin); }
+@media (max-width: 767px) {
+  .inhuys-icoonblok { padding: 36px 0 28px; }
+  .inhuys-icoonblok__lijst { grid-template-columns: 1fr; gap: 20px; }
+  .inhuys-icoonblok__item { flex-direction: row; align-items: flex-start; gap: 16px; }
+  .inhuys-icoonblok__icoon svg { width: 40px; height: 40px; }
+  .inhuys-icoonblok__kop { margin-bottom: 20px; }
+}
+
+/* ---------- 5. Voet: contactgegevens met icoon (maskers onderaan) ---------- */
+body .m-footer .rte ul { list-style: none; margin: 14px 0 6px; padding: 0; }
+body .m-footer .rte ul li { margin: 0; padding: 0; }
+body .m-footer .rte ul a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; }
+body .m-footer .rte ul a::before { content: ""; flex: none; width: 20px; height: 20px; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }
+body .m-footer .rte ul a:hover { text-decoration: underline; }
+
+/* ---------- 6. Productkaart: acties ---------- */
+@media (max-width: 1023px) {
+  /* de drie ronde knoppen (tas, hart, oog) lagen op de telefoon over de onderkant van de foto: alleen het hart blijft, rechtsboven */
+  body .m-product-card__action--top { top: 6px; right: 6px; left: auto; bottom: auto; flex-direction: column; }
+  body .m-product-card__action--top .m-product-form,
+  body .m-product-card__action--top .m-product-quickview-button { display: none; }
+  body .m-product-card__action--top .m-wishlist-button { width: 44px; height: 44px; }
+}
+
+/* ---------- 7. Telefoon (tot 767 px) ---------- */
+@media (max-width: 767px) {
+  /* galerij: bolletjes als rustige indicator in één regel */
+  body .m-product-media--slider__pagination { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 0; margin: 0; padding: 10px 0 0; pointer-events: none; }
+  body .m-product-media--slider__pagination .swiper-pagination-bullet { width: 7px; height: 7px; margin: 0 3px; flex: none; }
+
+  /* informatieblokken dichter op elkaar; prijs direct onder de titel */
+  body .main-product__block { margin-bottom: 12px; }
+  body .main-product__block-title :is(h1, h2) { font-size: 28px; line-height: 1.2; }
+  body .main-product__block-short_description { font-size: 15px; line-height: 1.45; }
+  body .main-product__block-short_description p { margin: 0; }
+  body .main-product__block:has(.inhuys-uitv) { margin-bottom: 8px; }
+  body .inhuys-uitv { margin-top: 0; }
+  body .inhuys-uitv h3 { font-size: 14px; margin-bottom: 6px; }
+
+  /* aantal en koopknop op één regel; Shop Pay eronder */
+  body .m-product-form--wrapper { flex-wrap: wrap; align-items: stretch; gap: 10px; }
+  body .m-product-form--wrapper .m-product-form--input { flex: 0 0 auto; }
+  body .m-product-form--wrapper .m-product-form--input .m-product-option--label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); }
+  body .m-product-form--wrapper .m-add-to-cart { flex: 1 1 0; min-width: 0; margin: 0; }
+  body .m-product-form--wrapper .m-product-dynamic-checkout { flex: 1 1 100%; margin: 0; }
+  body .m-quantity { min-height: 48px; }
+  body .m-quantity__button { min-width: 44px; min-height: 44px; }
+
+  /* vaste koopbalk: de echte koopknop, 44 px hoog; Shop Pay zit al in het koopblok */
+  body .m-sticky-addtocart .m-add-to-cart.show-dynamic-checkout { display: inline-flex; flex: 1 1 50%; min-width: 0; padding-left: 12px; padding-right: 12px; white-space: nowrap; }
+  body .m-sticky-addtocart .m-product-dynamic-checkout { display: none; }
+  body .m-sticky-addtocart .m-product-form__wrapper { gap: 10px; align-items: center; }
+  body .m-sticky-addtocart .m-product-option--dropdown-select { flex: 1 1 50%; max-width: none; min-width: 0; min-height: 44px; margin-right: 0; font-size: 15px; }
+  body .m-sticky-addtocart .m-add-to-cart { min-height: 44px; height: 44px; }
+  body .m-sticky-addtocart .m-sticky-addtocart--rightblock { padding: 10px 0; }
+
+  /* onderbalk met tekstlabels */
+  body .m-mobile-sticky-bar--item { flex-direction: column; justify-content: center; gap: 2px; padding: 8px 6px; min-height: 60px; }
+  body .m-mobile-sticky-bar--item a { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+  body .m-mobile-sticky-bar--item a::after,
+  body .m-mobile-sticky-bar--item .m-mobile-sticky-bar--search::after { display: block; font-size: 14px; line-height: 1.2; margin-top: 2px; color: var(--ih-tekst); position: relative; }
+  body .m-mobile-sticky-bar--item a[href="/"]::after { content: "Home"; }
+  body .m-mobile-sticky-bar--item a[href="/collections/all"]::after { content: "Collectie"; }
+  body .m-mobile-sticky-bar--item .m-cart-icon-bubble::after { content: "Winkelwagen"; }
+  body .m-mobile-sticky-bar--item .m-mobile-sticky-bar--search { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+  body .m-mobile-sticky-bar--item .m-mobile-sticky-bar--search::after { content: "Zoeken"; }
+  body .m-mobile-sticky-bar--item a::before,
+  body .m-mobile-sticky-bar--item .m-mobile-sticky-bar--search::before { content: ""; }
+}
+
+/* ---------- 8. Desktop ---------- */
+@media (min-width: 768px) {
+  /* de uitklap-uitleg (tooltip) van de knoppen liep tot buiten de pagina */
+  body .m-tooltip__content { max-width: min(220px, calc(100vw - 32px)); }
+  body { overflow-x: clip; }
+}
+
+/* ---------- Gegenereerd door tools/theme_build.py (maskers voor de voet) ---------- */

@@ -69,6 +69,13 @@ fg["sections"].pop("age-verifier-popup", None); fg["order"] = [x for x in fg["or
 log("sections/footer-group.json", "B5: leeftijdscheck (age-verifier-popup, Engelse tekst 'Confirm your age') uit de footer-groep verwijderd.")
 ft["settings"].update({"copyright": f"© InHuys 2026 · {TAGLINE}", "show_social_links": False, "show_payment_icons": True, "show_menu_item_divider": False})
 menus_seen = 0
+VOET_SHOWROOM = ("<p>InHuys bij Kluster<br>Op afspraak, ook 's avonds</p>"
+    '<ul>'
+    '<li><a href="https://www.google.com/maps/search/?api=1&amp;query=Netwerk+124%2C+1446+WR+Purmerend">Netwerk 124, 1446 WR Purmerend</a></li>'
+    '<li><a href="tel:+31612932148">+31 6 12932148</a></li>'
+    '<li><a href="mailto:info@in-huys.nl">info@in-huys.nl</a></li>'
+    '<li><a href="https://wa.me/31612932148">WhatsApp</a></li></ul>'
+    "<p>InHuys is een handelsnaam van Kluster<br>KvK 88545857 · btw NL8680053B01</p>")
 for bid, b in ft["blocks"].items():
     t = b["type"]; s = b["settings"]
     if t == "newsletter":
@@ -78,7 +85,8 @@ for bid, b in ft["blocks"].items():
         if menus_seen == 1: s.update({"menu": "footer-inhuys", "title": "InHuys"})
         else: s.update({"menu": "footer-service", "title": "Service"})
     elif t == "our_store":
-        s.update({"title": "Showroom", "description": "<p>InHuys bij Kluster<br>Netwerk 124, 1446 WR Purmerend<br>Op afspraak, ook 's avonds</p><p>InHuys is een handelsnaam van Kluster<br>KvK 88545857 · btw NL8680053B01</p>", "show_email": True, "show_phone": True, "show_socials_link": False})
+        s.update({"title": "Showroom", "description": VOET_SHOWROOM, "show_email": False, "show_phone": False, "show_socials_link": False})
+log("sections/footer-group.json", "Spoor C: showroomblok in de voet met telefoon, e-mail, WhatsApp en adres als tikbare links (tel:, mailto:, wa.me, kaartlink) met icoon uit inhuys-icoon (CSS-masker in inhuys.css); de losse instellingen show_phone en show_email staan uit, want de links staan nu in de tekst van het blok.")
 log("sections/footer-group.json", "Footer: Nederlandse koppen, nieuwsbrief zonder kortingsbelofte, menu's 'InHuys' en 'Service', showroomadres en bedrijfsgegevens, betaaliconen aan, copyright met tagline.")
 dump("sections/footer-group.json", fg)
 
@@ -129,6 +137,14 @@ ap = copy.deepcopy(old["apps_6qnUth"])
 ap["settings"].update({"heading": "Plan een adviesgesprek", "subheading": "Vul het formulier in; we reageren binnen twee werkdagen."})
 for bid, b in ap["blocks"].items(): b["settings"].update({"text_color": "#222222", "button_background_color": "#695b4d", "button_label_color": "#FFFFFF", "links_color": "#695b4d"})
 new["apps_6qnUth"] = ap
+new["werkwijze"] = {"type": "inhuys-icoonblok", "blocks": {
+    "stap1": {"type": "item", "settings": {"icoon": "advies", "title": "1 · Gesprek", "text": "<p>Online of in de showroom. Je vertelt, wij luisteren en kijken mee naar plattegrond en foto's.</p>"}},
+    "stap2": {"type": "item", "settings": {"icoon": "maatwerk", "title": "2 · Ontwerp in 3D", "text": "<p>Plattegrond, indeling en een 3D-beeld van de ruimte, zodat je ziet hoe het wordt voordat er iets besteld is.</p>"}},
+    "stap3": {"type": "item", "settings": {"icoon": "materiaal", "title": "3 · Materiaal en kleur", "text": "<p>Een moodboard met stalen van bekleding, hout, steen en verf. Alles te zien en te voelen in de showroom.</p>"}},
+    "stap4": {"type": "item", "settings": {"icoon": "levering", "title": "4 · Inrichting en begeleiding", "text": "<p>Bestelling, levering en plaatsing, tot en met de laatste vaas. Maatwerk ontwerpen we zelf.</p>"}}},
+    "block_order": ["stap1", "stap2", "stap3", "stap4"],
+    "settings": {"subheading": "Van eerste gesprek tot laatste vaas", "heading": "Zo werken we", "kolommen": 4, "padding_top": 70, "padding_bottom": 40}}
+log("templates/index.json", "Spoor C: 'Zo werken we' is nu een eigen sectie (inhuys-icoonblok) met de iconen advies, maatwerk, materiaal en levering; de grijze plaatshouders van Minimog 'icon-box' zijn weg. Teksten ongewijzigd.")
 ix["sections"] = new
 ix["order"] = ["1621243260e1af0c20", "werkwijze", "projecten", "collection_list_tjXYY7", "custom_content_KiFzqG", "image_with_text_kLGLNN", "showroom", "blog_posts_pyG6yW", "apps_6qnUth"]
 log("templates/index.json", "Homepage in de goedgekeurde volgorde: één slide met projectbeeld en twee knoppen; werkwijze in vier stappen; projectenblok met plaatshouders; collectie in negen categorietegels gekoppeld aan de nieuwe collecties; 'Ontwerp dat past' vertaald; Sylvana in je-vorm met link naar Over InHuys; showroomblok; inspiratie (blog Trends) ingeschakeld; adviesformulier als afsluiter. Verwijderd: 'New Arrivals'-slides, 'The Coastal Edition', productbundels, merkenlijst.")
@@ -246,6 +262,20 @@ LEVERZIN = "{% if product.metafields.inhuys.levertijd != blank %}De levertijd st
 ct["blocks"]["faq_algemeen"] = {"type": "liquid", "settings": {"header": "Levering, retour en advies", "custom_liquid": '<div class="rte"><p>' + LEVERZIN + RETOUR + " Meer antwoorden vind je op de pagina Veelgestelde vragen.</p></div>"}}
 pj["sections"]["product-details-tabs"]["blocks"]["tab"] = {"type": "liquid", "settings": {"header": "Levering en retour", "custom_liquid": '<div class="rte"><h3>Levering & retour</h3><p>Dit item wordt geleverd via onze merkpartner. ' + LEVERZIN + RETOUR + "</p></div>"}}
 log("templates/product.json", "Spoor A, levertijd: de zin 'De levertijd staat bij het product zodra die bekend is' staat niet meer vast in de tab 'Levering en retour' en de FAQ. Is het metaveld inhuys.levertijd gevuld, dan staat er 'De levertijd staat bij het product.', anders niets. Tab en FAQ-blok zijn daarvoor liquid-blokken geworden.")
+# ---- Spoor C (3 december 2026): koopblok, vertrouwensregel, 'Waarom InHuys' met iconen, beschrijving één keer ----
+main["blocks"]["vertrouwen_inhuys"] = {"type": "custom_liquid", "settings": {"custom_liquid": "{% render 'inhuys-vertrouwen', product: product %}"}}
+for _b in ("trust_badge_NyBMd4", "levertijd_inhuys", "description_d6MgGK"): main["blocks"].pop(_b, None)
+main["block_order"] = ["badge_ChqgGj", "title", "price", "short_description_inhuys", "variant_picker", "uitvoeringen_inhuys", "inventory_status_wbzGXC", "buy_buttons", "vertrouwen_inhuys", "ai_room_preview_dygHXd", "specificaties_inhuys", "advies_inhuys"]
+log("templates/product.json", "Spoor C: volgorde van het koopblok: titel, prijs direct onder de titel, korte omschrijving, kleurkeuze, andere uitvoeringen, voorraad, koopknop, vertrouwensregel, 'Bekijk dit product in jouw kamer' pas daarna (stond tussen kleurkeuze en koopknop), dan specificaties en advies. Zo komt de koopknop op de telefoon hoger.")
+log("templates/product.json", "Spoor C: nieuw blok 'vertrouwen_inhuys' (snippet inhuys-vertrouwen: levering, retour en veilig afrekenen met icoon) direct onder de koopknop; het losse blok 'Veilig afrekenen' (trust_badge) en het losse levertijdblok zijn daarin opgegaan, want de levertijd staat nu in de regel over levering.")
+log("templates/product.json", "Spoor C: het beschrijvingsblok onder de koopknop (description_d6MgGK) is verwijderd; de omschrijving staat nu één keer, in de tab 'Omschrijving' van product-details-tabs.")
+pj["sections"]["icon_box_9UtNky"] = {"type": "inhuys-icoonblok", "blocks": {
+    "advies": {"type": "item", "settings": {"icoon": "advies", "title": "Advies inbegrepen", "text": "<p>Twijfel je over maat, kleur of combinatie? Plan een gratis Flitsadvies, online of in de showroom.</p>", "link": "/pages/interieuradvies", "link_label": "Plan een Flitsadvies"}},
+    "levering": {"type": "item", "settings": {"icoon": "levering", "title": "Levering via onze merkpartners", "text": "<p>Bij een inrichting via InHuys zijn we bij de levering aanwezig.</p>", "link": "/pages/veelgestelde-vragen", "link_label": "Lees de veelgestelde vragen"}},
+    "showroom": {"type": "item", "settings": {"icoon": "showroom", "title": "Showroom in Purmerend", "text": "<p>Kom proefzitten en voel de stalen. Op afspraak, ook 's avonds. Netwerk 124, bij Kluster.</p>", "link": "/pages/showroom", "link_label": "Bekijk de showroom"}}},
+    "block_order": ["advies", "levering", "showroom"],
+    "settings": {"subheading": "", "heading": "Waarom InHuys", "kolommen": 3, "padding_top": 50, "padding_bottom": 40}}
+log("templates/product.json", "Spoor C: 'Waarom InHuys' is nu een eigen sectie (inhuys-icoonblok) met icoon (advies, levering, showroom), titel, tekst en link; de grijze plaatshouders van Minimog 'icon-box' zijn weg. Teksten en links ongewijzigd.")
 dump("templates/product.json", pj)
 
 # ---------------- templates/page.contact.json ----------------
@@ -298,6 +328,10 @@ tl = open(f"{SRC}/layout/theme.liquid", encoding="utf-8").read()
 tl2 = tl.replace('<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=0">', '<meta name="viewport" content="width=device-width, initial-scale=1">')
 tl2 = tl2.replace("{% render 'theme-data' %}", "{% render 'theme-data' %}\n    {% render 'inhuys-schema' %}")
 tl2 = tl2.replace('<meta name="theme-color" content="{{ settings.color_primary }}">', '<meta name="theme-color" content="{{ settings.color_primary }}">\n    {% if template contains \'cart\' or template contains \'search\' %}<meta name="robots" content="noindex">{% endif %}')
+tl2 = tl2.replace("  </head>", "    {{ 'inhuys.css' | asset_url | stylesheet_tag }}\n  </head>")
+tl2 = tl2.replace("  </body>", "    <template id=\"inhuys-vertrouwen-lade\">{% render 'inhuys-vertrouwen', compact: true %}</template>\n    <script src=\"{{ 'inhuys.js' | asset_url }}\" defer=\"defer\"></script>\n  </body>")
+assert tl2.count("inhuys.css") == 1 and tl2.count("inhuys.js") == 1
+log("layout/theme.liquid", "Spoor C: assets/inhuys.css (eigen stijl) als laatste stylesheet in de head; assets/inhuys.js (aria-labels in het Nederlands, vertrouwensregel in de winkelwagenlade) en het sjabloon voor die regel (<template id='inhuys-vertrouwen-lade'>) voor </body>.")
 assert tl2.count('content="noindex"') == 1
 assert tl2 != tl
 log("layout/theme.liquid", "B7: noindex voor winkelwagen en zoeken (meta robots noindex als template 'cart' of 'search' bevat); zoeken en cart blijven bereikbaar, maar komen niet in de index.")
@@ -506,6 +540,9 @@ for _sid, _sec in bj["sections"].items():
         _t = _b.get("settings", {}).get("title")
         if _t in ("Categories", "Recent Post", "Tags"): _b["settings"]["title"] = {"Categories": "Categorieën", "Recent Post": "Recente artikelen", "Tags": "Tags"}[_t]
 log("templates/blog.json", "Spoor A: blogoverzicht: kop 'Blog posts' wordt 'Inspiratie', knop 'View More' wordt 'Meer artikelen' en de zijbalkkoppen 'Categories' en 'Recent Post' worden 'Categorieën' en 'Recente artikelen'.")
+if "blog_posts_eQ4Wtg" in bj["sections"]:
+    bj["sections"]["blog_posts_eQ4Wtg"]["disabled"] = True
+    log("templates/blog.json", "Spoor C: de tweede sectie 'blog_posts_eQ4Wtg' (blog-posts met blog leeg) uitgezet: ze toonde vier demo-artikelkaarten ('MINIMOG', 'De titel van je bericht', 'Je winkel heeft nog geen blogposts'). Het artikeloverzicht staat in de hoofdsectie.")
 dump("templates/blog.json", bj)
 
 # cookiebanner op mobiel compacter
@@ -547,9 +584,11 @@ LOC = {
  "general.accessibility.close": "Sluiten",
  "sections.video.play": "Afspelen",
  "layout.back": "Terug",
+ "cart.general.checkout": "Afrekenen",
 }
 for _k, _v in LOC.items(): _set(_k, _v)
 log("locales/nl.json", "Spoor A: u-vorm vervangen door je-vorm en Engelse of foute vertalingen hersteld: 'Register' (nu 'Account aanmaken'), 'Dashboard' ('Overzicht'), demotekst over 'uitverkoop en nieuwkomers' bij registreren, 'Links' voor 'nog beschikbaar', 'in kar', 'In zoomen', 'Product kwantiteit', '/ea' ('/st'), 'Dichtbij' ('Sluiten'), 'Toneelstuk' ('Afspelen'), 'Rug' ('Terug'), 'uw' en 'u' in meldingen, XR-knop en winkelwagenteksten.")
+log("locales/nl.json", "Spoor C: knop in de winkelwagenlade en op de winkelwagenpagina 'Uitchecken' wordt 'Afrekenen' (cart.general.checkout).")
 dump("locales/nl.json", loc_head + json.dumps(loc_obj, ensure_ascii=False, indent=2) + "\n", as_json=False)
 
 # ---------------- kleurnamen (24 november): machinevertaalde optienamen en -waarden tonen vertaald ----------------
@@ -591,7 +630,10 @@ log("snippets/product-variant-picker.liquid", "Kleurnamen: label (bijv. 'color:'
 _patch("snippets/product-variant-options.liquid", [
     ("{{ value -}}\n          {{ label_unavailable }}", "{% render 'inhuys-kleurnaam', naam: value -%}\n          {{ label_unavailable }}", 1),
     ("{{- value -}}", _R + "value -%}", 7),
-    ('<span class="m:visually-hidden">{{ value | escape }}</span>', "{%- capture kleurnaam_getoond -%}{% render 'inhuys-kleurnaam', naam: value %}{%- endcapture -%}\n          <span class=\"m:visually-hidden\">{{ kleurnaam_getoond | escape }}</span>", 1)])
+    ('<span class="m:visually-hidden">{{ value | escape }}</span>', "{%- capture kleurnaam_getoond -%}{% render 'inhuys-kleurnaam', naam: value %}{%- endcapture -%}\n          <span class=\"m:visually-hidden\">{{ kleurnaam_getoond | escape }}</span>", 1),
+    ('  {%- capture label_unavailable -%}\n    <span class="m:visually-hidden label-unavailable">', '  {%- capture label_unavailable -%}\n    {%- if option_disabled -%}<span class="m:visually-hidden label-unavailable">', 1),
+    ("    </span>\n  {%- endcapture -%}\n\n  {%- capture input_dataset -%}", "    </span>{%- endif -%}\n  {%- endcapture -%}\n\n  {%- capture input_dataset -%}", 1)])
+log("snippets/product-variant-options.liquid", "Spoor C: de verborgen tekst 'Variant uitverkocht of niet beschikbaar' staat alleen nog bij een kleur of optie die echt niet beschikbaar is (stond in elke tegel, ook bij beschikbare kleuren, en las een schermlezer overal 'uitverkocht' voor); in inhuys.css krijgt die tekst geen hoofdletters meer (text-transform: none).")
 log("snippets/product-variant-options.liquid", "Kleurnamen: knoptekst, swatch-label, tooltip, dropdown-optie en verborgen hulptekst tonen de vertaalde waarde; value=, data-value= en id's (variantkeuze) blijven origineel.")
 _patch("snippets/swatch-input.liquid", [("{{- value -}}", _R + "value -%}", 1)])
 log("snippets/swatch-input.liquid", "Kleurnamen: tooltiptekst van de swatch vertaald; input value blijft origineel.")
@@ -607,13 +649,43 @@ _patch("snippets/product-card-option.liquid", [
     ('<span class="m:visually-hidden">{{ value | escape }}</span>', "{%- capture kleurnaam_getoond -%}{% render 'inhuys-kleurnaam', naam: value %}{%- endcapture -%}<span class=\"m:visually-hidden\">{{ kleurnaam_getoond | escape }}</span>", 1)])
 log("snippets/product-card-option.liquid", "Kleurnamen: de kleurswatches in productkaarten (o.a. 'Recent bekeken' op product- en winkelwagenpagina) tonen de vertaalde naam in label en tooltip; data-value (voor de swatch-JS) blijft origineel.")
 
+# ---------------- Spoor C: eigen onderdelen en stijl (bron: thema/onderdelen/<naam>/) ----------------
+_OND = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "thema", "onderdelen")
+def _bron(*p): return open(os.path.join(_OND, *p), encoding="utf-8").read()
+dump("snippets/inhuys-icoon.liquid", _bron("inhuys-icoon", "inhuys-icoon.liquid"), as_json=False)
+log("snippets/inhuys-icoon.liquid", "Nieuw (spoor D, ingebouwd door C): 23 lijniconen in huisstijl, aanroep {% render 'inhuys-icoon', naam: 'levering', maat: 24 %}.")
+dump("snippets/inhuys-vertrouwen.liquid", _bron("inhuys-vertrouwen", "inhuys-vertrouwen.liquid"), as_json=False)
+log("snippets/inhuys-vertrouwen.liquid", "Nieuw (spoor C): vertrouwensregel met drie regels (levering, retour, veilig afrekenen) met icoon; op de productpagina onder de koopknop en in de winkelwagenlade (compact).")
+dump("sections/inhuys-icoonblok.liquid", _bron("inhuys-icoonblok", "inhuys-icoonblok.liquid"), as_json=False)
+log("sections/inhuys-icoonblok.liquid", "Nieuw (spoor C): iconenblok met titel en tekst per onderdeel, voor 'Zo werken we' (homepage) en 'Waarom InHuys' (productpagina).")
+dump("assets/inhuys.js", _bron("inhuys-js", "inhuys.js"), as_json=False)
+log("assets/inhuys.js", "Nieuw (spoor C): Engelse aria-labels van Minimog in het Nederlands; vertrouwensregel in de winkelwagenlade.")
+import urllib.parse
+_css = _bron("inhuys-css", "inhuys.css")
+for _naam, _sel in (("telefoon", 'a[href^="tel:"]'), ("email", 'a[href^="mailto:"]'), ("whatsapp", 'a[href*="wa.me"]'), ("plaats", 'a[href*="google.com/maps"]')):
+    _svg = open(os.path.join(_OND, "inhuys-icoon", "svg", _naam + ".svg"), encoding="utf-8").read().replace("currentColor", "#000").replace(' width="24" height="24"', "").strip()
+    _uri = "url(\"data:image/svg+xml," + urllib.parse.quote(_svg, safe="/:=,;()' ") + "\")"
+    _css += f"body .m-footer .rte ul {_sel}::before {{ --ih-m: {_uri}; -webkit-mask-image: var(--ih-m); mask-image: var(--ih-m); }}\n"
+_kop = "/* inhuys.css (InHuys, spoor C): bron thema/onderdelen/inhuys-css/inhuys.css, gebouwd door tools/theme_build.py (verkleind). */\n"
+_min = re.sub(r"/\*.*?\*/", "", _css, flags=re.S)
+_min = re.sub(r"\s+", " ", _min)
+_min = re.sub(r" ?([{};,>]) ?", r"\1", _min).replace(";}", "}").replace(": ", ":").strip()
+_min = re.sub(r"\}", "}\n", _min)
+dump("assets/inhuys.css", _kop + _min + "\n", as_json=False)
+log("assets/inhuys.css", "Nieuw (spoor C): eigen stijl: tikdoelen van 44 px, kleine tekst naar 14 px, contrast, koopblok en koopbalk op de telefoon, vertrouwensregel, iconenblok, voet, productkaart (alleen hart op de telefoon), onderbalk met tekstlabels, tooltip op desktop.")
+_scroll = open(f"{SRC}/snippets/scroll-top-button.liquid", encoding="utf-8").read()
+assert _scroll.count('aria-label="Scroll to Top"') == 1
+dump("snippets/scroll-top-button.liquid", _scroll.replace('aria-label="Scroll to Top"', 'aria-label="Terug naar boven"'), as_json=False)
+log("snippets/scroll-top-button.liquid", "Spoor C: aria-label 'Scroll to Top' wordt 'Terug naar boven'.")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
             "templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json", "templates/page.interieuradvies.json", "templates/product.json",
             "sections/image-with-text-2.liquid", "sections/header.liquid", "templates/collection.json", "templates/collection.merk-collectie.json", "locales/nl.json",
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
-            "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid"]:
+            "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
+            "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],
@@ -623,7 +695,8 @@ batches = [["config/settings_data.json", "sections/header-group.json", "sections
            ["templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid"],
            ["snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid"],
            ["snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid"],
-           ["snippets/product-card-option.liquid"]]
+           ["snippets/product-card-option.liquid"],
+           ["snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid"]]
 for i, b in enumerate(batches, 1):
     v = {"files": [{"filename": f, "body": {"type": "TEXT", "value": files[f]}} for f in b]}
     json.dump(v, open(f"{OUT}/../theme-vars-{i}.json", "w", encoding="utf-8"), ensure_ascii=False)

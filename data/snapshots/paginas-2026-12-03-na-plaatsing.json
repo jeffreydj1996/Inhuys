@@ -1,0 +1,75 @@
+{
+ "_opmerking": "Inline teruggelezen; body niet overgetypt, alleen vergeleken door de hoofdsessie met het variabelenbestand (gelijk op regeleinden in lijsten). Metadata hieronder uit het toolresultaat.",
+ "stukken": {
+  "gid://shopify/Page/185596477779": {
+   "updatedAt": "2026-12-03T12:07:40Z",
+   "isPublished": false,
+   "templateSuffix": null,
+   "handle": "veelgestelde-vragen",
+   "title": "Veelgestelde vragen"
+  },
+  "gid://shopify/Article/617286107475": {
+   "updatedAt": "2026-12-03T12:10:16Z",
+   "isPublished": false,
+   "templateSuffix": null,
+   "handle": "boucle-onderhouden-zo-blijft-je-bank-mooi",
+   "title": "Bouclé onderhouden: zo blijft je bank of stoel jaren mooi"
+  },
+  "gid://shopify/Article/617286140243": {
+   "updatedAt": "2026-12-03T12:10:22Z",
+   "isPublished": false,
+   "templateSuffix": null,
+   "handle": "eetkamerstoelen-bij-een-ronde-tafel",
+   "title": "Eetkamerstoelen bij een ronde tafel: hoeveel passen er en welke werken"
+  },
+  "gid://shopify/Article/617286173011": {
+   "updatedAt": "2026-12-03T12:11:08Z",
+   "isPublished": false,
+   "templateSuffix": null,
+   "handle": "interieur-inrichten-na-een-verbouwing",
+   "title": "Je interieur inrichten na een verbouwing: wanneer je begint en wat je eerst kiest"
+  },
+  "gid://shopify/Article/617286205779": {
+   "updatedAt": "2026-12-03T12:11:14Z",
+   "isPublished": false,
+   "templateSuffix": null,
+   "handle": "travertijn-in-huis-onderhoud-en-combineren",
+   "title": "Travertijn in huis: hoe je het onderhoudt en waar het mooi staat"
+  },
+  "gid://shopify/Page/160458670419": {
+   "updatedAt": "2026-12-03T12:12:53Z",
+   "isPublished": true,
+   "templateSuffix": "contact",
+   "handle": "contact",
+   "title": "Contact"
+  },
+  "gid://shopify/Page/160583745875": {
+   "updatedAt": "2026-12-03T12:13:03Z",
+   "isPublished": true,
+   "templateSuffix": "interieuradvies",
+   "handle": "interieuradvies",
+   "title": "Interieuradvies"
+  },
+  "gid://shopify/Page/160576635219": {
+   "updatedAt": "2026-12-03T12:13:07Z",
+   "isPublished": true,
+   "templateSuffix": "inspiratie",
+   "handle": "inspiratie",
+   "title": "Inspiratie"
+  },
+  "gid://shopify/Page/160578011475": {
+   "updatedAt": "2026-12-03T12:13:11Z",
+   "isPublished": true,
+   "templateSuffix": "collecties",
+   "handle": "collecties",
+   "title": "Collecties"
+  },
+  "gid://shopify/Page/185596346707": {
+   "updatedAt": "2026-12-03T11:47:16Z",
+   "isPublished": false,
+   "templateSuffix": null,
+   "handle": "werkwijze",
+   "title": "Werkwijze"
+  }
+ }
+}

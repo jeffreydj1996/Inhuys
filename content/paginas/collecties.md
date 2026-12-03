@@ -1,6 +1,6 @@
-# Collecties (bestaande pagina · nieuwe tekst voor na akkoord)
+# Collecties
 
-Handle: `/pages/collecties` · bestaande live pagina (body nu "lijst met collecties"), NIET gewijzigd in Shopify; wacht op akkoord van de eigenaar. Tekst van 3 december 2026, herschreven naar het actieve assortiment (`data/orderchamp/media-2026-12-01.json`, 176 actieve producten): geen echte travertijn, geen marmeren kaarsenhouders, geen boekensteun en bouclé alleen als middendeel van de New York bank. Maatwerk staat bewust niet in de lijst (0 producten). Definitieve collectie-handles volgen van spoor A.
+Handle: `/pages/collecties` · bestaande live pagina; onze tekst staat erop sinds 3 december 2026 (akkoord eigenaar). Tekst van 3 december 2026, herschreven naar het actieve assortiment (`data/orderchamp/media-2026-12-01.json`, 176 actieve producten): geen echte travertijn, geen marmeren kaarsenhouders, geen boekensteun en bouclé alleen als middendeel van de New York bank. Maatwerk staat bewust niet in de lijst (0 producten). Definitieve collectie-handles volgen van spoor A.
 
 Meta-titel (58): Collecties · banken, stoelen, tafels en decoratie · InHuys  
 Meta-description (137): Banken, eetkamerstoelen, fauteuils, barkrukken, tafels, vazen, windlichten en decoratie, gekozen op maat, materiaal en rust in de ruimte.
