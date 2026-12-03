@@ -693,6 +693,7 @@ def _patch_out(rel, pairs):
         s = s.replace(old_, new_)
     dump(rel, s, as_json=False)
 
+colls11 = colls + [("verlichting", "Verlichting"), ("kunstplanten", "Kunstplanten")]
 # --- nieuwe onderdelen uit thema/onderdelen
 dump("snippets/inhuys-categorie.liquid", _bron("inhuys-categorie", "inhuys-categorie.liquid"), as_json=False)
 log("snippets/inhuys-categorie.liquid", "Nieuw (ronde 2): handle van de hoofdcollectie bij het producttype (tabel A-structuur punt 9, twaalf typen); gebruikt door het kruimelpad en de BreadcrumbList.")
@@ -855,7 +856,6 @@ dump("templates/page.collecties.json", _pcol)
 log("templates/page.collecties.json", "Ronde 2 (F): /pages/collecties krijgt een h1 ('Collecties', uit de paginatitel) met kruimelpad boven de tegels (inhuys-pagina met alleen de kop), de tegels met elf collecties (Verlichting en Kunstplanten erbij) en daaronder de paginatekst van E (inhuys-pagina met alleen de tekst); de sectiekop 'Collectie' blijft een h2.")
 
 # --- homepage, hub: elf collecties
-colls11 = colls + [("verlichting", "Verlichting"), ("kunstplanten", "Kunstplanten")]
 _lc = json.loads(_out("templates/list-collections.json").split("*/", 1)[-1]) if _out("templates/list-collections.json").lstrip().startswith("/*") else json.loads(_out("templates/list-collections.json"))
 _lc["sections"]["main"]["blocks"] = {f"col_{h.replace('-', '_')}": {"type": "collection_item", "settings": {"collection": h}} for h, t in colls11}
 _lc["sections"]["main"]["block_order"] = list(_lc["sections"]["main"]["blocks"].keys())
