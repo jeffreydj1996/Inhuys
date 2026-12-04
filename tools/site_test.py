@@ -190,7 +190,15 @@ JS2 = r"""() => {
    if (!groepen.has(t)) groepen.set(t, []); groepen.get(t).push(e);
  }
  const dubbel = [];
- for (const [t, els] of groepen) { if (els.length < 2) continue; const top = els.filter(e => !els.some(o => o !== e && o.contains(e))); if (top.length > 1) dubbel.push({t, els: top}); }
+ // aanscherping 4 december (run 5): een blok telt alleen mee als er tekst van binnen het zichtbare deel valt; in een lus-schuiver valt van de kopie links en rechts alleen lege opvulling in het knipvak
+ const tekstZicht = e => { const q = e.getBoundingClientRect(), s = stijl(e);
+   const d = s.position === 'fixed' ? {r: {l: q.left, t: q.top, r: q.right, b: q.bottom}} : door(e.parentElement, q, de, s.position === 'absolute'); if (!d) return false;
+   const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let n;
+   while ((n = w.nextNode())) { if (!n.nodeValue.trim() || !n.parentElement || n.parentElement.closest('script,style,noscript,template')) continue;
+     const rg = document.createRange(); rg.selectNodeContents(n);
+     for (const r of rg.getClientRects()) if (Math.min(r.right, d.r.r) - Math.max(r.left, d.r.l) >= 1 && Math.min(r.bottom, d.r.b) - Math.max(r.top, d.r.t) >= 1) return true; }
+   return false; };
+ for (const [t, els] of groepen) { if (els.length < 2) continue; const top = els.filter(e => !els.some(o => o !== e && o.contains(e))).filter(tekstZicht); if (top.length > 1) dubbel.push({t, els: top}); }
  dubbel.sort((a, b) => b.t.length - a.t.length);
  const grootste = [];
  for (const d of dubbel) { if (d.els.every(e => grootste.some(g => g.els.some(o => o !== e && o.contains(e))))) continue; grootste.push(d); }
