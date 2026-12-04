@@ -41,7 +41,7 @@ Met een [middendeel](/products/bank-amsterdam-middendeel) en de [rechtsarmbank](
 | afwerking | Latte |
 | set_inhoud | 1 los element met armleuning links |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; de stof niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-amsterdam |

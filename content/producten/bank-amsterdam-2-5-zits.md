@@ -41,7 +41,7 @@ Zet de losse [ottoman uit dezelfde serie](/products/bank-amsterdam-ottoman) ervo
 | afwerking | Latte |
 | set_inhoud | 1 bank, 2,5-zits |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; de stof niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-amsterdam |

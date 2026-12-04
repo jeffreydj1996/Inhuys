@@ -38,7 +38,7 @@ Naast de [wanddecoratie keramiek ster](/products/wanddecoratie-keramiek-ster) st
 | afwerking | Wit |
 | set_inhoud | 1 wanddecoratie (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

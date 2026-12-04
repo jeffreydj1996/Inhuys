@@ -39,7 +39,7 @@ Op een lichte eiken vloer zet het walnoot zich donkerder af, terwijl het witte b
 | afwerking | Wit met walnootfineer |
 | set_inhoud | 1 bureau (in drie pakketten, zelf te monteren) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

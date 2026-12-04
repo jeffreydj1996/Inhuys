@@ -33,13 +33,13 @@ Op een lichte eiken vloer naast een dressoir van donker hout vormt het beige een
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | S: 44 × 35 × 35 cm (h × b × d); L: 44 × 35 × 35 cm (h × b × d, Orderchamp; fabrikant wijkt af, zie Opmerking) |
+| afmetingen | S: 44 × 35 × 35 cm (h × b × d); L: 44 × 35 × 35 cm (h × b × d) |
 | gewicht | S: 6 kg; L: 6,3 kg |
 | materiaal_frame | Keramiek, textuurrijk oppervlak |
 | afwerking | Beige |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

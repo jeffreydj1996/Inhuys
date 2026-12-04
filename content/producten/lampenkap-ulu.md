@@ -38,7 +38,7 @@ Boven een eettafel van eiken of een ander licht hout herhaalt het stro de warme 
 | afwerking | [AANVULLEN] |
 | set_inhoud | 1 lampenkap |
 | onderhoud | [AANVULLEN] |
-| herkomst | Indonesië (met de hand gemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

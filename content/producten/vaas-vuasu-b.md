@@ -38,7 +38,7 @@ Op een eiken dressoir sluit het beige aan bij de warme houttint, terwijl een zwa
 | afwerking | Beige; oppervlak in golvende lagen |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole · gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

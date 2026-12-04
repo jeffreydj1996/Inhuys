@@ -41,7 +41,7 @@ Aan een eiken tafel op een lichte vloer geeft het hout deze stoel een warme onde
 | afwerking | Blauw van Coco |
 | set_inhoud | [AANVULLEN] |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | eetkamerstoel-panda-set-van-2 |

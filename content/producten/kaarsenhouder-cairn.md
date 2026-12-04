@@ -38,7 +38,7 @@ Op een eiken eettafel sluit de bronskleurige tint aan bij de warme kleur van het
 | afwerking | Brons |
 | set_inhoud | 1 kaarsenhouder (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole · met de hand gemaakt in India |
+| herkomst | India, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

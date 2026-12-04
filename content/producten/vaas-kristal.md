@@ -40,7 +40,7 @@ Op een eiken dressoir brengt het witte glas licht tegen het warme hout, en een p
 | afwerking | Wit |
 | set_inhoud | 1 vaas per bestelde maat |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · handgemaakt in India |
+| herkomst | India, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

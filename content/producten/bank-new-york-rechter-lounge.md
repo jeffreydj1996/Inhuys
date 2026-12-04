@@ -6,10 +6,10 @@ Tags: bank, modulaire bank, loungebank, beige, kokos, pole-to-pole
 Categorie: gid://shopify/TaxonomyCategory/fr-22  
 Collecties: gid://shopify/Collection/704710508883
 
-Meta-titel (51): Loungebank rechts New York, beige of kokos · InHuys  
-Meta-description (148): Het rechter loungedeel van de modulaire New York bank, in beige of kokos. Met 142 cm zitdiepte strek je je benen uit aan de rechterkant van de bank.
+Meta-titel (50): Loungebank rechts New York, beige of coco · InHuys  
+Meta-description (147): Het rechter loungedeel van de modulaire New York bank, in beige of coco. Met 142 cm zitdiepte strek je je benen uit aan de rechterkant van de bank.
 
-**Zin onder de titel:** Het rechter loungedeel van de modulaire New York bank, in beige of kokos, voor een plek om languit te zitten.
+**Zin onder de titel:** Het rechter loungedeel van de modulaire New York bank, in beige of coco, voor een plek om languit te zitten.
 
 ## Varianten en prijzen
 
@@ -24,10 +24,10 @@ Meta-description (148): Het rechter loungedeel van de modulaire New York bank, i
 Met het rechter loungedeel geef je de modulaire New York bank aan de rechterkant een plek om languit te zitten, met een boek of tijdens een film. Op 142 cm zitdiepte strek je je benen uit, terwijl de rest van de bank gewone zitplekken houdt. Het deel steekt 172 cm de kamer in, dus plan aan die kant een vrije looproute langs de lounge. Met zijn 67 cm hoogte blijft de bank laag in het beeld, ook als je hem met de rug naar de eethoek zet.
 
 ### Materiaal en maakwijze
-Je zit op een schuimvulling van 38 kg/m³, gedragen door een frame van beukenhout en multiplex. Kies je beige, dan zit je op een stof van 96% polyester en 4% acryl, terwijl je bij kokos op 93% polyester en 7% viscose zit. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten doorweken.
+Je zit op een schuimvulling van 38 kg/m³, gedragen door een frame van beukenhout en multiplex. Kies je beige, dan zit je op een stof van 96% polyester en 4% acryl, terwijl je bij coco op 93% polyester en 7% viscose zit. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten doorweken.
 
 ### Combineren
-Zet het loungedeel naast het [linkerarmdeel](/products/bank-new-york-linkerarm) voor een compacte bank, of plaats er een of meer [middendelen](/products/bank-new-york-middendeel) tussen voor een lange opstelling. In beige rust de lounge op een lichte eiken vloer met linnen kussens; kokos zet je tegen een kalkwit gestucte wand met een lage houten bijzettafel naast het voeteneind. Alle opstellingen en het volledige advies vind je bij [Bank New York](/products/bank-new-york).
+Zet het loungedeel naast het [linkerarmdeel](/products/bank-new-york-linkerarm) voor een compacte bank, of plaats er een of meer [middendelen](/products/bank-new-york-middendeel) tussen voor een lange opstelling. In beige rust de lounge op een lichte eiken vloer met linnen kussens; coco zet je tegen een kalkwit gestucte wand met een lage houten bijzettafel naast het voeteneind. Alle opstellingen en het volledige advies vind je bij [Bank New York](/products/bank-new-york).
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -38,11 +38,11 @@ Zet het loungedeel naast het [linkerarmdeel](/products/bank-new-york-linkerarm) 
 | zitdiepte | 142 cm |
 | gewicht | 38 kg |
 | materiaal_frame | Beukenhout en multiplex |
-| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; coco: stof, 93% polyester en 7% viscose; schuimvulling (38 kg/m³) |
-| afwerking | Beige, coco |
+| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; Coco: stof, 93% polyester en 7% viscose; schuimvulling (38 kg/m³) |
+| afwerking | Beige, Coco |
 | set_inhoud | 1 element (rechter loungedeel) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-new-york |
@@ -59,8 +59,8 @@ Reken voor het rechter loungedeel 102 cm wandlengte in je plattegrond, en houd 1
 **Op welke delen sluit het loungedeel aan?**  
 De delen van de modulaire New York bank sluiten op elkaar aan; naast de lounge zet je het linkerarmdeel of een middendeel.
 
-**Waarin verschilt beige van kokos?**  
-In kleur en in stof: beige is 96% polyester en 4% acryl, kokos 93% polyester en 7% viscose. Maten, frame en vulling zijn gelijk.
+**Waarin verschilt beige van coco?**  
+In kleur en in stof: beige is 96% polyester en 4% acryl, coco 93% polyester en 7% viscose. Maten, frame en vulling zijn gelijk.
 
 ## Beelden
 
@@ -70,10 +70,9 @@ De 4 beelden komen van het Orderchamp-concept `new-york-rechter-loungebank`; hun
 
 Orderchamp geeft het gewicht als "38000.00g"; dat is 38 kg, gelijk aan de fabrikant.
 Zithoogte, zitdiepte, zitbreedte (46 cm), armleuninghoogte (65 cm), frame, vulling, stof, onderhoud en herkomst komen alleen van poletopole.nl (SKU 871917285893 en 871917285897, geopend op 30 november 2026); Orderchamp zwijgt hierover.
-Pole To Pole noemt de kleur Kokos "Coco"; de tekst volgt Orderchamp.
 Volgens Pole To Pole is het deel niet brandvertragend; de Orderchamp-importtekst noemt geen levertijd als getal.
 Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp.
-Orderchamp noemt de kleur Kokos; de tekst gebruikt coco.
+Orderchamp noemt de kleur Kokos; de knop toont Coco (`data/orderchamp/kleurnamen.json`), en tekst en specificaties volgen sinds 4 december 2026 de knop.
 
 ## Aan te vullen door de eigenaar
 

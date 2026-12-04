@@ -35,7 +35,7 @@ Op een eiken salontafel krijgt de textuur van de keramiek een warme tegenhanger 
 | afmetingen | 14 × 28 × 27 cm (h × b × d) |
 | gewicht | 1,1 kg |
 | materiaal_frame | Keramiek |
-| afwerking | Getextureerde keramische afwerking; kleur volgens de fabrikant beige, naturel |
+| afwerking | Getextureerde keramische afwerking; kleur beige, naturel |
 | set_inhoud | 1 schaal (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
 | herkomst | China |
@@ -49,7 +49,7 @@ Ik geef de Sharu het liefst een eigen plek met wat lege ruimte eromheen, want ee
 ## Veelgestelde vragen
 
 **Kan ik fruit in de Sharu leggen?**  
-Ja, je kunt hem vullen met fruit of decoratieve objecten, of hem leeg neerzetten als accent. Over de vaatwasser geeft de leverancier geen informatie, dus neem hem af met een vochtige doek.
+Ja, je kunt hem vullen met fruit of decoratieve objecten, of hem leeg neerzetten als accent. Neem hem af met een vochtige doek.
 
 **Hoeveel ruimte neemt de schaal in op mijn salontafel?**  
 Met een breedte van 28 cm vult hij het midden van een salontafel of dressoir zonder het hele blad in te nemen. Naast de schaal houd je zo plek voor een boek of een kaars.

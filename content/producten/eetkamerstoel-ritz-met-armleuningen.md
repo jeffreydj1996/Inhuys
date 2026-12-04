@@ -43,7 +43,7 @@ Zet twee exemplaren in Ivoor aan de koppen van de Ellipse eettafel met keramisch
 | afwerking | Oatly, Ivoor, Espresso |
 | set_inhoud | [AANVULLEN] |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | eetkamerstoel-ritz |

@@ -38,7 +38,7 @@ Op een eiken dressoir of een houten wandplank zet het wit van de Tame een helder
 | afwerking | Wit |
 | set_inhoud | 1 kaarsenhouder (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole · met de hand gemaakt in Indonesië |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

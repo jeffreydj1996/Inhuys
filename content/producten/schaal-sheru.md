@@ -49,7 +49,7 @@ Ik zet de Sheru het liefst alleen op een blad, met een lege strook eromheen, wan
 ## Veelgestelde vragen
 
 **Kan ik fruit in de Sheru leggen?**  
-Ja, je kunt hem vullen met fruit of met decoratieve objecten, of hem leeg neerzetten als accent. Over de vaatwasser geeft de leverancier geen informatie, dus neem hem af met een vochtige doek.
+Ja, je kunt hem vullen met fruit of met decoratieve objecten, of hem leeg neerzetten als accent. Neem hem af met een vochtige doek.
 
 **Hoeveel ruimte neemt de schaal in?**  
 Met een breedte van 31 cm past hij op een salontafel of dressoir zonder het blad te vullen. De diepte van 26,5 cm laat aan de voorkant nog plek voor een kaars of een boek. Met zijn 10,5 cm hoogte blijft hij laag in het beeld.

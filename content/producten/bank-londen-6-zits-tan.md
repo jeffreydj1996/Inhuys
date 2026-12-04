@@ -36,13 +36,13 @@ Bij een bank van deze lengte houdt een Cairo loungestoel in beige aan de korte k
 | afmetingen | 67 × 392 × 106 cm (h × b × d); zitbreedte 327 cm; armleuninghoogte 56 cm |
 | zithoogte | 42 cm |
 | zitdiepte | 84 cm |
-| gewicht | 130 kg (opgave fabrikant) |
+| gewicht | 130 kg |
 | materiaal_frame | MDF |
 | materiaal_bekleding | Stof |
 | afwerking | Tan of umber |
 | set_inhoud | 1 bank, 6-zits |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-londen |

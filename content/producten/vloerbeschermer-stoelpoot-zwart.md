@@ -33,12 +33,12 @@ Onder eetkamerstoelen met zwarte metalen poten verdwijnt de kap bijna in het ond
 | Veld | Waarde |
 |---|---|
 | afmetingen | 2,8 × 2,8 × 3,5 cm (b × d × h); voor ronde stoelpoten met een diameter van 14-21 mm, recht of schuin tot 15 graden |
-| gewicht | 0,063 kg per stuk (fabrikant) |
+| gewicht | 0,063 kg per stuk |
 | materiaal_frame | Rubber met vilten basis |
 | afwerking | Zwart |
-| set_inhoud | 1 vloerbeschermer (doosinhoud volgens de fabrikant) |
+| set_inhoud | 1 vloerbeschermer |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; niet laten weken |
-| herkomst | China (fabrikant) |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

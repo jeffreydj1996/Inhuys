@@ -38,7 +38,7 @@ Op een dressoir of sidetable van eiken komt het wit van de Lobi helder uit tegen
 | afwerking | Wit |
 | set_inhoud | 1 pot |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · handgemaakt in Indonesië |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

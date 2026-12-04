@@ -44,7 +44,7 @@ Op een eiken vloer met een vloerkleed van wol of jute krijgt de stoel de natuurl
 | afwerking | Oatly, Okura, tan of umber |
 | set_inhoud | 1 loungestoel (zelf te monteren) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | China (Pole To Pole) |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -35,7 +35,7 @@ Op een lichte eiken vloer pakt het walnoot de warmte van het hout op, terwijl he
 | afmetingen | 65 × 140 × 140 cm (h × b × d), vierkant |
 | gewicht | 49,2 kg |
 | materiaal_frame | Microcement, MDF en walnootfineer |
-| afwerking | Microcement / walnootfineer (kleur volgens fabrikant: Natural) |
+| afwerking | Microcement / walnootfineer; kleur naturel |
 | set_inhoud | 1 eettafel (in twee dozen, zelf te monteren) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
 | herkomst | Pole To Pole |
@@ -67,6 +67,7 @@ De 3 beelden (1200 px) komen van het door Orderchamp geïmporteerde concept en b
 ## Opmerking
 
 Orderchamp is de basis: titel, prijs (€ 1359,95), SKU 871974353320, voorraad (20) en maten 65 × 140 × 140 cm komen uit het concept `japandi-low-dining-table-micro-cement-walnut-veneer`; de fabrikant geeft dezelfde maten. Orderchamp noemt als gewicht "49g", een onbruikbare waarde; de tekst volgt de fabrikant met 49,2 kg (poletopole.nl, geopend op 30 november 2026). Orderchamp noemt als materiaal alleen "Hout"; de fabrikant noemt microcement, MDF en fineer zonder toewijzing per onderdeel, daarom zegt de tekst niet welk deel van welk materiaal is. Verpakking volgens de fabrikant: doos 1 151 × 151 × 10,5 cm (38,7 kg), doos 2 78 × 25,5 × 66 cm (16,3 kg); land van herkomst China; EAN 8719743533202. De Orderchamp-importtekst noemt de Japandi Lounge Chairs als combinatie; die staan niet in dit plan en worden daarom niet bij naam genoemd.
+De kleur naturel in de specificaties is de fabrikantkleur Natural (poletopole.nl, SKU 871974353320); Orderchamp noemt geen kleur.
 
 ## Aan te vullen door de eigenaar
 

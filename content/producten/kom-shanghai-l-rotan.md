@@ -38,7 +38,7 @@ Op een licht eiken blad zakt het naturel van het rotan rustig weg in dezelfde wa
 | afwerking | Naturel, getextureerd |
 | set_inhoud | 1 schaal |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · gemaakt in Indonesië |
+| herkomst | Indonesië |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

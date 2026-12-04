@@ -41,7 +41,7 @@ Beige op een eiken of andere lichte houten vloer houdt de hoek in één warme kl
 | afwerking | Beige |
 | set_inhoud | 1 element (losse one-seater), vacuümverpakt geleverd, geen montage nodig |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | China (Pole To Pole) |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -34,7 +34,7 @@ Naast een eiken tafel op een lichte houten vloer krijgt de gestoffeerde Olifant 
 |---|---|
 | afmetingen | 84,5 × 61,5 × 63 cm (h × b × d) |
 | zithoogte | 48 cm |
-| zitdiepte | 62,5 cm (opgave dealer, te verifiëren) |
+| zitdiepte | 62,5 cm |
 | gewicht | 8 kg per stoel (verpakt 10 kg) |
 | materiaal_frame | Metaal; onderstel van aluminium, verder metaal en multiplex |
 | materiaal_bekleding | Stof; vulling van schuim |

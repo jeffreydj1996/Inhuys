@@ -32,13 +32,13 @@ Zeegras komt het best tot zijn recht naast hout, linnen en rustige, neutrale tin
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 50 × 120 × 49 cm (h × b × d); diepte volgens de fabrikant |
+| afmetingen | 50 × 120 × 49 cm (h × b × d) |
 | zithoogte | [AANVULLEN] |
 | zitdiepte | [AANVULLEN] |
-| gewicht | 11,48 kg (opgave fabrikant) |
+| gewicht | 11,48 kg |
 | materiaal_frame | Hout |
 | materiaal_bekleding | Zeegras, wicker en linnen; zitvlak van handgevlochten zeegras |
-| afwerking | Natural (opgave fabrikant) |
+| afwerking | Naturel |
 | set_inhoud | 1 bank, geen montage nodig |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
 | herkomst | Indonesië |

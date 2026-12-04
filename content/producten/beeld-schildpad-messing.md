@@ -38,7 +38,7 @@ Op een dressoir van eiken haalt het goud van het messing de warme toon uit het h
 | afwerking | Goud; met de hand afgewerkt, natuurlijke textuur, elk stuk uniek |
 | set_inhoud | 1 beeld |
 | onderhoud | [AANVULLEN] |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

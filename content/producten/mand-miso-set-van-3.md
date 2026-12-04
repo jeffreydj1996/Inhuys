@@ -32,7 +32,7 @@ Op een eiken vloer of een karpet van jute zet het zwart van de Miso een helder c
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 50 × 40 × 40 cm (h × b × l); maat volgens Orderchamp, niet bekend of dit de grootste mand of de set als geheel is |
+| afmetingen | 50 × 40 × 40 cm (h × b × l); niet bekend of dit de grootste mand of de set als geheel is |
 | gewicht | [AANVULLEN] |
 | materiaal_frame | [AANVULLEN] |
 | afwerking | Zwart |

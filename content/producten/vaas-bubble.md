@@ -37,7 +37,7 @@ Op een dressoir van eiken staat de Bubble goed naast een marmeren waxinelichthou
 | afwerking | Brons |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · gemaakt in India |
+| herkomst | India |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

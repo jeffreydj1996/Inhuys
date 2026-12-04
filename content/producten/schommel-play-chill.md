@@ -28,7 +28,7 @@ Een schommel van stof brengt beweging in de kinderkamer zonder dat er een speelt
 De schommel is gemaakt van een zacht wafelbreisel van 100% katoen met een OEKO-TEX 100-certificaat, en die stof voelt eerder aan als een plaid dan als speelgoed. Een schuimeinlage van 80 bij 35 cm geeft het liggedeel een vlakke bodem, zodat je kind er rustig in kan zitten of liggen. Alles behalve het schuim kan in de was, dus een vlek van limonade of klei is snel verholpen. Jupiduu raadt de schommel aan vanaf 3 jaar, en een volwassene houdt toezicht zolang er geschommeld wordt. Je kind kan de schommel gebruiken tot een gewicht van 50 kg, en Jupiduu bedoelt hem voor huishoudelijk gebruik. Op de schommel zit vijf jaar garantie.
 
 ### Combineren
-De vijf kleuren olijf, beige, roos, lichtblauw en kameel sluiten aan bij de Ballenbak en de Jumpspot voor binnen van Jupiduu, die ook in beige, kameel, olijf en roos te krijgen zijn. Kies je de schommel in kameel boven een eikenhouten vloer met een wollen kleed, dan vormt hij een warme, rustige hoek die past bij een houten bed. In een kamer met witte muren en een lichte grenen kast geeft olijf of lichtblauw net genoeg kleur, zonder dat de schommel de aandacht van de rest van de kamer wegtrekt.
+De vijf kleuren olijf, beige, roze, lichtblauw en kameel sluiten aan bij de Ballenbak en de Jumpspot voor binnen van Jupiduu, die ook in beige, kameel, olijf en roze te krijgen zijn. Kies je de schommel in kameel boven een eikenhouten vloer met een wollen kleed, dan vormt hij een warme, rustige hoek die past bij een houten bed. In een kamer met witte muren en een lichte grenen kast geeft olijf of lichtblauw net genoeg kleur, zonder dat de schommel de aandacht van de rest van de kamer wegtrekt.
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -37,7 +37,7 @@ De vijf kleuren olijf, beige, roos, lichtblauw en kameel sluiten aan bij de Ball
 | afmetingen | Lengte 2 m; schuimeinlage van het liggedeel 80 × 35 cm (l × b) |
 | gewicht | [AANVULLEN] |
 | materiaal_frame | Wafelbreisel van 100% katoen (OEKO-TEX 100) met een schuimeinlage in het liggedeel |
-| afwerking | Olijf, beige, roos, lichtblauw, kameel |
+| afwerking | Olijf, beige, roze, lichtblauw, kameel |
 | set_inhoud | Schommel met afneembaar liggedeel en schuimeinlage, verlengriem van 40 cm (instelbaar per 10 cm), speciale plug voor beton of massief hout |
 | onderhoud | Alles wasbaar behalve de schuimeinlage |
 | herkomst | Jupiduu - Designed for Kids · productieland [AANVULLEN] |
@@ -73,6 +73,7 @@ De 9 beelden (1100 px breed) horen bij het Orderchamp-product `speel-chill-schau
 - Binnen, leeftijd, maximale belasting, materiaal, OEKO-TEX, montage, set-inhoud, wasbaarheid en garantie komen van de fabrikant (jupiduu.com/products/play-chill-swing en /en/products/play-chill-swing, geopend op 19 november 2026); de export zwijgt hierover. De fabrikant noemt het product uitsluitend voor huishoudelijk gebruik en vraagt toezicht van een volwassene.
 - Gewicht: de fabrikant geeft 0,0 kg, dus geen waarde. Hoogte en breedte van het geheel en het soort schuim staan in geen enkele bron.
 - Dit product komt van Orderchamp; varianten, prijzen, voorraad en beelden blijven van Orderchamp.
+Orderchamp noemt de kleur roos; de knop toont Roze (`data/orderchamp/kleurnamen.json`), en tekst en specificaties volgen sinds 4 december 2026 de knop.
 
 ## Aan te vullen door de eigenaar
 

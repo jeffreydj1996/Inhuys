@@ -36,10 +36,10 @@ Naturel bamboe naast een eiken vloer en linnen gordijnen houdt de kamer in één
 | afmetingen | 115 × 30 × 2 cm (h × b × d) |
 | gewicht | 80 g per stuk |
 | materiaal_frame | Bamboe |
-| afwerking | Naturel (Natural) of zwart (Black) |
+| afwerking | Naturel of zwart |
 | set_inhoud | 1 veer per variant (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; het materiaal niet laten weken |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 
@@ -71,6 +71,7 @@ De 2 beelden (1200 px breed, alt nu leeg) horen bij het Orderchamp-concept `mini
 ## Opmerking
 
 Varianten, SKU's, prijs, voorraad, materiaal (bamboe), maten, gewicht, herkomst en het unieke handwerk komen uit het Orderchamp-concept `mini-hay-plume` (uitgelezen 30 november 2026); onderhoud, de handwerkafwijkingen in kleur en maat en "geen montage" komen van de productpagina's van Pole To Pole (SKU 871974353873 "J24 Mini Hay Plume Natural" en 871974353874 "J25 Mini Hay Plume Black", geopend op 30 november 2026). Materiaal: Orderchamp noemt bamboe, de fabrikant bamboe en hooi; de tekst volgt Orderchamp. De Orderchamp-importtekst noemt als kleur alleen "Zwart", terwijl het concept de varianten Natural en Black heeft; beide staan in de tekst. Natural en Black staan niet in `data/orderchamp/kleurnamen.json`; de tekst gebruikt de Nederlandse namen naturel en zwart, de variantentabel de Orderchamp-namen. Orderchamp noteert het gewicht als "80g"; de fabrikant geeft 0,08 kg, dezelfde waarde. De doosinhoud van 25 bij de fabrikant is een verpakkingseenheid; Orderchamp en de fabrikant geven 1 stuk per SKU. Hoe de veer wordt neergezet (staand, in een vaas of aan de wand) staat in geen van de bronnen en staat daarom niet in de tekst. Totale voorraad 1425 (Natural 709, Black 716); de prijs van € 9,95 komt ongewijzigd uit het concept.
+De Engelse variantnamen Natural en Black staan sinds 4 december 2026 niet meer in de specificaties; de knoppen tonen Naturel en Zwart (`data/orderchamp/kleurnamen.json`).
 
 ## Aan te vullen door de eigenaar
 

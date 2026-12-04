@@ -39,7 +39,7 @@ Op een eiken eettafel sluit het brons aan bij de warme tint van het hout, en een
 | afwerking | Brons |
 | set_inhoud | 1 kandelaar per variant (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole · met de hand gemaakt in India |
+| herkomst | India, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

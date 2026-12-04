@@ -32,13 +32,13 @@ Boven een eiken dressoir herhaalt het beige van het stro de warme tint van het h
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 50 × 100 × 2 cm (h × b × d; diepte volgens fabrikant) |
-| gewicht | 0,34 kg (volgens fabrikant) |
+| afmetingen | 50 × 100 × 2 cm (h × b × d) |
+| gewicht | 0,34 kg |
 | materiaal_frame | Stro, bamboe en metaal |
 | afwerking | Beige |
 | set_inhoud | 1 wanddecoratie (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; het materiaal niet laten weken |
-| herkomst | Indonesië (met de hand gemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

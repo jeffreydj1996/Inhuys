@@ -6,8 +6,8 @@ Tags: bank, modulaire-bank, element, ottoman, voetenbank, latte, witte-symbolen,
 Categorie: gid://shopify/TaxonomyCategory/fr-22  
 Collecties: gid://shopify/Collection/704710508883
 
-Meta-titel (56): Bank Amsterdam ottoman, latte of witte symbolen · InHuys  
-Meta-description (148): Losse ottoman van de modulaire Bank Amsterdam, 102 cm in het vierkant. Als voetenbank voor je bank of als extra zitplek, in latte of witte symbolen.
+Meta-titel (58): Bank Amsterdam ottoman, latte of wit met symbolen · InHuys  
+Meta-description (150): Losse ottoman van de modulaire Bank Amsterdam, 102 cm in het vierkant. Als voetenbank voor je bank of als extra zitplek, in latte of wit met symbolen.
 
 **Zin onder de titel:** De losse ottoman uit de Amsterdam-serie, als voetenbank voor je bank of als extra zitplek in de zithoek.
 
@@ -38,11 +38,11 @@ Zet de ottoman in latte voor een bank uit dezelfde serie, zoals de [Amsterdam 2,
 | zitdiepte | 102 cm |
 | gewicht | 34 kg |
 | materiaal_frame | Multiplex en beukenhout |
-| materiaal_bekleding | Stof; latte 100% polyester, witte symbolen 95% polyester en 5% acryl; schuimvulling (38 kg/m³) |
-| afwerking | Latte of witte symbolen |
+| materiaal_bekleding | Stof; latte 100% polyester, wit met symbolen 95% polyester en 5% acryl; schuimvulling (38 kg/m³) |
+| afwerking | Latte of wit met symbolen |
 | set_inhoud | 1 losse ottoman |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; de stof niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-amsterdam |
@@ -69,6 +69,7 @@ De 4 beelden komen van het Orderchamp-concept `amsterdamse-ottomaanse`; hun alt-
 ## Opmerking
 
 Maten en gewicht komen uit het Orderchamp-concept `amsterdamse-ottomaanse` (SKU 871917285992 en 871917285987) en zijn gelijk aan Pole To Pole; frame, schuimdichtheid, zitbreedte, zithoogte, stofsamenstelling, onderhoud en herkomst vult Pole To Pole aan (poletopole.nl, 30 november 2026). Orderchamp geeft bij het kleurattribuut voor beide varianten "Wit", terwijl de variantnamen LATTE en Witte symbolen zijn; de tekst volgt de variantnamen. Zitdiepte is niet gevonden. Varianten, voorraad en beelden blijven van Orderchamp.
+Orderchamp noemt de variant Witte symbolen; de knop toont Wit met symbolen (`data/orderchamp/kleurnamen.json`), en de opsommingen in de meta-tekst en de specificaties volgen sinds 4 december 2026 de knop.
 
 ## Aan te vullen door de eigenaar
 

@@ -38,7 +38,7 @@ Op een dressoir van eiken of noten zet het koele blauw zich af tegen de warme ho
 | afwerking | Blauw |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · handgemaakt in Indonesië |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

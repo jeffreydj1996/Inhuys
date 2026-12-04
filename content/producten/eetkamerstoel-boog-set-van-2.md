@@ -36,7 +36,7 @@ Crème Boog-stoelen bij een lichte eiken tafel geven een eethoek die bijna wegva
 | afmetingen | 82,5 × 51 × 58 cm (h × b × d) |
 | zithoogte | 48 cm |
 | zitdiepte | 42 cm |
-| gewicht | 6 kg per stoel (opgave fabrikant) |
+| gewicht | 6 kg per stoel |
 | materiaal_frame | Gepoedercoat staal, in de kleur van de bekleding |
 | materiaal_bekleding | Stof, 100% polyester; schuimvulling (25 kg/m³) |
 | afwerking | Karamel of crème |
@@ -90,3 +90,4 @@ Shopify koppelt hierbij hetzelfde beeldbestand als het live product; de alt-teks
 ## Opmerking
 
 De bestaande collectie 'Bow' en de concepten 'Rainbow'/'Regenboogstoel' lijken hetzelfde model in andere kleuren; in fase 3 samenvoegen zodra dat bevestigd is.
+Het gewicht van 6 kg per stoel is de opgave van de fabrikant; Orderchamp en de eigen export noemen 6,0 kg zonder "per stoel".

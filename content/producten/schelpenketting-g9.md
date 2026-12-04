@@ -38,7 +38,7 @@ Op een eiken dressoir of een plank van naturel hout vormen schelpen en hout same
 | afwerking | [AANVULLEN] |
 | set_inhoud | 1 schelpenketting op metalen standaard |
 | onderhoud | [AANVULLEN] |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

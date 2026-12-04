@@ -23,7 +23,7 @@ Meta-description (156): Beeld van een zeeschildpad in messing met gouden afwerki
 Een zeeschildpad van messing brengt een kleine, warme glans in een kamer waar hout, linnen en steen de toon zetten. Omdat het beeld op een eigen standaard staat, komt de schildpad los van het blad, en daardoor zie je zijn vorm ook als je er schuin langs loopt. Met zijn 19 cm hoogte is hij een accent voor een boekenplank, een vensterbank of een nachtkastje, en geen middelpunt dat een heel dressoir nodig heeft. Op een plank vraagt hij 11 cm breedte, zodat hij ook in een smal vak van een wandkast of naast een rij boeken past. Over een lengte van 17 cm tekent zijn lijf een rustige, liggende vorm, die goed staat naast iets hogers zoals een vaas of een tafellamp. Tegen een donkere wand in olijfgroen of inktblauw komt het goud naar voren, terwijl het tegen een witte of zandkleurige muur zachter en warmer oogt.
 
 ### Materiaal en maakwijze
-Het beeld is gemaakt van messing, hout en metaal; welk onderdeel van welk materiaal is, vermeldt de fabrikant niet. Elk exemplaar wordt in Indonesië met de hand gemaakt, en de afwerking heeft de kleur goud. Montage is niet nodig, dus je zet de schildpad op zijn plek zodra je hem uitpakt. Wil je de plank eronder afnemen, dan til je het beeld van 940 gram met één hand even op. Voor het onderhoud neem je het messing af met een vochtige, niet natte doek. Laat het beeld nooit weken en gebruik daarbij ook geen agressieve schoonmaakmiddelen.
+Het beeld is gemaakt van messing, hout en metaal. Elk exemplaar wordt in Indonesië met de hand gemaakt, en de afwerking heeft de kleur goud. Montage is niet nodig, dus je zet de schildpad op zijn plek zodra je hem uitpakt. Wil je de plank eronder afnemen, dan til je het beeld van 940 gram met één hand even op. Voor het onderhoud neem je het messing af met een vochtige, niet natte doek. Laat het beeld nooit weken en gebruik daarbij ook geen agressieve schoonmaakmiddelen.
 
 ### Combineren
 Op een plank of dressoir van eiken vormt het goud van het messing één warme kleurfamilie met het hout, en een schaal van travertijn of marmer ernaast zet er een koele, matte steen tegenover. Leg je de schildpad bovenop een lage stapel boeken met linnen ruggen, dan krijgt hij wat meer hoogte en wordt de stapel zelf een deel van het stilleven. Naast schelpen, drijfhout of een schaal van ruw keramiek ontstaat een groep die naar de kust verwijst, zonder dat het een themahoek wordt. Een tafellamp vlak bij het beeld zorgt dat het messing 's avonds het licht vangt.
@@ -38,7 +38,7 @@ Op een plank of dressoir van eiken vormt het goud van het messing één warme kl
 | afwerking | Goud |
 | set_inhoud | 1 beeld op standaard (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

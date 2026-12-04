@@ -33,7 +33,7 @@ Op een eiken eettafel met een linnen loper vormt het keramiek een rustige tegenh
 | Veld | Waarde |
 |---|---|
 | afmetingen | [AANVULLEN] |
-| gewicht | 1,0 kg (Orderchamp; per stuk of per set niet vermeld) |
+| gewicht | 1,0 kg (per stuk of per set niet vermeld) |
 | materiaal_frame | Keramiek |
 | afwerking | [AANVULLEN] |
 | set_inhoud | 2 kaarsenhouders (set van 2) |

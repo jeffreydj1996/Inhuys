@@ -33,7 +33,7 @@ Zet het bad in een speelkamer naast de Ballenbak van Jupiduu, dan heb je een ple
 | Veld | Waarde |
 |---|---|
 | afmetingen | Diameter 150, 200 of 250 cm (per variant); zijwand 35 cm hoog |
-| gewicht | 8,0 kg (eigen export; de fabrikant noemt 10,0 kg voor 250 cm) |
+| gewicht | 8,0 kg |
 | materiaal_frame | PVC-folie in een dropstitch-opbouw van drie lagen, met de hand verlijmd, BPA-vrij |
 | afwerking | [AANVULLEN] |
 | set_inhoud | [AANVULLEN] |

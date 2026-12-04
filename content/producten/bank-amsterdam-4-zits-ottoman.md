@@ -41,7 +41,7 @@ Op een lichte eiken vloer of een groot wollen vloerkleed in zand oogt deze lange
 | afwerking | Latte |
 | set_inhoud | 1 bank, 4-zits, met ottoman |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; de stof niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-amsterdam |

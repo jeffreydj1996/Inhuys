@@ -41,7 +41,7 @@ Twee Cairo loungestoelen in beige tegenover deze bank geven de zithoek een duide
 | afwerking | Coco |
 | set_inhoud | 1 bank, 4-zits met lounge-element rechts, geleverd in 3 dozen |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-new-york |

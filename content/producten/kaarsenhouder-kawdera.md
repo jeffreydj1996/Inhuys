@@ -36,10 +36,10 @@ Zet maat S en maat L naast elkaar op een eiken dressoir: door 8 cm hoogteverschi
 | afmetingen | S: 24,5 × 10,5 × 10,5 cm; L: 32,5 × 10,5 × 10,5 cm (h × b × d) |
 | gewicht | S: 650 g; L: 900 g |
 | materiaal_frame | Keramiek |
-| afwerking | Glanzend; kleur beige, naturel (opgave fabrikant) |
+| afwerking | Glanzend; kleur beige, naturel |
 | set_inhoud | 1 kaarsenhouder per maat (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole · gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

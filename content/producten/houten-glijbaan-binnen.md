@@ -27,7 +27,7 @@ Een glijbaan in huis staat er ook als niemand speelt, en daarom telt de kleur hi
 De glijbaan is gemaakt van hout en plastic, en de kleur zit in een speekselvaste lak met EN-71-certificering. Met 20,0 kg is hij geen stuk dat je dagelijks door de kamer schuift: je kiest één plek en laat hem daar staan. Je krijgt de glijbaan in vijf delen, die één persoon in elkaar zet met de meegeleverde zeskantsleutel en een platte schroevendraaier als tegenhouder. Wil je hem een tijd opbergen, bijvoorbeeld als er een broertje of zusje bij komt, dan haal je dezelfde vijf delen weer uit elkaar en berg je ze samen op. Schoonmaken doe je met een licht vochtige doek, zonder reinigers met oplosmiddelen. Zet hem niet op een plek waar hij lang vocht krijgt, zoals vlak bij een terrasdeur die de hele zomer openstaat, want deze glijbaan hoort binnen.
 
 ### Combineren
-Zet de [ballenbak](/products/ballenbak) ernaast in een bijpassende kleur, roos bij de roze glijbaan of blauw bij de blauwe, en de speelhoek leest als één geheel. Op een eiken vloer met een wollen vloerkleed in naturel houdt de witte glijbaan een woonkamer licht, omdat hij aansluit op de muur in plaats van op het speelgoed. Naast het Artboard in multiplex ontstaat een hoek waar je kind afwisselt tussen bewegen en tekenen, met hout als gemeenschappelijk materiaal.
+Zet de [ballenbak](/products/ballenbak) ernaast in een bijpassende kleur, roze bij de roze glijbaan of blauw bij de blauwe, en de speelhoek leest als één geheel. Op een eiken vloer met een wollen vloerkleed in naturel houdt de witte glijbaan een woonkamer licht, omdat hij aansluit op de muur in plaats van op het speelgoed. Naast het Artboard in multiplex ontstaat een hoek waar je kind afwisselt tussen bewegen en tekenen, met hout als gemeenschappelijk materiaal.
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -68,6 +68,7 @@ De 7 beelden (1200 px breed) horen bij het Orderchamp-concept `holzrutsche-binne
 ## Opmerking
 
 Fabrikant wijkt af bij het materiaal: de Orderchamp-export noemt hout en plastic, de fabrikant alleen verbundhout met FSC Mix 70% zonder plastic. Fabrikant wijkt af bij de leeftijd: de export noemt kleuters en schoolgaande kinderen, de fabrikant 1,5 tot en met 4 jaar. Fabrikant wijkt af bij de prijs: de export noemt € 279,90, de fabrikant € 249,90 per variant. De tekst volgt in alle drie gevallen de export. Afmetingen, zithoogte, de lak met EN-71, de vijf delen, de montage, het onderhoud en de garantie komen van de productpagina van de fabrikant (jupiduu.com/products/kinderrutsche, geopend op 19 november 2026). Maximale belasting en productieland zijn niet gevonden. Het bronproduct `holzrutsche-binnen` (gid://shopify/Product/10388933312851) staat in de export op ACTIVE; wijzigen gaat alleen met `INHUYS_LIVE_TEKST=1` van de eigenaar. Varianten, prijzen, voorraad en beelden blijven van Orderchamp.
+De ballenbak in roos heet in de tekst sinds 4 december 2026 roze, gelijk aan de knop op de ballenbak (`data/orderchamp/kleurnamen.json`).
 
 ## Aan te vullen door de eigenaar
 

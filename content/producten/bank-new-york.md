@@ -41,7 +41,7 @@ Naast de Craft salontafel groot in beige travertijnlook krijgt de zithoek met ee
 | gewicht | 66 kg |
 | materiaal_frame | Beukenhout en multiplex |
 | materiaal_bekleding | Stof met schuimvulling (38 kg/m³); beige 96% polyester en 4% acryl, coco 93% polyester en 7% viscose |
-| afwerking | Beige of coco |
+| afwerking | Beige of Coco |
 | set_inhoud | 1 bank, 2,5-zits met lounge-element rechts |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; de stof niet laten doorweken |
 | herkomst | Pole To Pole |

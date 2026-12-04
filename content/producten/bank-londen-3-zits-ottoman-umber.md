@@ -36,13 +36,13 @@ Een Mars loungestoel op metalen poten aan de open kant houdt de zithoek licht, o
 | afmetingen | 67 × 282 × 212 cm (h × b × d); armleuninghoogte 56 cm |
 | zithoogte | 42 cm |
 | zitdiepte | 190 cm, inclusief ottoman |
-| gewicht | 125 kg (opgave fabrikant) |
+| gewicht | 125 kg |
 | materiaal_frame | MDF |
 | materiaal_bekleding | Stof |
 | afwerking | Umber |
 | set_inhoud | 3-zits bank met ottoman |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-londen |

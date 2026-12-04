@@ -41,7 +41,7 @@ Zet de okura-stoelen rond een eiken tafel op een lichte vloer, of combineer ze m
 | afwerking | Okura |
 | set_inhoud | 2 stoelen |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen harde schoonmaakmiddelen; het materiaal niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | eetkamerstoel-scandi-set-van-2 |

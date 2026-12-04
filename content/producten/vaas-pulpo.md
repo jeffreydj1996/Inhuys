@@ -33,12 +33,12 @@ Op een dressoir van eiken of notenhout geeft het blauw tegenwicht aan de warme h
 | Veld | Waarde |
 |---|---|
 | afmetingen | 25 × 17 × 17 cm (h × b × d) |
-| gewicht | 1,9 kg (fabrikant) |
+| gewicht | 1,9 kg |
 | materiaal_frame | Keramiek |
 | afwerking | Blauw, met octopusmotief |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

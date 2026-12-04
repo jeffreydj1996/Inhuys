@@ -37,7 +37,7 @@ Op de ronde Urban Chique eettafel staat de Meduse precies in het midden, met een
 | afwerking | Brons |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · gemaakt in India |
+| herkomst | India |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

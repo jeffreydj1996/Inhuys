@@ -39,7 +39,7 @@ Op een eiken dressoir of een houten wandplank versterkt het keramiek de warmte v
 | afwerking | [AANVULLEN] |
 | set_inhoud | 1 kandelaar per variant |
 | onderhoud | [AANVULLEN] |
-| herkomst | Pole To Pole · met de hand gemaakt in Indonesië |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

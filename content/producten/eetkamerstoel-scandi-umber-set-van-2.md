@@ -41,7 +41,7 @@ Zet de umber-stoelen rond een eiken of essen tafel, of meng ze met okura of tan 
 | afwerking | Umber |
 | set_inhoud | 2 stoelen |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen harde schoonmaakmiddelen; het materiaal niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | eetkamerstoel-scandi-set-van-2 |

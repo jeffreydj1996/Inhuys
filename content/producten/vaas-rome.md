@@ -38,7 +38,7 @@ Op een eiken vloer of naast een lichte houten kast geeft het wit van de Rome een
 | afwerking | Wit |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · handgemaakt in Indonesië |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -37,7 +37,7 @@ Naast de grotere Raffles L op de vloer vormt de S een duo met hoogteverschil, en
 | afwerking | Naturel |
 | set_inhoud | 1 lantaarn (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; het materiaal niet laten weken |
-| herkomst | Pole To Pole · met de hand gemaakt in Myanmar |
+| herkomst | Myanmar, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | lantaarn-raffles |

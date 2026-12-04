@@ -6,10 +6,10 @@ Tags: bank, modulaire bank, linkerarm, beige, kokos, pole-to-pole
 Categorie: gid://shopify/TaxonomyCategory/fr-22  
 Collecties: gid://shopify/Collection/704710508883
 
-Meta-titel (58): Modulaire bank linkerarm New York, beige of kokos · InHuys  
-Meta-description (154): Het linkerarmdeel van de modulaire New York bank, in beige of kokos. Sluit aan op de andere delen en geeft je opstelling een armleuning aan de linkerkant.
+Meta-titel (57): Modulaire bank linkerarm New York, beige of coco · InHuys  
+Meta-description (153): Het linkerarmdeel van de modulaire New York bank, in beige of coco. Sluit aan op de andere delen en geeft je opstelling een armleuning aan de linkerkant.
 
-**Zin onder de titel:** Het linkerarmdeel van de modulaire New York bank, in beige of kokos, om je opstelling aan de linkerkant af te sluiten.
+**Zin onder de titel:** Het linkerarmdeel van de modulaire New York bank, in beige of coco, om je opstelling aan de linkerkant af te sluiten.
 
 ## Varianten en prijzen
 
@@ -24,10 +24,10 @@ Meta-description (154): Het linkerarmdeel van de modulaire New York bank, in bei
 Met het linkerarmdeel sluit je de modulaire New York bank aan de linkerkant af, zodat de opstelling daar een armleuning en een rustige rand krijgt. Op 102 cm breedte vormt dit deel samen met een middendeel of het loungedeel een bank die je zelf afstemt op je kamer, compact of juist lang. Met zijn 67 cm hoogte blijft het deel laag in het beeld, waardoor de bank het zicht door een open woonkamer vrijhoudt. Houd bij het uitzetten van je plattegrond rekening met 100 cm diepte, zodat er voor de bank genoeg loopruimte overblijft.
 
 ### Materiaal en maakwijze
-Je zit op een schuimvulling van 38 kg/m³, gedragen door een frame van beukenhout en multiplex. Kies je beige, dan zit je op een stof van 96% polyester en 4% acryl, terwijl je bij kokos op 93% polyester en 7% viscose zit. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten doorweken.
+Je zit op een schuimvulling van 38 kg/m³, gedragen door een frame van beukenhout en multiplex. Kies je beige, dan zit je op een stof van 96% polyester en 4% acryl, terwijl je bij coco op 93% polyester en 7% viscose zit. Vlekken neem je af met een vochtige, niet natte doek, zonder agressieve schoonmaakmiddelen en zonder de stof te laten doorweken.
 
 ### Combineren
-Zet het linkerarmdeel naast het [rechter loungedeel](/products/bank-new-york-rechter-lounge) voor een compacte bank met een armleuning links en ruimte om te liggen rechts, of plaats er een [middendeel](/products/bank-new-york-middendeel) tussen voor een langere opstelling. In beige rust de bank op een lichte eiken vloer met een wollen vloerkleed; kokos zet je tegen een kalkwit gestucte wand met een houten salontafel ervoor. Alle opstellingen en het volledige advies vind je bij [Bank New York](/products/bank-new-york).
+Zet het linkerarmdeel naast het [rechter loungedeel](/products/bank-new-york-rechter-lounge) voor een compacte bank met een armleuning links en ruimte om te liggen rechts, of plaats er een [middendeel](/products/bank-new-york-middendeel) tussen voor een langere opstelling. In beige rust de bank op een lichte eiken vloer met een wollen vloerkleed; coco zet je tegen een kalkwit gestucte wand met een houten salontafel ervoor. Alle opstellingen en het volledige advies vind je bij [Bank New York](/products/bank-new-york).
 
 ## Specificaties (metavelden `inhuys.*`)
 
@@ -38,11 +38,11 @@ Zet het linkerarmdeel naast het [rechter loungedeel](/products/bank-new-york-rec
 | zitdiepte | 70 cm |
 | gewicht | 28 kg |
 | materiaal_frame | Beukenhout en multiplex |
-| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; coco: stof, 93% polyester en 7% viscose; schuimvulling (38 kg/m³) |
-| afwerking | Beige, coco |
+| materiaal_bekleding | Beige: stof, 96% polyester en 4% acryl; Coco: stof, 93% polyester en 7% viscose; schuimvulling (38 kg/m³) |
+| afwerking | Beige, Coco |
 | set_inhoud | 1 element (linkerarmdeel) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-new-york |
@@ -59,8 +59,8 @@ Reken voor het linkerarmdeel 102 cm wandlengte in je plattegrond, en houd 100 cm
 **Waarop sluit het linkerarmdeel aan?**  
 De delen van de modulaire New York bank sluiten op elkaar aan; naast het linkerarmdeel zet je een middendeel of het rechter loungedeel.
 
-**Waarin verschilt beige van kokos?**  
-In kleur en in stof: beige is 96% polyester en 4% acryl, kokos 93% polyester en 7% viscose. Maten, frame en vulling zijn gelijk.
+**Waarin verschilt beige van coco?**  
+In kleur en in stof: beige is 96% polyester en 4% acryl, coco 93% polyester en 7% viscose. Maten, frame en vulling zijn gelijk.
 
 ## Beelden
 
@@ -70,11 +70,10 @@ De 4 beelden komen van het Orderchamp-concept `new-york-linkerarmbank`; hun alt-
 
 Orderchamp geeft het gewicht als "28000.00g"; dat is 28 kg, gelijk aan de fabrikant.
 Zithoogte, zitdiepte, zitbreedte (46 cm), armleuninghoogte (65 cm), frame, vulling, stof, onderhoud en herkomst komen alleen van poletopole.nl (SKU 871917285895 en 871917285899, geopend op 30 november 2026); Orderchamp zwijgt hierover.
-Pole To Pole noemt de kleur Kokos "Coco"; de tekst volgt Orderchamp.
 Volgens Pole To Pole is het deel niet brandvertragend.
 De Orderchamp-importtekst noemt geen levertijd als getal, alleen dat die per item kan verschillen.
 Dit product is het door Orderchamp geïmporteerde concept; varianten, voorraad en beelden blijven van Orderchamp.
-Orderchamp noemt de kleur Kokos; de tekst gebruikt coco.
+Orderchamp noemt de kleur Kokos; de knop toont Coco (`data/orderchamp/kleurnamen.json`), en tekst en specificaties volgen sinds 4 december 2026 de knop.
 
 ## Aan te vullen door de eigenaar
 

@@ -39,7 +39,7 @@ Op een lichte eiken vloer sluit de voet van walnoot aan op het hout onder je voe
 | afwerking | Wit marmerlook, walnotfineer |
 | set_inhoud | 1 bijzettafel (in twee dozen, zelf te monteren) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

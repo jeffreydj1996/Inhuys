@@ -32,9 +32,9 @@ Zand bouclé op een eiken vloer geeft één warme kleurfamilie, waarin de textuu
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 70 × 390 × 180 cm (h × b × d); hoogte rugleuning 70 cm (opgave dealer, te verifiëren) |
-| zithoogte | 45 cm (opgave dealer, te verifiëren) |
-| zitdiepte | 67 cm (opgave dealer, te verifiëren) |
+| afmetingen | 70 × 390 × 180 cm (h × b × d); hoogte rugleuning 70 cm |
+| zithoogte | 45 cm |
+| zitdiepte | 67 cm |
 | gewicht | [AANVULLEN] |
 | materiaal_frame | Beukenhout |
 | materiaal_bekleding | Bouclé; vulling schuim |

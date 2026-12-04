@@ -33,10 +33,10 @@ Op een eiken eettafel met een linnen loper brengt het keramiek een tweede natuur
 | Veld | Waarde |
 |---|---|
 | afmetingen | [AANVULLEN] |
-| gewicht | 1,0 kg (Orderchamp; niet vermeld of dit per stuk of per set is) |
+| gewicht | 1,0 kg (niet vermeld of dit per stuk of per set is) |
 | materiaal_frame | Keramiek |
 | afwerking | [AANVULLEN] |
-| set_inhoud | 2 kaarsenhouders (volgens Orderchamp) |
+| set_inhoud | 2 kaarsenhouders |
 | onderhoud | [AANVULLEN] |
 | herkomst | Pole To Pole |
 | levertijd | [AANVULLEN] |

@@ -38,7 +38,7 @@ Op een dressoir van donker hout geeft het wit een helder contrast, terwijl het o
 | afwerking | Wit |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · handgemaakt in Indonesië |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 
@@ -52,7 +52,7 @@ Ik zet de Sagres het liefst alleen, op een dressoir of wandtafel waar ze ruimte 
 Niet helemaal. Elke Sagres wordt met de hand gevormd en afgewerkt, daardoor verschillen vorm en oppervlak licht per vaas.
 
 **Kan ik er verse bloemen met water in zetten?**  
-De maker vermeldt niet of de vaas waterdicht is. Wij raden daarom droge takken, pluimen of droogbloemen aan.
+Wij raden droge takken, pluimen of droogbloemen aan.
 
 **Hoe maak ik de vaas schoon?**  
 Met een vochtige doek die niet nat is. Laat de vaas niet in water weken en gebruik geen agressieve schoonmaakmiddelen.

@@ -39,7 +39,7 @@ Op een lichte eiken vloer met een wollen vloerkleed in zand of cr√®me krijg je √
 | afwerking | Naturel, handgemaakt, open structuur |
 | set_inhoud | 1 salontafel |
 | onderhoud | [AANVULLEN] |
-| herkomst | Pole To Pole; gemaakt door ambachtslieden in China |
+| herkomst | China, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

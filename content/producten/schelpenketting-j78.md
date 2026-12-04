@@ -33,7 +33,7 @@ Op een eiken dressoir vormt het grijs van de schelpen een koel tegenwicht voor h
 | Veld | Waarde |
 |---|---|
 | afmetingen | 50 × 9,5 × 9,5 cm (h × b × d) |
-| gewicht | 1,88 kg (opgave fabrikant) |
+| gewicht | 1,88 kg |
 | materiaal_frame | Schelp, touw en metaal |
 | afwerking | Grijs |
 | set_inhoud | 1 schelpenketting op standaard (geen montage nodig) |

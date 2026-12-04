@@ -38,7 +38,7 @@ Op een dressoir van eiken vormt het goud van het messing één warme kleurfamili
 | afwerking | Goud |
 | set_inhoud | 1 beeld (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

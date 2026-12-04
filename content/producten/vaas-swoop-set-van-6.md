@@ -37,7 +37,7 @@ Over de ovale Ellipse eettafel met zijn keramische blad in marmerlook trekken de
 | afwerking | Brons |
 | set_inhoud | 6 vazen |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · gemaakt in India |
+| herkomst | India |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

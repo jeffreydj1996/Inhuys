@@ -41,7 +41,7 @@ Op een dressoir van eiken krijgt het wit warmte van de houtnerf; zet er een paar
 | afwerking | Wit; handgemaakt en ambachtelijk afgewerkt |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · handgemaakt in Indonesië |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

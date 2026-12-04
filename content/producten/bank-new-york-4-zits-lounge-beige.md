@@ -41,7 +41,7 @@ Naast de Cairo loungestoel in beige houd je de hele zithoek licht, en op een don
 | afwerking | Beige |
 | set_inhoud | 1 bank, 4-zits met lounge-element rechts, geleverd in 3 dozen |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-new-york |

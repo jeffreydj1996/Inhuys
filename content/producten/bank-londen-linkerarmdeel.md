@@ -42,7 +42,7 @@ Het linkerarmdeel vormt samen met het [rechterarmdeel](/products/bank-londen-rec
 | afwerking | umber of tan |
 | set_inhoud | 1 element (losse module, combineerbaar met de andere delen van de Londen) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-londen |

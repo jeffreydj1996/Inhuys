@@ -38,7 +38,7 @@ Op een eiken vloer of een karpet van jute zet het zwart van de Temple een duidel
 | afwerking | Zwart |
 | set_inhoud | 1 mand |
 | onderhoud | [AANVULLEN] |
-| herkomst | Indonesië (met de hand gemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -39,7 +39,7 @@ Zet de twee maten samen op een eiken dressoir, de grote achteraan en de kleine e
 | afwerking | Beige, naturel |
 | set_inhoud | 1 vaas per variant |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole · gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -34,13 +34,13 @@ Op een eiken eettafel met een linnen loper vormt de bronstint één warme kleurf
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 5 × 8 × 11 cm (h × b × l), voor M, L en S volgens Orderchamp |
+| afmetingen | 5 × 8 × 11 cm (h × b × l), voor M, L en S |
 | gewicht | M: 320 g; L: 280 g; S: 160 g |
 | materiaal_frame | Aluminium, met de hand gemaakt |
-| afwerking | Brons (fabrikant), met de hand afgewerkt, subtiele textuur |
+| afwerking | Brons, met de hand afgewerkt, subtiele textuur |
 | set_inhoud | 1 kaarsenhouder per maat (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole · met de hand gemaakt in India |
+| herkomst | India, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

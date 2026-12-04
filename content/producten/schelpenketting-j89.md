@@ -32,7 +32,7 @@ Op een eikenhouten dressoir vormt het beige van de schelpen één warme kleurfam
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 29 × 31 × 31 cm (h × b × lengte, opgave Orderchamp) |
+| afmetingen | 29 × 31 × 31 cm (h × b × lengte) |
 | gewicht | 0,68 kg |
 | materiaal_frame | Schelp, touw en metaal |
 | afwerking | Beige |

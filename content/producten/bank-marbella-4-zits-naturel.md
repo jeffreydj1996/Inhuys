@@ -32,7 +32,7 @@ Op een eiken vloer met linnen gordijnen in gebroken wit vormt de Marbella één 
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 80 × 320 × 210 cm (h × b × d); hoogte rugleuning 80 cm; zitbreedte 320 cm (opgave dealer) |
+| afmetingen | 80 × 320 × 210 cm (h × b × d); hoogte rugleuning 80 cm; zitbreedte 320 cm |
 | zithoogte | 43 cm |
 | zitdiepte | 65 cm |
 | gewicht | [AANVULLEN] |

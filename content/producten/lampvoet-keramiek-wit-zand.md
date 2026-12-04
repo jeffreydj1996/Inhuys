@@ -41,7 +41,7 @@ Een lampenkap van linnen in naturel of crème houdt de lamp in één lichte kleu
 | afwerking | Wit (zandwit) |
 | set_inhoud | 1 lampvoet, zonder lampenkap (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië, met de hand gemaakt |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

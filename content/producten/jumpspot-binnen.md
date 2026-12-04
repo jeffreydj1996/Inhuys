@@ -37,7 +37,7 @@ In een kinderkamer met een eiken vloer en een wollen vloerkleed kies je kameel o
 | afmetingen | 20 cm hoog × 100 cm doorsnede (opgeblazen, rond); verpakking 50 × 20 × 20 cm |
 | gewicht | 5,0 kg |
 | materiaal_frame | Opblaasbare luchtkamer met dropstitch-weefsel van nylondraden; hoes van 100% katoen in wafelbreisel (OEKO-TEX Standard 100) |
-| afwerking | Olijf, blauw, kameel, roos, beige |
+| afwerking | Olijf, blauw, kameel, roze, beige |
 | set_inhoud | 1 luchtkamer met Halkey-Roberts-ventiel, 1 wasbare hoes en 1 adapter voor een gewone luchtpomp |
 | onderhoud | Hoes wassen bij 40 °C, strijken tot 110 °C, niet in de droger, niet bleken; koordjes vóór het wassen vastknopen of met de klemsluiting vastzetten. Luchtkamer afnemen met een vochtige doek en zo nodig een beetje zeep |
 | herkomst | Jupiduu - Designed for Kids · productieland [AANVULLEN] |
@@ -69,6 +69,7 @@ De 8 beelden (605 px breed) horen bij het Orderchamp-product `springplek-binnen`
 ## Opmerking
 
 Het gewicht van 5,0 kg komt uit de export; de fabrikant noemt in de tekst van zijn productpagina 3,5 kg en in zijn variantgegevens 5,0 kg (te verifiëren). De prijs van € 269,90 komt uit de export; de fabrikant noemt € 239,90. De export noemt als materiaal alleen "met katoen"; 100% katoen in wafelbreisel met OEKO-TEX Standard 100, het dropstitch-weefsel, de maten, de leeftijd, de opblaasdruk, het onderhoud, de gebruiksregels en de garantie komen van de fabrikant (jupiduu.com/products/jupiduu-jumpspot, geopend op 19 november 2026). Het productieland staat in geen enkele bron. Het bronproduct staat in de export op ACTIVE; de export en de fabrikant noemen allebei vijf kleuren. Varianten, prijzen, voorraad en beelden blijven van Orderchamp.
+Orderchamp noemt de kleur roos; de knop toont Roze (`data/orderchamp/kleurnamen.json`), en tekst en specificaties volgen sinds 4 december 2026 de knop.
 
 ## Aan te vullen door de eigenaar
 

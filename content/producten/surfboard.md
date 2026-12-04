@@ -33,7 +33,7 @@ Op het gras naast de Slide & Surf Way leg je het Surfboard aan het begin van de 
 | afmetingen | [AANVULLEN] |
 | gewicht | 3,0 kg |
 | materiaal_frame | Multiplexhout met een stroeve bovenkant |
-| afwerking | Grijs (volgens SKU Surf/Grey) |
+| afwerking | Grijs |
 | set_inhoud | [AANVULLEN] |
 | onderhoud | [AANVULLEN] |
 | herkomst | Jupiduu - Designed for Kids · productieland [AANVULLEN] |

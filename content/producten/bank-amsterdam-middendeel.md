@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/fr-22
 Collecties: gid://shopify/Collection/704710508883
 
 Meta-titel (50): Bank Amsterdam middendeel, modulaire bank · InHuys  
-Meta-description (153): Middendeel van de modulaire Bank Amsterdam, in latte of witte symbolen. Zonder armleuningen en 95 cm breed, om je bank tussen twee armdelen te verlengen.
+Meta-description (155): Middendeel van de modulaire Bank Amsterdam, in latte of wit met symbolen. Zonder armleuningen en 95 cm breed, om je bank tussen twee armdelen te verlengen.
 
 **Zin onder de titel:** Het middendeel zonder armleuningen uit de modulaire Amsterdam-serie, waarmee je bank zo lang wordt als je wand toelaat.
 
@@ -38,11 +38,11 @@ Tussen de [linksarmbank](/products/bank-amsterdam-linksarmbank) en de [rechtsarm
 | zitdiepte | 65 cm |
 | gewicht | 34 kg |
 | materiaal_frame | Multiplex en beukenhout |
-| materiaal_bekleding | Stof; latte 100% polyester, witte symbolen 95% polyester en 5% acryl; schuimvulling (38 kg/m³) |
-| afwerking | Latte of witte symbolen |
+| materiaal_bekleding | Stof; latte 100% polyester, wit met symbolen 95% polyester en 5% acryl; schuimvulling (38 kg/m³) |
+| afwerking | Latte of wit met symbolen |
 | set_inhoud | 1 los middendeel zonder armleuningen |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; de stof niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-amsterdam |
@@ -69,6 +69,7 @@ De 3 beelden komen van het Orderchamp-concept `amsterdamse-middendeel-bank`; hun
 ## Opmerking
 
 Maten en gewicht komen uit het Orderchamp-concept `amsterdamse-middendeel-bank` (SKU 871917285991 en 871917285986) en zijn gelijk aan Pole To Pole; frame, schuimdichtheid, zitbreedte, zithoogte, stofsamenstelling, onderhoud en herkomst vult Pole To Pole aan (poletopole.nl, 30 november 2026). Orderchamp geeft bij het kleurattribuut voor beide varianten "Wit", terwijl de variantnamen LATTE en Witte symbolen zijn; de tekst volgt de variantnamen. Zitdiepte is niet gevonden. Varianten, voorraad en beelden blijven van Orderchamp.
+Orderchamp noemt de variant Witte symbolen; de knop toont Wit met symbolen (`data/orderchamp/kleurnamen.json`), en de opsommingen in de meta-tekst en de specificaties volgen sinds 4 december 2026 de knop.
 
 ## Aan te vullen door de eigenaar
 

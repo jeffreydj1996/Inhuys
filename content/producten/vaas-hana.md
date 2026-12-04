@@ -40,7 +40,7 @@ Bruine keramiek naast een eiken dressoir of op een eiken vloer blijft in één w
 | afwerking | Bruin, met bloemvormig reliëf |
 | set_inhoud | 1 vaas per variant |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

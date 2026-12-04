@@ -38,7 +38,7 @@ Op een dressoir van eiken of notenhout brengt het goud van het messing extra war
 | afwerking | Goud |
 | set_inhoud | 1 beeld (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië (met de hand gemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

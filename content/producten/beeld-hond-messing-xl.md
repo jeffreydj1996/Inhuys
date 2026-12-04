@@ -38,7 +38,7 @@ Op een eiken vloer of een lichte natuurstenen tegel krijgt het goud van het mess
 | afwerking | Goud, met de hand afgewerkt |
 | set_inhoud | 1 beeld (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -39,7 +39,7 @@ Op een eiken dressoir sluit het beige glas aan bij de warme houttint, en een tak
 | afwerking | Beige |
 | set_inhoud | 1 vaas |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet in water laten weken |
-| herkomst | Pole To Pole · handgemaakt in India |
+| herkomst | India, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

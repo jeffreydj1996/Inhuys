@@ -41,7 +41,7 @@ Met de [linksarmbank](/products/bank-amsterdam-linksarmbank) aan de andere kant 
 | afwerking | Latte |
 | set_inhoud | 1 los element met armleuning rechts |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve middelen; de stof niet laten weken |
-| herkomst | Pole To Pole; gemaakt in China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 | hoofdproduct | bank-amsterdam |

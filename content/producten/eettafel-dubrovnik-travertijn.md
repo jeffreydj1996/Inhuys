@@ -34,12 +34,12 @@ Op een eiken vloer in een lichte of naturel afwerking vormen hout en beige trave
 |---|---|
 | afmetingen | 76 × 220 × 100 cm (h × b × d) |
 | gewicht | 109,1 kg |
-| materiaal_frame | Tafelpoot van keramiek in travertijnlook (Orderchamp: keramiek, steen) |
-| materiaal_bekleding | Blad van keramiek in travertijnlook (Orderchamp: keramiek, steen) |
+| materiaal_frame | Tafelpoot van keramiek in travertijnlook |
+| materiaal_bekleding | Blad van keramiek in travertijnlook |
 | afwerking | Beige, travertijnlook |
 | set_inhoud | 1 eettafel (zelf te monteren) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Pole To Pole; land van herkomst China |
+| herkomst | China |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

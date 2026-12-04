@@ -38,7 +38,7 @@ Hang de ster naast de [wanddecoratie keramiek Dots](/products/wanddecoratie-kera
 | afwerking | Bruin en brons |
 | set_inhoud | 1 wanddecoratie (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; niet laten weken |
-| herkomst | Indonesië (handgemaakt) |
+| herkomst | Indonesië, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

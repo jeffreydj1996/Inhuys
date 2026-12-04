@@ -39,7 +39,7 @@ Naast de Amsterdam bank in latte vormt de naturel kleur van het rotan een zachte
 | afwerking | Naturel |
 | set_inhoud | 1 lantaarn (geen montage nodig) |
 | onderhoud | Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; het materiaal niet laten weken |
-| herkomst | Pole To Pole · met de hand gemaakt in Myanmar |
+| herkomst | Myanmar, handgemaakt |
 | levertijd | [AANVULLEN] |
 | garantie | [AANVULLEN] |
 

@@ -34,7 +34,7 @@ Op een eiken dressoir vormen het beige van de keramiek en het hout één warme k
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | S 25 × 25 × 43 cm; L 30 × 30 × 55 cm; XL 30 × 30 × 123 cm (b × d × h) |
+| afmetingen | S 43 × 25 × 25 cm; L 55 × 30 × 30 cm; XL 123 × 30 × 30 cm (h × b × d) |
 | gewicht | S 3,5 kg; L 2,5 kg; XL 4,5 kg |
 | materiaal_frame | Voet van keramiek |
 | materiaal_bekleding | Lichte stoffen lampenkap |
