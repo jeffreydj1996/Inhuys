@@ -1,0 +1,26 @@
+{%- comment -%}
+  inhuys-tagnaam (spoor C, ronde 8): de schrijfwijze van een blogtag voor getoonde tekst (kruimelpad en kop van een blogtagpagina).
+  Op een blogtagpagina geeft Shopify de gekozen tag in kleine letters ('boucle'); de naam zoals hij is ingevoerd staat in blog.all_tags.
+  Aanroep: {% capture naam %}{% render 'inhuys-tagnaam', tag: tag %}{% endcapture %}. Uitvoer: de naam met een hoofdletter ('Bouclé', 'Travertijn').
+  Een schrijfwijze die de tag zelf niet heeft (een accent) staat in de case hieronder, op de handle van de tag. De tag in Shopify blijft ongewijzigd.
+{%- endcomment -%}
+{%- liquid
+  assign tag_naam = tag | append: ''
+  assign tag_handle = tag_naam | handleize
+  if blog
+    for blog_tag in blog.all_tags
+      assign blog_tag_handle = blog_tag | handleize
+      if blog_tag_handle == tag_handle
+        assign tag_naam = blog_tag
+        break
+      endif
+    endfor
+  endif
+  case tag_handle
+    when 'boucle'
+      assign tag_naam = 'Bouclé'
+  endcase
+  assign tag_eerste = tag_naam | slice: 0, 1 | upcase
+  assign tag_rest = tag_naam | slice: 1, 200
+  echo tag_eerste | append: tag_rest | escape
+-%}

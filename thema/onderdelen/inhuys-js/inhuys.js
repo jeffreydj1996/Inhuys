@@ -1,6 +1,7 @@
 /* inhuys.js (spoor C): twee kleine hulpjes voor teksten die in thema-bestanden vastliggen.
    1. Engelse aria-labels (alleen wat niet in een bronbestand kon: de lade en de onderbalk; 'Scroll to Top' en het winkelwagenlabel staan nu in de bron; 'Previous' en 'Next' van de slider blijven hier) die Minimog hard in de HTML zet krijgen een Nederlandse tekst (alleen voor schermlezers).
-   2. Ronde 3: galerij lui laden, filterlade, 'Lees meer'. (De vertrouwensregel in de lade staat nu in snippets/cart-drawer.liquid.) */
+   2. Ronde 3: galerij lui laden, filterlade, 'Lees meer'. (De vertrouwensregel in de lade staat nu in snippets/cart-drawer.liquid.)
+   3. Ronde 8: geen bediening bij een schuiver met één dia; 'Terug naar boven' op de telefoon alleen bij omhoog scrollen. */
 (function () {
   var VERTAAL = { 'Previous': 'Vorige', 'Next': 'Volgende', 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account' };
   function vertaal() {
@@ -68,8 +69,38 @@
       if (tekst) i.setAttribute('alt', tekst); else { i.setAttribute('alt', ''); i.setAttribute('aria-hidden', 'true'); }
     });
   }
+  // Ronde 8: een schuiver met één dia krijgt geen bediening (pijlen en teller '1 / 1'); de stijl staat in inhuys.css (klasse inhuys-een-dia)
+  function dias() {
+    document.querySelectorAll('.m-slider-controls').forEach(function (c) {
+      var tot = c.querySelector('.swiper-pagination-total'), n = NaN;
+      if (tot) n = parseInt(tot.textContent, 10);
+      else { var bol = c.querySelectorAll('.swiper-pagination-bullet'); if (bol.length) n = bol.length; }
+      if (isNaN(n)) return;
+      var een = n <= 1;
+      if (c.classList.contains('inhuys-een-dia') !== een) c.classList.toggle('inhuys-een-dia', een);
+    });
+  }
+  // Ronde 8: 'Terug naar boven' op de telefoon alleen tonen terwijl je omhoog scrolt en verder dan twee schermen bent; drie seconden na het scrollen verdwijnt de knop weer (stijl in inhuys.css)
+  function boven() {
+    var k = document.getElementById('scroll-to-top-button');
+    if (!k || k.dataset.inhuysBoven) return;
+    k.dataset.inhuysBoven = '1';
+    var mq = window.matchMedia('(max-width: 767px)'), vorige = window.pageYOffset, omhoog = 0, klok;
+    function weg() { k.classList.remove('inhuys-boven-zicht'); }
+    document.documentElement.classList.add('inhuys-boven-js');
+    window.addEventListener('scroll', function () {
+      var y = window.pageYOffset, d = y - vorige;
+      vorige = y;
+      if (!mq.matches) return;
+      if (d < 0) omhoog -= d; else if (d > 0) omhoog = 0;
+      if (y > 2 * window.innerHeight && omhoog > 40) {
+        k.classList.add('inhuys-boven-zicht');
+        clearTimeout(klok); klok = setTimeout(weg, 3000);
+      } else if (d > 0 || y <= 2 * window.innerHeight) { clearTimeout(klok); weg(); }
+    }, { passive: true });
+  }
   var t;
-  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); alts(); }, 60); }
+  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); alts(); dias(); boven(); }, 60); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', plan); else plan();
   new MutationObserver(plan).observe(document.documentElement, { childList: true, subtree: true });
 })();

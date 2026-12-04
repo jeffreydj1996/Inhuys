@@ -387,3 +387,25 @@ body .m-product-option--button .m-product-option--node__label { text-transform: 
 @media (min-width: 768px) {
   body .m-sticky-addtocart .m-product-form__wrapper { align-items: center; }
 }
+
+/* ---------- 21. Ronde 8 (testverslag H, run 5) ---------- */
+/* 404-pagina: de regel onder de kop is gewone leestekst. Het thema gaf hem de maat van een h1 in het tekstlettertype, zodat er twee koppen in twee lettertypen stonden. */
+body .m-page404 p.h1 { max-width: 30em; margin: 12px auto 28px; padding: 0 16px; font-size: 16px; line-height: 1.6; font-weight: 400; letter-spacing: 0; }
+/* Schuiver met één dia: geen pijlen en geen teller ("1 / 1"). assets/inhuys.js zet de klasse zodra de teller of de bolletjes op één staan; geldt voor elk blok met deze bediening. */
+body .m-slider-controls.inhuys-een-dia { display: none !important; }
+/* Lijsten in lopende tekst (beleid, leespagina's, artikelen, productteksten): dezelfde regelhoogte als de alinea's eromheen. Het thema zet .rte li op 2 (32 px naast 24 px); een kleine ruimte tussen de punten houdt ze uit elkaar. */
+body .rte li { line-height: inherit; }
+body .rte li + li { margin-top: 0.25em; }
+/* De voet houdt zijn eigen maat (contactregels met een tikdoel van 44 px). */
+body .m-footer .rte li { line-height: 2; }
+body .m-footer .rte li + li { margin-top: 0; }
+/* 'Terug naar boven' op de telefoon: alleen zichtbaar terwijl je omhoog scrolt en verder dan twee schermen bent (klasse inhuys-boven-zicht uit assets/inhuys.js, verdwijnt drie seconden na het scrollen).
+   Zo ligt de knop tijdens het lezen niet over het eind van de tekstregels. Zonder script blijft het gedrag van het thema (de klasse op html ontbreekt dan). Maat 44 x 44 en plek (boven de onderbalk en de vaste koopbalk) ongewijzigd. */
+@media (max-width: 767px) {
+  html.inhuys-boven-js .m-button--scroll-top { opacity: 0 !important; visibility: hidden; pointer-events: none; transition: opacity 0.2s ease, visibility 0.2s ease; }
+  html.inhuys-boven-js .m-button--scroll-top.is-show.inhuys-boven-zicht { opacity: 1 !important; visibility: visible; pointer-events: auto; }
+}
+/* Desktop, productpagina: 'Terug naar boven' stond in de hoek van de vaste koopbalk (132 px hoog), tegen het hartje en de knop van Shop Pay aan; de knop staat nu boven de balk. */
+@media (min-width: 768px) {
+  body.template-product .m-button--scroll-top { bottom: 148px; }
+}

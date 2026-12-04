@@ -594,6 +594,10 @@ LOC = {
  "cart.general.taxes_included_but_shipping_at_checkout": "Inclusief btw en verzendkosten berekend bij het afrekenen",
  "cart.general.taxes_included_and_shipping_policy_html": "Inclusief btw. <a href=\"{{ link }}\">Verzending</a> berekend bij het afrekenen.",
  "general.breadcrumbs.home": "Home",
+ # ronde 8 (H run 5, punt 1): 404-pagina
+ "general.404.title": "Pagina niet gevonden",
+ "general.404.subtext": "Deze pagina bestaat niet of is verhuisd. Ga verder vanaf de homepage of zoek wat je nodig hebt.",
+ "general.404.button": "Naar de homepage",
 }
 for _k, _v in LOC.items(): _set(_k, _v)
 log("locales/nl.json", "Spoor A: u-vorm vervangen door je-vorm en Engelse of foute vertalingen hersteld: 'Register' (nu 'Account aanmaken'), 'Dashboard' ('Overzicht'), demotekst over 'uitverkoop en nieuwkomers' bij registreren, 'Links' voor 'nog beschikbaar', 'in kar', 'In zoomen', 'Product kwantiteit', '/ea' ('/st'), 'Dichtbij' ('Sluiten'), 'Toneelstuk' ('Afspelen'), 'Rug' ('Terug'), 'uw' en 'u' in meldingen, XR-knop en winkelwagenteksten.")
@@ -1231,6 +1235,67 @@ log("templates/page.interieuradvies.json", "Ronde 7 (H run 4, punt 1): hero met 
 log("sections/inhuys-artikel.liquid", "Ronde 7 (H run 4, punt 5): spatie voor het middenpunt in de regel onder de titel ('03-12-2026 · Sylvana'); de Liquid-tag at de spatie op.")
 log("assets/inhuys.css", "Ronde 7 (H run 4): (1) adviespagina: de inleiding in de hero blijft vanaf 768 px links van de mensen op de foto (max-width) met dezelfde donkere laag als de hero van de homepage, de rest van de tekst in leesbreedte (760 px), de tussenkop als h2 met de maat van een h3; (2) zoekresultaten 30 px tussen de rijen op elke breedte; (3) keuzeknoppen zonder text-transform ('240 cm'); (4) vaste koopbalk op de telefoon: keuzelijst zo breed als zijn langste regel, de knop gaat naar een eigen regel als hij er niet naast past; op desktop houden keuzelijst, aantal en knop hun eigen hoogte (rekten mee tot 104 px).")
 
+# ---------------- Spoor C · ronde 8 (4 december 2026, bron: testverslag H run 5) ----------------
+# 1: 404-pagina: de teksten staan in LOC bovenaan (general.404.*); de maat van de regel onder de kop staat in inhuys.css sectie 21.
+log("locales/nl.json", "Ronde 8 (H run 5, punt 1): 404-pagina: knop 'Ga naar huis' wordt 'Naar de homepage'; kop 'Oeps!' wordt 'Pagina niet gevonden' en de regel eronder ('Pagina niet gevonden!') een gewone zin in je-vorm die zegt wat je kunt doen.")
+# 3: 'Recent bekeken' op de productpagina: kop links en even groot als 'Anderen bekeken ook', kaarten met de merkregel zoals alle andere productkaarten.
+_pj8 = json.loads(_out("templates/product.json"))
+_rv8 = _pj8["sections"]["recent-viewed-products"]["settings"]
+assert _rv8["text_align"] == "center" and _rv8["show_vendor"] is False and _rv8["heading_size"] == "h3"
+_rv8.update({"text_align": "left", "show_vendor": True, "heading_size": "h2"})
+# 7: specificatietabel. (a) 'Materiaal frame' heet 'Materiaal' bij producttypen die geen meubel zijn (tabel A-structuur: Vazen, Windlichten, Verlichting, Kunstplanten, Decoratie, Kinderkamer),
+# behalve als het product ook 'Materiaal bekleding' heeft (dan zegt 'frame' iets) of als een product uit Kinderkamer een meubelwoord in titel of handle heeft (twijfel: blijft 'Materiaal frame').
+# (b) 'Herkomst': begint de waarde met de merknaam en daarna ';' of '·', dan toont de tabel alleen het deel erna, met een hoofdletter ('Handgemaakt in Indonesië').
+# Een komma telt niet als scheidingsteken: 'Pole To Pole, Nederland' is de vestigingsplaats van het merk, niet het land waar het product is gemaakt. De productgegevens blijven ongewijzigd.
+_sp8 = _pj8["sections"]["main"]["blocks"]["specificaties_inhuys"]["settings"]
+_sp8_oud = ("{%- assign inh_label = labels[forloop.index0] -%}"
+            "{%- if k == 'herkomst' -%}{%- assign inh_hk = v.value | downcase | strip -%}{%- assign inh_merk = product.vendor | downcase | strip -%}"
+            "{%- if inh_hk == inh_merk -%}{%- assign inh_label = 'Merk' -%}{%- endif -%}{%- endif -%}"
+            "<tr><th>{{ inh_label }}</th><td>{{ v }}</td></tr>")
+_sp8_nieuw = ("{%- assign inh_label = labels[forloop.index0] -%}{%- assign inh_waarde = '' -%}"
+              "{%- if k == 'herkomst' -%}"
+              "{%- assign inh_ruw = v.value | append: '' | strip -%}{%- assign inh_hk = inh_ruw | downcase -%}{%- assign inh_merk = product.vendor | downcase | strip -%}"
+              "{%- if inh_hk == inh_merk -%}{%- assign inh_label = 'Merk' -%}"
+              "{%- elsif inh_merk != '' -%}"
+              "{%- assign inh_n = inh_merk | size -%}{%- assign inh_kop = inh_hk | slice: 0, inh_n -%}"
+              "{%- if inh_kop == inh_merk -%}"
+              "{%- assign inh_rest = inh_ruw | slice: inh_n, 500 | strip -%}{%- assign inh_teken = inh_rest | slice: 0, 1 -%}"
+              "{%- if inh_teken == ';' or inh_teken == '·' -%}"
+              "{%- assign inh_rest = inh_rest | slice: 1, 500 | strip -%}"
+              "{%- if inh_rest != '' -%}{%- assign inh_eerste = inh_rest | slice: 0, 1 | upcase -%}{%- assign inh_waarde = inh_rest | slice: 1, 500 | prepend: inh_eerste -%}{%- endif -%}"
+              "{%- endif -%}{%- endif -%}{%- endif -%}"
+              "{%- elsif k == 'materiaal_frame' -%}"
+              "{%- assign inh_typen = 'Vazen|Windlichten|Verlichting|Kunstplanten|Decoratie|Kinderkamer' | split: '|' -%}"
+              "{%- if inh_typen contains product.type and product.metafields.inhuys.materiaal_bekleding == blank -%}"
+              "{%- assign inh_label = 'Materiaal' -%}"
+              "{%- if product.type == 'Kinderkamer' -%}{%- assign inh_titel = product.title | append: ' ' | append: product.handle | downcase -%}{%- assign inh_meubels = 'bank|stoel|tafel|bed|kruk|kast|fauteuil|poef|zitzak|bureau' | split: '|' -%}"
+              "{%- for inh_m in inh_meubels -%}{%- if inh_titel contains inh_m -%}{%- assign inh_label = 'Materiaal frame' -%}{%- endif -%}{%- endfor -%}{%- endif -%}"
+              "{%- endif -%}"
+              "{%- endif -%}"
+              "<tr><th>{{ inh_label }}</th><td>{%- if inh_waarde != '' -%}{{ inh_waarde | escape }}{%- else -%}{{ v }}{%- endif -%}</td></tr>")
+assert _sp8["custom_liquid"].count(_sp8_oud) == 1
+_sp8["custom_liquid"] = _sp8["custom_liquid"].replace(_sp8_oud, _sp8_nieuw)
+dump("templates/product.json", _pj8)
+log("templates/product.json", "Ronde 8 (H run 5, punt 3): sectie 'Recent bekeken': kop links (text_align left) en even groot als 'Anderen bekeken ook' (heading_size h2), kaarten met de merkregel (show_vendor aan), zoals de andere productkaarten.")
+log("templates/product.json", "Ronde 8 (hoofdsessie, uit 'H → I' run 5): specificatietabel. (a) Het label 'Materiaal frame' is 'Materiaal' bij de producttypen Vazen, Windlichten, Verlichting, Kunstplanten, Decoratie en Kinderkamer; het blijft 'Materiaal frame' als het product ook 'Materiaal bekleding' heeft of als een product uit Kinderkamer een meubelwoord (bank, stoel, tafel, bed, kruk, kast, fauteuil, poef, zitzak, bureau) in titel of handle heeft. (b) 'Herkomst': begint de waarde met de merknaam gevolgd door ';' of '·', dan toont de tabel alleen het deel erna met een hoofdletter ('Pole To Pole · handgemaakt in Indonesië' wordt 'Handgemaakt in Indonesië'); precies de merknaam blijft 'Merk' (ronde 6); elke andere waarde blijft zoals hij is, ook 'Pole To Pole, Nederland' (vestigingsplaats van het merk, geen land van herkomst). De productgegevens zijn niet gewijzigd.")
+# 6: blogtagpagina: kruimelpad 'Home > Inspiratie > Bouclé' en een h1 die zegt welke selectie de bezoeker ziet ('Inspiratie: bouclé'); de schrijfwijze van de tag komt uit het snippet inhuys-tagnaam.
+dump("snippets/inhuys-tagnaam.liquid", _bron("inhuys-tagnaam", "inhuys-tagnaam.liquid"), as_json=False)
+log("snippets/inhuys-tagnaam.liquid", "Nieuw (ronde 8, H run 5, punt 6): schrijfwijze van een blogtag voor getoonde tekst: de naam uit blog.all_tags met een hoofdletter, en 'Bouclé' voor de tag 'boucle'. De tag in Shopify blijft ongewijzigd.")
+_patch_out("snippets/breadcrumb.liquid", [
+    ("            <a href=\"{{ blog.url }}\" class=\"m-breadcrumb--item\">{% if blog.handle == 'trends' %}Inspiratie{% else %}{{ blog.title }}{% endif %}</a>\n            {{ separator }}\n            <span class=\"m-breadcrumb--item m-breadcrumb--item-current\">{{ current_tags | join: ' + ' }}</span>\n",
+     "            <a href=\"{{ blog.url }}\" class=\"m-breadcrumb--item\">{% if blog.handle == 'trends' %}Inspiratie{% else %}{{ blog.title }}{% endif %}</a>\n            {{ separator }}\n            <span class=\"m-breadcrumb--item m-breadcrumb--item-current\">{%- for inh_tag in current_tags -%}{%- unless forloop.first %} + {% endunless -%}{%- render 'inhuys-tagnaam', tag: inh_tag -%}{%- endfor -%}</span>\n", 1)])
+log("snippets/breadcrumb.liquid", "Ronde 8 (H run 5, punt 6): op een blogtagpagina toont het laatste deel van het kruimelpad de tag met een hoofdletter en in de juiste schrijfwijze ('Bouclé' in plaats van 'boucle'), via snippet inhuys-tagnaam.")
+_patch_out("sections/blog-template.liquid", [
+    ("{%- if blog.handle == 'trends' -%}{%- assign blog_kop = 'Inspiratie' -%}{%- endif -%}\n",
+     "{%- if blog.handle == 'trends' -%}{%- assign blog_kop = 'Inspiratie' -%}{%- endif -%}\n"
+     "{%- if current_tags != blank -%}\n"
+     "  {%- capture blog_tags -%}{%- for inh_tag in current_tags -%}{%- unless forloop.first %}, {% endunless -%}{%- render 'inhuys-tagnaam', tag: inh_tag -%}{%- endfor -%}{%- endcapture -%}\n"
+     "  {%- assign blog_kop = blog_tags | downcase | prepend: ': ' | prepend: blog_kop -%}\n"
+     "{%- endif -%}\n", 1)])
+log("sections/blog-template.liquid", "Ronde 8 (H run 5, punt 6): op een blogtagpagina zegt de h1 welke selectie de bezoeker ziet ('Inspiratie: bouclé'); zonder tag blijft de kop 'Inspiratie'. Eén h1.")
+log("assets/inhuys.js", "Ronde 8 (H run 5, punten 2 en 5): (2) een schuiver met één dia krijgt de klasse inhuys-een-dia op zijn bediening (teller '1 / 1' of één bolletje), voor elk blok met deze bediening; (5) 'Terug naar boven' krijgt op de telefoon de klasse inhuys-boven-zicht alleen terwijl de bezoeker omhoog scrolt en verder dan twee schermen is, en verliest hem drie seconden na het scrollen.")
+log("assets/inhuys.css", "Ronde 8 (H run 5): (1) 404-pagina: de regel onder de kop is gewone leestekst van 16 px (stond op de maat van een h1 in het tekstlettertype); (2) bediening van een schuiver met één dia verborgen; (4) lijsten in lopende tekst (.rte li: beleid, leespagina's, artikelen, productteksten) krijgen de regelhoogte van de alinea's (het thema zette 2, dus 32 px naast 24 px) met 0,25 em tussen de punten; (5) 'Terug naar boven' op de telefoon (tot 767 px) alleen zichtbaar met de klasse inhuys-boven-zicht; maat 44 x 44 en plek ongewijzigd, desktop ongewijzigd.")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
@@ -1239,7 +1304,7 @@ for rel in ["config/settings_data.json", "sections/header-group.json", "sections
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
             "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
             "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid",
-            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid", "sections/rich-text.liquid"]:
+            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid", "sections/rich-text.liquid", "snippets/inhuys-tagnaam.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],
