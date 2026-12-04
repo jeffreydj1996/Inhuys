@@ -94,7 +94,7 @@ Wat vandaag is gedaan staat op `plannen/site-compleet/bord.md`. Dit zijn de punt
 2. Search & Discovery: de filters Kleur en Materiaal aanzetten (klikroute in `plannen/site-compleet/B-filters.md`, sectie 5). De gegevens staan op alle 175 producten.
 3. Cookiebanner inkorten (Instellingen > Klantprivacy): hij bedekt 53% van het telefoonscherm en bij een eerste bezoek ook de koopknop.
 4. Het bestand `thema/onderdelen/beeld/hoofdbeeld-telefoon-4x5.jpg` uploaden in Inhoud > Bestanden; daarna stellen wij het in als hoofdbeeld op de telefoon. Het deelbeeld `thema/onderdelen/beeld/deelbeeld-1200x630.jpg` en de homepagetitel zet je in Online winkel > Voorkeuren.
-5. Shopify Forms: de zwevende knop "Gratis adviesgesprek" kleiner of alleen op de homepage; en het herroepformulier aanmaken (zes velden, zie `content/paginas/herroepen.md`).
+5. Shopify Forms: de zwevende knop "Gratis adviesgesprek" kleiner of alleen op de homepage; en het herroepformulier aanmaken (zes velden, zie `content/paginas/herroepen.md`). Aanvulling 4 december: op de telefoon steekt het venster "Gratis Adviesgesprek" boven de onderbalk uit; zet de knop in de app op de telefoon uit of verplaats hem, of zeg dat wij hem op de telefoon verbergen. Het formulier "Startgesprek" op de adviespagina spreekt de bezoeker met "u" aan; pas dat aan naar "je".
 
 **Beslissen**
 6. Retour: "akkoord retour" op het voorstel in `content/beleid/herroeping-en-retour.md` (terugsturen op eigen kosten binnen 14 dagen na de melding; ophalen van een meubel € 125), of een ander bedrag. Daarna plaatsen wij het beleid en gaat Veelgestelde vragen live.
