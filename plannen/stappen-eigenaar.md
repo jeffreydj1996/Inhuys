@@ -110,6 +110,16 @@ Wat vandaag is gedaan staat op `plannen/site-compleet/bord.md`. Dit zijn de punt
 **Nalopen in Orderchamp** (uit de zoekronde, `plannen/site-compleet/I-productgegevens.md`)
 13. Krab L: het artikelnummer in de variant hoort bij een kleinere krab. Schelpenketting H1: gewicht en twee kettingen als één product. Lantaarn Peninsula: herkomst Indonesië of Myanmar. Wing-stoel: 6,6 of 17 kg. Fjord-stoel: zitdiepte 47 of 60 cm. Set-inhoud bij Oak, Panda, Ritz, Osaka en Sake (doos van 2 tegenover één prijs).
 
+## 14 · Uit de oogronde van 4 december
+
+Een verse tester heeft elk sjabloon op telefoon en desktop bekeken (`plannen/site-compleet/H-oogronde.md`, 46 punten, geen enkele ernstig). Het thema en de productgegevens pakken wij zelf op. Deze vijf zijn van jou:
+
+1. Vaas Hana: titel en tekst zeggen "bruin", alle foto's tonen een witte vaas met roze bloesem en een bruine tak. Klopt de kleur in Orderchamp, of horen er andere foto's bij?
+2. De zwarte knop "Bekijk dit product in jouw kamer" (app) staat ook bij de klimkoepel en bij Flitsadvies en heeft een andere stijl dan onze bruine knoppen. In de app: kleur aanpassen en alleen tonen waar het zin heeft.
+3. Contactgegevens in Shopify (Instellingen > Beleid of Winkelgegevens): er staat "Handelsnummer: 88545857" en "+31612932148"; de voet schrijft "KvK 88545857" en "+31 6 12932148".
+4. Inlogpagina (Instellingen > Klantaccounts): het vinkje "Stuur mij een e-mail met nieuws en aanbiedingen" staat vooraf aan. Zet het vooraf uit.
+5. Showroom op de homepage: er staat nu het moodboard, omdat er nog geen foto van de showroom is (hoort bij punt 13.12, foto's aanleveren).
+
 ## Loopt vanzelf
 
 Elke zondag 07:44 uur draait de Orderchamp-ronde (regel 2g): alle nieuwe imports krijgen een volledige productpagina, in batches van 10 modellen, en gaan live als ze voorraad hebben; gewijzigde producten worden bijgewerkt; verwijderde opgeruimd. Je krijgt een kort verslag.

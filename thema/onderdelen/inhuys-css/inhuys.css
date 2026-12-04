@@ -390,7 +390,7 @@ body .m-product-option--button .m-product-option--node__label { text-transform: 
 
 /* ---------- 21. Ronde 8 (testverslag H, run 5) ---------- */
 /* 404-pagina: de regel onder de kop is gewone leestekst. Het thema gaf hem de maat van een h1 in het tekstlettertype, zodat er twee koppen in twee lettertypen stonden. */
-body .m-page404 p.h1 { max-width: 30em; margin: 12px auto 28px; padding: 0 16px; font-size: 16px; line-height: 1.6; font-weight: 400; letter-spacing: 0; }
+body .m-page404 p.h1 { max-width: 30em; margin: 12px auto 28px; padding: 0 16px; font-size: 16px; line-height: 1.6; font-weight: 400; letter-spacing: 0; text-align: center; }
 /* Schuiver met één dia: geen pijlen en geen teller ("1 / 1"). assets/inhuys.js zet de klasse zodra de teller of de bolletjes op één staan; geldt voor elk blok met deze bediening. */
 body .m-slider-controls.inhuys-een-dia { display: none !important; }
 /* Lijsten in lopende tekst (beleid, leespagina's, artikelen, productteksten): dezelfde regelhoogte als de alinea's eromheen. Het thema zet .rte li op 2 (32 px naast 24 px); een kleine ruimte tussen de punten houdt ze uit elkaar. */

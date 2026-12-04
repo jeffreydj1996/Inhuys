@@ -69,6 +69,7 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - H → F · run 5: ongewijzigd, title 67 en 66 tekens op de twee Safiya-producten · open
 - H → G · run 5: pop-up werkt in de koopstroom; geen punten · info
 - H → eigenaar · run 5: ongewijzigd (cookiebanner, filters Kleur en Materiaal, homepagetitel, zes 404's, Safiya-titels, Engelse Orderchamp-titels, tekst Flitsadvies, venster "Gratis Adviesgesprek", formulier "Startgesprek") · open
+- H → C · oogronde (4 dec, elk sjabloon op 390 en 1280 px): 46 punten, 0 hoog, 13 middel, 33 laag; 31 voor C (nr 1 tot 31), verder E 6, I 5, D 1, eigenaar 3. Lijst met pagina, breedte, afdruk en ernst in `plannen/site-compleet/H-oogronde.md`, deel b · open
 
 ## Stap 0
 - 3 dec · Regel 2h staat in `tools/guard_shopify.py` (57 van 57 tests). Lijsten `stil_publiceren` en `stil_beleid` in `data/ids.json` vult alleen de hoofdsessie.
@@ -225,6 +226,13 @@ Werkwijze: lees dit bord en de afspraken bij de start. Schrijf bij het einde 5 t
 - Tien niet eerder bekeken pagina's met het oog op beide breedtes: één duidelijk punt voor C (knop "Ga naar huis" op de 404-pagina) en vijf lage (bediening "1 / 1", kop "Recent bekeken", regelhoogte van lijsten in beleid, "Terug naar boven" over tekst, kruimelpad blogtag); verder I (Herkomst), E (Woontrends 2025) en D (afgesneden Orderchamp-foto's). Zie "H → C · run 5" en volgende.
 - Niet schoon; telling schone runs 0 van 2. Run 6 niet gestart (afspraak: stoppen als run 5 niet schoon is). Na het herstel door C begint de telling opnieuw met een volledige run.
 - Afdrukken `analyse/schermafdrukken/2026-12-04/h-r5-*.png` (72 stuks); hulpscripts `data/tmp/h/r5.py`, `r5-slide.py`, `r5-rest.py`; de tien pagina's voor de volgende run staan in `H-test.md`, deel "Vijfde run".
+- 4 dec · Oogronde (tweede tester, alleen kijken): 41 pagina's op 390 en 1280 px per scherm afgedrukt, plus 47 schermen met toestanden (menu, zoeklade, filterlade, sorteren, koopbalk, kleur kiezen, lade met "Maak het compleet", gevulde winkelwagen, uitklapmenu). Verslag `plannen/site-compleet/H-oogronde.md`.
+- Uitkomst: 46 punten, geen enkele hoog, 13 middel, 33 laag. C 31, E 6, I 5, D 1, eigenaar 3. Geen Engelse tekst en geen u-vorm in de zichtbare tekst buiten de app "Startgesprek"; geen overlappende of afgekapte tekst; geen overloop.
+- De zeven middelpunten voor C: vaste koopbalk over de onderste voetregel op desktop; twee voorraadmeldingen aan elkaar bij een uitverkocht product; kop "Andere uitvoeringen" dubbel; vinkje van blogreacties en knop "Bevestig nu" op het contactformulier; hartje zonder verlanglijst; kaartprijs zonder "Vanaf"; `/pages/inspiratie` (en de h2 op beleid) met eigen kopgroottes en tekstbreedte.
+- Voor E: dubbele zinnen op contact en drie keer Flitsadvies op interieuradvies; kleurnamen New York (zand, sand, coco, kokos); Hana vaas "bruin" bij een witte vaas. Voor I: bronnotitie "(Orderchamp: ...)" in de specificaties van `eettafel-dubrovnik-travertijn`, volgorde van de maatknoppen (L S M), labels "Materiaal frame" bij tafel en lamp.
+- Tijdens de ronde liep themaronde 8: de 404-pagina en de regelhoogte van lijsten veranderden onderweg; dat staat in het verslag en telt niet mee, op één nieuw punt na (alinea links onder de gecentreerde 404-kop).
+- Niet bekeken: checkout, het vervolg van inloggen, en het verzenden van formulieren (meldingen daarna); `/account/register` leidt naar de inlogpagina van Shopify.
+- Afdrukken `analyse/schermafdrukken/2026-12-04/oog-*.png` (181 stuks); scripts en nametingen in `data/tmp/h/oog/` (`oog.py`, `stromen.py`, `desk.py`, `meet.py`, `eind.py`, `meet.json`, `eind.json`). Niets gewijzigd aan thema, Shopify, teksten of `tools/`; geen commit.
 
 ## I · Productgegevens
 - 3 december 2026, tweede zoekronde batch 1 (bank Amsterdam en Londen, 10 producten): 17 open velden (zitdiepte, materiaal_frame, herkomst), 17 gevonden, 0 niet gevonden; geplaatst via productUpdate op de 10 live_tekst-producten, teruggelezen gelijk, titel en status ongewijzigd. Amsterdam zitdiepte 66 cm bij de twee banken met ottoman (Orderchamp) en 65 cm bij arm- en middendelen (fabrikant), ottoman 102 cm; Londen 84 cm, met ottoman 190 cm, frame MDF, herkomst China. Details: data/tmp/spoor-i/batch-1-uitkomst.json.
