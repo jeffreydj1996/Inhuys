@@ -16,6 +16,7 @@ Meta-description (139): Ronde Cloud eetkamerstoel zonder armleuning in crème, s
 | Kleur | Prijs | SKU | Bron (oud product) |
 |---|---|---|---|
 | Crème | € 439,80 | 871917285924 | `cloud-stoel-creme-set-van-2` |
+| Caramel | € 249,95 | 871917285925 | - |
 
 ## Beschrijving
 
@@ -75,6 +76,7 @@ De 3 beelden in crème (800 px breed) horen bij het Orderchamp-product en blijve
 ## Opmerking
 
 Afmetingen, zithoogte, zitdiepte, gewicht, de maximale belasting van 120 kg, het frame van gepoedercoat Q195-staal, multiplex en metaal, de stofsamenstelling, de schuimdichtheid en het onderhoud komen van de productpagina van Pole To Pole (poletopole.nl, SKU 871917285924, geopend op 5 november 2026). Dit product is het door Orderchamp geïmporteerde product `cloud-stoel-creme-set-van-2`; varianten, voorraad en beelden blijven van Orderchamp. Karamel (SKU 871917285925) en beige (SKU 871917285928) zijn eigen producten met voorraad; beige heeft volgens de fabrikant een stof van 96% polyester en 4% acryl. De uitvoeringen Safiya naturel (SKU 7FCA77ABFB3DBD7B, bronproduct `cloud-stoel-safiya-naturel-set-van-2`) en Safiya terracotta (SKU 871917285927, bronproduct `cloud-stoel-safiya-terracotta-set-van-2`) hebben geen voorraad en staan daarom niet in deze tekst; ze staan ook niet op poletopole.nl, en de Safiya-stof is niet bevestigd. De vorige tekst noemde schuim "met hoge dichtheid"; de fabrikant geeft 25 kg/m³, en die waarde staat nu in de tabel. Stofzuigen en lauw water bij het onderhoud, "2 tot 3 weken" levertijd, "2 jaar" garantie en herkomst "Nederland" hadden geen bron en zijn verwijderd. Volgens Pole To Pole komt de stoel uit China, is hij niet brandvertragend en niet stapelbaar. De prijs van € 439,80 is ongewijzigd uit het bronproduct overgenomen.
+Orderchamp heeft op 20 december 2026 de variant Caramel (SKU 871917285925, € 249,95) aan dit product toegevoegd; hetzelfde artikelnummer staat ook op het aparte product Cloud eetkamerstoel in karamel; de eigenaar kijkt in Orderchamp na of dit zo hoort; de tekst blijft tot dan over de set van twee in crème gaan.
 
 ## Aan te vullen door de eigenaar
 

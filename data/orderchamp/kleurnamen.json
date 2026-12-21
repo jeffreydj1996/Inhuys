@@ -35,7 +35,9 @@
   "Travertine": "Travertijn",
   "Pineapple": "Ananas",
   "Maze Beige": "Maze beige",
-  "Maze Brown": "Maze bruin"
+  "Maze Brown": "Maze bruin",
+  "Caramel": "Karamel",
+  "Pistachio": "Pistache"
  },
  "opties": {
   "color": "Kleur",
@@ -112,6 +114,10 @@
    "grijs",
    "grau",
    "grey"
+  ],
+  "Pistache": [
+   "pistache",
+   "pistachio"
   ]
  }
 }
