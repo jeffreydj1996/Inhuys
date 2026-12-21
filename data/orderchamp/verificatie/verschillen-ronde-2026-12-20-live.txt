@@ -1,0 +1,7 @@
+beeld-messing-zeeschildpad: status DRAFT, 1 afwijking(en)
+  extra inhuys-metavelden in Shopify: ['kleurfamilie', 'materiaalgroep']
+beeld-struisvogel-messing: status DRAFT, 1 afwijking(en)
+  extra inhuys-metavelden in Shopify: ['kleurfamilie', 'materiaalgroep']
+kussen-luuma: status DRAFT, 1 afwijking(en)
+  extra inhuys-metavelden in Shopify: ['kleurfamilie', 'materiaalgroep']
+totaal 3 producten, 3 afwijkingen

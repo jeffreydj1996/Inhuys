@@ -202,3 +202,13 @@ Uitlezing: `data/orderchamp/media-2026-12-20.json` (331 producten, 176 actief). 
 | `whale-stoel-witte-parel-set-van-2` | DRAFT | 0 | 1 | Voorraad 0 en het model heeft al volledige pagina's (eetkamerstoel-whale-set-van | https://admin.shopify.com/store/in-huys/products/11031555408211 |
 | `zwaai-stoel` | DRAFT | 0 | 1 | Voorraad 0; het model heeft al pagina's en het concept is volgens de feiten de W | https://admin.shopify.com/store/in-huys/products/11031555539283 |
 
+
+## Live gezet op 21 december 2026 (regel 2g, vier voorwaarden)
+
+Voorwaarden per product: voorraad boven nul, onze tekst byte-voor-byte gelijk (`data/orderchamp/verificatie/verschillen-ronde-2026-12-20-live.txt`: alleen de twee filtervelden staan extra in Shopify), geen artikelnummer gedeeld met een ander product, `check_tekst.py` zonder fout. Momentopname vooraf: `data/snapshots/ronde-2026-12-20-live-voor.json`. Na afloop: status ACTIVE en 5 kanalen, nagelezen.
+
+| handle | gid | voorraad | type |
+|---|---|---|---|
+| `beeld-messing-zeeschildpad` | gid://shopify/Product/11180342182227 | 5 | Decoratie |
+| `beeld-struisvogel-messing` | gid://shopify/Product/11180342247763 | 10 | Decoratie |
+| `kussen-luuma` | gid://shopify/Product/11180339724627 | 9 | Decoratie |
