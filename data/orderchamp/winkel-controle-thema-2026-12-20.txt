@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/user/Inhuys/tools/winkel_controle.py", line 80, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/home/user/Inhuys/tools/winkel_controle.py", line 74, in main
+    r2, f2, n2, niet2 = thema_controle(thema, met_namen, sorted(slecht_w | slecht_o))
+                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Inhuys/tools/winkel_controle.py", line 18, in thema_controle
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
