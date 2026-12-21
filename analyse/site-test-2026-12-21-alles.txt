@@ -1,55 +1,83 @@
 SITE-TEST 2026-12-21 · voorvertoning thema 210233098579 · alle productpagina's
-Begin 2026-12-21T22:11:26; meettijd 8.0 minuten in 60 aanvragen; stand: ONVOLLEDIG (nog 1 pagina's of stroom te meten; draai opnieuw)
-Getoetst: 29 pagina's (29 metingen telefoon, 29 desktop), 0 extra interne links gecontroleerd (van 119 gevonden interne links zijn 28 zelf als pagina gemeten), 0 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
+Begin 2026-12-21T22:19:48; meettijd 23.9 minuten in 172 aanvragen; stand: ONVOLLEDIG (nog 1 pagina's of stroom te meten; draai opnieuw)
+Getoetst: 83 pagina's (83 metingen telefoon, 83 desktop), 0 extra interne links gecontroleerd (van 189 gevonden interne links zijn 82 zelf als pagina gemeten), 0 stromen. Niet getoetst: 0; 0 links uit de inhoud (één niveau diep) overgeslagen boven de grens van 40 (met --alles geen grens).
 
 soort                    blokkerend     moet nog       bekend     aanvaard
 --------------------------------------------------------------------------
-console                           2            0           44            0
-cookiebanner                      0           29            0            0
-dubbele-tekst                     0           24            0            0
-title-lengte                      0            2            0            0
+console                           6            0          134            0
+cookiebanner                      0           83            0            0
+dubbele-tekst                     0           70            0            0
+title-lengte                      0            6            0            0
+meta-lengte                       0            2            0            0
 --------------------------------------------------------------------------
-totaal                            2           55           44            0
+totaal                            6          161          134            0
 
 Blokkerend voor go-live = eindcriteria van het plan (404, console, Engels, titel/omschrijving/h1, gestructureerde gegevens, stroom). Een rij is een unieke combinatie van pagina, apparaat en melding.
 
 ====================================================================================================
-BLOKKEREND (2)
+BLOKKEREND (6)
 ====================================================================================================
 
-[console] 2 meldingen op 1 pagina's
+[console] 6 meldingen op 3 pagina's
   - Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://shop.com https://admin.sh @ 
-      pagina's (1): /products/bank-londen; apparaat: desktop
+      pagina's (3): /products/bank-londen, /products/bistrotafel-vierkant-bar, /products/eetkamerstoel-japandi; apparaat: desktop
   - Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/
-      pagina's (1): /products/bank-londen; apparaat: desktop
+      pagina's (3): /products/bank-londen, /products/bistrotafel-vierkant-bar, /products/eetkamerstoel-japandi; apparaat: desktop
 
 ====================================================================================================
-MOET NOG (55)
+MOET NOG (161)
 ====================================================================================================
 
-[cookiebanner] 29 meldingen op 29 pagina's
+[cookiebanner] 83 meldingen op 83 pagina's
   - de cookiebanner bedekt 53% van het scherm
-      pagina's (29): /, /blogs/trends, /cart, /collections, /pagina-bestaat-niet-h-test ...; apparaat: telefoon
+      pagina's (83): /, /blogs/trends, /cart, /collections, /pagina-bestaat-niet-h-test ...; apparaat: telefoon
 
-[dubbele-tekst] 24 meldingen op 14 pagina's
+[dubbele-tekst] 70 meldingen op 47 pagina's
+  - 1 tekstblokken staan twee keer zichtbaar (samen 5810 tekens), bijv. "[{"id": 52854697689427, "title": "Grün - \"Groene " in div.m:column.swiper-slide en div.m-product-lis
+      pagina's (3): /products/artboard, /products/ballenbak, /products/flitsadvies; apparaat: desktop
   - 1 tekstblokken staan twee keer zichtbaar (samen 439 tekens), bijv. "[{"id": 55627541905747, "title": "Default Title", " in div.m:column.swiper-slide en div.m:column.swipe
-      pagina's (7): /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman, /products/bank-amsterdam-linksarmbank, /products/bank-amsterdam-middendeel ...; apparaat: desktop, telefoon
+      pagina's (13): /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman, /products/bank-amsterdam-4-zits-ottoman, /products/bank-amsterdam-linksarmbank, /products/bank-amsterdam-middendeel ...; apparaat: desktop, telefoon
   - 3 tekstblokken staan twee keer zichtbaar (samen 3813 tekens), bijv. "[{"id": 56126496670035, "title": "Witte symbolen"," in div.m:column.swiper-slide en div.m:column.swip
       pagina's (2): /products/bank-amsterdam-ottoman, /products/bank-amsterdam-rechtsarmbank; apparaat: desktop, telefoon
   - 1 tekstblokken staan twee keer zichtbaar (samen 3010 tekens), bijv. "[{"id": 53093255414099, "title": "Omber", "availab" in div.m:column.swiper-slide en div.m:column.swip
       pagina's (5): /products/bank-londen-6-zits-ottoman, /products/bank-londen-6-zits-tan, /products/bank-londen-middendeel, /products/bank-londen-ottomaan, /products/bank-londen-rechterarmdeel; apparaat: desktop, telefoon
+  - 1 tekstblokken staan twee keer zichtbaar (samen 3032 tekens), bijv. "[{"id": 53093254267219, "title": "Beige", "availab" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (2): /products/bank-new-york-4-zits-lounge-beige, /products/bank-zeegras-klein; apparaat: desktop, telefoon
+  - 1 tekstblokken staan twee keer zichtbaar (samen 2817 tekens), bijv. "[{"id": 56126503878995, "title": "Kokos", "availab" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (2): /products/bank-new-york-middendeel, /products/bank-new-york-rechter-lounge; apparaat: desktop
+  - 1 tekstblokken staan twee keer zichtbaar (samen 2956 tekens), bijv. "[{"id": 56126481269075, "title": "Marble", "availa" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (2): /products/bistrotafel-rond-bar, /products/bistrotafel-rond-keuken; apparaat: desktop
+  - 1 tekstblokken staan twee keer zichtbaar (samen 2935 tekens), bijv. "[{"id": 56126484676947, "title": "Travertine", "av" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (4): /products/bistrotafel-rond-keuken, /products/bistrotafel-vierkant, /products/bistrotafel-vierkant-bar, /products/bistrotafel-vierkant-keuken; apparaat: desktop, telefoon
+  - 1 tekstblokken staan twee keer zichtbaar (samen 2956 tekens), bijv. "[{"id": 53093227266387, "title": "room", "availabl" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (5): /products/cloud-kitchen-barstoel-creme, /products/cloud-stoel-karamel-set-van-2, /products/cloud-stoel-safiya-naturel-set-van-2, /products/cloud-stoel-safiya-terracotta-set-van-2, /products/eetkamerstoel-mera-set-van-2; apparaat: desktop, telefoon
+  - 1 tekstblokken staan twee keer zichtbaar (samen 5534 tekens), bijv. "[{"id": 56126498210131, "title": "Maze Beige", "av" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (3): /products/draaistoel-pebble, /products/draaistoel-storm, /products/eetkamerstoel-edo-reddish-set-van-2; apparaat: desktop, telefoon
+  - 1 tekstblokken staan twee keer zichtbaar (samen 4323 tekens), bijv. "[{"id": 55762019844435, "title": "Karamel", "avail" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (2): /products/eetkamerstoel-egg-set-van-2, /products/eetkamerstoel-mera-karamel-set-van-2; apparaat: desktop, telefoon
+  - 1 tekstblokken staan twee keer zichtbaar (samen 5294 tekens), bijv. "[{"id": 55627542036819, "title": "Umber", "availab" in div.m:column.swiper-slide en div.m:column.swip
+      pagina's (3): /products/eetkamerstoel-oak, /products/eetkamerstoel-osaka, /products/eetkamerstoel-panda-blauw-van-coco; apparaat: desktop
+  ... en 2 andere meldingen van deze soort (zie het JSON-bestand)
 
-[title-lengte] 2 meldingen op 1 pagina's
+[meta-lengte] 2 meldingen op 1 pagina's
+  - omschrijving 156 tekens
+      pagina's (1): /products/beeld-messing-zeeschildpad; apparaat: desktop, telefoon
+
+[title-lengte] 6 meldingen op 3 pagina's
   - title 6 tekens: InHuys
       pagina's (1): /; apparaat: desktop, telefoon
+  - title 67 tekens: Cloud Stoel Safiya Naturel (Set van 2) design stoel | InH… – InHuys
+      pagina's (1): /products/cloud-stoel-safiya-naturel-set-van-2; apparaat: desktop, telefoon
+  - title 66 tekens: Cloud Stoel Safiya Terracotta (Set van 2) design stoel |… – InHuys
+      pagina's (1): /products/cloud-stoel-safiya-terracotta-set-van-2; apparaat: desktop, telefoon
 
 ====================================================================================================
-BEKEND (44)
+BEKEND (134)
 ====================================================================================================
 
-[console] 44 meldingen op 22 pagina's
+[console] 134 meldingen op 67 pagina's
   - Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeErro @ https:/
-      pagina's (22): /products/artboard, /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
+      pagina's (67): /products/artboard, /products/ballenbak, /products/bank-amsterdam, /products/bank-amsterdam-2-5-zits, /products/bank-amsterdam-2-5-zits-ottoman ...; apparaat: desktop, telefoon; reden: Shopify-melding over monorail (statistiek van Shopify zelf), buiten ons bereik
 
 ====================================================================================================
 STROMEN OP DE TELEFOON
@@ -80,8 +108,62 @@ GETOETSTE PAGINA'S
   200  /products/bank-londen-ottomaan  <- alles
   200  /products/bank-londen-rechterarmdeel  <- alles
   200  /products/bank-new-york  <- alles
-  200  /products/cloud-kitchen-barstoel-creme  <- bijzonder:kleur, alles
+  200  /products/bank-new-york-4-zits-lounge-beige  <- alles
+  200  /products/bank-new-york-4-zits-lounge-coco  <- alles
+  200  /products/bank-new-york-linkerarm  <- alles
+  200  /products/bank-new-york-middendeel  <- alles
+  200  /products/bank-new-york-rechter-lounge  <- alles
+  200  /products/bank-zeegras-klein  <- alles
+  200  /products/barkruk-japandi-tan-set-van-2  <- alles
+  200  /products/beeld-hond-messing-xl  <- alles
+  200  /products/beeld-messing-zeeschildpad  <- alles
+  200  /products/beeld-mosaic-body  <- alles
+  200  /products/beeld-struisvogel-messing  <- alles
+  200  /products/beeld-walvis-messing  <- alles
+  200  /products/beeld-wild-zwijn-messing  <- alles
+  200  /products/bijzettafel-urban-chique  <- alles
+  200  /products/bistrotafel-rond  <- alles
+  200  /products/bistrotafel-rond-bar  <- alles
+  200  /products/bistrotafel-rond-keuken  <- alles
+  200  /products/bistrotafel-vierkant  <- alles
+  200  /products/bistrotafel-vierkant-bar  <- alles
+  200  /products/bistrotafel-vierkant-keuken  <- alles
+  200  /products/boogstoelcreme-set-van-2  <- alles
+  200  /products/breeze-stoel-beige-set-van-2  <- alles
+  200  /products/breeze-stoel-latte-set-van-2  <- alles
+  200  /products/breeze-stoel-pistache-set-van-2  <- alles
+  200  /products/bureau-urban-chique  <- alles
+  200  /products/cloud-barstoel-creme  <- alles
+  200  /products/cloud-kitchen-barstoel-creme  <- alles
+  200  /products/cloud-stoel-beige-set-van-2  <- alles
+  200  /products/cloud-stoel-creme-set-van-2  <- alles
+  200  /products/cloud-stoel-karamel-set-van-2  <- alles
+  200  /products/cloud-stoel-safiya-naturel-set-van-2  <- alles
+  200  /products/cloud-stoel-safiya-terracotta-set-van-2  <- alles
+  200  /products/decoratie-opiumpijp-messing  <- alles
+  200  /products/decoratieve-veer-hay-plume  <- alles
+  200  /products/deurgreep-octopus-set-van-2  <- alles
+  200  /products/draaistoel-atlas  <- alles
+  200  /products/draaistoel-pebble  <- alles
+  200  /products/draaistoel-storm  <- alles
+  200  /products/eetkamerstoel-art-deco  <- alles
+  200  /products/eetkamerstoel-avena-set-van-2  <- alles
+  200  /products/eetkamerstoel-edo-reddish-set-van-2  <- alles
+  200  /products/eetkamerstoel-egg-set-van-2  <- alles
+  200  /products/eetkamerstoel-fjord-set-van-2  <- alles
+  200  /products/eetkamerstoel-fuji  <- bijzonder:uitverkocht, alles
+  200  /products/eetkamerstoel-high-five-set-van-2  <- alles
+  200  /products/eetkamerstoel-japandi  <- alles
+  200  /products/eetkamerstoel-mera-karamel-set-van-2  <- alles
+  200  /products/eetkamerstoel-mera-set-van-2  <- alles
+  200  /products/eetkamerstoel-nox-umber-set-van-2  <- alles
+  200  /products/eetkamerstoel-oak  <- alles
+  200  /products/eetkamerstoel-osaka  <- alles
+  200  /products/eetkamerstoel-panda-blauw-van-coco  <- alles
+  200  /products/eetkamerstoel-rainbow-coco-set-van-2  <- alles
+  200  /products/eetkamerstoel-ritz  <- alles
+  200  /products/eetkamerstoel-ritz-met-armleuningen  <- alles
   200  /products/flitsadvies  <- bijzonder:flitsadvies, alles
-  200  /products/luna-chair-mink-set-van-2  <- bijzonder:uitverkocht, alles
+  200  /products/holzrutsche-binnen  <- bijzonder:kleur, alles
   200  /products/salontafel-craft  <- bijzonder:maat, alles
   200  /search?q=bank  <- seed
