@@ -1,4 +1,4 @@
-# New York bank · middendeel
+# Bank New York · middendeel
 
 Handle: `/products/bank-new-york-middendeel` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 

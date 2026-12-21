@@ -1,4 +1,4 @@
-# New York bank · linkerarm
+# Bank New York · linkerarm
 
 Handle: `/products/bank-new-york-linkerarm` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 

@@ -1,4 +1,4 @@
-# Bank New York, 2,5-zits met lounge rechts in beige of coco
+# Bank New York · 2,5-zits met lounge rechts, beige of coco
 
 Handle: `/products/bank-new-york` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 

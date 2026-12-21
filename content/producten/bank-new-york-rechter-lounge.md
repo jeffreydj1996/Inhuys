@@ -1,4 +1,4 @@
-# New York bank · rechter lounge
+# Bank New York · rechter lounge
 
 Handle: `/products/bank-new-york-rechter-lounge` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 

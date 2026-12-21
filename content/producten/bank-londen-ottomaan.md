@@ -1,4 +1,4 @@
-# Londen · ottomaan
+# Bank Londen · ottoman
 
 Handle: `/products/bank-londen-ottomaan` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 

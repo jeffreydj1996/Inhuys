@@ -1,4 +1,4 @@
-# Londen · rechterarmdeel
+# Bank Londen · rechterarmdeel
 
 Handle: `/products/bank-londen-rechterarmdeel` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 

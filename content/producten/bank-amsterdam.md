@@ -1,4 +1,4 @@
-# Bank Amsterdam, 4-zits in latte
+# Bank Amsterdam · 4-zits, latte
 
 Handle: `/products/bank-amsterdam` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 

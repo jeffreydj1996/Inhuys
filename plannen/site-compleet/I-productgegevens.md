@@ -67,3 +67,7 @@ Voor de eigenaar:
 - Garantie "5 jaar (fabrikant)" op 14 Jupiduu-producten: blijft de bron in de waarde staan, of wordt het "5 jaar"?
 - `zwembad`: de tabel noemt nu 8,0 kg voor alle maten; de fabrikant noemt 10,0 kg voor 250 cm.
 - Zes actieve producten zonder eigen pagina staan live met de Orderchamp-titel (Cloud Safiya terracotta en naturel, Breeze beige, latte en pistache, Luna Chair Mink).
+
+### Banktitels in één vorm (21 december, regel 2a, alleen titel)
+
+Tien titels van Amsterdam, Londen en New York staan nu in de vorm "Bank <Reeks> · <uitvoering>" (bijvoorbeeld "Bank Londen · middendeel" in plaats van "Londen · middendeel"). Vooraf en achteraf uitgelezen: handle, status en SEO-titel ongewijzigd. De titels van stoelen en tafels zijn niet gewijzigd (besluit hoofdsessie: die staan niet zichtbaar ongelijk naast elkaar).

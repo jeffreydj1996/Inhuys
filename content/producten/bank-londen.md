@@ -1,4 +1,4 @@
-# Bank Londen, 3-zits in umber
+# Bank Londen · 3-zits, umber
 
 Handle: `/products/bank-londen` · Status: **concept** (DRAFT) in Shopify · Merk: Pole To Pole · Producttype: Banken
 
