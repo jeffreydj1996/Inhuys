@@ -1,10 +1,30 @@
-Traceback (most recent call last):
-  File "/home/user/Inhuys/tools/winkel_controle.py", line 80, in <module>
-    if __name__ == "__main__": main()
-                               ~~~~^^
-  File "/home/user/Inhuys/tools/winkel_controle.py", line 74, in main
-    r2, f2, n2, niet2 = thema_controle(thema, met_namen, sorted(slecht_w | slecht_o))
-                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/user/Inhuys/tools/winkel_controle.py", line 18, in thema_controle
-    from playwright.sync_api import sync_playwright
-ModuleNotFoundError: No module named 'playwright'
+mera-karamel-set-van-2: machinevertaalde namen ['color', 'room']
+eetkamerstoel-nox-umber-set-van-2: machinevertaalde namen ['Bruinen', 'Omber']
+eetkamerstoel-oak: machinevertaalde namen ['Color']
+eetkamerstoel-osaka: machinevertaalde namen ['Bruinen', 'Omber']
+eetkamerstoel-rainbow-coco-set-van-2: machinevertaalde namen ['Zand Wit', 'Kokos']
+eetkamerstoel-ritz: machinevertaalde namen ['Color', 'Ivory']
+eetkamerstoel-ritz-met-armleuningen: machinevertaalde namen ['ESPRESSO']
+eetkamerstoel-rock-set-van-2: machinevertaalde namen ['Color', 'room']
+eetkamerstoel-sake: machinevertaalde namen ['Omber', 'Bruinen']
+eettafel-danish: machinevertaalde namen ['Color', 'Travertine']
+fauteuil-japandi: machinevertaalde namen ['Bruinen', 'Omber']
+hoes-jumpspot-binnen: machinevertaalde namen ['OLIJF', 'beige', 'Roos', 'BLAUW']
+hoes-jumpspot-buiten: machinevertaalde namen ['kleur', 'Braun', 'Grau']
+holzrutsche-binnen: machinevertaalde namen ['kleur', 'Grün - "Groene Uil"', 'Roze - "Roze Konijn"', 'Blau - "Blauwe vinvis"', 'Weiß - "Witte Olifant"']
+hooibundel-small: machinevertaalde namen ['color', 'Black', 'Natural', 'Copper']
+kaarsenhouder-kawdera: machinevertaalde namen ['size']
+kaarsenhouder-pebble: machinevertaalde namen ['size']
+kunstplant-olijfboom: machinevertaalde namen ['size']
+luna-stoelcreme-set-van-2: machinevertaalde namen ['room']
+scandi-stoel-tan-set-van-2: machinevertaalde namen ['Omber', 'Bruinen']
+schommel-play-chill: machinevertaalde namen ['Roos', 'lichtblauw', 'beige']
+springplek-binnen: machinevertaalde namen ['BLAUW', 'KAMEEL', 'OLIJF', 'Beige (bestseller)', 'roos']
+vaas-hana: machinevertaalde namen ['size']
+vaas-kiko: machinevertaalde namen ['size']
+wandhaak-messing: machinevertaalde namen ['Color', 'Pineapple']
+whale-stoel-coco-set-van-2: machinevertaalde namen ['Kokos']
+zwembad: machinevertaalde namen ['diameter', '200 cm (bestseller)']
+
+Totalen: producten 179, fotos_fout 2, namen_fout 63, onbereikbaar 0, thema_paginas 63, thema_fout 0, thema_niet_getoetst 0
+
