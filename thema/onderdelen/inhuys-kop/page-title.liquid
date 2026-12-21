@@ -1,0 +1,31 @@
+{%- comment -%}
+  page-title (InHuys, ronde 9b): één paginakop voor elk sjabloon dat deze snippet gebruikt (winkelwagen, blog, /collections, account).
+  Kruimelpad linksboven, daaronder de h1 links, met dezelfde linkerrand als de inhoud eronder. Vervangt de kop van Minimog (h1 gecentreerd, kruimelpad eronder).
+  Accepts: title (verplicht), container, description, extra_classes, show_breadcrumb. De kop staat altijd links in één maat; text_alignment en size worden niet meer gebruikt.
+{%- endcomment -%}
+{%- liquid
+  if container == nil or container == 'container'
+    assign container = 'container-fluid'
+  elsif container == 'w-full'
+    assign container = 'container-full'
+  endif
+  if show_breadcrumb == nil or template.name == 'list-collections'
+    assign show_breadcrumb = true
+  endif
+  assign template_name = template.name | handle
+  assign classes = 'm-page-header inhuys-kop m:text-left m-page-header--template-' | append: template_name
+  if extra_classes != nil
+    assign classes = classes | append: ' ' | append: extra_classes
+  endif
+-%}
+{%- if title != nil -%}
+  <div class="{{ classes }}">
+    {%- if show_breadcrumb -%}
+      {%- render 'breadcrumb', container: container, justify: 'start', animated: false, animation_effect: 'none' -%}
+    {%- endif -%}
+    <div class="{{ container }}">
+      <h1 class="m-page-header__title">{{ title }}</h1>
+      {%- if description -%}<div class="m-page-header__description rte">{{ description }}</div>{%- endif -%}
+    </div>
+  </div>
+{%- endif -%}

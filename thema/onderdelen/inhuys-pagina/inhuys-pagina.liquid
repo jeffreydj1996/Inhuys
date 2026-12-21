@@ -1,41 +1,77 @@
 {%- comment -%}
-  inhuys-pagina (spoor C, ronde 2): rustige leespagina voor gewone pagina's (Werkwijze, Showroom, Over InHuys, Herroepen, Contact).
-  Kruimelpad, één h1, optioneel één beeld bovenaan, de paginatekst in leesbreedte, optioneel de contactgegevens als tikbare links met iconen
-  en optioneel een plek voor het Shopify Forms-blok (app-blok) met tot die tijd een verwijzing naar e-mail.
+  inhuys-pagina (spoor C, ronde 2; ronde 9b): rustige leespagina voor gewone pagina's (Werkwijze, Showroom, Over InHuys, Herroepen, Contact, Inspiratie, Collecties).
+  Kruimelpad linksboven, één h1 links, optioneel één beeld bovenaan, de paginatekst in een kolom van hoogstens 780 px op dezelfde linkerrand, optioneel de contactgegevens
+  als tikbare links met iconen, optioneel het contactformulier en optioneel een plek voor het Shopify Forms-blok (app-blok).
+  tekst_deel: 'alles' (de hele paginatekst), 'inleiding' (alleen de eerste alinea) of 'rest' (alles na de eerste alinea). Begint de tekst niet met een alinea,
+  dan is de inleiding leeg en de rest alles: nooit dubbel, nooit iets kwijt.
 {%- endcomment -%}
-<section class="inhuys-pagina" data-section-id="{{ section.id }}">
-  {%- unless section.settings.toon_kruimel == false -%}{%- render 'breadcrumb', container: 'container', justify: 'start' -%}{%- endunless -%}
-  <div class="container inhuys-pagina__binnen">
-    {%- if section.settings.image != blank -%}
-      <div class="inhuys-pagina__beeld">
-        {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '600, 900, 1200, 1600', sizes: '(min-width: 1000px) 900px, 100vw', alt: section.settings.image.alt | default: page.title }}
-      </div>
-    {%- endif -%}
-    {%- unless section.settings.toon_kop == false -%}<h1 class="inhuys-pagina__titel">{{ page.title | escape }}</h1>{%- endunless -%}
-    {%- if page.content != blank and section.settings.toon_tekst != false -%}
-      <div class="inhuys-pagina__tekst rte">{{ page.content }}</div>
-    {%- endif -%}
-    {%- if section.settings.toon_contact -%}
-      <ul class="inhuys-contact">
-        <li><a href="tel:+31612932148">{%- render 'inhuys-icoon', naam: 'telefoon', maat: 24 -%}<span>+31 6 12932148</span></a></li>
-        <li><a href="mailto:info@in-huys.nl">{%- render 'inhuys-icoon', naam: 'email', maat: 24 -%}<span>info@in-huys.nl</span></a></li>
-        <li><a href="https://wa.me/31612932148">{%- render 'inhuys-icoon', naam: 'whatsapp', maat: 24 -%}<span>WhatsApp</span></a></li>
-        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Netwerk+124%2C+1446+WR+Purmerend">{%- render 'inhuys-icoon', naam: 'plaats', maat: 24 -%}<span>Netwerk 124, 1446 WR Purmerend</span></a></li>
-        <li class="inhuys-contact__tekst">{%- render 'inhuys-icoon', naam: 'klok', maat: 24 -%}<span>Showroom op afspraak, ook 's avonds</span></li>
-      </ul>
-    {%- endif -%}
-    {%- if section.settings.toon_formulier_plek -%}
-      <div class="inhuys-formulier">
-        {%- for block in section.blocks -%}
-          {%- render block -%}
-        {%- else -%}
-          <div class="inhuys-formulier__nu">
-            <h2 class="inhuys-formulier__kop h4">Herroeping doorgeven</h2>
-            <p>Het formulier voor je herroeping volgt. Tot die tijd geef je hem door per e-mail: stuur een bericht naar <a href="mailto:info@in-huys.nl">info@in-huys.nl</a> met je naam, het bestelnummer en de producten die je terugstuurt.</p>
-          </div>
-        {%- endfor -%}
-      </div>
-    {%- endif -%}
+{%- liquid
+  assign inh_tekst = page.content | strip
+  assign inh_eerste = inh_tekst | split: '</p>' | first
+  assign inh_begin = inh_eerste | slice: 0, 2
+  if section.settings.tekst_deel == 'inleiding'
+    if inh_begin == '<p'
+      assign inh_tekst = inh_eerste | append: '</p>'
+    else
+      assign inh_tekst = ''
+    endif
+  elsif section.settings.tekst_deel == 'rest' and inh_begin == '<p'
+    assign inh_weg = inh_eerste | append: '</p>'
+    assign inh_tekst = inh_tekst | remove_first: inh_weg | strip
+  endif
+-%}
+<section class="inhuys-pagina{% if section.settings.tekst_deel == 'inleiding' %} inhuys-pagina--inleiding{% endif %}" data-section-id="{{ section.id }}">
+  {%- unless section.settings.toon_kruimel == false -%}{%- render 'breadcrumb', container: 'container-fluid', justify: 'start' -%}{%- endunless -%}
+  <div class="container-fluid inhuys-pagina__binnen">
+    <div class="inhuys-pagina__kolom">
+      {%- if section.settings.image != blank -%}
+        <div class="inhuys-pagina__beeld">
+          {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '600, 900, 1200, 1600', sizes: '(min-width: 1000px) 780px, 100vw', alt: section.settings.image.alt | default: page.title }}
+        </div>
+      {%- endif -%}
+      {%- unless section.settings.toon_kop == false -%}<h1 class="inhuys-pagina__titel">{{ page.title | escape }}</h1>{%- endunless -%}
+      {%- if inh_tekst != blank and section.settings.toon_tekst != false -%}
+        <div class="inhuys-pagina__tekst rte">{{ inh_tekst }}</div>
+      {%- endif -%}
+      {%- if section.settings.toon_contact -%}
+        <ul class="inhuys-contact">
+          <li><a href="tel:+31612932148">{%- render 'inhuys-icoon', naam: 'telefoon', maat: 24 -%}<span>+31 6 12932148</span></a></li>
+          <li><a href="mailto:info@in-huys.nl">{%- render 'inhuys-icoon', naam: 'email', maat: 24 -%}<span>info@in-huys.nl</span></a></li>
+          <li><a href="https://wa.me/31612932148">{%- render 'inhuys-icoon', naam: 'whatsapp', maat: 24 -%}<span>WhatsApp</span></a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Netwerk+124%2C+1446+WR+Purmerend">{%- render 'inhuys-icoon', naam: 'plaats', maat: 24 -%}<span>Netwerk 124, 1446 WR Purmerend</span></a></li>
+          <li class="inhuys-contact__tekst">{%- render 'inhuys-icoon', naam: 'klok', maat: 24 -%}<span>Showroom op afspraak, ook 's avonds</span></li>
+        </ul>
+      {%- endif -%}
+      {%- if section.settings.toon_contactformulier -%}
+        <div class="inhuys-bericht">
+          <h2 class="inhuys-bericht__kop h4">Stuur een bericht</h2>
+          {%- form 'contact', class: 'inhuys-bericht__formulier' -%}
+            {%- capture success_message -%}{{ 'contact.form.post_success' | t }}{%- endcapture -%}
+            {% render 'form__success', form: form, success_message: success_message %}
+            {% render 'form__error', form: form %}
+            <div class="inhuys-bericht__velden">
+              <input type="text" class="form-field form-field--input" name="contact[name]" autocomplete="name" value="{% if form.name %}{{ form.name }}{% elsif customer %}{{ customer.name }}{% endif %}" id="inputName" placeholder="{{ 'contact.form.name' | t }}" aria-label="{{ 'contact.form.name' | t }}">
+              <input type="email" class="form-field form-field--input" name="contact[email]" required autocomplete="email" autocorrect="off" autocapitalize="off" value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}" id="inputEmail" placeholder="{{ 'contact.form.email' | t }}" aria-label="{{ 'contact.form.email' | t }}">
+              <input type="tel" class="form-field form-field--input inhuys-bericht__breed" name="contact[phone]" autocomplete="tel" autocorrect="off" autocapitalize="off" value="{% if form.phone %}{{ form.phone }}{% elsif customer %}{{ customer.phone }}{% endif %}" id="inputPhone" placeholder="{{ 'contact.form.phone' | t }}" aria-label="{{ 'contact.form.phone' | t }}">
+              <textarea class="form-field form-field--input inhuys-bericht__breed" name="contact[body]" rows="6" required placeholder="{{ 'contact.form.message' | t }}" aria-label="{{ 'contact.form.message' | t }}" id="textareaMessage">{%- if form.body -%}{{ form.body }}{%- endif -%}</textarea>
+            </div>
+            <button type="submit" class="m-button m-button--primary">{{ 'contact.form.send' | t }}</button>
+          {%- endform -%}
+        </div>
+      {%- endif -%}
+      {%- if section.settings.toon_formulier_plek -%}
+        <div class="inhuys-formulier">
+          {%- for block in section.blocks -%}
+            {%- render block -%}
+          {%- else -%}
+            <div class="inhuys-formulier__nu">
+              <h2 class="inhuys-formulier__kop h4">Herroeping doorgeven</h2>
+              <p>Het formulier voor je herroeping volgt. Tot die tijd geef je hem door per e-mail: stuur een bericht naar <a href="mailto:info@in-huys.nl">info@in-huys.nl</a> met je naam, het bestelnummer en de producten die je terugstuurt.</p>
+            </div>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
   </div>
 </section>
 {% schema %}
@@ -46,7 +82,9 @@
     {"type": "checkbox", "id": "toon_kruimel", "label": "Kruimelpad tonen", "default": true},
     {"type": "checkbox", "id": "toon_kop", "label": "Titel (h1) tonen", "default": true},
     {"type": "checkbox", "id": "toon_tekst", "label": "Paginatekst tonen", "default": true},
+    {"type": "select", "id": "tekst_deel", "label": "Welk deel van de paginatekst", "default": "alles", "options": [{"value": "alles", "label": "Alles"}, {"value": "inleiding", "label": "Alleen de eerste alinea"}, {"value": "rest", "label": "Alles na de eerste alinea"}]},
     {"type": "checkbox", "id": "toon_contact", "label": "Contactgegevens tonen", "default": false},
+    {"type": "checkbox", "id": "toon_contactformulier", "label": "Contactformulier tonen", "default": false},
     {"type": "checkbox", "id": "toon_formulier_plek", "label": "Plek voor een formulier tonen", "default": false, "info": "Voeg het Shopify Forms-blok toe als app-blok; zonder blok staat er een verwijzing naar e-mail."}
   ],
   "blocks": [

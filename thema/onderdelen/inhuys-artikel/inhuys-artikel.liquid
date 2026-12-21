@@ -1,36 +1,34 @@
 {%- comment -%}
-  inhuys-artikel (spoor C, ronde 2): rustige artikelpagina. Kruimelpad, beeld liggend 3:2 bovenaan, één h1, datum, tekst in leesbreedte en
-  'Meer inspiratie' met de andere artikelen. De gestructureerde gegevens (Article met dateModified) komen uit snippet inhuys-schema.
+  inhuys-artikel (spoor C, ronde 2; ronde 9b): rustige artikelpagina. Kruimelpad linksboven, beeld liggend 3:2, één h1, datum, tekst in een kolom van hoogstens 780 px
+  en 'Meer inspiratie' met dezelfde artikelkaart als op de blog en de homepage (snippet article-card). De gestructureerde gegevens (Article met dateModified) komen uit snippet inhuys-schema.
 {%- endcomment -%}
+{{ 'component-article-card.css' | asset_url | stylesheet_tag }}
 <article class="inhuys-artikel" data-section-id="{{ section.id }}">
-  {%- render 'breadcrumb', container: 'container', justify: 'start' -%}
-  <div class="container inhuys-pagina__binnen">
-    {%- if article.image -%}
-      <div class="inhuys-artikel__beeld">
-        {{ article.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '600, 900, 1200, 1600', sizes: '(min-width: 1000px) 900px, 100vw', alt: article.image.alt | default: article.title }}
-      </div>
-    {%- endif -%}
-    <h1 class="inhuys-pagina__titel">{{ article.title | escape }}</h1>
-    <p class="inhuys-artikel__meta"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d-%m-%Y' }}</time>{%- if article.author != blank -%}{{ ' · ' }}{{ article.author | escape }}{%- endif -%}</p>
-    <div class="inhuys-pagina__tekst rte">{{ article.content }}</div>
+  {%- render 'breadcrumb', container: 'container-fluid', justify: 'start' -%}
+  <div class="container-fluid inhuys-pagina__binnen">
+    <div class="inhuys-pagina__kolom">
+      {%- if article.image -%}
+        <div class="inhuys-artikel__beeld">
+          {{ article.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '600, 900, 1200, 1600', sizes: '(min-width: 1000px) 780px, 100vw', alt: article.image.alt | default: article.title }}
+        </div>
+      {%- endif -%}
+      <h1 class="inhuys-pagina__titel">{{ article.title | escape }}</h1>
+      <p class="inhuys-artikel__meta"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d-%m-%Y' }}</time>{%- if article.author != blank -%}{{ ' · ' }}{{ article.author | escape }}{%- endif -%}</p>
+      <div class="inhuys-pagina__tekst rte">{{ article.content }}</div>
+    </div>
     {%- assign anderen = 0 -%}
     {%- capture meer -%}
       {%- for a in blog.articles limit: 4 -%}
         {%- if a.id != article.id and anderen < 3 -%}
           {%- assign anderen = anderen | plus: 1 -%}
-          <li class="inhuys-artikel__meer-item">
-            <a class="inhuys-artikel__meer-link" href="{{ a.url }}">
-              {%- if a.image -%}<span class="inhuys-artikel__meer-beeld" aria-hidden="true">{{ a.image | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 750px) 280px, 100vw', alt: '' }}</span>{%- endif -%}
-              <span class="inhuys-artikel__meer-titel">{{ a.title | escape }}</span>
-            </a>
-          </li>
+          {%- render 'article-card', article: a, view: 'grid', index: anderen, animated: false -%}
         {%- endif -%}
       {%- endfor -%}
     {%- endcapture -%}
     {%- if anderen > 0 -%}
       <div class="inhuys-artikel__meer">
         <h2 class="h4">Meer inspiratie</h2>
-        <ul class="inhuys-artikel__meer-lijst">{{ meer }}</ul>
+        <div class="inhuys-artikel__meer-lijst">{{ meer }}</div>
       </div>
     {%- endif -%}
   </div>

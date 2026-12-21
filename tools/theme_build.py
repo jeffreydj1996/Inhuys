@@ -601,6 +601,19 @@ LOC = {
  "cart.general.drawer_coupon": "Kortingscode",
  "cart.general.taxes_included_but_shipping_at_checkout": "Inclusief btw. Verzendkosten berekenen we bij het afrekenen.",
  "cart.general.taxes_included_and_shipping_policy_html": "Inclusief btw. <a href=\"{{ link }}\">Verzendkosten</a> berekenen we bij het afrekenen.",
+ # ronde 9b (oogronde 4, 21, 22)
+ "general.search.popular_searches": "Populaire zoekopdrachten",
+ "general.search.results_with_count.one": "{{ count }} resultaat voor \"{{ terms }}\"",
+ "general.search.results_with_count.other": "{{ count }} resultaten voor \"{{ terms }}\"",
+ "general.search.no_results": "Geen resultaten voor",
+ "general.search.no_results_html": "Probeer een andere zoekterm of bekijk de <a href=\"/collections\">collectie</a>.",
+ "contact.form.send": "Verstuur bericht",
+ "contact.form.post_success": "Bedankt voor je bericht. We reageren binnen twee werkdagen.",
+ "customer.account.title": "Mijn account",
+ "customer.account.page_title": "Account",
+ "customer.login.title": "Inloggen",
+ "layout.customer.account": "Account",
+ "layout.customer.log_in": "Inloggen",
 }
 for _k, _v in LOC.items(): _set(_k, _v)
 log("locales/nl.json", "Spoor A: u-vorm vervangen door je-vorm en Engelse of foute vertalingen hersteld: 'Register' (nu 'Account aanmaken'), 'Dashboard' ('Overzicht'), demotekst over 'uitverkoop en nieuwkomers' bij registreren, 'Links' voor 'nog beschikbaar', 'in kar', 'In zoomen', 'Product kwantiteit', '/ea' ('/st'), 'Dichtbij' ('Sluiten'), 'Toneelstuk' ('Afspelen'), 'Rug' ('Terug'), 'uw' en 'u' in meldingen, XR-knop en winkelwagenteksten.")
@@ -1403,6 +1416,136 @@ log("assets/inhuys-compleet.css", "Ronde 9a (oogronde 18): de knoppen 'Kies uitv
 log("assets/inhuys.js", "Ronde 9a (oogronde 1 en 14): (1) de hoogte van de vaste koopbalk wordt bijgehouden in --f-sticky-atc-bar-height (het thema mat één keer, soms voordat de betaalknop geladen was: 76 in plaats van 132 px), zodat de ruimte onder de voet altijd gelijk is aan de balk; (14) onder de productfoto op de telefoon: geen bolletje bij één foto, en bij meer dan acht foto's een teller ('3 / 25') in plaats van de rij bolletjes.")
 log("assets/inhuys.css", "Ronde 9a (oogronde 5, 11, 12, 13, 14, 16, 17): productkaart zonder hartje; uitklapregels op de productpagina kleiner dan de sectiekoppen en 'Waarom InHuys' links; omschrijving in een kolom van hoogstens 780 px, links; tekst van de knop in de vaste koopbalk gecentreerd als er geen keuzelijst is; teller onder de productfoto; 'Opmerking' en 'Kortingscode' met tekst op de telefoon (tikdoel 44 px); regel over btw en verzendkosten in de lade.")
 
+# ---------------- Spoor C · ronde 9b (21 december 2026, bron: oogronde H-oogronde.md, punten 4, 7 tot en met 10, 19 tot en met 30, 32, 33, 37, kaartswatches) ----------------
+# Stijl: inhuys.css sectie 23 (en de leeskolom in sectie 10). Script: inhuys.js (label van het sleepblokje, knop onder de filters op de zoekpagina). Bronnen: thema/onderdelen/inhuys-kop, inhuys-pagina, inhuys-artikel.
+# 7, 9: één paginakop. Snippet page-title (winkelwagen, blog, /collections, account) zet het kruimelpad linksboven en de h1 links eronder; stond gecentreerd met het kruimelpad onder de h1.
+dump("snippets/page-title.liquid", _bron("inhuys-kop", "page-title.liquid"), as_json=False)
+log("snippets/page-title.liquid", "Ronde 9b (oogronde 7 en 9): één paginakop voor winkelwagen, blog, /collections en de accountpagina's: kruimelpad linksboven, daaronder de h1 links op dezelfde linkerrand als de inhoud (stond gecentreerd met het kruimelpad onder de h1). /collections krijgt ook een kruimelpad. Vervangt de versie van Minimog; bron thema/onderdelen/inhuys-kop/.")
+log("sections/inhuys-pagina.liquid", "Ronde 9b (oogronde 7, 9, 29, 32): kruimelpad en inhoud op de linkerrand van de site (container-fluid) met de tekst in een kolom van hoogstens 780 px; nieuwe instelling tekst_deel (alles, alleen de eerste alinea, alles na de eerste alinea) voor /pages/collecties en contact; nieuw: het contactformulier in de kolom (toon_contactformulier), met de kop 'Stuur een bericht' als h2, zonder inleiding en zonder het vinkje van blogreacties.")
+log("sections/inhuys-artikel.liquid", "Ronde 9b (oogronde 9 en 30): kruimelpad en inhoud op de linkerrand van de site, tekst in een kolom van hoogstens 780 px; 'Meer inspiratie' gebruikt de artikelkaart van het thema (snippet article-card), dezelfde als op de blog en de homepage (titel in de schreefletter).")
+# 37: blog heet 'Alle artikelen'; kruimelpad Home > Inspiratie (pagina) > Alle artikelen, artikel Home > Inspiratie > titel; zoeken: 'Zoeken' in plaats van de zoekkop met de term
+_bc_oud = "{% if blog.handle == 'trends' %}Inspiratie{% else %}{{ blog.title }}{% endif %}"
+_patch_out("snippets/breadcrumb.liquid", [
+    ("        {% elsif template.name == 'blog' %}\n          {{ separator }}\n",
+     "        {% elsif template.name == 'blog' %}\n          {{ separator }}\n          {% if blog.handle == 'trends' %}<a href=\"/pages/inspiratie\" class=\"m-breadcrumb--item\">Inspiratie</a>{{ separator }}{% endif %}\n", 1),
+    ("            <a href=\"{{ blog.url }}\" class=\"m-breadcrumb--item\">" + _bc_oud + "</a>\n            {{ separator }}\n            <span class=\"m-breadcrumb--item m-breadcrumb--item-current\">",
+     "            <a href=\"{{ blog.url }}\" class=\"m-breadcrumb--item\">{% if blog.handle == 'trends' %}Alle artikelen{% else %}{{ blog.title }}{% endif %}</a>\n            {{ separator }}\n            <span class=\"m-breadcrumb--item m-breadcrumb--item-current\">", 1),
+    ("            <span class=\"m-breadcrumb--item-current m-breadcrumb--item\">" + _bc_oud + "</span>\n",
+     "            <span class=\"m-breadcrumb--item-current m-breadcrumb--item\">{% if blog.handle == 'trends' %}Alle artikelen{% else %}{{ blog.title }}{% endif %}</span>\n", 1),
+    ("          <a href=\"{{ blog.url }}\" class=\"m-breadcrumb--item\">" + _bc_oud + "</a>\n          {{ separator }}\n          <span class=\"m-breadcrumb--item-current m-breadcrumb--item\">{{ article.title }}</span>",
+     "          <a href=\"{% if blog.handle == 'trends' %}/pages/inspiratie{% else %}{{ blog.url }}{% endif %}\" class=\"m-breadcrumb--item\">" + _bc_oud + "</a>\n          {{ separator }}\n          <span class=\"m-breadcrumb--item-current m-breadcrumb--item\">{{ article.title }}</span>", 1),
+    ("        {% elsif template contains 'search' %}\n", "        {% elsif template.name == 'list-collections' %}\n          {{ separator }}\n          <span class=\"m-breadcrumb--item-current m-breadcrumb--item\">Collectie</span>\n\n        {% elsif template contains 'search' %}\n", 1),
+    ("          <span class=\"m-breadcrumb--item-current m-breadcrumb--item\">\n            {{- 'general.search.heading' | t: count: search.results_count, terms: search.terms -}}\n          </span>\n",
+     "          <span class=\"m-breadcrumb--item-current m-breadcrumb--item\">Zoeken</span>\n", 1)])
+log("snippets/breadcrumb.liquid", "Ronde 9b (oogronde 37 en 9): blog 'trends': Home > Inspiratie > Alle artikelen, met Inspiratie als link naar /pages/inspiratie (met een tag: Home > Inspiratie > Alle artikelen > tag); artikel: Home > Inspiratie > titel, Inspiratie naar /pages/inspiratie; zoekpagina: 'Zoeken' als laatste kruimel; /collections: 'Collectie', gelijk aan de h1 en het menu.")
+_patch_out("sections/blog-template.liquid", [
+    ("{%- if blog.handle == 'trends' -%}{%- assign blog_kop = 'Inspiratie' -%}{%- endif -%}",
+     "{%- if blog.handle == 'trends' -%}{%- assign blog_kop = 'Alle artikelen' -%}{%- if current_tags != blank -%}{%- assign blog_kop = 'Artikelen' -%}{%- endif -%}{%- endif -%}", 1)])
+log("sections/blog-template.liquid", "Ronde 9b (oogronde 37): de h1 van /blogs/trends is 'Alle artikelen' (was 'Inspiratie', net als de pagina /pages/inspiratie); met een tag 'Artikelen: <tag>'.")
+# 20, 21: zoekpagina
+_patch_out("sections/page-search.liquid", [
+    ("    <div class=\"{{ container }}\">\n      <div class=\"m-page-header m:flex m:flex-col m:items-center\">\n        {% if search.performed %}\n          <h1 class=\"m-page-header__title\">\n            {{ 'general.search.results_with_count' | t: terms: search.terms, count: search.results_count }}\n          </h1>\n        {% else %}\n",
+     "    {%- liquid\n      assign inh_filter_actief = false\n      for filter in search.filters\n        if filter.active_values.size > 0 or filter.min_value.value != nil or filter.max_value.value != nil\n          assign inh_filter_actief = true\n        endif\n      endfor\n      assign inh_toon_raster = false\n      if search.performed\n        if search.results_count > 0 or inh_filter_actief\n          assign inh_toon_raster = true\n        endif\n      endif\n    -%}\n"
+     "    <div class=\"m-page-header inhuys-kop m:text-left\">\n      {%- render 'breadcrumb', container: container, justify: 'start', animated: false, animation_effect: 'none' -%}\n      <div class=\"{{ container }}\">\n        {% if search.performed and search.results_count == 0 %}\n          <h1 class=\"m-page-header__title\">{{ 'general.search.no_results' | t }} \"{{ search.terms | escape }}\"</h1>\n        {% elsif search.performed %}\n          <h1 class=\"m-page-header__title\">\n            {{ 'general.search.results_with_count' | t: terms: search.terms, count: search.results_count }}\n          </h1>\n        {% else %}\n", 1),
+    ("            placeholder=\"{{ 'general.search.placeholder_short' | t }}\"\n", "            value=\"{{ search.terms | escape }}\"\n            placeholder=\"{{ 'general.search.placeholder_short' | t }}\"\n", 1),
+    ("          </button>\n        </form>\n      </div>\n    </div>\n    {% if search.performed %}\n",
+     "          </button>\n        </form>\n        {% if search.performed and search.results_count == 0 %}\n          <p class=\"inhuys-zoek-leeg\">{{ 'general.search.no_results_html' | t: terms: search.terms }}</p>\n        {% endif %}\n      </div>\n    </div>\n    {% if inh_toon_raster %}\n", 1),
+    ("  {% if section.settings.show_sorting %}\n    {%- render 'sort-by-mobile', results: search -%}\n  {% endif %}\n{% endpaginate %}\n<script>\n",
+     "  {% if section.settings.show_sorting and inh_toon_raster %}\n    {%- render 'sort-by-mobile', results: search -%}\n  {% endif %}\n{% endpaginate %}\n{% if inh_toon_raster %}\n<script>\n", 1),
+    ("                        <span class=\"m-search-item-page--badge\">Page</span>\n", "                        <span class=\"m-search-item-page--badge\">Pagina</span>\n", 1),
+    ("  }\n</script>\n{% schema %}", "  }\n</script>\n{% endif %}\n{% schema %}", 1)])
+log("sections/page-search.liquid", "Ronde 9b (oogronde 9, 20, 21): kop van de zoekpagina als op de andere sjablonen (kruimelpad linksboven, h1 en zoekveld links); het zoekveld houdt de zoekterm; bij nul resultaten de kop 'Geen resultaten voor \"...\"' met een regel en een link naar /collections, zonder Filter, sortering en '0 producten' (met een actief filter blijven de filters staan, zodat je ze kunt wissen); het script van de filters laadt alleen als er resultaten zijn (gaf op de lege zoekpagina 'Cannot read properties of null (reading addEventListener)'). Het label bij een gevonden pagina heet 'Pagina' (was 'Page').")
+# 21: zoeklade bij nul resultaten: dezelfde melding
+_patch("sections/predictive-search.liquid", [
+    ("    data-search-items-wrapper\n    class=\"m-search-result\"\n  >\n",
+     "    data-search-items-wrapper\n    class=\"m-search-result\"\n  >\n    {%- assign inh_totaal = first_column_results_size | plus: predictive_search.resources.products.size -%}\n    {%- if inh_totaal == 0 -%}\n      <p class=\"inhuys-zoek-leeg\">{{ 'general.search.no_results' | t }} \"{{ predictive_search.terms | escape }}\". {{ 'general.search.no_results_html' | t: terms: predictive_search.terms }}</p>\n    {%- endif -%}\n", 1)])
+log("sections/predictive-search.liquid", "Ronde 9b (oogronde 21): de zoeklade toont bij nul resultaten dezelfde melding als de zoekpagina ('Geen resultaten voor \"...\"' met een link naar /collections); stond alleen 'Resultaten voor \"...\"'. Bron toegevoegd aan data/theme-origineel.")
+# 23: onderbalk: 'Collectie' naar /collections (zoals in het menu); labels voor schermlezers in het Nederlands in de bron
+_patch("sections/mobile-sticky-bar.liquid", [
+    ("        <a href=\"{{ routes.root_url }}\" aria-label=\"product\">", "        <a href=\"{{ routes.root_url }}\" aria-label=\"Home\">", 1),
+    ("        <a href=\"{{ routes.all_products_collection_url }}\" aria-label=\"collection\">", "        <a href=\"{{ routes.collections_url }}\" aria-label=\"Collectie\">", 1)])
+log("sections/mobile-sticky-bar.liquid", "Ronde 9b (oogronde 23): 'Collectie' in de onderbalk gaat naar /collections, zoals 'Collectie' in het menu (ging naar /collections/all); de labels voor schermlezers staan in de bron ('Home', 'Collectie'). Bron toegevoegd aan data/theme-origineel.")
+# 25: de sectie voor app-blokken kan een regel onder de kop tonen (de snippet index-section-header kende 'description' al)
+_patch("sections/apps.liquid", [
+    ("      \"id\": \"subheading\",\n      \"label\": \"Subheading\"\n    },\n",
+     "      \"id\": \"subheading\",\n      \"label\": \"Subheading\"\n    },\n    {\n      \"type\": \"richtext\",\n      \"id\": \"description\",\n      \"label\": \"Description\"\n    },\n", 1)])
+log("sections/apps.liquid", "Ronde 9b (oogronde 25): nieuwe instelling 'description' (regel onder de kop), zodat de zin bij 'Plan een adviesgesprek' onder de kop kan staan in plaats van als bovenregel. Bron toegevoegd aan data/theme-origineel.")
+# Kaartswatches: de kleurrondjes op de kaart lazen alleen een optie die gelijk is aan de instelling pcard_option_name ('Color', hoofdletterongevoelig); 'Kleur' en 'kleur' tellen nu ook
+_patch_out("snippets/product-card-option.liquid", [
+    ("assign option_name = option.name | downcase\n",
+     "assign option_name = option.name | downcase\n    if option_name == 'kleur' and pcard_option_name_setting_downcase == 'color'\n      assign option_name = 'color'\n    endif\n", 2)])
+log("snippets/product-card-option.liquid", "Ronde 9b (kaartswatches): de kleurrondjes op de productkaart lezen ook een optie die 'Kleur' of 'kleur' heet (naast 'Color' en 'color'); bij draaistoel-pebble stonden daardoor geen rondjes.")
+# 7: beleidspagina's (opbouw van Shopify) krijgen het kruimelpad boven de titel
+_patch_out("layout/theme.liquid", [
+    ("      {{ content_for_layout }}\n",
+     "      {%- if request.page_type == 'policy' -%}{%- render 'breadcrumb', container: 'container-fluid', justify: 'start' -%}{%- endif -%}\n      {{ content_for_layout }}\n", 1)])
+log("layout/theme.liquid", "Ronde 9b (oogronde 7 en 9): beleidspagina's (/policies/...) krijgen het kruimelpad linksboven, boven de titel; de opbouw van de pagina zelf komt van Shopify, de stijl staat in inhuys.css sectie 23.")
+# Teksten
+# Teksten: LOC bovenaan (zoeken, contactformulier, account)
+log("locales/nl.json", "Ronde 9b (oogronde 4, 21, 22): 'Verstuur bericht' op de knop van het contactformulier (was 'Bevestig nu'); de melding na het versturen in de je-vorm ('Bedankt voor je bericht. We reageren binnen twee werkdagen.'); 'Mijn account', 'Account' en 'Inloggen' (waren 'Mijn rekening', 'Rekening', 'Log in'); zoeken: 'Populaire zoekopdrachten' met hoofdletter, '85 resultaten voor \"bank\"', 'Geen resultaten voor' en de regel 'Probeer een andere zoekterm of bekijk de collectie.' met een link naar /collections.")
+# 22: geen keuzelijst voor taal en land in het menu op de telefoon (één taal, één land)
+_hg9 = json.loads(_out("sections/header-group.json"))
+assert _hg9["sections"]["header"]["settings"]["mb_show_language_switcher"] is True
+_hg9["sections"]["header"]["settings"].update({"mb_show_language_switcher": False, "mb_show_country_selector": False})
+dump("sections/header-group.json", _hg9)
+log("sections/header-group.json", "Ronde 9b (oogronde 22): geen keuzelijst voor taal en land onder in het menu op de telefoon (mb_show_language_switcher en mb_show_country_selector uit): de winkel heeft één taal en één land.")
+# 8, 25: homepage
+_ix9 = json.loads(_out("templates/index.json"))
+assert _ix9["sections"]["blog_posts_pyG6yW"]["settings"]["container"] == "w-full"
+_ix9["sections"]["blog_posts_pyG6yW"]["settings"]["container"] = "container-fluid"
+_ap9 = _ix9["sections"]["apps_6qnUth"]["settings"]
+assert _ap9["subheading"] == "Vul het formulier in; we reageren binnen twee werkdagen."
+_ap9["description"] = "<p>" + _ap9["subheading"] + "</p>"
+_ap9["subheading"] = "Online of in de showroom"
+dump("templates/index.json", _ix9)
+log("templates/index.json", "Ronde 9b (oogronde 8 en 25): de sectie 'Inspiratie' heeft dezelfde breedte als de andere secties (container-fluid, was volle breedte); boven 'Plan een adviesgesprek' staat de korte bovenregel 'Online of in de showroom' en de zin 'Vul het formulier in; we reageren binnen twee werkdagen.' staat onder de kop. De koppen krijgen één maat in inhuys.css.")
+# 32: contact: elk gegeven één keer. Keuze: van de paginatekst alleen de eerste alinea (de inleiding), daarna de lijst met iconen en het formulier in dezelfde kolom; de sectie contact-form van het thema vervalt
+_pc9 = json.loads(_out("templates/page.contact.json"))
+assert _pc9["order"] == ["main", "contact-form"]
+_pc9["sections"] = {"main": {"type": "inhuys-pagina", "settings": {"tekst_deel": "inleiding", "toon_contact": True, "toon_contactformulier": True}}}
+_pc9["order"] = ["main"]
+dump("templates/page.contact.json", _pc9)
+log("templates/page.contact.json", "Ronde 9b (oogronde 4 en 32): elk gegeven één keer: h1, de eerste alinea van de paginatekst als inleiding, de lijst met iconen (telefoon, e-mail, WhatsApp, adres, showroom) en het formulier 'Stuur een bericht' in dezelfde kolom. De rest van de paginatekst (adres, 'Showroom bezoeken', 'Advies voor je huis') toont dit sjabloon niet meer en de sectie contact-form van het thema (eigen inleiding met telefoonnummer, vinkje 'Bewaar mijn naam ...') is weg. De paginatekst in Shopify is niet gewijzigd.")
+# 7: /pages/inspiratie op de leespagina (was sectie 'page' van Minimog: h1 gecentreerd, h2 groter dan h1, tekst over de volle breedte, zwarte links)
+_pi9 = json.loads(_out("templates/page.inspiratie.json"))
+assert _pi9["sections"]["main"]["type"] == "page"
+_pi9["sections"]["main"] = {"type": "inhuys-pagina", "settings": {}}
+dump("templates/page.inspiratie.json", _pi9)
+log("templates/page.inspiratie.json", "Ronde 9b (oogronde 7): /pages/inspiratie gebruikt de leespagina inhuys-pagina: kruimelpad linksboven, h1 links (40 px) en groter dan de h2 (28 px), tekst in een kolom van hoogstens 780 px, links in het merkbruin.")
+# 29: /pages/collecties: inleiding (eerste alinea) onder de h1, dan de tegels zonder tweede kop, dan de rest van de tekst
+_pk9 = json.loads(_out("templates/page.collecties.json"))
+assert _pk9["sections"]["kop"]["settings"] == {"toon_tekst": False} and _pk9["sections"]["tekst"]["settings"] == {"toon_kop": False, "toon_kruimel": False}
+_pk9["sections"]["kop"]["settings"] = {"tekst_deel": "inleiding"}
+_pk9["sections"]["tekst"]["settings"] = {"toon_kop": False, "toon_kruimel": False, "tekst_deel": "rest"}
+_cl9 = [v for k, v in _pk9["sections"].items() if k.startswith("collection_list")][0]["settings"]
+assert _cl9["heading"] == "Collectie" and _cl9["padding_top"] == 50
+_cl9.update({"heading": "Alle collecties", "custom_class": "inhuys-kop-verborgen", "padding_top": 16})
+dump("templates/page.collecties.json", _pk9)
+log("templates/page.collecties.json", "Ronde 9b (oogronde 29): de eerste alinea van de paginatekst staat als inleiding direct onder de h1, daarna de tegels zonder de zichtbare tweede kop 'Collectie' en zonder de lege ruimte (de kop 'Alle collecties' blijft verborgen staan voor schermlezers en de kopreeks, klasse inhuys-kop-verborgen), daarna de rest van de tekst (één keer).")
+# 33, 28: adviespagina: één uitleg per dienst, één knopstijl, koppen in één gewicht
+_pa9 = json.loads(_out("templates/page.interieuradvies.json"))
+assert _pa9["sections"]["breadcrumb_4A3C6A"]["settings"]["container"] == "w-full"
+_pa9["sections"]["breadcrumb_4A3C6A"]["settings"]["container"] = "container-fluid"
+_k3d = _pa9["sections"]["custom_content_rVw6MQ"]["blocks"]["text_card_with_image_UQL9Jn"]["settings"]
+_kfl = _pa9["sections"]["custom_content_rVw6MQ"]["blocks"]["text_card_with_image_B87UDz"]["settings"]
+assert _k3d["title"] == "<strong>3D-interieurontwerp compleet</strong>" and _kfl["title"] == "<strong>Flitsadvies</strong>"
+_k3d.update({"title": "3D-interieurontwerp compleet", "text": "<p>Een ruimte of een heel huis in 3D, prijs op aanvraag.</p>"})
+_kfl.update({"title": "Flitsadvies", "text": "<p>Eén vraag, één uur, gratis.</p>"})
+assert _k3d["button_style"] == "m-button--primary" and _kfl["button_style"] == "m-button--primary"
+_rt9 = _pa9["sections"]["rich_text_67JWrW"]
+assert _rt9["blocks"]["button_fUXDbx"]["settings"]["button_style"] == "m-button--link"
+del _rt9["blocks"]["button_fUXDbx"]
+_rt9["block_order"] = [b for b in _rt9["block_order"] if b != "button_fUXDbx"]
+assert _pa9["sections"]["favorite_product_slider_ydVL4g"].get("disabled") is not True
+_pa9["sections"]["favorite_product_slider_ydVL4g"]["disabled"] = True
+_fm9 = _pa9["sections"]["17709804707992f0a4"]["blocks"]["forms_inline_HLjiQR"]["settings"]
+assert _fm9["button_background_color"] == "#202020"
+_fm9.update({"button_background_color": "#695b4d", "links_color": "#695b4d"})
+dump("templates/page.interieuradvies.json", _pa9)
+log("templates/page.interieuradvies.json", "Ronde 9b (oogronde 9, 28, 33): kruimelpad op de linkerrand van de site; de twee kaarten zijn een korte verwijzing (titel zonder vet, één regel, knop naar het formulier); het blok 'Kort advies met direct resultaat' onderaan staat uit (Flitsadvies stond er drie keer, het moodboard twee keer); de knop 'Plan een gesprek' direct boven het formulier vervalt; de knop van het formulier is gevuld bruin (#695b4d, was #202020), zoals de twee knoppen in de kaarten. De paginatekst staat één keer en is niet gewijzigd.")
+log("assets/inhuys.js", "Ronde 9b: het sleepblokje van de voor-na-foto op de homepage heet 'Sleep om te vergelijken' (label voor schermlezers, was 'Drag'); de knop onder de filters op de zoekpagina zegt 'Toon N resultaten'.")
+log("assets/inhuys.css", "Ronde 9b (oogronde 7 tot en met 10, 19 tot en met 30, 32, 33): één linkerrand (de smalle houder van het thema krijgt de maat van de brede); één paginakop (h1 links, 40 px en 32 px op de telefoon) voor winkelwagen, blog, /collections, zoeken, collectie, leespagina's en beleid; collectietitel in gewone letters; beleidspagina's in een kolom van 780 px met bruine links en een h2 kleiner dan de h1; laatste rij tegels gecentreerd; homepagekoppen één maat; streep in de bovenbalk direct onder de tekst; adres in de voet met de regelhoogte van de tekst eromheen; geen taalkeuze bij één taal; onderbalk met vier even grote iconen; paginering op één regel op de telefoon met de actieve pagina in het merkbruin; zoekpagina en zoeklade (ruimte onder het veld, melding bij nul resultaten, één telling); contactformulier in de leeskolom; koppen van de kaarten op de adviespagina niet vet.")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
@@ -1411,7 +1554,7 @@ for rel in ["config/settings_data.json", "sections/header-group.json", "sections
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
             "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
             "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid",
-            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid", "sections/rich-text.liquid", "snippets/inhuys-tagnaam.liquid", "snippets/inhuys-optievolgorde.liquid", "snippets/inhuys-kleurtint.liquid", "sections/cart-template.liquid"]:
+            "snippets/page-title.liquid", "sections/predictive-search.liquid", "sections/mobile-sticky-bar.liquid", "sections/apps.liquid", "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid", "sections/rich-text.liquid", "snippets/inhuys-tagnaam.liquid", "snippets/inhuys-optievolgorde.liquid", "snippets/inhuys-kleurtint.liquid", "sections/cart-template.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],

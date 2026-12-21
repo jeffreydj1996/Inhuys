@@ -2,9 +2,10 @@
    1. Engelse aria-labels (alleen wat niet in een bronbestand kon: de lade en de onderbalk; 'Scroll to Top' en het winkelwagenlabel staan nu in de bron; 'Previous' en 'Next' van de slider blijven hier) die Minimog hard in de HTML zet krijgen een Nederlandse tekst (alleen voor schermlezers).
    2. Ronde 3: galerij lui laden, filterlade, 'Lees meer'. (De vertrouwensregel in de lade staat nu in snippets/cart-drawer.liquid.)
    3. Ronde 8: geen bediening bij een schuiver met één dia; 'Terug naar boven' op de telefoon alleen bij omhoog scrollen.
-   4. Ronde 9a: ruimte onder de voet gelijk aan de vaste koopbalk; onder de productfoto geen bolletje bij één foto en een teller bij meer dan acht. */
+   4. Ronde 9a: ruimte onder de voet gelijk aan de vaste koopbalk; onder de productfoto geen bolletje bij één foto en een teller bij meer dan acht.
+   5. Ronde 9b: het sleepblokje van de voor-na-foto heet 'Sleep om te vergelijken' (label 'Drag'); de knop onder de filters op de zoekpagina telt resultaten. */
 (function () {
-  var VERTAAL = { 'Previous': 'Vorige', 'Next': 'Volgende', 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account' };
+  var VERTAAL = { 'Previous': 'Vorige', 'Next': 'Volgende', 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account', 'Drag': 'Sleep om te vergelijken' };
   function vertaal() {
     document.querySelectorAll('[aria-label]').forEach(function (e) {
       var a = e.getAttribute('aria-label');
@@ -58,7 +59,8 @@
         sb.appendChild(k);
       }
       var n = teller ? parseInt(teller.textContent, 10) : NaN;
-      var txt = isNaN(n) ? 'Toon producten' : (n === 1 ? 'Toon 1 product' : 'Toon ' + n + ' producten');
+      var zoek = document.body.classList.contains('template-search');
+      var txt = isNaN(n) ? (zoek ? 'Toon resultaten' : 'Toon producten') : (n === 1 ? (zoek ? 'Toon 1 resultaat' : 'Toon 1 product') : 'Toon ' + n + (zoek ? ' resultaten' : ' producten'));
       if (k.textContent !== txt) k.textContent = txt;
     });
   }
