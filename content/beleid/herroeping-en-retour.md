@@ -99,6 +99,6 @@ Bij een dienst, zoals een betaald adviestraject, geldt een eigen regeling. Die s
 
 ## Vragen
 
-Mail naar info@in-huys.nl of bel +31 6 12932148. Wij reageren binnen twee werkdagen.
+Mail naar info@in-huys.nl of stuur een WhatsApp naar +31 6 12932148. Wij reageren binnen twee werkdagen.
 
 InHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01

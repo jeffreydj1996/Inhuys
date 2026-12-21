@@ -27,4 +27,4 @@ Elk traject loopt in dezelfde volgorde: gesprek, ontwerp in 3D, materiaal en kle
 
 ## Plan een gesprek
 
-Vul het formulier in of bel +31 6 12932148. We reageren binnen twee werkdagen met een voorstel voor een moment, online of in de showroom. Liever eerst een bericht sturen? Dat kan via [Contact](/pages/contact).
+Vul het formulier in of stuur een WhatsApp naar +31 6 12932148. We reageren binnen twee werkdagen met een voorstel voor een moment, online of in de showroom. Liever eerst een bericht sturen? Dat kan via [Contact](/pages/contact).

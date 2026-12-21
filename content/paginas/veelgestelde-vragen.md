@@ -33,7 +33,7 @@ Nee, het advies staat op zichzelf. Koop je de inrichting bij ons, dan verrekenen
 
 ### Kan ik zomaar binnenlopen?
 
-We werken op afspraak, zodat we tijd voor je hebben. Bel, app of mail en we plannen een moment, ook buiten kantoortijden. De gegevens staan op de pagina [Contact](/pages/contact).
+We werken op afspraak, zodat we tijd voor je hebben. Stuur een WhatsApp of mail en we plannen een moment, ook buiten kantoortijden. De gegevens staan op de pagina [Contact](/pages/contact).
 
 ### Staat alles uit de collectie in de showroom?
 

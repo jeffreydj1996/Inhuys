@@ -13,7 +13,7 @@ InHuys is een handelsnaam van Kluster.
 
 - Adres: Netwerk 124, 1446 WR Purmerend
 - E-mail: info@in-huys.nl
-- Telefoon: +31 6 12932148
+- WhatsApp: +31 6 12932148
 - KvK-nummer: 88545857
 - Btw-nummer: NL8680053B01
 
@@ -61,7 +61,7 @@ Geen garantie is er voor gebreken die komen door gebruik dat niet past bij het p
 
 ## 9. Klachten
 
-Ben je niet tevreden, laat het ons dan zo snel mogelijk weten, per e-mail naar info@in-huys.nl of telefonisch. Meld je klacht binnen bekwame tijd na het ontdekken ervan. Wij bevestigen je klacht en reageren binnen 14 dagen inhoudelijk. Heeft een klacht meer tijd nodig, dan laten wij dat binnen die 14 dagen weten en zeggen wij erbij wanneer je een antwoord krijgt.
+Ben je niet tevreden, laat het ons dan zo snel mogelijk weten, per e-mail naar info@in-huys.nl of via WhatsApp op +31 6 12932148. Meld je klacht binnen bekwame tijd na het ontdekken ervan. Wij bevestigen je klacht en reageren binnen 14 dagen inhoudelijk. Heeft een klacht meer tijd nodig, dan laten wij dat binnen die 14 dagen weten en zeggen wij erbij wanneer je een antwoord krijgt.
 
 ## 10. Geschillen en toepasselijk recht
 

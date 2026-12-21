@@ -13,7 +13,7 @@ Wij vinden het belangrijk dat je weet wat er met je gegevens gebeurt. Hier lees 
 
 Kluster, handelend onder de naam InHuys, is de verwerkingsverantwoordelijke.
 
-Netwerk 124, 1446 WR Purmerend · info@in-huys.nl · +31 6 12932148  
+Netwerk 124, 1446 WR Purmerend · info@in-huys.nl · WhatsApp: +31 6 12932148  
 KvK 88545857 · btw NL8680053B01
 
 Met vragen over je gegevens kun je terecht bij het e-mailadres hierboven.

@@ -7,13 +7,13 @@ Meta-description (134): Neem contact op met InHuys: vragen over een product, de 
 
 ---
 
-Vragen over een product, de showroom of een adviesgesprek? Stuur een bericht via het formulier, of bel of app ons. We reageren binnen twee werkdagen.
+Vragen over een product, de showroom of een adviesgesprek? Stuur een bericht via het formulier, of stuur ons een WhatsApp. We reageren binnen twee werkdagen.
 
-## Adres, telefoon en e-mail
+## Adres, WhatsApp en e-mail
 
 InHuys bij Kluster  
 Netwerk 124, 1446 WR Purmerend  
-+31 6 12932148 (bellen en appen) · info@in-huys.nl
+WhatsApp: +31 6 12932148 · info@in-huys.nl
 
 ## Showroom bezoeken
 

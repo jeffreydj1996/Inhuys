@@ -43,6 +43,6 @@ De knop "Herroepen" staat in de footer van elke pagina van de website en in de o
 
 ## Vragen
 
-Mail naar info@in-huys.nl of bel +31 6 12932148. Wij reageren binnen twee werkdagen. Meer antwoorden staan bij de [veelgestelde vragen](/pages/veelgestelde-vragen); een bericht sturen kan via [Contact](/pages/contact).
+Mail naar info@in-huys.nl of stuur een WhatsApp naar +31 6 12932148. Wij reageren binnen twee werkdagen. Meer antwoorden staan bij de [veelgestelde vragen](/pages/veelgestelde-vragen); een bericht sturen kan via [Contact](/pages/contact).
 
 InHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01 · Netwerk 124, 1446 WR Purmerend

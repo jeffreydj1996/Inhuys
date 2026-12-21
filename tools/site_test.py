@@ -21,6 +21,8 @@ if not os.path.exists(CHROME): CHROME = "/usr/bin/google-chrome"
 DATUM = datetime.date.today().isoformat()
 TMP = os.path.join(ROOT, "data", "tmp", "h")
 AANVAARD = os.path.join(ROOT, "data", "site-test-aanvaard.json")
+_OC = os.path.join(ROOT, "data", "orderchamp")
+MEDIA = os.path.join(_OC, sorted(f for f in os.listdir(_OC) if re.fullmatch(r"media-\d{4}-\d{2}-\d{2}\.json", f))[-1])  # nieuwste uitlezing (was vast media-2026-12-01.json)
 NIETBESTAAND = "/pagina-bestaat-niet-h-test"
 
 ENGELS = ["Add to cart", "Sold out", "Sort by", "Scroll to Top", "Scroll to top", "Your cart", "Continue shopping", "Read more", "Learn more",
@@ -343,7 +345,7 @@ class Test:
         for p, b in (("/", "seed"), ("/collections", "seed"), ("/blogs/trends", "seed"), ("/search?q=bank", "seed"), ("/cart", "seed"), (NIETBESTAAND, "seed")):
             self.voeg(p, b)
         ids = json.load(open(os.path.join(ROOT, "data", "ids.json"), encoding="utf-8"))
-        med = json.load(open(os.path.join(ROOT, "data", "orderchamp", "media-2026-12-01.json"), encoding="utf-8"))
+        med = json.load(open(MEDIA, encoding="utf-8"))
         act = [v for v in med.values() if v.get("status") == "ACTIVE"]
         self.s["actief"] = sorted(v["handle"] for v in act)
         def opt(v, namen):
@@ -522,7 +524,7 @@ class Test:
 
     def kleurproduct_op_voorraad(self):
         """Actief product met een kleuroptie waarvan elke variant voorraad heeft (anders is 'In winkelwagen' niet te toetsen)."""
-        med = json.load(open(os.path.join(ROOT, "data", "orderchamp", "media-2026-12-01.json"), encoding="utf-8"))
+        med = json.load(open(MEDIA, encoding="utf-8"))
         for v in med.values():
             if v.get("status") != "ACTIVE": continue
             if any(o["name"].lower() in ("kleur", "color") and len(o["optionValues"]) > 1 for o in v["options"]) and all((x.get("inventoryQuantity") or 0) > 0 for x in v["variants"]["nodes"]):

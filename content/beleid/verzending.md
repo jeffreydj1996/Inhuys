@@ -48,6 +48,6 @@ Controleer je bestelling direct bij ontvangst. Zie je schade aan het pakket of h
 
 ## Vragen
 
-Mail naar info@in-huys.nl of bel +31 6 12932148.
+Mail naar info@in-huys.nl of stuur een WhatsApp naar +31 6 12932148.
 
 InHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01 · Netwerk 124, 1446 WR Purmerend

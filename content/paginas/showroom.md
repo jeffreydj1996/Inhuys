@@ -27,9 +27,9 @@ De showroom ligt op bedrijventerrein Baanstee, met parkeren voor de deur. Vanuit
 
 ## Openingstijden
 
-We werken op afspraak, zodat we de tijd voor je hebben en de showroom niet deelt met een andere klant. Afspraken zijn mogelijk op werkdagen, overdag en 's avonds, en in overleg op zaterdag. Bel, app of mail om een moment te kiezen, of stuur een bericht via de pagina [Contact](/pages/contact).
+We werken op afspraak, zodat we de tijd voor je hebben en de showroom niet deelt met een andere klant. Afspraken zijn mogelijk op werkdagen, overdag en 's avonds, en in overleg op zaterdag. Stuur een WhatsApp of mail om een moment te kiezen, of stuur een bericht via de pagina [Contact](/pages/contact).
 
-- Telefoon en WhatsApp: +31 6 12932148
+- WhatsApp: +31 6 12932148
 - E-mail: info@in-huys.nl
 
 ## Neem je plattegrond mee
