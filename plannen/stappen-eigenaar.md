@@ -120,6 +120,13 @@ Een verse tester heeft elk sjabloon op telefoon en desktop bekeken (`plannen/sit
 4. Inlogpagina (Instellingen > Klantaccounts): het vinkje "Stuur mij een e-mail met nieuws en aanbiedingen" staat vooraf aan. Zet het vooraf uit.
 5. Showroom op de homepage: er staat nu het moodboard, omdat er nog geen foto van de showroom is (hoort bij punt 13.12, foto's aanleveren).
 
+## 15 · Uit de Orderchamp-ronde van 20 december
+
+1. Cloud eetkamerstoel in crème: Orderchamp heeft de variant "Caramel" toegevoegd voor € 249,95, terwijl de set van twee € 439,80 kost. Hetzelfde artikelnummer (871917285925) staat ook op het aparte product Cloud eetkamerstoel in karamel. Hoort dit zo, of moet de variant er in Orderchamp weer af?
+2. Pebble draaistoel: pistache is terug als derde kleur (geen voorraad) en heeft geen foto. Ook Caramel bij de Cloud heeft geen eigen foto. Foto's komen uit Orderchamp.
+3. Blijft liggen: de twee krabben met één artikelnummer (punt 13.13) en 29 oude concepten die een artikelnummer delen met een live product (lijst in `analyse/orderchamp-ronde-2026-12-20.md`); jij kiest welke blijft.
+4. Zes live producten hebben geen voorraad: Brass Dog XL, walvisbeeld, bureau Urban Chique, Cloud karamel set van 2, Fuji eetkamerstoel en de ronde eettafel Urban Chique. Live laten met "Tijdelijk niet leverbaar", of naar concept?
+
 ## Loopt vanzelf
 
 Elke zondag 07:44 uur draait de Orderchamp-ronde (regel 2g): alle nieuwe imports krijgen een volledige productpagina, in batches van 10 modellen, en gaan live als ze voorraad hebben; gewijzigde producten worden bijgewerkt; verwijderde opgeruimd. Je krijgt een kort verslag.

@@ -1,6 +1,6 @@
 {%- comment -%}
   inhuys-optievolgorde (spoor C, ronde 9a, oogronde punt 39): de volgorde waarin de waarden van een optie getoond worden,
-  als oorspronkelijke posities met komma's ("1,2,0,"). Een maatoptie staat oplopend: zijn alle waarden een lettermaat
+  als oorspronkelijke posities met komma's ("1,2,0"). Een maatoptie staat oplopend: zijn alle waarden een lettermaat
   (XXS, XS, S, M, L, XL, XXL, XXXL), dan in die volgorde; beginnen alle waarden met een cijfer ("120 cm", "2,5-zits"), dan
   oplopend op het getal. Elke andere optie (kleur, materiaal) houdt de volgorde van Shopify. Alleen de weergave verandert:
   varianten, waarde-id's en de gekozen variant blijven zoals ze zijn.
@@ -31,10 +31,10 @@
     else
       assign inh_alle_getal = false
     endif
-    assign inh_ruw = inh_ruw | append: inh_rang | append: ':' | append: inh_getal | append: ';'
+    assign inh_ruw = inh_ruw | append: ';' | append: inh_rang | append: ':' | append: inh_getal
   endfor
   assign inh_lijst = ''
-  assign inh_paren = inh_ruw | split: ';'
+  assign inh_paren = inh_ruw | remove_first: ';' | split: ';'
   for inh_paar in inh_paren
     assign inh_delen = inh_paar | split: ':'
     assign inh_sleutel = forloop.index0
@@ -45,13 +45,13 @@
     endif
     assign inh_sleutel = inh_sleutel | plus: 1000000000
     assign inh_plek = forloop.index0 | plus: 1000
-    assign inh_lijst = inh_lijst | append: inh_sleutel | append: ':' | append: inh_plek | append: ','
+    assign inh_lijst = inh_lijst | append: ',' | append: inh_sleutel | append: ':' | append: inh_plek
   endfor
-  assign inh_gesorteerd = inh_lijst | split: ',' | sort
+  assign inh_gesorteerd = inh_lijst | remove_first: ',' | split: ',' | sort
   assign inh_uit = ''
   for inh_e in inh_gesorteerd
     assign inh_i = inh_e | split: ':' | last | minus: 1000
-    assign inh_uit = inh_uit | append: inh_i | append: ','
+    assign inh_uit = inh_uit | append: ',' | append: inh_i
   endfor
-  echo inh_uit
+  echo inh_uit | remove_first: ','
 -%}

@@ -1,0 +1,45 @@
+                {%- liquid
+                  assign inh_gewijzigd = false
+                  assign inh_orden = ''
+                  for option in product.options_with_values
+                    capture inh_volgorde
+                      render 'inhuys-optievolgorde', option: option
+                    endcapture
+                    assign inh_volgorde = inh_volgorde | strip
+                    assign inh_orden = inh_orden | append: ';' | append: inh_volgorde
+                    assign inh_plekken = inh_volgorde | split: ','
+                    for inh_plek in inh_plekken
+                      assign inh_p = inh_plek | plus: 0
+                      if inh_p != forloop.index0
+                        assign inh_gewijzigd = true
+                      endif
+                    endfor
+                  endfor
+                  assign inh_orden = inh_orden | remove_first: ';' | split: ';'
+                  assign inh_varianten = ''
+                  for variant in product.variants
+                    assign inh_sleutel = ''
+                    if inh_gewijzigd
+                      for option in variant.options
+                        assign inh_waarden = product.options_with_values[forloop.index0].values
+                        assign inh_plekken = inh_orden[forloop.index0] | split: ','
+                        assign inh_rang = 0
+                        for inh_plek in inh_plekken
+                          assign inh_p = inh_plek | plus: 0
+                          if option == inh_waarden[inh_p]
+                            assign inh_rang = forloop.index0
+                          endif
+                        endfor
+                        assign inh_rang = inh_rang | plus: 1000
+                        assign inh_sleutel = inh_sleutel | append: inh_rang | append: '.'
+                      endfor
+                    endif
+                    assign inh_nr = forloop.index0 | plus: 1000
+                    assign inh_varianten = inh_varianten | append: ',' | append: inh_sleutel | append: ':' | append: inh_nr
+                  endfor
+                  assign inh_varianten = inh_varianten | remove_first: ',' | split: ','
+                  if inh_gewijzigd
+                    assign inh_varianten = inh_varianten | sort
+                  endif
+                -%}
+                {% for inh_v in inh_varianten %}

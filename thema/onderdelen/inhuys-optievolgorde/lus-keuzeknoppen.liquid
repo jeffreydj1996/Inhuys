@@ -1,0 +1,5 @@
+{%- capture inh_volgorde -%}{%- render 'inhuys-optievolgorde', option: option -%}{%- endcapture -%}
+{%- assign inh_plekken = inh_volgorde | strip | split: ',' -%}
+{%- for inh_plek in inh_plekken -%}
+  {%- assign inh_i = inh_plek | plus: 0 -%}
+  {%- assign value = option.values[inh_i] -%}
