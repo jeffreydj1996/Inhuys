@@ -212,3 +212,11 @@ Voorwaarden per product: voorraad boven nul, onze tekst byte-voor-byte gelijk (`
 | `beeld-messing-zeeschildpad` | gid://shopify/Product/11180342182227 | 5 | Decoratie |
 | `beeld-struisvogel-messing` | gid://shopify/Product/11180342247763 | 10 | Decoratie |
 | `kussen-luuma` | gid://shopify/Product/11180339724627 | 9 | Decoratie |
+
+## Gewijzigd, bijgewerkt op 21 december 2026
+
+- `draaistoel-pebble` (live): variant Pistachio (SKU 871974353015, € 429,95, geen voorraad) erbij. Tekst, zin onder de titel, afwerking, advies, veelgestelde vragen en de tag `pistache` geplaatst onder regel 2a (momentopnames `data/snapshots/ronde-2026-12-20-pebble-voor.json` en `-na.json`, verificatie zonder afwijking). Geen foto van pistache op het product: variant zonder eigen beeld.
+- `cloud-stoel-creme-set-van-2` (live): variant Caramel (SKU 871917285925, € 249,95, geen voorraad) erbij. Alleen de variantentabel en een regel onder "Opmerking" in ons bestand; de tekst in de winkel is niet gewijzigd. Variant "room" gekoppeld aan het vooraanzicht (regel 2e); Caramel heeft geen eigen beeld. Voor de eigenaar: prijs en gedeeld artikelnummer met `cloud-stoel-karamel-set-van-2` nakijken in Orderchamp.
+- Kleurvertalingen erbij in `data/orderchamp/kleurnamen.json`: Caramel = Karamel, Pistachio = Pistache (gaat mee met de upload van themaronde 9a).
+- Tabel "Maak het compleet" opnieuw gegenereerd (178 producten; de drie nieuwe live producten erin).
+- Na afloop: `naar_live` en `media_varianten` leeg, `live_tekst` 19, `live_actief` 179, beveiliging 57 van 57.

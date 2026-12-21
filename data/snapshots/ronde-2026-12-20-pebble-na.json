@@ -1,0 +1,135 @@
+{
+ "gelezen": "2026-12-21T20:02:26.521Z",
+ "node": {
+  "id": "gid://shopify/Product/10447090254163",
+  "handle": "draaistoel-pebble",
+  "status": "ACTIVE",
+  "title": "Pebble draaistoel, per stuk",
+  "tags": [
+   "beige",
+   "draaistoel",
+   "eetkamerstoel",
+   "latte",
+   "pistache",
+   "pole-to-pole",
+   "staal"
+  ],
+  "descriptionHtml": "<h3>Zo werkt het in de ruimte</h3><p>De Pebble is een draaistoel voor aan de eettafel, waarop je je naar een gesprek toe draait zonder de stoel naar achteren te schuiven. Als je opstaat, draait de zitting vanzelf terug naar zijn plek, zodat de stoelen na het eten weer netjes in de lijn van de tafel staan. In latte brengt de Pebble een zachte, warme lichte tint aan tafel, die goed werkt in een eethoek met veel hout en wit. Beige is iets koeler van tint en past bij een eethoek met grijs, steen of koel wit. Als derde kleur is er pistache, voor wie aan tafel juist een kleuraccent zoekt. Met zijn 78,5 cm hoogte blijft de stoel laag in het beeld, waardoor je over de ruggen heen de kamer in kijkt. Daar staat tegenover dat elke stoel met zijn 70 cm breedte flink wat tafelrand vraagt. Aan een tafel van twee meter zet je er daarom twee per lange zijde, zodat elke stoel ruimte houdt om te draaien. Op een zithoogte van 48 cm zit je op dezelfde hoogte als op de Tusk of de Storm uit dezelfde collectie. Reken op de vloer met 62,5 cm diepte per stoel en houd daarachter een looppad vrij.</p><h3>Materiaal en maakwijze</h3><p>Met 9 cm dikte is de zitting van de Pebble dikker dan die van de Tusk of de Storm, en dat merk je op lange avonden aan tafel. Onder de stof zit schuim met een dichtheid van 25 kg/m³, een opgave waarmee je hem naast andere gestoffeerde stoelen kunt leggen. De bekleding in latte is van 100% polyester, die in beige van 96% polyester met 4% acryl. Een vlek neem je bij beide af met een vochtige, niet natte doek, zonder agressieve middelen en zonder de stof te laten doorweken. Het frame combineert multiplex en metaal met gepoedercoat Q195-staal, en de poten zijn zwart gepoedercoat, wat een rustig, donker accent onder de lichte stof geeft. Elke stoel draagt tot 120 kg. Met 9,7 kg per stoel staat de Pebble stevig op de vloer, en je tilt hem toch nog zelf op als je onder de tafel schoonmaakt. Je koopt de stoel per stuk en zet hem zelf in elkaar.</p><h3>Combineren</h3><p>Rond de <a href=\"/products/ronde-eettafel-urban-chique\">Urban Chique ronde eettafel</a> in marmerlook staan de brede stoelen als een kring om het blad, en latte maakt het koele marmer zachter. In beige blijft het geheel juist koel en licht, wat goed werkt op een vloer in betonlook. Een marmeren waxinelichthouder in het midden haalt het marmer van het blad terug in het klein. Staat de eettafel in dezelfde ruimte als een Londen-bank in tan, dan sluit latte aan op het warme bruin en lopen eten en zitten in elkaar over. Op een lichte eiken vloer komen de zwarte poten mooi uit; op een donkere vloer of antraciet tegels kies je beter een lichte muur in zand of kalkwit, zodat de stoel niet wegvalt.</p>",
+  "seo": {
+   "title": "Pebble draaistoel voor de eetkamer · per stuk · InHuys",
+   "description": "Pebble draaistoel voor aan de eettafel: een brede gestoffeerde zitting die rond draait en terugkeert naar zijn plek, op zwart gepoedercoate poten."
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Pebble draaistoel voor de eetkamer · per stuk · InHuys"
+    },
+    {
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Pebble draaistoel voor aan de eettafel: een brede gestoffeerde zitting die rond draait en terugkeert naar zijn plek, op zwart gepoedercoate poten."
+    },
+    {
+     "namespace": "mc-facebook",
+     "key": "google_product_category",
+     "type": "string",
+     "value": "1463"
+    },
+    {
+     "namespace": "descriptor",
+     "key": "short_description",
+     "type": "single_line_text_field",
+     "value": "Een brede, gestoffeerde draaistoel in latte, beige of pistache, voor een eethoek waar je makkelijk opstaat en weer aanschuift."
+    },
+    {
+     "namespace": "inhuys",
+     "key": "afmetingen",
+     "type": "single_line_text_field",
+     "value": "78,5 × 70 × 62,5 cm (h × b × d)"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "zithoogte",
+     "type": "single_line_text_field",
+     "value": "48 cm"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "zitdiepte",
+     "type": "single_line_text_field",
+     "value": "45,5 cm"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "gewicht",
+     "type": "single_line_text_field",
+     "value": "9,7 kg"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "materiaal_frame",
+     "type": "single_line_text_field",
+     "value": "Multiplex, metaal en gepoedercoat Q195-staal; poten zwart gepoedercoat"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "materiaal_bekleding",
+     "type": "single_line_text_field",
+     "value": "Stof: latte 100% polyester, beige 96% polyester / 4% acryl; schuim 25 kg/m³"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "afwerking",
+     "type": "single_line_text_field",
+     "value": "Latte, beige of pistache; poten zwart"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "set_inhoud",
+     "type": "single_line_text_field",
+     "value": "1 stoel (zelf te monteren)"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "onderhoud",
+     "type": "single_line_text_field",
+     "value": "Afnemen met een vochtige, niet natte doek; geen agressieve schoonmaakmiddelen; de stof niet laten doorweken"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "herkomst",
+     "type": "single_line_text_field",
+     "value": "Pole To Pole"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "advies",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ik kies de Pebble voor een ronde of ovale tafel in een gezin waar steeds iemand opstaat, omdat je je uit de stoel draait in plaats van hem over de vloer te schuiven. Aan een smalle tafel raad ik hem af, want door zijn breedte heb je voor drie stoelen per zijde echt een lange tafel nodig; dan past een slankere stoel zoals de Luna beter. Latte zet ik graag op een eiken vloer, waar de zwarte poten net genoeg contrast geven; beige kies ik als de eethoek al veel grijs of steen heeft. Pistache bewaar ik voor een eethoek die verder rustig en licht is, zodat die kleur het enige accent aan tafel blijft.\"}]}]}"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "faq",
+     "type": "rich_text_field",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Draait de Pebble helemaal rond?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Ja, de zitting draait een volle slag rond. Sta je op, dan draait hij vanzelf terug naar zijn beginstand.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hoeveel Pebble-stoelen passen er aan een tafel van 200 cm?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Twee aan elke lange zijde, zodat elke stoel ruimte houdt om te draaien. Met een stoel aan elke kopse kant zit je met zes personen.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Zijn de poten van hout?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Nee, de poten zijn zwart gepoedercoat; in het frame zitten verder multiplex, metaal en staal.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"In welke kleuren is de Pebble er?\",\"bold\":true},{\"type\":\"text\",\"value\":\" In drie kleuren: latte, beige en pistache.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Waarin verschilt latte van beige?\",\"bold\":true},{\"type\":\"text\",\"value\":\" In de kleur en de stof: latte is van 100% polyester, beige van 96% polyester met 4% acryl. Maten, frame en vulling zijn gelijk.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Koop ik de Pebble per stuk of per set?\",\"bold\":true},{\"type\":\"text\",\"value\":\" Per stuk, zodat je precies het aantal kiest dat bij je tafel past. Je monteert de stoel zelf.\"}]}]}"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "kleurfamilie",
+     "type": "list.single_line_text_field",
+     "value": "[\"Beige en zand\"]"
+    },
+    {
+     "namespace": "inhuys",
+     "key": "materiaalgroep",
+     "type": "list.single_line_text_field",
+     "value": "[\"Metaal\",\"Stof\"]"
+    }
+   ]
+  }
+ }
+}

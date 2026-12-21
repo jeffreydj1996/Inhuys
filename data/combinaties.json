@@ -144,7 +144,7 @@
  "bank-zeegras-klein": [
   "salontafel-craft",
   "plaid-dune-linnen",
-  "kussen-sunset",
+  "kussen-luuma",
   "lamp-lume-ridge"
  ],
  "barkruk-japandi-tan-set-van-2": [
@@ -159,11 +159,23 @@
   "vaas-rome",
   "schaal-babi"
  ],
+ "beeld-messing-zeeschildpad": [
+  "beeld-struisvogel-messing",
+  "vaas-swoop-set-van-6",
+  "vaas-hana",
+  "schaal-sharu"
+ ],
  "beeld-mosaic-body": [
-  "beeld-wild-zwijn-messing",
+  "beeld-messing-zeeschildpad",
   "vaas-hana",
   "pot-lobi-keramiek-wit",
   "schaal-sharu"
+ ],
+ "beeld-struisvogel-messing": [
+  "beeld-messing-zeeschildpad",
+  "vaas-meduse",
+  "vaas-sorano",
+  "kom-shanghai-l-rotan"
  ],
  "beeld-walvis-messing": [
   "beeld-wild-zwijn-messing",
@@ -172,7 +184,7 @@
   "schaal-babi"
  ],
  "beeld-wild-zwijn-messing": [
-  "beeld-mosaic-body",
+  "beeld-messing-zeeschildpad",
   "vaas-swoop-set-van-6",
   "schaal-sharu",
   "pot-bokito-keramiek-zwart"
@@ -220,19 +232,19 @@
   "vaas-vuasu-b"
  ],
  "boogstoelcreme-set-van-2": [
-  "ronde-eettafel-urban-chique",
   "bistrotafel-vierkant",
+  "eettafel-scandi-microcement",
   "vaas-vuasu-b",
   "vaas-trotol-wit"
  ],
  "breeze-stoel-beige-set-van-2": [
   "bistrotafel-vierkant",
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "vaas-vuasu-b",
   "vaas-kiko"
  ],
  "breeze-stoel-latte-set-van-2": [
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "bistrotafel-rond",
   "vaas-santorini",
   "vaas-rome"
@@ -268,19 +280,19 @@
   "vaas-kiko"
  ],
  "cloud-stoel-creme-set-van-2": [
-  "ronde-eettafel-urban-chique",
   "bistrotafel-rond",
-  "vaas-rome",
-  "vaas-santorini"
+  "eettafel-japandi-laag",
+  "vaas-vuasu-b",
+  "vaas-sen"
  ],
  "cloud-stoel-karamel-set-van-2": [
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "bistrotafel-vierkant",
   "vaas-rome",
   "vaas-sen"
  ],
  "cloud-stoel-safiya-naturel-set-van-2": [
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "bistrotafel-vierkant",
   "vaas-rome",
   "vaas-sen"
@@ -301,7 +313,7 @@
   "vaas-kristal",
   "vaas-mars",
   "kom-shanghai-l-rotan",
-  "kaarsenhouder-tame"
+  "beeld-struisvogel-messing"
  ],
  "deurgreep-octopus-set-van-2": [
   "vaas-sen",
@@ -311,13 +323,13 @@
  ],
  "draaistoel-atlas": [
   "plaid-dune-linnen",
+  "kussen-luuma",
   "salontafel-scandi-microcement",
-  "kussen-sunset",
   "lampvoet-keramiek-wit-zand"
  ],
  "draaistoel-pebble": [
   "plaid-dune-linnen",
-  "kussen-sunset",
+  "kussen-luuma",
   "salontafel-craft",
   "lampvoet-luz"
  ],
@@ -329,13 +341,13 @@
  ],
  "eetkamerstoel-art-deco": [
   "bistrotafel-rond",
-  "ronde-eettafel-urban-chique",
+  "eettafel-scandi-microcement",
   "vaas-sen",
   "vaas-vuasu-b"
  ],
  "eetkamerstoel-avena-set-van-2": [
-  "ronde-eettafel-urban-chique",
   "bistrotafel-vierkant",
+  "eettafel-japandi-laag",
   "vaas-vuasu-b",
   "vloerbeschermer-stoelpoot-zwart"
  ],
@@ -347,13 +359,13 @@
  ],
  "eetkamerstoel-egg-set-van-2": [
   "bistrotafel-vierkant",
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "vloerbeschermer-stoelpoot-zwart",
   "vaas-swoop-set-van-6"
  ],
  "eetkamerstoel-fjord-set-van-2": [
   "bistrotafel-vierkant",
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "vaas-kiko",
   "vaas-santorini"
  ],
@@ -364,7 +376,7 @@
   "vaas-kiko"
  ],
  "eetkamerstoel-high-five-set-van-2": [
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "bistrotafel-vierkant",
   "vaas-santorini",
   "vaas-rome"
@@ -382,20 +394,20 @@
   "vaas-sen"
  ],
  "eetkamerstoel-mera-set-van-2": [
-  "ronde-eettafel-urban-chique",
   "bistrotafel-rond",
+  "eettafel-japandi-laag",
   "vaas-sen",
   "vaas-kiko"
  ],
  "eetkamerstoel-nox-umber-set-van-2": [
   "bistrotafel-vierkant",
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "vaas-vuasu-b",
   "vaas-kiko"
  ],
  "eetkamerstoel-oak": [
-  "ronde-eettafel-urban-chique",
   "bistrotafel-vierkant",
+  "eettafel-japandi-laag",
   "vaas-kiko",
   "vaas-sen"
  ],
@@ -413,13 +425,13 @@
  ],
  "eetkamerstoel-rainbow-coco-set-van-2": [
   "bistrotafel-vierkant",
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "vaas-sen",
   "vaas-vuasu-b"
  ],
  "eetkamerstoel-ritz": [
   "bistrotafel-vierkant",
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "vaas-kiko",
   "vaas-sen"
  ],
@@ -431,7 +443,7 @@
  ],
  "eetkamerstoel-rock-set-van-2": [
   "bistrotafel-rond",
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "vaas-vuasu-b",
   "vaas-sen"
  ],
@@ -448,7 +460,7 @@
   "vaas-rome"
  ],
  "eetkamerstoel-wing-set-van-2": [
-  "ronde-eettafel-urban-chique",
+  "eettafel-japandi-laag",
   "bistrotafel-vierkant",
   "vaas-sen",
   "vaas-kiko"
@@ -466,8 +478,8 @@
   "vaas-santorini"
  ],
  "eettafel-ellipse": [
-  "cloud-stoel-creme-set-van-2",
   "eetkamerstoel-high-five-set-van-2",
+  "eetkamerstoel-wing-set-van-2",
   "vaas-santorini",
   "vaas-rome"
  ],
@@ -492,19 +504,19 @@
  "fauteuil-cairo": [
   "salontafel-scandi-microcement",
   "plaid-dune-linnen",
-  "kussen-sunset",
+  "kussen-luuma",
   "lampvoet-keramiek-wit-zand"
  ],
  "fauteuil-japandi": [
   "salontafel-craft",
   "plaid-dune-linnen",
-  "kussen-sunset",
+  "kussen-luuma",
   "lampvoet-keramiek-wit-zand"
  ],
  "fauteuil-plancha": [
   "salontafel-craft",
   "plaid-dune-linnen",
-  "kussen-sunset",
+  "kussen-luuma",
   "lampvoet-keramiek-wit-zand"
  ],
  "flip-play-bank": [
@@ -531,13 +543,13 @@
  ],
  "hoes-jumpspot-binnen": [
   "springplek-binnen",
-  "surfboard",
-  "ballenbak"
+  "artboard",
+  "surfboard"
  ],
  "hoes-jumpspot-buiten": [
   "jumpspot-buiten",
-  "surfboard",
-  "schommel-play-chill"
+  "artboard",
+  "surfboard"
  ],
  "holzrutsche-binnen": [
   "springplek-binnen",
@@ -548,7 +560,7 @@
   "vaas-mars",
   "vaas-kristal",
   "kom-shanghai-l-rotan",
-  "wanddecoratie-hooi-j29"
+  "beeld-struisvogel-messing"
  ],
  "jumpspot-buiten": [
   "hoes-jumpspot-buiten",
@@ -633,15 +645,21 @@
   "kunstplant-bananenboom",
   "schaal-sheru"
  ],
+ "kussen-luuma": [
+  "kussen-sunset",
+  "kussen-stuco-roze",
+  "vaas-kristal",
+  "vaas-mars"
+ ],
  "kussen-stuco-roze": [
   "kussen-sunset",
-  "plaid-dune-linnen",
+  "kussen-luuma",
   "vaas-mars",
   "vaas-kristal"
  ],
  "kussen-sunset": [
+  "kussen-luuma",
   "kussen-stuco-roze",
-  "plaid-dune-linnen",
   "kaarsenhouder-tame",
   "vaas-mars"
  ],
@@ -706,8 +724,8 @@
   "beeld-wild-zwijn-messing"
  ],
  "plaid-dune-linnen": [
+  "kussen-luuma",
   "kussen-sunset",
-  "kussen-stuco-roze",
   "pot-lobi-keramiek-wit",
   "tafellamp-sahara-loom"
  ],
@@ -867,8 +885,8 @@
  ],
  "surfboard": [
   "slide-surf-way",
-  "schommel-play-chill",
-  "holzrutsche-binnen"
+  "artboard",
+  "schommel-play-chill"
  ],
  "tafellamp-sahara-loom": [
   "vaas-bubble",
@@ -998,7 +1016,7 @@
  ],
  "wanddecoratie-fatima-hand-xl": [
   "wandhaak-messing",
-  "beeld-wild-zwijn-messing",
+  "beeld-messing-zeeschildpad",
   "vaas-swoop-set-van-6",
   "vaas-trotol-wit"
  ],
@@ -1006,25 +1024,25 @@
   "wandhaak-messing",
   "vaas-bubble",
   "vaas-kristal",
-  "kussen-stuco-roze"
+  "beeld-struisvogel-messing"
  ],
  "wanddecoratie-keramiek-dots": [
   "wanddecoratie-hooi-j29",
   "vaas-bubble",
   "vaas-mars",
-  "beeld-mosaic-body"
+  "beeld-struisvogel-messing"
  ],
  "wanddecoratie-keramiek-ster": [
   "wandhaak-messing",
   "vaas-bubble",
   "vaas-meduse",
-  "beeld-mosaic-body"
+  "beeld-struisvogel-messing"
  ],
  "wandhaak-messing": [
   "wanddecoratie-keramiek-ster",
   "vaas-bubble",
   "vaas-meduse",
-  "beeld-mosaic-body"
+  "beeld-struisvogel-messing"
  ],
  "whale-stoel-coco-set-van-2": [
   "eettafel-japandi-laag",
