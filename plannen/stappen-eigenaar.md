@@ -98,7 +98,7 @@ Wat vandaag is gedaan staat op `plannen/site-compleet/bord.md`. Dit zijn de punt
 
 **Beslissen**
 6. Retour: "akkoord retour" op het voorstel in `content/beleid/herroeping-en-retour.md` (terugsturen op eigen kosten binnen 14 dagen na de melding; ophalen van een meubel € 125), of een ander bedrag. Daarna plaatsen wij het beleid en gaat Veelgestelde vragen live.
-7. Showroom: kloppen het adres (Netwerk 124, Purmerend), de openingstijden en het nummer voor bellen en appen? Daarna gaat de pagina Showroom live.
+7. Showroom: kloppen het adres (Netwerk 124, Purmerend) en de openingstijden? Daarna gaat de pagina Showroom live. (Besluit 21 december: niet bellen, alleen WhatsApp, formulier en e-mail; het nummer +31 6 12932148 staat alleen nog bij WhatsApp. In Shopify zelf staat het nummer nog bij de contactgegevens van de winkel; dat pas je daar zelf aan als je wilt.)
 8. Levering: verstuurt de leverancier altijd rechtstreeks, of soms een vervoerder die jullie inschakelen? En klopt "Flitsadvies binnen een week gepland" naast "reactie binnen twee werkdagen"?
 9. Flitsadvies: blijft het gratis (€ 0,00) en mag onze tekst erop? De winkel toont nu nog de demotekst. Mag het als laatste suggestie in "Maak het compleet" bij banken en tafels?
 10. Projecten: tot er een project met foto's is, halen wij Projecten uit het menu van de werkversie. Akkoord?

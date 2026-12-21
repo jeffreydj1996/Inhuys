@@ -29,6 +29,7 @@ De hoofdsessie doet regie en beoordeling en delegeert via de skills in `.claude/
 - Alleen feiten uit `data/feiten/<model>.md` (met bron). Onvindbaar blijft `[AANVULLEN]` in de specificatietabel en gaat niet naar Shopify.
 - Orderchamp is de basis (besluit eigenaar 19 november 2026): titel, varianten, set-inhoud, prijs, voorraad en de feiten uit de importtekst van het Orderchamp-concept zijn correct. Spreekt de fabrikant of een dealer Orderchamp tegen, dan volgt de tekst Orderchamp en staat de afwijking in één regel onder "Opmerking"; de fabrikant vult alleen aan waar Orderchamp zwijgt. Zinnen worden nooit overgenomen (regel 6).
 - Productteksten volgen `templates/productpagina-template.md` in de md-opbouw van `content/producten/eetkamerstoel-luna-set-van-2.md` (koppen en tabellen exact, anders werkt `md_naar_vars.py` niet).
+- Contact (besluit eigenaar 21 december 2026): InHuys wil niet gebeld worden. Vragen gaan via WhatsApp, het formulier of e-mail. Nergens "bel ons", geen `tel:`-link en geen telefoonnummer als belmogelijkheid, ook niet in het thema of in gestructureerde gegevens; het nummer staat alleen bij WhatsApp.
 - Details in `brand-guide.md`; alleen openen als je schrijft.
 
 ## Site compleet (besluit eigenaar 3 december 2026)
