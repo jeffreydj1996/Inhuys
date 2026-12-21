@@ -24,8 +24,9 @@
     return !!d && d.classList.contains('m-cart-drawer--active');
   }
   function geld(cent) {
-    try { return new Intl.NumberFormat('nl-NL', { style: 'currency', currency: (window.Shopify && window.Shopify.currency && window.Shopify.currency.active) || 'EUR' }).format(cent / 100); }
-    catch (e) { return '€ ' + (cent / 100).toFixed(2).replace('.', ','); }
+    // Ronde 9a: zonder spatie na het valutateken ('€399,95'), zoals de prijzen van het thema; Intl zet er een harde spatie tussen
+    try { return new Intl.NumberFormat('nl-NL', { style: 'currency', currency: (window.Shopify && window.Shopify.currency && window.Shopify.currency.active) || 'EUR' }).format(cent / 100).replace(/\s/g, ''); }
+    catch (e) { return '€' + (cent / 100).toFixed(2).replace('.', ','); }
   }
   function beeldUrl(src, breedte) {
     if (!src) return '';

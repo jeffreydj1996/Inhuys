@@ -50,3 +50,10 @@ body .inhuys-compleet__beeld img { object-fit: contain; padding: 4%; box-sizing:
   body .m-cart-drawer .inhuys-vertrouwen--compact .inhuys-vertrouwen__item:last-child { display: none; }
 }
 body .inhuys-compleet__knop { line-height: 1.15; }
+/* Ronde 9a (oogronde 18): 'Kies uitvoering' en 'Voeg toe' op één regel, gecentreerd en even hoog (44 px). In de lade op desktop zijn de kaarten smal:
+   daar krijgt de knop wat minder marge en opvulling, zodat 'Kies uitvoering' in 14 px op één regel past. */
+body .inhuys-compleet__knop { white-space: nowrap; text-align: center; }
+@media (min-width: 480px) {
+  body .inhuys-compleet__rij { gap: 8px; }
+  body .inhuys-compleet__knop { margin: 10px 6px; width: calc(100% - 12px); padding: 0 2px; }
+}

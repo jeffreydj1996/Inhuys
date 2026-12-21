@@ -591,13 +591,16 @@ LOC = {
  "cart.general.checkout": "Afrekenen",
  "products.product.add_to_cart": "In winkelwagen",
  "products.product.include_taxes": "Inclusief btw.",
- "cart.general.taxes_included_but_shipping_at_checkout": "Inclusief btw en verzendkosten berekend bij het afrekenen",
- "cart.general.taxes_included_and_shipping_policy_html": "Inclusief btw. <a href=\"{{ link }}\">Verzending</a> berekend bij het afrekenen.",
  "general.breadcrumbs.home": "Home",
  # ronde 8 (H run 5, punt 1): 404-pagina
  "general.404.title": "Pagina niet gevonden",
  "general.404.subtext": "Deze pagina bestaat niet of is verhuisd. Ga verder vanaf de homepage of zoek wat je nodig hebt.",
  "general.404.button": "Naar de homepage",
+ # ronde 9a (oogronde 2, 16, 17): één melding bij geen voorraad; 'Kortingscode'; regel onder het subtotaal
+ "products.product.out_of_stock": "Tijdelijk niet leverbaar",
+ "cart.general.drawer_coupon": "Kortingscode",
+ "cart.general.taxes_included_but_shipping_at_checkout": "Inclusief btw. Verzendkosten berekenen we bij het afrekenen.",
+ "cart.general.taxes_included_and_shipping_policy_html": "Inclusief btw. <a href=\"{{ link }}\">Verzendkosten</a> berekenen we bij het afrekenen.",
 }
 for _k, _v in LOC.items(): _set(_k, _v)
 log("locales/nl.json", "Spoor A: u-vorm vervangen door je-vorm en Engelse of foute vertalingen hersteld: 'Register' (nu 'Account aanmaken'), 'Dashboard' ('Overzicht'), demotekst over 'uitverkoop en nieuwkomers' bij registreren, 'Links' voor 'nog beschikbaar', 'in kar', 'In zoomen', 'Product kwantiteit', '/ea' ('/st'), 'Dichtbij' ('Sluiten'), 'Toneelstuk' ('Afspelen'), 'Rug' ('Terug'), 'uw' en 'u' in meldingen, XR-knop en winkelwagenteksten.")
@@ -1100,7 +1103,8 @@ _NL_KLEUR = [("wit", "white"), ("zwart", "black"), ("grijs", "gray"), ("bruin", 
 # Tinten voor namen van materiaal of kleur zonder CSS-naam (besluit hoofdsessie 3 december): rustige waarden binnen het palet; de sleutel is het laatste woord van de (vertaalde) naam
 _EIGEN_TINT = [("marble", "#e6e8ea"), ("marmer", "#e6e8ea"), ("travertine", "#d8c6a6"), ("travertijn", "#d8c6a6"), ("natural", "#e0d3b8"), ("naturel", "#e0d3b8"),
     ("karamel", "#b7814b"), ("caramel", "#b7814b"), ("kameel", "#c19a6b"), ("taupe", "#8c7b6b"), ("espresso", "#3d2c25"), ("latte", "#c9b59c"), ("umber", "#6f5742"), ("omber", "#6f5742"),
-    ("oatly", "#d9ccb5"), ("onyx", "#2e2d30"), ("kokos", "#8a6a50"), ("coco", "#8a6a50"), ("reddish", "#9a5b4b"), ("roodachtig", "#9a5b4b"), ("pastelroze", "#efd5da"), ("mink", "#a1907f"), ("multiplex", "#cdb48c"), ("symbolen", "#f3f0ea"), ("boucle", "#dccfb6")]
+    ("oatly", "#d9ccb5"), ("onyx", "#2e2d30"), ("kokos", "#8a6a50"), ("coco", "#8a6a50"), ("reddish", "#9a5b4b"), ("roodachtig", "#9a5b4b"), ("pastelroze", "#efd5da"), ("mink", "#a1907f"), ("multiplex", "#cdb48c"), ("symbolen", "#f3f0ea"), ("boucle", "#dccfb6"),
+    ("pistache", "#b9c4a0"), ("pistachio", "#b9c4a0")]  # ronde 9a (aanvulling hoofdsessie 21 december): zacht pistachegroen binnen het palet
 _NL_KLEUR += _EIGEN_TINT
 _tint = ["{%- comment -%}Gegenereerd door tools/theme_build.py (ronde 5). Geeft de CSS-tint bij een kleurnaam: eerst de namen uit de thema-instelling product_colors (de hele naam, dan het laatste woord; zo wordt 'brown' het zachte bruin van het thema in plaats van het rode bruin van CSS), dan de Nederlandse basiskleuren, dan de kleurnamen die CSS kent; anders niets (de kleurkiezer toont dan de naam als tekstknop). Gebruik: render 'inhuys-kleurtint', naam: x.{%- endcomment -%}",
     "{%- liquid", "  assign alles = naam | downcase | strip", "  assign w = alles | split: ' ' | last | handle", "  assign tint = ''",
@@ -1296,6 +1300,109 @@ log("sections/blog-template.liquid", "Ronde 8 (H run 5, punt 6): op een blogtagp
 log("assets/inhuys.js", "Ronde 8 (H run 5, punten 2 en 5): (2) een schuiver met één dia krijgt de klasse inhuys-een-dia op zijn bediening (teller '1 / 1' of één bolletje), voor elk blok met deze bediening; (5) 'Terug naar boven' krijgt op de telefoon de klasse inhuys-boven-zicht alleen terwijl de bezoeker omhoog scrolt en verder dan twee schermen is, en verliest hem drie seconden na het scrollen.")
 log("assets/inhuys.css", "Ronde 8 (H run 5): (1) 404-pagina: de regel onder de kop is gewone leestekst van 16 px (stond op de maat van een h1 in het tekstlettertype); (2) bediening van een schuiver met één dia verborgen; (4) lijsten in lopende tekst (.rte li: beleid, leespagina's, artikelen, productteksten) krijgen de regelhoogte van de alinea's (het thema zette 2, dus 32 px naast 24 px) met 0,25 em tussen de punten; (5) 'Terug naar boven' op de telefoon (tot 767 px) alleen zichtbaar met de klasse inhuys-boven-zicht; maat 44 x 44 en plek ongewijzigd, desktop ongewijzigd.")
 
+# ---------------- Spoor C · ronde 9a (21 december 2026, bron: oogronde H-oogronde.md, punten 1, 2, 3, 5, 6, 11 tot en met 18, 38, 39) ----------------
+# Teksten: LOC bovenaan (out_of_stock, drawer_coupon, de regel onder het subtotaal). Stijl: inhuys.css sectie 22. Script: inhuys.js (koopbalk, teller onder de foto).
+log("locales/nl.json", "Ronde 9a (oogronde 2, 16, 17): 'Geen voorraad meer' wordt 'Tijdelijk niet leverbaar' (products.product.out_of_stock, de statusregel bij een product zonder voorraad); 'Coupon' wordt 'Kortingscode' (cart.general.drawer_coupon); de regel onder het subtotaal wordt 'Inclusief btw. Verzendkosten berekenen we bij het afrekenen.' (ook de variant met een link naar het verzendbeleid).")
+_pj9 = json.loads(_out("templates/product.json"))
+_m9 = _pj9["sections"]["main"]
+# 2: één melding bij geen voorraad. De statusregel van het thema zegt het nu zelf (LOC); de extra tekst van het blok vervalt, anders stond het er twee keer in twee lettertypen.
+assert _m9["blocks"]["inventory_status_wbzGXC"]["settings"]["outofstock_text"] == "<p>Tijdelijk niet leverbaar</p>"
+_m9["blocks"]["inventory_status_wbzGXC"]["settings"]["outofstock_text"] = ""
+# 3: 'Andere uitvoeringen' één keer: de kop staat alleen boven de knoppen (snippet inhuys-uitvoeringen); 'Onderdeel van ...' is een gewone regel zonder kop.
+_u9 = _m9["blocks"]["uitvoeringen_inhuys"]["settings"]
+_u9_oud = '<div class="inhuys-uitvoeringen"><h2 class="h5">Andere uitvoeringen</h2><p>Onderdeel van '
+assert _u9["custom_liquid"].count(_u9_oud) == 1 and _u9["custom_liquid"].count(".inhuys-uitvoeringen h2{margin-bottom:6px}") == 1
+_u9["custom_liquid"] = _u9["custom_liquid"].replace(_u9_oud, '<div class="inhuys-uitvoeringen"><p>Onderdeel van ').replace(".inhuys-uitvoeringen h2{margin-bottom:6px}", "")
+# 3: de knoppen in de stijl van de keuzeknoppen erboven (gemeten: 44 px hoog, 10 px opvulling, rand #e4ddd3, hoek 5 px, tekst 16 px; gekozen: vulling #4f4338, witte tekst)
+_patch_out("snippets/inhuys-uitvoeringen.liquid", [
+    (".inhuys-uitv-knop{display:inline-block;padding:6px 14px;border:1px solid #695b4d;border-radius:0;color:#695b4d;text-decoration:none;line-height:1.3}a.inhuys-uitv-knop:hover{background:#dfd5c7}.inhuys-uitv-knop.is-actief{background:#695b4d;color:#fff}",
+     ".inhuys-uitv-knop{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:45px;min-height:44px;padding:10px;border:1px solid #e4ddd3;border-radius:5px;background:transparent;color:#222;font-size:16px;line-height:1.3;text-decoration:none}a.inhuys-uitv-knop:hover{border-color:#4f4338;color:#222}.inhuys-uitv-knop.is-actief{background:#4f4338;border-color:#4f4338;color:#fff}", 1),
+    (".inhuys-uitv-rij{display:flex;flex-wrap:wrap;gap:8px}", ".inhuys-uitv-rij{display:flex;flex-wrap:wrap;gap:10px}", 1)])
+log("snippets/inhuys-uitvoeringen.liquid", "Ronde 9a (oogronde 3): de knoppen 'Andere uitvoeringen' hebben de stijl van de keuzeknoppen (Kleur, Maat) erboven: afgerond (5 px), 44 px hoog, lichte rand, tekst 16 px; de knop van het huidige product donker gevuld met witte tekst. Stonden recht met een bruine rand.")
+log("templates/product.json", "Ronde 9a (oogronde 3): de kop 'Andere uitvoeringen' staat één keer, boven de knoppen; de regel 'Onderdeel van <hoofdproduct>' staat er zonder eigen kop onder (ook bij een product zonder knoppen).")
+log("templates/product.json", "Ronde 9a (oogronde 2): de extra tekst 'Tijdelijk niet leverbaar' van het voorraadblok vervalt (outofstock_text leeg); de statusregel van het thema zegt het nu zelf, één keer en in één lettertype.")
+# 5: geen verlanglijstpagina, dus geen hartje: op de productpagina (naast de titel, op de foto op de telefoon, in de vaste koopbalk) en op de kaarten (settings_data).
+assert _m9["settings"]["show_atwl"] is True and _m9["settings"]["sticky_atc_wishtlist"] is True
+_m9["settings"].update({"show_atwl": False, "sticky_atc_wishtlist": False})
+log("templates/product.json", "Ronde 9a (oogronde 5): het hartje (verlanglijst) staat uit op de productpagina: naast de titel, op de foto (telefoon) en in de vaste koopbalk (show_atwl en sticky_atc_wishtlist uit). Er is geen verlanglijstpagina.")
+_sd9 = json.loads(_out("config/settings_data.json"))
+assert "show_wishlist_button" not in _sd9["current"] and "pcard_show_lowest_prices" not in _sd9["current"]
+_sd9["current"]["show_wishlist_button"] = False
+# 6: 'Vanaf' op de kaart bij verschillende prijzen per variant. Het thema heeft de instelling zelf (snippets/product-prices.liquid: laagste prijs met products.product.from_text_html als product.price_varies); één prijs blijft kaal.
+_sd9["current"]["pcard_show_lowest_prices"] = True
+dump("config/settings_data.json", _sd9)
+log("config/settings_data.json", "Ronde 9a (oogronde 5 en 6): show_wishlist_button uit (geen hartje op productkaarten; er is geen verlanglijstpagina) en pcard_show_lowest_prices aan (de kaart toont 'Vanaf €49,95' als de varianten verschillende prijzen hebben; bij één prijs staat er geen 'Vanaf').")
+# 11: sectiekop 'Veelgestelde vragen' links, zoals de andere sectiekoppen; de uitklapregels kleiner (inhuys.css sectie 22). 'Waarom InHuys' links: inhuys.css.
+_ct9 = _pj9["sections"]["collapsible_tabs_JndiBV"]["settings"]
+assert _ct9["header_alignment"] == "center"
+_ct9["header_alignment"] = "left"
+log("templates/product.json", "Ronde 9a (oogronde 11): de sectiekop 'Veelgestelde vragen' staat links (header_alignment left), op één lijn met de andere sectiekoppen.")
+# 15: geen voorraadregel bij een adviesgesprek (producttype Advies). Het blok staat in snippets/main-product-blocks.liquid (63 kB, verder ongewijzigd);
+# de regel gaat daarom uit via een stijlregel die alleen bij dit producttype in de pagina staat, in het eigen blok direct onder de koopknop.
+_v9 = _m9["blocks"]["vertrouwen_inhuys"]["settings"]
+assert _v9["custom_liquid"] == "{% render 'inhuys-vertrouwen', product: product %}"
+_v9["custom_liquid"] = "{%- if product.type == 'Advies' -%}<style>.main-product__block-inventory_status{display:none}</style>{%- endif -%}" + _v9["custom_liquid"]
+log("templates/product.json", "Ronde 9a (oogronde 15): bij producttype 'Advies' (Flitsadvies) geen voorraadregel: het voorraadblok is verborgen via een stijlregel die alleen bij dit type wordt meegegeven (in het blok 'vertrouwen_inhuys').")
+# 38: specificatietabel. Geen zitmeubel en wel twee materiaalregels: één rij 'Materiaal' met beide waarden onder elkaar. Zitmeubels (Banken, Stoelen, Fauteuils, Barkrukken, Barstoel,
+# en een product uit Kinderkamer met een meubelwoord in titel of handle, zelfde lijst als ronde 8) houden 'Materiaal frame' en 'Materiaal bekleding'.
+_sp9 = _m9["blocks"]["specificaties_inhuys"]["settings"]
+_sp9_a = "{%- for k in keys -%}{%- assign v = product.metafields.inhuys[k] -%}{%- if v != blank -%}{%- assign inh_label = labels[forloop.index0] -%}{%- assign inh_waarde = '' -%}"
+_sp9_b = "<tr><th>{{ inh_label }}</th><td>{%- if inh_waarde != '' -%}{{ inh_waarde | escape }}{%- else -%}{{ v }}{%- endif -%}</td></tr>{%- endif -%}{%- endfor -%}"
+assert _sp9["custom_liquid"].count(_sp9_a) == 1 and _sp9["custom_liquid"].count(_sp9_b) == 1
+_sp9["custom_liquid"] = _sp9["custom_liquid"].replace(_sp9_a,
+    "{%- assign inh_samen = false -%}"
+    "{%- if product.metafields.inhuys.materiaal_frame != blank and product.metafields.inhuys.materiaal_bekleding != blank -%}"
+    "{%- assign inh_samen = true -%}{%- assign inh_zit = 'Banken|Stoelen|Fauteuils|Barkrukken|Barstoel' | split: '|' -%}"
+    "{%- if inh_zit contains product.type -%}{%- assign inh_samen = false -%}{%- endif -%}"
+    "{%- if product.type == 'Kinderkamer' -%}{%- assign inh_titel = product.title | append: ' ' | append: product.handle | downcase -%}{%- assign inh_meubels = 'bank|stoel|tafel|bed|kruk|kast|fauteuil|poef|zitzak|bureau' | split: '|' -%}"
+    "{%- for inh_m in inh_meubels -%}{%- if inh_titel contains inh_m -%}{%- assign inh_samen = false -%}{%- endif -%}{%- endfor -%}{%- endif -%}"
+    "{%- endif -%}"
+    "{%- for k in keys -%}{%- assign v = product.metafields.inhuys[k] -%}{%- if inh_samen and k == 'materiaal_bekleding' -%}{%- assign v = '' -%}{%- endif -%}{%- if v != blank -%}{%- assign inh_label = labels[forloop.index0] -%}{%- assign inh_waarde = '' -%}"
+    "{%- if inh_samen and k == 'materiaal_frame' -%}{%- assign inh_label = 'Materiaal' -%}{%- endif -%}").replace(_sp9_b,
+    "<tr><th>{{ inh_label }}</th><td>{%- if inh_waarde != '' -%}{{ inh_waarde | escape }}{%- else -%}{{ v }}{%- endif -%}"
+    "{%- if inh_samen and k == 'materiaal_frame' -%}<br>{{ product.metafields.inhuys.materiaal_bekleding }}{%- endif -%}</td></tr>{%- endif -%}{%- endfor -%}")
+log("templates/product.json", "Ronde 9a (oogronde 38): specificatietabel: heeft een product dat geen zitmeubel is (tafel, lamp, decoratie) zowel 'materiaal_frame' als 'materiaal_bekleding', dan staat er één rij 'Materiaal' met beide waarden onder elkaar. Zitmeubels (Banken, Stoelen, Fauteuils, Barkrukken, Barstoel, en het meubel uit Kinderkamer) houden 'Materiaal frame' en 'Materiaal bekleding'. De productgegevens zijn niet gewijzigd.")
+dump("templates/product.json", _pj9)
+# 17: /cart: knop 'Afrekenen' zonder hoofdletters (het filter upcase weg); dezelfde regel over btw en verzendkosten in de lade, onder het subtotaal.
+_patch_out("sections/cart-template.liquid", [("<span>{{ 'cart.general.checkout' | t | upcase }}</span>", "<span>{{ 'cart.general.checkout' | t }}</span>", 1)])
+log("sections/cart-template.liquid", "Ronde 9a (oogronde 17): de knop op /cart heet 'Afrekenen' zoals in de lade (het filter upcase is weg; stond er in hoofdletters).")
+_patch_out("snippets/cart-drawer.liquid", [
+    ("              </span>\n            </div>\n          </div>\n          {% render 'inhuys-vertrouwen', compact: true %}\n",
+     "              </span>\n            </div>\n"
+     "            <div class=\"m-cart__shipping-note inhuys-lade-btw m:text-sm m:text-color-subtext\">\n"
+     "              {%- if cart.taxes_included and shop.shipping_policy.body != blank -%}\n"
+     "                {{ 'cart.general.taxes_included_and_shipping_policy_html' | t: link: shop.shipping_policy.url }}\n"
+     "              {%- elsif cart.taxes_included -%}\n"
+     "                {{ 'cart.general.taxes_included_but_shipping_at_checkout' | t }}\n"
+     "              {%- elsif shop.shipping_policy.body != blank -%}\n"
+     "                {{ 'cart.general.taxes_and_shipping_policy_at_checkout_html' | t: link: shop.shipping_policy.url }}\n"
+     "              {%- else -%}\n"
+     "                {{ 'cart.general.taxes_and_shipping_at_checkout' | t }}\n"
+     "              {%- endif -%}\n"
+     "            </div>\n"
+     "          </div>\n          {% render 'inhuys-vertrouwen', compact: true %}\n", 1)])
+log("snippets/cart-drawer.liquid", "Ronde 9a (oogronde 17): onder het subtotaal in de lade staat dezelfde regel als op /cart: 'Inclusief btw. Verzendkosten berekenen we bij het afrekenen.' (zelfde keuze uit de vier vertaalsleutels als sections/cart-template.liquid).")
+# 39: maatknoppen oplopend. Snippet inhuys-optievolgorde geeft per optie de volgorde van de waarden als oorspronkelijke posities; de keuzeknoppen en de keuzelijst
+# van de vaste koopbalk lopen in die volgorde. Waarde-id's (sectie-optie-positie), value=, variant-id's en de gekozen variant blijven zoals ze waren.
+dump("snippets/inhuys-optievolgorde.liquid", _bron("inhuys-optievolgorde", "inhuys-optievolgorde.liquid"), as_json=False)
+log("snippets/inhuys-optievolgorde.liquid", "Nieuw (ronde 9a, oogronde 39): geeft voor een optie de volgorde van de waarden als oorspronkelijke posities ('1,2,0'): lettermaten (XXS tot XXXL) en waarden die met een getal beginnen ('120 cm', '2,5-zits') oplopend, elke andere optie (kleur, materiaal) in de volgorde van Shopify.")
+_patch_out("snippets/product-variant-options.liquid", [
+    ("{%- for value in option.values -%}\n", _bron("inhuys-optievolgorde", "lus-keuzeknoppen.liquid"), 1),
+    ("{{ section.id }}-{{ option.position }}-{{ forloop.index0 -}}", "{{ section.id }}-{{ option.position }}-{{ inh_i -}}", 1)])
+log("snippets/product-variant-options.liquid", "Ronde 9a (oogronde 39): de keuzeknoppen van een optie staan in de volgorde van snippet inhuys-optievolgorde (S, M, L; 120, 180, 240 cm). Het id van elke knop houdt de oorspronkelijke positie van de waarde, dus de koppeling met varianten, ?variant= en de foto per variant verandert niet; kleuren houden hun volgorde.")
+_patch_out("snippets/sticky-atc.liquid", [
+    ("                {% for variant in product.variants %}\n                  {% liquid\n",
+     _bron("inhuys-optievolgorde", "lus-koopbalk.liquid") + "                  {% liquid\n                    assign inh_vi = inh_v | split: ':' | last | minus: 1000\n                    assign variant = product.variants[inh_vi]\n", 1)])
+log("snippets/sticky-atc.liquid", "Ronde 9a (oogronde 39): de keuzelijst in de vaste koopbalk toont de varianten in dezelfde oplopende volgorde als de keuzeknoppen (gesorteerd op de plek van elke optiewaarde volgens inhuys-optievolgorde); de waarde van elke regel blijft het variant-id en de gekozen variant blijft die van Shopify. Zonder maatoptie blijft de volgorde ongewijzigd.")
+# Aanvulling hoofdsessie (21 december): kleurnamen 'Caramel' wordt 'Karamel' en 'Pistachio' wordt 'Pistache' (data/orderchamp/kleurnamen.json, snippet inhuys-kleurnaam hierboven); tint voor Pistache in _EIGEN_TINT.
+log("snippets/inhuys-kleurnaam.liquid", "Ronde 9a (aanvulling hoofdsessie, Orderchamp-ronde 20 december): twee vertalingen erbij uit data/orderchamp/kleurnamen.json: 'Caramel' wordt 'Karamel', 'Pistachio' wordt 'Pistache'.")
+log("snippets/inhuys-kleurtint.liquid", "Ronde 9a (aanvulling hoofdsessie): eigen tint voor 'Pistache' en 'Pistachio' (#b9c4a0, zacht pistachegroen), zodat de kleurknop en de kaartswatch een rondje tonen in plaats van een tekstknop.")
+log("snippets/inhuys-compleet-data.liquid", "Ronde 9a (aanvulling hoofdsessie, 21 december): tabel opnieuw gegenereerd door spoor G met drie nieuwe live producten (beeld-messing-zeeschildpad, beeld-struisvogel-messing, kussen-luuma); ongewijzigd overgenomen uit thema/onderdelen/inhuys-compleet/.")
+log("assets/inhuys-compleet.js", "Ronde 9a (oogronde 18): prijzen in 'Maak het compleet' zonder spatie na het euroteken ('€399,95', 'Vanaf €1.119,95'), zoals overal op de site.")
+log("assets/inhuys-compleet.css", "Ronde 9a (oogronde 18): de knoppen 'Kies uitvoering' en 'Voeg toe' staan op één regel, gecentreerd en even hoog (44 px), ook in de smalle kaarten van de lade op desktop.")
+log("assets/inhuys.js", "Ronde 9a (oogronde 1 en 14): (1) de hoogte van de vaste koopbalk wordt bijgehouden in --f-sticky-atc-bar-height (het thema mat één keer, soms voordat de betaalknop geladen was: 76 in plaats van 132 px), zodat de ruimte onder de voet altijd gelijk is aan de balk; (14) onder de productfoto op de telefoon: geen bolletje bij één foto, en bij meer dan acht foto's een teller ('3 / 25') in plaats van de rij bolletjes.")
+log("assets/inhuys.css", "Ronde 9a (oogronde 5, 11, 12, 13, 14, 16, 17): productkaart zonder hartje; uitklapregels op de productpagina kleiner dan de sectiekoppen en 'Waarom InHuys' links; omschrijving in een kolom van hoogstens 780 px, links; tekst van de knop in de vaste koopbalk gecentreerd als er geen keuzelijst is; teller onder de productfoto; 'Opmerking' en 'Kortingscode' met tekst op de telefoon (tikdoel 44 px); regel over btw en verzendkosten in de lade.")
+
 # ---------------- batches ----------------
 files = {}
 for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
@@ -1304,7 +1411,7 @@ for rel in ["config/settings_data.json", "sections/header-group.json", "sections
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",
             "snippets/inhuys-kleurnaam.liquid", "snippets/inhuys-variantnaam.liquid", "snippets/product-variant-picker.liquid", "snippets/product-variant-options.liquid", "snippets/swatch-input.liquid", "snippets/sticky-atc.liquid", "snippets/cart-line-item.liquid", "snippets/cart-drawer-item.liquid", "snippets/product-card-option.liquid",
             "snippets/inhuys-icoon.liquid", "snippets/inhuys-vertrouwen.liquid", "sections/inhuys-icoonblok.liquid", "assets/inhuys.js", "assets/inhuys.css", "snippets/scroll-top-button.liquid",
-            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid", "sections/rich-text.liquid", "snippets/inhuys-tagnaam.liquid"]:
+            "snippets/inhuys-categorie.liquid", "sections/inhuys-pagina.liquid", "sections/inhuys-artikel.liquid", "templates/page.json", "templates/page.collecties.json", "templates/index.json", "templates/page.herroepen.json", "templates/article.json", "snippets/social-meta-tags.liquid", "snippets/product-data.liquid", "sections/collection-page-header.liquid", "assets/slideshow.js", "snippets/cart.liquid", "snippets/inhuys-compleet-data.liquid", "snippets/inhuys-compleet.liquid", "assets/inhuys-compleet.js", "assets/inhuys-compleet.css", "snippets/cart-drawer.liquid", "snippets/product-thumbnail.liquid", "snippets/collection-filters-facets.liquid", "templates/collection.json", "sections/blog-template.liquid", "sections/page-search.liquid", "sections/rich-text.liquid", "snippets/inhuys-tagnaam.liquid", "snippets/inhuys-optievolgorde.liquid", "snippets/inhuys-kleurtint.liquid", "sections/cart-template.liquid"]:
     files[rel] = open(f"{OUT}/{rel}", encoding="utf-8").read()
 batches = [["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid"],
            ["templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json"],

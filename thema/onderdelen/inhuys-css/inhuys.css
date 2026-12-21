@@ -116,7 +116,7 @@ body .m-footer .rte ul a:hover { text-decoration: underline; }
 
 /* ---------- 6. Productkaart: acties ---------- */
 @media (max-width: 1023px) {
-  /* de drie ronde knoppen (tas, hart, oog) lagen op de telefoon over de onderkant van de foto: alleen het hart blijft, rechtsboven */
+  /* de ronde knoppen (tas, oog) lagen op de telefoon over de onderkant van de foto en zijn daar verborgen; het hart staat sinds ronde 9a overal uit (er is geen verlanglijstpagina) */
   body .m-product-card__action--top { top: 6px; right: 6px; left: auto; bottom: auto; flex-direction: column; }
   body .m-product-card__action--top .m-product-form,
   body .m-product-card__action--top .m-product-quickview-button { display: none; }
@@ -409,3 +409,32 @@ body .m-footer .rte li + li { margin-top: 0; }
 @media (min-width: 768px) {
   body.template-product .m-button--scroll-top { bottom: 148px; }
 }
+
+/* ---------- 22. Ronde 9a (oogronde: productpagina, productkaart, winkelwagen, lade) ---------- */
+/* Uitklapregels op de productpagina ('Over dit product', 'Levering, retour en advies'): kleiner dan de sectiekop erboven (die is 28 px op de telefoon en 40 px op desktop). */
+body.template-product .m-collapsible--button { font-size: 20px; line-height: 1.3; }
+@media (min-width: 768px) {
+  body.template-product .m-collapsible--button { font-size: 24px; }
+}
+/* 'Waarom InHuys' op de productpagina: kop links, op één lijn met de andere sectiekoppen (op de homepage blijft 'Zo werken we' zoals hij is). */
+body.template-product .inhuys-icoonblok__kop { text-align: left; }
+/* Omschrijving op de productpagina: leeskolom van hoogstens 780 px, links op de lijn van de sectiekoppen (liep over 1170 px, regels van 190 tekens). De tabknoppen staan links boven de kolom. */
+body.template-product .m-product-details-tabs .m-tab-content .rte { max-width: 780px; margin-left: 0; margin-right: auto; }
+body.template-product .m-product-details-tabs .m-tabs__header { justify-content: flex-start; }
+/* Vaste koopbalk: de tekst van de knop staat gecentreerd, ook als er geen keuzelijst naast staat (product zonder kleur of maat; stond links in de schermbrede knop). */
+body .m-sticky-addtocart .m-add-to-cart { justify-content: center; text-align: center; }
+/* Onder de productfoto (telefoon): geen bolletje bij één foto; bij meer dan acht foto's een teller ('3 / 25') in plaats van de rij bolletjes (klassen en teller uit assets/inhuys.js). */
+body .m-product-media--slider__pagination.inhuys-een-foto,
+body .m-product-media--slider__pagination.inhuys-veel-fotos { display: none !important; }
+body .inhuys-fototeller { display: none; }
+@media (max-width: 767px) {
+  body .inhuys-fototeller { display: block; margin: 10px 0 0; text-align: center; font-size: 14px; line-height: 1.4; color: var(--ih-sub); font-variant-numeric: tabular-nums; }
+}
+/* Lade en /cart op de telefoon: bij de knoppen met potlood en kaartje staat de tekst erbij ('Opmerking', 'Kortingscode'), zoals op desktop; tikdoel 44 px.
+   Het thema gaf de tekst tot 767 px breedte 0 en toonde hem pas bij aanwijzen. */
+@media (max-width: 767px) {
+  body .m-cart-addon--trigger-button { min-width: 44px; min-height: 44px; }
+  body .m-cart-addon__header button .m-cart-addon__text { width: auto; max-width: 100%; overflow: visible; margin-left: 6px; font-size: 14px; line-height: 1.3; }
+}
+/* Lade: de regel over btw en verzendkosten onder het subtotaal (zelfde zin als op /cart). */
+body .m-cart-drawer .inhuys-lade-btw { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: var(--ih-sub); }

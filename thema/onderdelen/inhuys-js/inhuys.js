@@ -1,7 +1,8 @@
 /* inhuys.js (spoor C): twee kleine hulpjes voor teksten die in thema-bestanden vastliggen.
    1. Engelse aria-labels (alleen wat niet in een bronbestand kon: de lade en de onderbalk; 'Scroll to Top' en het winkelwagenlabel staan nu in de bron; 'Previous' en 'Next' van de slider blijven hier) die Minimog hard in de HTML zet krijgen een Nederlandse tekst (alleen voor schermlezers).
    2. Ronde 3: galerij lui laden, filterlade, 'Lees meer'. (De vertrouwensregel in de lade staat nu in snippets/cart-drawer.liquid.)
-   3. Ronde 8: geen bediening bij een schuiver met één dia; 'Terug naar boven' op de telefoon alleen bij omhoog scrollen. */
+   3. Ronde 8: geen bediening bij een schuiver met één dia; 'Terug naar boven' op de telefoon alleen bij omhoog scrollen.
+   4. Ronde 9a: ruimte onder de voet gelijk aan de vaste koopbalk; onder de productfoto geen bolletje bij één foto en een teller bij meer dan acht. */
 (function () {
   var VERTAAL = { 'Previous': 'Vorige', 'Next': 'Volgende', 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account' };
   function vertaal() {
@@ -99,8 +100,44 @@
       } else if (d > 0 || y <= 2 * window.innerHeight) { clearTimeout(klok); weg(); }
     }, { passive: true });
   }
+  // Ronde 9a: de vaste koopbalk op de productpagina. Het thema meet de balk één keer en zet --f-sticky-atc-bar-height (ruimte onder de pagina); gebeurde dat voordat
+  // de betaalknop geladen was, dan was de ruimte te klein en lag de balk over de onderste regel van de voet. De maat volgt nu de balk zolang die er is.
+  function koopbalk() {
+    var b = document.querySelector('.m-sticky-addtocart');
+    if (!b || b.dataset.inhuysBalk) return;
+    b.dataset.inhuysBalk = '1';
+    var de = document.documentElement;
+    function zet() {
+      var h = getComputedStyle(b).display === 'none' ? 0 : Math.ceil(b.getBoundingClientRect().height);
+      if (de.style.getPropertyValue('--f-sticky-atc-bar-height').trim() !== h + 'px') de.style.setProperty('--f-sticky-atc-bar-height', h + 'px');
+    }
+    zet();
+    if ('ResizeObserver' in window) new ResizeObserver(zet).observe(b);
+    window.addEventListener('resize', zet);
+    window.addEventListener('load', function () { zet(); setTimeout(zet, 1500); });
+  }
+  // Ronde 9a: bolletjes onder de productfoto (telefoon). Eén foto: geen bolletje. Meer dan acht foto's: een teller ('3 / 25') in plaats van de rij; de stijl staat in inhuys.css
+  function fotos() {
+    document.querySelectorAll('.m-product-media--slider__pagination').forEach(function (pg) {
+      var bol = pg.querySelectorAll('.swiper-pagination-bullet'), n = bol.length;
+      if (!n) return;
+      if (pg.classList.contains('inhuys-een-foto') !== (n === 1)) pg.classList.toggle('inhuys-een-foto', n === 1);
+      if (pg.classList.contains('inhuys-veel-fotos') !== (n > 8)) pg.classList.toggle('inhuys-veel-fotos', n > 8);
+      var tel = pg.parentNode.querySelector('.inhuys-fototeller');
+      if (n <= 8) { if (tel) tel.parentNode.removeChild(tel); return; }
+      if (!tel) { tel = document.createElement('p'); tel.className = 'inhuys-fototeller'; pg.parentNode.insertBefore(tel, pg.nextSibling); }
+      var nu = 1;
+      for (var i = 0; i < n; i++) if (bol[i].classList.contains('swiper-pagination-bullet-active')) nu = i + 1;
+      var txt = nu + ' / ' + n;
+      if (tel.textContent !== txt) tel.textContent = txt;
+      if (!pg.dataset.inhuysTeller) {
+        pg.dataset.inhuysTeller = '1';
+        new MutationObserver(fotos).observe(pg, { attributes: true, attributeFilter: ['class'], subtree: true });
+      }
+    });
+  }
   var t;
-  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); alts(); dias(); boven(); }, 60); }
+  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); alts(); dias(); boven(); koopbalk(); fotos(); }, 60); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', plan); else plan();
   new MutationObserver(plan).observe(document.documentElement, { childList: true, subtree: true });
 })();
