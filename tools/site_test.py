@@ -183,11 +183,16 @@ JS2 = r"""() => {
  const vast = e => { for (let x = e; x && x !== de; x = x.parentElement) if (info(x).pos === 'fixed') return true; return false; };
 
  // 1. dubbele tekst
+ // aanscherping 21 december (run 6): tekst in script, style, noscript en template telt niet mee voor de lengte en de vergelijking; een kaart met variantgegevens als JSON haalde daardoor de drempel van 120 tekens
+ const GEENCODE = {acceptNode: n => n.nodeType === 1 ? (/^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE)$/.test(n.tagName) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP) : NodeFilter.FILTER_ACCEPT};
+ const zonderCode = e => { if (!e.querySelector('script,style,noscript,template')) return e.textContent;
+   let s = ''; const w = document.createTreeWalker(e, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, GEENCODE); let n; while ((n = w.nextNode())) s += n.nodeValue; return s; };
  const groepen = new Map();
  for (const e of main.querySelectorAll('*')) {
    const ruw = e.textContent; if (ruw.length < 120 || ruw.length > 40000) continue;
-   const t = norm(ruw); if (t.length < 120) continue;
+   const t = norm(zonderCode(e)); if (t.length < 120) continue;
    if (e.closest(BUITEN) || e.closest(KAART) || vast(e) || !zicht(e)) continue;
+   const k1 = e.querySelector(KAART); if (k1 && norm(zonderCode(k1)) === t) continue;   // aanscherping 21 december: omhulsel van precies één kaart (dia, of lijst met één kaart) telt als kaart
    U.stat.blokken++;
    if (!groepen.has(t)) groepen.set(t, []); groepen.get(t).push(e);
  }
@@ -505,8 +510,10 @@ class Test:
         self.ga(pg, "/")
         pg.evaluate("document.querySelectorAll('.m-cookie-banner,#shopify-pc__banner,#preview-bar-iframe,#PBarNextFrameWrapper').forEach(e=>e.style.display='none')")
         try:
-            pg.locator(".m-header__mobile .m-menu-button").first.tap(timeout=8000, force=True); time.sleep(1.5)
-            zichtbaar = pg.evaluate("[...document.querySelectorAll('.m-megamenu-mobile a')].filter(a=>{const r=a.getBoundingClientRect();return r.width>0&&r.height>0}).length")
+            # aanscherping 21 december (run 6): tik op het icoon zelf (.m-hamburger-box, 44 x 44; het midden van de omhullende span van 90 px opent niets)
+            # en tel alleen links die echt in beeld staan (de gesloten lade heeft ook links met een maat, maar verborgen en buiten beeld)
+            pg.locator(".m-header__mobile .m-hamburger-box").first.tap(timeout=8000, force=True); time.sleep(1.5)
+            zichtbaar = pg.evaluate("document.querySelector('.m-menu-drawer.open')?[...document.querySelectorAll('.m-menu-drawer a')].filter(a=>{const r=a.getBoundingClientRect();return r.width>0&&r.height>0&&r.left>=0&&r.right<=innerWidth&&getComputedStyle(a).visibility==='visible'}).length:0")
             res.append(("hamburger opent het menu", zichtbaar > 3, f"{zichtbaar} zichtbare menulinks"))
             hrefs = pg.evaluate("[...document.querySelectorAll('.m-megamenu-mobile a')].map(a=>a.getAttribute('href'))")
             for h in hrefs: self.voeg(h, "home:menu-telefoon-open")
