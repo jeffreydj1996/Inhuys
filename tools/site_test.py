@@ -278,6 +278,71 @@ JS2 = r"""() => {
    if (toon.toLowerCase() !== bron.toLowerCase() || toon.slice(1) === bron.slice(1) || gezien.has(bron)) continue;
    gezien.add(bron); U.hoofdletter.push('"' + toon.slice(0, 30) + '" (waarde "' + bron.slice(0, 30) + '")');
  }
+
+ // 6. Engelse optienaam in het label van een productoptie of in een regel van winkelwagen of lade (uitbreiding 22 december, run 7 punt 2: "Size: 150 cm").
+ // De regelcontrole in Python (ENGELS_REGEL) kent "Size" en "Color" alleen als hele regel en mist de naam met een waarde erachter.
+ // Regel: binnen een optieblok of een winkelwagenregel begint een naamlabel met het woord als los woord, of begint een ander tekstelement met het woord en een dubbele punt, of is het precies het woord.
+ // Niet gemeld: product- en merknamen (titel, link naar het product, kop, merkregel), optiewaarden (behalve "Default Title"), verborgen elementen, tekst in script, style, template en svg.
+ U.label = []; U.stat.labels = 0; U.breedte = innerWidth;
+ const WOORD = '(?:default title|size|colou?r|material|style|title)';
+ const RE_DP = new RegExp('^' + WOORD + '\\s*:', 'i'), RE_LOS = new RegExp('^' + WOORD + '\\s*:?$', 'i'), RE_BEGIN = new RegExp('^' + WOORD + '(?=\\s|:|$)', 'i'), RE_DT = /^default title(?![\p{L}\p{N}])/iu;
+ const OPTIE = 'variant-picker,.main-product__block-variant_picker,.m-product-option,[class*=product-option],[class*=variant-picker],[class*=variant_picker],.m-sticky-addtocart,[class*=sticky-atc]';
+ const REGEL = '.m-cart-item,[class*=cart-item],[class*=cart__item],[class*=line-item],.m-cart-drawer,[class*=cart-drawer],.m-cart__items';
+ const NAAMLABEL = '.m-product-option--label,.option-label,[class*=option-label],[class*=option__label],[class*=option--label],legend,.m-cart-item__option,.m-cart-item__property,[data-cart-item-option],[class*=item__option],[class*=item__variant]';
+ const WAARDE = '.m-product-option--node,.m-product-option--content,[class*=option--node],[class*=option__value],.option-label--selected';
+ const NAAM = 'a[href*="/products/"],h1,h2,h3,h4,h5,h6,[data-role=product-title],[class*=item__title],[class*=item__name],[class*=product__title],[class*=product-title],[class*=product-name],[class*=card__name],[class*=card__title],[class*=vendor]';
+ const kand = new Set();
+ for (const sc of document.querySelectorAll(OPTIE + ',' + REGEL)) { if (sc.closest(BANNER)) continue; kand.add(sc); for (const e of sc.querySelectorAll('*')) kand.add(e); }
+ const treffers = [];
+ for (const e of kand) {
+   if (e.closest('script,style,noscript,template,svg,select')) continue;
+   const naamlabel = e.matches(NAAMLABEL);
+   if (!naamlabel && ![...e.childNodes].some(n => n.nodeType === 3 && n.nodeValue.trim())) continue;
+   if (!naamlabel && !e.closest(NAAMLABEL) && e.closest(NAAM)) continue;
+   if (!zicht(e)) continue;
+   const t = norm(e.innerText); if (!t || t.length > 200) continue;
+   if (naamlabel && !e.parentElement.closest(NAAMLABEL)) U.stat.labels++;
+   if (RE_DT.test(t) || (!e.closest(WAARDE) && (naamlabel ? RE_BEGIN.test(t) : (RE_DP.test(t) || RE_LOS.test(t))))) treffers.push(e);
+ }
+ const plek = e => e.closest('.m-cart-drawer,[class*=cart-drawer]') ? 'lade' : e.closest(REGEL) ? 'winkelwagen' : e.closest('.m-sticky-addtocart,[class*=sticky-atc]') ? 'vaste koopbalk' : e.closest(KAART) ? 'productkaart' : 'productoptie';
+ const labelGezien = new Set();
+ const meldLabel = (e, t) => { const waar = plek(e), k = waar + '|' + t; if (labelGezien.has(k)) return; labelGezien.add(k); U.label.push({t: t.slice(0, 60), waar, el: sel(e).slice(0, 50)}); };
+ for (const e of treffers) { if (treffers.some(o => o !== e && o.contains(e))) continue; meldLabel(e, norm(e.innerText)); }
+ for (const s of document.querySelectorAll('select')) {   // gekozen optie "Default Title" in een zichtbare keuzelijst
+   if (s.closest(BANNER) || !zicht(s)) continue; const o = s.options[s.selectedIndex]; if (o && RE_DT.test(norm(o.text))) meldLabel(s, norm(o.text)); }
+ U.label = U.label.slice(0, 20);
+
+ // 7. tikdoel op de productkaart (uitbreiding 22 december, run 7 punt 1: ronde knop van 34 x 34 px over de foto).
+ // De tikdoelmeting in JS loopt alleen over vaste regio's (kop, filterbalk, koopblok, voet, onderbalk, vertrouwen); de productkaart zit in geen daarvan.
+ // Regel: elke zichtbare knop of link binnen .m-product-card met een raakvlak onder 43,5 px in breedte of hoogte (dezelfde grens als de bestaande meting).
+ // Niet gemeld: de kaartlink zelf (link om het beeld, titellink), een link binnen een al getelde knop, verborgen knoppen. Een absoluut geplaatst ::before of ::after telt mee in het raakvlak.
+ U.kaartknop = []; U.stat.kaartknoppen = 0; U.stat.kaartknoppenKlein = 0; U.stat.kaartenTik = 0; U.stat.kaartenKlein = 0;
+ const DOEL = 'a[href],button,input:not([type=hidden]),select,summary,[role=button]';
+ const KAARTLINK = '.m-product-card__link,.m-product-card__name,[class*=card__link],[class*=card__name],[class*=card__title]';
+ const kaartlink = e => e.tagName === 'A' && (e.matches(KAARTLINK) || !!e.closest('[class*=card__name],[class*=card__title],h2,h3,h4') || !!e.querySelector('img,picture,video'));
+ const px = v => parseFloat(v) || 0;
+ const raakvlak = e => { const q = e.getBoundingClientRect(); const r = {l: q.left, t: q.top, r: q.right, b: q.bottom};
+   if (stijl(e).position !== 'static') for (const ps of ['::before', '::after']) { const c = getComputedStyle(e, ps);
+     if (!c.content || c.content === 'none' || c.content === 'normal' || c.position !== 'absolute' || c.display === 'none' || c.visibility !== 'visible' || c.pointerEvents === 'none') continue;
+     const rand = c.boxSizing === 'border-box' ? [0, 0] : [px(c.paddingLeft) + px(c.paddingRight) + px(c.borderLeftWidth) + px(c.borderRightWidth), px(c.paddingTop) + px(c.paddingBottom) + px(c.borderTopWidth) + px(c.borderBottomWidth)];
+     const l = parseFloat(c.left), t = parseFloat(c.top), w = parseFloat(c.width) + rand[0], h = parseFloat(c.height) + rand[1];
+     if (![l, t, w, h].every(Number.isFinite) || w < 1 || h < 1) continue;
+     const x = q.left + e.clientLeft + l, y = q.top + e.clientTop + t;
+     r.l = Math.min(r.l, x); r.t = Math.min(r.t, y); r.r = Math.max(r.r, x + w); r.b = Math.max(r.b, y + h); }
+   return {w: r.r - r.l, h: r.b - r.t}; };
+ const kleineKnoppen = new Map(), kleineKaarten = new Set();
+ for (const c of document.querySelectorAll('.m-product-card')) {
+   if (c.closest(BANNER) || c.parentElement.closest('.m-product-card') || !zicht(c)) continue;
+   U.stat.kaartenTik++;
+   const ds = [...c.querySelectorAll(DOEL)].filter(e => !kaartlink(e) && !e.matches('.m\\:visually-hidden,.visually-hidden') && zicht(e));
+   for (const e of ds) { if (ds.some(o => o !== e && o.contains(e))) continue;
+     U.stat.kaartknoppen++; const v = raakvlak(e); if (v.w >= 43.5 && v.h >= 43.5) continue;
+     U.stat.kaartknoppenKlein++; kleineKaarten.add(c);
+     const naam = norm(e.getAttribute('aria-label') || e.innerText || e.getAttribute('title') || e.value || '').slice(0, 30);
+     const k = sel(e).slice(0, 50) + ' ' + Math.round(v.w) + 'x' + Math.round(v.h) + (naam ? ' "' + naam + '"' : '');
+     kleineKnoppen.set(k, (kleineKnoppen.get(k) || 0) + 1); } }
+ U.stat.kaartenKlein = kleineKaarten.size;
+ U.kaartknop = [...kleineKnoppen].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([el, n]) => ({el, n}));
  return U;
 }"""
 
@@ -541,6 +606,11 @@ class Test:
     def actief_beeld(self, pg):
         return pg.evaluate("""(()=>{let best=null,ov=-1;for(const e of document.querySelectorAll('.m-product-media--item')){const r=e.getBoundingClientRect();const o=Math.min(r.right,innerWidth)-Math.max(r.left,0);if(o>ov&&r.height>0){ov=o;best=e}}const i=best&&best.querySelector('img');return i?(i.currentSrc||i.src).split('?')[0].split('/').pop():''})()""")
 
+    def label_stroom(self, pg, waar):
+        """Engelse optienaam in de open lade of de gevulde winkelwagen (controle 6 van JS2). Geen stap: de stappen van de stroom en hun uitkomst blijven gelijk."""
+        try: self.s.setdefault("stroom_label", {})[waar] = [x for x in (pg.evaluate(JS2) or {}).get("label", []) if x.get("waar") in ("lade", "winkelwagen")]   # het optielabel van de pagina achter de lade is al op de productpagina gemeten
+        except Exception as e: self.s.setdefault("stroom_label", {})[waar] = [{"meetfout": str(e)[:120]}]
+
     def stroom_koop(self, pg):
         L = []; h = self.kleurproduct_op_voorraad() or self.s["bijzonder"].get("kleur") or "bank-amsterdam"
         st, niet = self.ga(pg, f"/products/{h}", 2.0)
@@ -595,6 +665,7 @@ class Test:
             na = self.cart_n(pg)
             self.stap(L, "product staat in de winkelwagen", bool(na) and na[0] >= 1, f"{before} naar {na}")
             if open_:
+                self.label_stroom(pg, "lade")
                 tapjes = pg.evaluate("[...document.querySelectorAll('.m-cart-drawer button,.m-cart-drawer a,.m-cart-drawer input')].filter(e=>{const r=e.getBoundingClientRect();return r.width>1&&r.height>1&&(r.height<43.5||r.width<43.5)}).map(e=>(e.getAttribute('name')||e.className.toString().split(' ')[0])+' '+Math.round(e.getBoundingClientRect().width)+'x'+Math.round(e.getBoundingClientRect().height))")
                 self.stap(L, "lade: tikdoelen minstens 44 px", not tapjes, ", ".join(sorted(set(tapjes)))[:150])
                 try:
@@ -623,6 +694,7 @@ class Test:
         st, niet = self.ga(pg, "/cart", 1.5)
         if niet: self.stap(L, "winkelwagenpagina", False, niet); return L
         pg.evaluate(HIDE)
+        self.label_stroom(pg, "winkelwagen")
         info = pg.evaluate("(()=>{const k=[...document.querySelectorAll('[name=checkout],button[type=submit],a[href*=\"/checkout\"],input[type=submit]')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&/afreken|checkout|bestel/i.test((e.innerText||e.value||e.getAttribute('aria-label')||'')+(e.name||''))});return [k.length,k[0]?(k[0].innerText||k[0].value||'').trim().slice(0,30):'',document.querySelectorAll('.m-cart-item, .cart-item, [class*=cart-item]').length]})()")
         self.stap(L, "winkelwagenpagina toont het product", st == 200 and info[2] > 0, f"status {st}, {info[2]} regels")
         self.stap(L, "knop naar de checkout aanwezig", info[0] > 0, f"{info[0]} knop(pen): {info[1]}")
@@ -812,6 +884,10 @@ class Test:
             for x in o.get("rij", []): f("rijruimte", "moet nog", pad, dev, f"{x['min']} px tussen een kaart en de kaart eronder in {x['raster']} ({x['onder']} van {x['paren']} kaarten onder 12 px), bijv. onder \"{x['vb']}\"")
             for x in o.get("keuze", []): f("afgekapte-keuzelijst", "moet nog", pad, dev, f"{x['el']}: de gekozen optie \"{x['tekst']}\" is {x['tekstbreedte']} px breed, het vak biedt {x['ruimte']} px")
             if o.get("hoofdletter"): f("hoofdletter-optie", "moet nog", pad, dev, f"{len(o['hoofdletter'])} keuzeknoppen tonen een hoofdletter die niet in de waarde staat (text-transform: capitalize), bijv. " + "; ".join(o["hoofdletter"][:3]))
+            for x in o.get("label", []): f("engels-label", "moet nog", pad, dev, f"Engelse optienaam in een label: \"{x['t']}\" ({x['waar']}, {x['el']}, {o.get('breedte')} px breed)")
+            if dev == "telefoon" and o.get("kaartknop"):   # alleen op de telefoon: op desktop geldt de grens van 44 px niet
+                sta = o.get("stat") or {}
+                f("tikdoel-kaart", "moet nog", pad, dev, f"{sta.get('kaartknoppenKlein')} knoppen of links op {sta.get('kaartenKlein')} van {sta.get('kaartenTik')} productkaarten onder 44x44 px, bijv. " + "; ".join(f"{x['el']} ({x['n']}x)" for x in o["kaartknop"][:3]))
             if soort != "404" and st == 200:
                 t = m.get("title") or ""; d = m.get("metaDesc")
                 if not t: f("title", "blokkerend", pad, dev, "title ontbreekt")
@@ -850,6 +926,9 @@ class Test:
                     f(soort, "blokkerend" if kern and x["stap"] not in ("lade: tikdoelen minstens 44 px", "sortering staat in de URL (deelbaar)", "cookiebanner bedekt de koopknop niet") else "moet nog", "stroom " + naam, "telefoon", f"{x['stap']}: {x['detail']}")
                 elif x["ok"] is None:
                     f("stroom-compleet", "moet nog", "stroom " + naam, "telefoon", f"{x['stap']}: {x['detail']}")
+        for waar, lst in (s.get("stroom_label") or {}).items():   # lade en gevulde winkelwagen, gemeten in de koopstroom
+            for x in lst:
+                if x.get("t"): f("engels-label", "moet nog", "stroom koop", "telefoon", f"Engelse optienaam in een label: \"{x['t']}\" ({waar}, {x['el']}, 390 px breed)")
         # herhaling
         for fl in F:
             e = s["eerder"].get(f"{fl['pagina']}|{fl['apparaat']}")
