@@ -32,7 +32,7 @@ Op een bank in zand of taupe geeft het witte katoen een zachte overgang tussen s
 
 | Veld | Waarde |
 |---|---|
-| afmetingen | 60 × 40 × 15 cm (b × d × h) |
+| afmetingen | 15 × 60 × 40 cm (h × b × d) |
 | gewicht | 0,59 kg |
 | materiaal_bekleding | Katoen |
 | afwerking | Wit |

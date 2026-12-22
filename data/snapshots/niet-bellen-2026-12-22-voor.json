@@ -1,0 +1,67 @@
+{
+ "contact": {
+  "id": "gid://shopify/Page/160458670419",
+  "handle": "contact",
+  "title": "Contact",
+  "isPublished": true,
+  "body": "<p>Vragen over een product, de showroom of een adviesgesprek? Stuur een bericht via het formulier, of bel of app ons. We reageren binnen twee werkdagen.</p><h2>Adres, telefoon en e-mail</h2><p>InHuys bij Kluster<br>Netwerk 124, 1446 WR Purmerend<br>+31 6 12932148 (bellen en appen) · info@in-huys.nl</p><h2>Showroom bezoeken</h2><p>Je bent welkom in de showroom, op afspraak, zodat we tijd voor je hebben. Zet in je bericht wanneer het jou uitkomt. Wat je er vindt en hoe je er komt, lees je op de pagina <a href=\"/pages/showroom\">Showroom</a>.</p><h2>Advies voor je huis</h2><p>Zoek je hulp bij een verbouwing of een indelingsvraag? Plan dan een gratis <a href=\"/pages/interieuradvies\">Flitsadvies</a>. De antwoorden op vragen over levering, retour en betalen staan bij de <a href=\"/pages/veelgestelde-vragen\">veelgestelde vragen</a>.</p>",
+  "titleTag": {
+   "value": "Contact · showroom Purmerend, advies Amsterdam · InHuys"
+  },
+  "descriptionTag": {
+   "value": "Neem contact op met InHuys: vragen over een product, de showroom in Purmerend of een adviesgesprek. We reageren binnen twee werkdagen."
+  }
+ },
+ "interieuradvies": {
+  "id": "gid://shopify/Page/160583745875",
+  "handle": "interieuradvies",
+  "title": "Interieuradvies",
+  "isPublished": true,
+  "body": "<p>Een verbouwing is pas af als de ruimte klopt. InHuys ontwerpt, adviseert en richt in, voor huizen in Amsterdam en omgeving. Je kiest uit twee vormen: een gratis Flitsadvies voor één vraag, of een compleet 3D-ontwerp.</p><h2>Flitsadvies · gratis</h2><p>Eén vraag, één uur, direct resultaat. Het gesprek is online of in de <a href=\"/pages/showroom\">showroom in Purmerend</a>, voor een kleurkeuze, een indelingsvraag of een meubel dat niet wil passen.</p><p>Je krijgt mondeling advies over stijl, materiaal, kleur of product, en als het helpt een basis 2D-vloerplan. Heb je foto's en maten bij de hand, dan worden we meteen concreet. Plan het via het formulier onderaan deze pagina, of lees meer bij het <a href=\"/products/flitsadvies\">Flitsadvies</a> in de winkel.</p><h2>3D-interieurontwerp compleet · prijs op aanvraag</h2><p>Voor een ruimte of een heel huis. We meten op, maken een plattegrond en bouwen het ontwerp in 3D, zodat je ziet hoe het wordt voordat er iets besteld is.</p><p>Je krijgt een meubelvoorstel dat past bij je wensen en je budget, en een uitgewerkt moodboard met materiaal- en kleuradvies. De prijs hangt af van het aantal ruimtes en hoor je vooraf. Koop je de inrichting via InHuys, dan verrekenen we het bedrag.</p><h2>Zo verloopt een traject</h2><p>Elk traject loopt in dezelfde volgorde: gesprek, ontwerp in 3D, materiaal en kleur, en tot slot inrichting en begeleiding. Elke stap, met doorlooptijden en tarieven, staat op de pagina <a href=\"/pages/werkwijze\">Werkwijze</a>. Vragen over kosten, retour of levering vind je bij de <a href=\"/pages/veelgestelde-vragen\">veelgestelde vragen</a>.</p><h2>Plan een gesprek</h2><p>Vul het formulier in of bel +31 6 12932148. We reageren binnen twee werkdagen met een voorstel voor een moment, online of in de showroom. Liever eerst een bericht sturen? Dat kan via <a href=\"/pages/contact\">Contact</a>.</p>",
+  "titleTag": {
+   "value": "Interieuradvies Amsterdam · Flitsadvies en 3D · InHuys"
+  },
+  "descriptionTag": {
+   "value": "Interieuradvies voor je verbouwing: gratis Flitsadvies, online of in de showroom in Purmerend, of een compleet 3D-interieurontwerp. Regio Amsterdam."
+  }
+ },
+ "showroom": {
+  "id": "gid://shopify/Page/185596379475",
+  "handle": "showroom",
+  "title": "Showroom Purmerend",
+  "isPublished": false,
+  "body": "<p>Een stoel kies je met je rug, niet met je ogen. Daarom hebben we een showroom in Purmerend, in het pand van Kluster aan de Netwerk 124. Hier zie je de stoelen, barkrukken en banken uit onze collectie in het echt, en voel je de stalen van boucle, velvet en weefstof naast elkaar.</p>\n<h2>Wat je er vindt</h2>\n<ul>\n<li>De eetkamerstoelen en barkrukken uit de collectie, om te proefzitten</li>\n<li>Banken en fauteuils uit de series die we in projecten gebruiken</li>\n<li>Stalenboeken van bekleding, hout, keramiek en travertijn</li>\n<li>Vazen, windlichten en decoratie</li>\n<li>Een werkplek met het 3D-ontwerp van jouw huis, als je een traject bij ons doet</li>\n</ul>\n<h2>Adres en bereikbaarheid</h2>\n<p>InHuys bij Kluster<br>Netwerk 124<br>1446 WR Purmerend</p>\n<p>De showroom ligt op bedrijventerrein Baanstee, met parkeren voor de deur. Vanuit Amsterdam ben je er in ongeveer een half uur via de A7 of de N235.</p>\n<h2>Openingstijden</h2>\n<p>We werken op afspraak, zodat we de tijd voor je hebben en de showroom niet deelt met een andere klant. Afspraken zijn mogelijk op werkdagen, overdag en 's avonds, en in overleg op zaterdag. Bel, app of mail om een moment te kiezen.</p>\n<ul>\n<li>Telefoon en WhatsApp: +31 6 12932148</li>\n<li>E-mail: info@in-huys.nl</li>\n</ul>\n<h2>Neem je plattegrond mee</h2>\n<p>Een bezoek wordt het nuttigst als je de maten van de ruimte, een paar foto's en eventueel de plattegrond van de verbouwing meeneemt. Dan tekenen we ter plekke hoe een bank of tafel in jouw huis past.</p>",
+  "titleTag": {
+   "value": "Showroom Purmerend · InHuys bij Kluster · op afspraak"
+  },
+  "descriptionTag": {
+   "value": "Bezoek de showroom van InHuys in Purmerend (Netwerk 124, bij Kluster). Stoelen, banken, stalen en materialen uit onze projecten. Op afspraak, ook 's avonds."
+  }
+ },
+ "veelgestelde_vragen": {
+  "id": "gid://shopify/Page/185596477779",
+  "handle": "veelgestelde-vragen",
+  "title": "Veelgestelde vragen",
+  "isPublished": false,
+  "body": "<p>Hier vind je de antwoorden op vragen die we vaak krijgen, over het advies, de showroom, bestellen en maatwerk. Staat je vraag er niet bij? Stuur ons een bericht via <a href=\"/pages/contact\">Contact</a>.</p><h2>Over het advies</h2><h3>Wat is het verschil tussen een Flitsadvies en een 3D-ontwerp?</h3><p>Een <a href=\"/products/flitsadvies\">Flitsadvies</a> is een gesprek van een uur, online of in de showroom, over één concrete vraag: een kleur, een indeling, een meubel.</p><p>Een 3D-ontwerp is een compleet traject voor een ruimte of een huis, met opmeting, plattegrond, 3D-beelden, meubelvoorstel en moodboard. Hoe dat verloopt, lees je bij <a href=\"/pages/werkwijze\">Werkwijze</a>.</p><h3>Wat kost het?</h3><p>Het Flitsadvies is gratis. Het 3D-ontwerp heeft een prijs op aanvraag; dat bedrag krijg je terug als je de inrichting via InHuys koopt. De tarieven staan op de pagina <a href=\"/pages/werkwijze\">Werkwijze</a>.</p><h3>Werken jullie ook buiten Amsterdam?</h3><p>Ons werkgebied is Amsterdam en omgeving, inclusief Purmerend en de regio Waterland. Voor een online Flitsadvies maakt de plaats niet uit.</p><h3>Moet ik de meubels bij InHuys kopen?</h3><p>Nee, het advies staat op zichzelf. Koop je de inrichting bij ons, dan verrekenen we de kosten van het 3D-ontwerp. Alle diensten staan op de pagina <a href=\"/pages/interieuradvies\">Interieuradvies</a>.</p><h2>Over de showroom</h2><h3>Kan ik zomaar binnenlopen?</h3><p>We werken op afspraak, zodat we tijd voor je hebben. Bel, app of mail en we plannen een moment, ook buiten kantoortijden. De gegevens staan op de pagina <a href=\"/pages/contact\">Contact</a>.</p><h3>Staat alles uit de collectie in de showroom?</h3><p>De stoelen, barkrukken en een selectie banken en accessoires staan er. Van de overige stukken hebben we stalen en afbeeldingen. Wil je een bepaald model zien, vraag dan vooraf of het er staat. Meer over je bezoek lees je op de pagina <a href=\"/pages/showroom\">Showroom</a>.</p><h2>Over bestellen en levering</h2><h3>Hoe lang is de levertijd?</h3><p>De levertijd staat bij elk product. De leverancier verstuurt je bestelling rechtstreeks; na verzending duurt het bij Pole To Pole 1 tot 3 werkdagen en bij Jupiduu 2 tot 5 werkdagen. Maatwerk is klaar binnen zes tot tien weken na akkoord op het ontwerp.</p><h3>Wie levert?</h3><p>Meubels levert de merkpartner of een transporteur die wij inschakelen. Richten wij je huis in, dan zijn we bij de levering aanwezig en zetten we alles op zijn plek.</p><h3>Wat doe ik als mijn pakket beschadigd is?</h3><p>Controleer je bestelling direct bij ontvangst. Zie je schade aan het pakket of het product, of ontbreekt er iets? Laat het ons weten, bij voorkeur binnen 48 uur en met foto's. Mail naar info@in-huys.nl of gebruik de pagina <a href=\"/pages/contact\">Contact</a>. Je wettelijke rechten blijven gelden.</p><h3>Kan ik retourneren?</h3><p>Ja, je hebt veertien dagen bedenktijd na ontvangst. De retourkosten zijn voor jou: € 6,95 voor een pakket en € 49 voor een meubel. Maatwerk en producten die speciaal voor jou zijn gemaakt, zijn uitgesloten. De volledige voorwaarden staan in het <a href=\"/policies/refund-policy\">retourbeleid</a>. Je bestelling ongedaan maken doe je via de pagina <a href=\"/pages/herroepen\">Herroepen</a>.</p><h3>Hoe kan ik betalen?</h3><p>Je rekent af in de winkelwagen; de betaalmethoden zie je bij het afrekenen. Bij een inrichting via InHuys ontvang je een offerte en een factuur.</p><h2>Over maatwerk</h2><h3>Wat kan er op maat?</h3><p>Tafels, kasten, wandmeubels en zitmeubels voor een specifieke plek. We ontwerpen ze zelf en laten ze maken door meubelmakers in de regio, in eiken, noten, gelakt mdf en staal.</p><h3>Krijg ik eerst een tekening?</h3><p>Ja. Voordat de productie start, zie je het ontwerp in 3D en krijg je een werktekening met maten.</p>",
+  "titleTag": {
+   "value": "Veelgestelde vragen · advies, levering en retour · InHuys"
+  },
+  "descriptionTag": {
+   "value": "Antwoorden op vragen over interieuradvies, het 3D-ontwerp, de showroom, levering, retourneren, beschadigde pakketten en maatwerk bij InHuys."
+  }
+ },
+ "over_inhuys": {
+  "id": "gid://shopify/Page/185596412243",
+  "handle": "over-inhuys",
+  "title": "Over InHuys",
+  "isPublished": false,
+  "body": "<p>InHuys is het interieurbureau van Sylvana. Ontwerp, advies en inrichting: dat is wat we doen, voor mensen die verbouwen of opnieuw beginnen in een huis dat ze al kennen. We werken in Amsterdam en omgeving en hebben een showroom in Purmerend.</p>\n<h2>Ik ben Sylvana</h2>\n<p>Elke dag help ik mensen hun huis samen te stellen: de indeling, de meubels, de materialen en de laatste laag die een ruimte afmaakt. Ik hou van interieurs die rust geven en kloppen in de details, zonder dat je ziet hoeveel werk erin zit. Ik woon zelf met kinderen, dus ik weet dat mooi en praktisch samen moeten gaan.</p>\n<p>Wat ik het liefst doe, is met iemand aan tafel zitten, een plattegrond uitvouwen en samen uitzoeken waar het licht valt, waar de bank moet staan en welke stof dat mooi draagt. Daarna zorg ik dat het ook gebeurt, tot en met de dag dat alles op zijn plek staat.</p>\n<h2>Hoe we kiezen</h2>\n<p>De collectie op deze site is geen webshop met alles erop en eraan. Het is een selectie van stukken die we in projecten gebruiken en in de showroom hebben staan. We werken met een paar merken waarvan we de kwaliteit kennen: Pole To Pole voor stoelen, barkrukken en banken, MOOISA voor steen, Jesper Home en Kluster voor accessoires. Bij elk product staan de maten, het materiaal en de levertijd, en een advies over waar het wel en niet past.</p>\n<h2>Wat je van ons mag verwachten</h2>\n<ul>\n<li>Een eerlijk advies, ook als dat betekent dat je minder hoeft te kopen</li>\n<li>Concrete maten en materialen, geen mooie woorden</li>\n<li>Eén aanspreekpunt van gesprek tot plaatsing</li>\n<li>Een showroom waar je alles kunt zien en voelen</li>\n</ul>\n<h2>Bedrijfsgegevens</h2>\n<p>InHuys<br>Netwerk 124, 1446 WR Purmerend<br>InHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01<br>+31 6 12932148 · info@in-huys.nl</p>",
+  "titleTag": {
+   "value": "Over InHuys · interieurstylist Sylvana · Amsterdam"
+  },
+  "descriptionTag": {
+   "value": "InHuys is het interieurbureau van Sylvana: ontwerp, advies en inrichting voor verbouwingen in Amsterdam en omgeving, met een showroom in Purmerend."
+  }
+ }
+}

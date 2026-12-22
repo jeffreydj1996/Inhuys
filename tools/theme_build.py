@@ -36,11 +36,11 @@ log("config/settings_data.json", "Koppen: EB Garamond 500 uit de Shopify-fontbib
 for k in list(cur.keys()):
     if k.startswith("social_") and k.endswith("_link") and "whatsapp" not in k: cur[k] = ""
     if k.startswith("social_") and k.endswith("_label"): cur[k] = ""
-cur["contact_phone_number"] = "+31 6 12932148"; cur["contact_email"] = "info@in-huys.nl"
+cur["contact_phone_number"] = ""; cur["contact_email"] = "info@in-huys.nl"  # ronde 10: niet bellen (besluit eigenaar 21 december 2026); het nummer staat alleen nog bij WhatsApp
 cur["cookie_consent_theme"] = "white"
 cur["cookie_consent_message"] = "We gebruiken cookies om de site te laten werken en om te zien welke pagina's bezocht worden. Geen advertentiecookies zonder je toestemming."
 cur["cookie_consent_allow"] = "Akkoord"; cur["cookie_consent_decline"] = "Weigeren"; cur["cookie_consent_learnmore"] = "Privacybeleid"; cur["cookie_consent_learnmore_link"] = "/policies/privacy-policy"
-log("config/settings_data.json", "Placeholder-sociallinks en neplabels verwijderd (WhatsApp blijft); telefoonnummer en e-mail ingevuld; cookiebanner licht en in het Nederlands.")
+log("config/settings_data.json", "Placeholder-sociallinks en neplabels verwijderd (WhatsApp blijft); e-mail ingevuld, het telefoonnummer is leeg (ronde 10: niet bellen); cookiebanner licht en in het Nederlands.")
 cur["popular_search_queries"] = "Eetkamerstoel, Bank, Fauteuil, Eettafel, Vaas"
 log("config/settings_data.json", "B5: zoeksuggesties 'T-Shirt, Blue, Jacket' vervangen door Nederlandse categorieen (Eetkamerstoel, Bank, Fauteuil, Eettafel, Vaas).")
 # Spoor A 23 november: demo-instellingen
@@ -72,9 +72,8 @@ menus_seen = 0
 VOET_SHOWROOM = ("<p>InHuys bij Kluster<br>Op afspraak, ook 's avonds</p>"
     '<ul>'
     '<li><a href="https://www.google.com/maps/search/?api=1&amp;query=Netwerk+124%2C+1446+WR+Purmerend">Netwerk 124, 1446 WR Purmerend</a></li>'
-    '<li><a href="tel:+31612932148">+31 6 12932148</a></li>'
     '<li><a href="mailto:info@in-huys.nl">info@in-huys.nl</a></li>'
-    '<li><a href="https://wa.me/31612932148">WhatsApp</a></li></ul>'
+    '<li><a href="https://wa.me/31612932148">WhatsApp: +31 6 12932148</a></li></ul>'
     "<p>InHuys is een handelsnaam van Kluster<br>KvK 88545857 · btw NL8680053B01</p>")
 for bid, b in ft["blocks"].items():
     t = b["type"]; s = b["settings"]
@@ -86,7 +85,7 @@ for bid, b in ft["blocks"].items():
         else: s.update({"menu": "footer-service", "title": "Service"})
     elif t == "our_store":
         s.update({"title": "Showroom", "description": VOET_SHOWROOM, "show_email": False, "show_phone": False, "show_socials_link": False})
-log("sections/footer-group.json", "Spoor C: showroomblok in de voet met telefoon, e-mail, WhatsApp en adres als tikbare links (tel:, mailto:, wa.me, kaartlink) met icoon uit inhuys-icoon (CSS-masker in inhuys.css); de losse instellingen show_phone en show_email staan uit, want de links staan nu in de tekst van het blok.")
+log("sections/footer-group.json", "Spoor C: showroomblok in de voet met adres, e-mail en WhatsApp als tikbare links (kaartlink, mailto:, wa.me; sinds ronde 10 geen telefoonregel en geen tel:-link meer, de WhatsApp-regel toont het nummer) met icoon uit inhuys-icoon (CSS-masker in inhuys.css); de losse instellingen show_phone en show_email staan uit, want de links staan nu in de tekst van het blok.")
 log("sections/footer-group.json", "Footer: Nederlandse koppen, nieuwsbrief zonder kortingsbelofte, menu's 'InHuys' en 'Service', showroomadres en bedrijfsgegevens, betaaliconen aan, copyright met tagline.")
 dump("sections/footer-group.json", fg)
 
@@ -280,10 +279,10 @@ dump("templates/product.json", pj)
 
 # ---------------- templates/page.contact.json ----------------
 pc = load_json("templates/page.contact.json")
-pc["sections"]["contact-form"]["settings"].update({"title": "Neem contact op", "description": "<p>Vragen over een product, de showroom of een adviesgesprek? Stuur een bericht, of bel of app +31 6 12932148. We reageren binnen twee werkdagen.</p>", "show_phone": True})
-pc["sections"]["main"]["blocks"] = {"showroom": {"type": "textblock", "settings": {"title": "Showroom", "content": "InHuys bij Kluster\nNetwerk 124, 1446 WR Purmerend\nOp afspraak, ook 's avonds\nInHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01"}}, "contact": {"type": "textblock", "settings": {"title": "Contact", "content": "+31 6 12932148 (bellen of WhatsApp)\ninfo@in-huys.nl"}}}
+pc["sections"]["contact-form"]["settings"].update({"title": "Neem contact op", "description": "<p>Vragen over een product, de showroom of een adviesgesprek? Stuur een bericht via het formulier of via WhatsApp. We reageren binnen twee werkdagen.</p>", "show_phone": True})
+pc["sections"]["main"]["blocks"] = {"showroom": {"type": "textblock", "settings": {"title": "Showroom", "content": "InHuys bij Kluster\nNetwerk 124, 1446 WR Purmerend\nOp afspraak, ook 's avonds\nInHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01"}}, "contact": {"type": "textblock", "settings": {"title": "Contact", "content": "WhatsApp: +31 6 12932148\ninfo@in-huys.nl"}}}
 pc["sections"]["main"]["block_order"] = ["showroom", "contact"]
-log("templates/page.contact.json", "Contactpagina: Nederlandse introductie, telefoonveld aan, blokken met showroomadres en contactgegevens.")
+log("templates/page.contact.json", "Contactpagina: Nederlandse introductie, veld voor het telefoonnummer van de klant aan, blokken met showroomadres en contactgegevens (deze sectie is in ronde 2 en 9b vervangen door inhuys-pagina; sinds ronde 10 zonder bellen).")
 dump("templates/page.contact.json", pc)
 
 # ---------------- templates/page.collecties.json ----------------
@@ -429,7 +428,6 @@ SCHEMA = """{%- comment -%} InHuys · Organization/LocalBusiness, WebSite en Bre
       "url": "{{ home }}",
       "logo": "{{ 'Logo_InHuys.png' | file_url }}",
       "image": "{{ 'Logo_InHuys.png' | file_url }}",
-      "telephone": "+31612932148",
       "email": "info@in-huys.nl",
       "address": {"@type": "PostalAddress", "streetAddress": "Netwerk 124", "postalCode": "1446 WR", "addressLocality": "Purmerend", "addressRegion": "Noord-Holland", "addressCountry": "NL"},
       "areaServed": [{"@type": "City", "name": "Amsterdam"}, {"@type": "City", "name": "Purmerend"}, {"@type": "AdministrativeArea", "name": "Noord-Holland"}],
@@ -458,7 +456,7 @@ SCHEMA = """{%- comment -%} InHuys · Organization/LocalBusiness, WebSite en Bre
 """
 log("snippets/inhuys-schema.liquid", "B1: breadcrumb-JSON geldig gemaakt: de titels gaan eerst door de json-filter in een eigen variabele (t_product, t_collection, t_page, t_blog, t_article) en worden daarna aan de string toegevoegd; product-URL in de kruimel is altijd /products/<handle>. Geldt voor product, collectie, pagina en artikel.")
 log("snippets/inhuys-schema.liquid", "B2: een Organization-blok (type Organization + LocalBusiness) en een WebSite-blok; geen sameAs, want er zijn nog geen echte profielen (toevoegen zodra die er zijn).")
-log("snippets/inhuys-schema.liquid", "Nieuw: LocalBusiness-markup (naam, tagline als alternateName, adres showroom, telefoon, werkgebied), WebSite met SearchAction en BreadcrumbList voor product-, collectie-, pagina- en artikelpagina's.")
+log("snippets/inhuys-schema.liquid", "Nieuw: LocalBusiness-markup (naam, tagline als alternateName, adres showroom, werkgebied; sinds ronde 10 zonder telephone), WebSite met SearchAction en BreadcrumbList voor product-, collectie-, pagina- en artikelpagina's.")
 dump("snippets/inhuys-schema.liquid", SCHEMA, as_json=False)
 
 # broodkruimel: categoriecollectie in plaats van eerste (modelcollectie)
@@ -614,6 +612,11 @@ LOC = {
  "customer.login.title": "Inloggen",
  "layout.customer.account": "Account",
  "layout.customer.log_in": "Inloggen",
+ # ronde 10 (H run 6, punt 1; niet bellen): knop op de productkaart, snelle weergave, veld in het contactformulier
+ "products.product.quick_add": "In winkelwagen",
+ "products.product.select_options": "Kies opties",
+ "products.product.quick_view": "Snel bekijken",
+ "contact.form.phone": "Telefoonnummer (optioneel, voor WhatsApp)",
 }
 for _k, _v in LOC.items(): _set(_k, _v)
 log("locales/nl.json", "Spoor A: u-vorm vervangen door je-vorm en Engelse of foute vertalingen hersteld: 'Register' (nu 'Account aanmaken'), 'Dashboard' ('Overzicht'), demotekst over 'uitverkoop en nieuwkomers' bij registreren, 'Links' voor 'nog beschikbaar', 'in kar', 'In zoomen', 'Product kwantiteit', '/ea' ('/st'), 'Dichtbij' ('Sluiten'), 'Toneelstuk' ('Afspelen'), 'Rug' ('Terug'), 'uw' en 'u' in meldingen, XR-knop en winkelwagenteksten.")
@@ -692,7 +695,7 @@ dump("assets/inhuys.js", _bron("inhuys-js", "inhuys.js"), as_json=False)
 log("assets/inhuys.js", "Nieuw (spoor C): Engelse aria-labels van Minimog in het Nederlands; vertrouwensregel in de winkelwagenlade.")
 import urllib.parse
 _css = _bron("inhuys-css", "inhuys.css")
-for _naam, _sel in (("telefoon", 'a[href^="tel:"]'), ("email", 'a[href^="mailto:"]'), ("whatsapp", 'a[href*="wa.me"]'), ("plaats", 'a[href*="google.com/maps"]')):
+for _naam, _sel in (("email", 'a[href^="mailto:"]'), ("whatsapp", 'a[href*="wa.me"]'), ("plaats", 'a[href*="google.com/maps"]')):
     _svg = open(os.path.join(_OND, "inhuys-icoon", "svg", _naam + ".svg"), encoding="utf-8").read().replace("currentColor", "#000").replace(' width="24" height="24"', "").strip()
     _uri = "url(\"data:image/svg+xml," + urllib.parse.quote(_svg, safe="/:=,;()' ") + "\")"
     _css += f"body .m-footer .rte ul {_sel}::before {{ --ih-m: {_uri}; -webkit-mask-image: var(--ih-m); mask-image: var(--ih-m); }}\n"
@@ -735,7 +738,7 @@ pc2 = load_json("templates/page.contact.json") if False else json.loads(_out("te
 pc2["sections"] = {"main": {"type": "inhuys-pagina", "settings": {"toon_contact": True}}, "contact-form": pc2["sections"]["contact-form"]}
 pc2["order"] = ["main", "contact-form"]
 dump("templates/page.contact.json", pc2)
-log("templates/page.contact.json", "Ronde 2: de contactpagina toont nu de tekst van de pagina (stond alleen in Shopify), daarna telefoon, e-mail, WhatsApp, adres en 'op afspraak' als tikbare regels met iconen (inhuys-pagina met toon_contact) en het formulier; de oude blokken van Minimog 'page-contact' zijn vervallen.")
+log("templates/page.contact.json", "Ronde 2: de contactpagina toont nu de tekst van de pagina (stond alleen in Shopify), daarna e-mail, WhatsApp, adres en 'op afspraak' als tikbare regels met iconen (sinds ronde 10 zonder telefoonregel) (inhuys-pagina met toon_contact) en het formulier; de oude blokken van Minimog 'page-contact' zijn vervallen.")
 dump("templates/page.herroepen.json", {"sections": {"main": {"type": "inhuys-pagina", "settings": {"toon_formulier_plek": True}}}, "order": ["main"]})
 log("templates/page.herroepen.json", "Nieuw (ronde 2): sjabloon voor de herroepingspagina: tekst plus een plek voor het Shopify Forms-blok (app-blok in de sectie); zonder blok staat er een verwijzing naar info@in-huys.nl. De pagina krijgt dit sjabloon in Shopify (suffix herroepen) zodra de eigenaar of E dat zet.")
 dump("templates/article.json", {"sections": {"main": {"type": "inhuys-artikel", "settings": {}}}, "order": ["main"]})
@@ -1071,7 +1074,7 @@ _patch_out("layout/theme.liquid", [
      "      elsif request.page_type == 'policy'\n"
      "        if inh_desc == blank\n"
      "          if request.path contains 'contact-information'\n"
-     "            assign inh_desc = 'Contactgegevens van InHuys: bel, mail of stuur een bericht. Je kunt ook langskomen in de showroom in Purmerend, op afspraak.'\n"
+     "            assign inh_desc = 'Contactgegevens van InHuys: stuur een WhatsApp, een e-mail of een bericht. Je kunt ook langskomen in de showroom in Purmerend, op afspraak.'\n"
      "          elsif request.path contains 'privacy-policy'\n"
      "            assign inh_desc = 'Privacybeleid van InHuys: lees welke gegevens we verzamelen, waarom we dat doen en welke rechten je hebt.'\n"
      "          else\n"
@@ -1505,7 +1508,7 @@ assert _pc9["order"] == ["main", "contact-form"]
 _pc9["sections"] = {"main": {"type": "inhuys-pagina", "settings": {"tekst_deel": "inleiding", "toon_contact": True, "toon_contactformulier": True}}}
 _pc9["order"] = ["main"]
 dump("templates/page.contact.json", _pc9)
-log("templates/page.contact.json", "Ronde 9b (oogronde 4 en 32): elk gegeven één keer: h1, de eerste alinea van de paginatekst als inleiding, de lijst met iconen (telefoon, e-mail, WhatsApp, adres, showroom) en het formulier 'Stuur een bericht' in dezelfde kolom. De rest van de paginatekst (adres, 'Showroom bezoeken', 'Advies voor je huis') toont dit sjabloon niet meer en de sectie contact-form van het thema (eigen inleiding met telefoonnummer, vinkje 'Bewaar mijn naam ...') is weg. De paginatekst in Shopify is niet gewijzigd.")
+log("templates/page.contact.json", "Ronde 9b (oogronde 4 en 32): elk gegeven één keer: h1, de eerste alinea van de paginatekst als inleiding, de lijst met iconen (e-mail, WhatsApp, adres, showroom; sinds ronde 10 zonder telefoonregel) en het formulier 'Stuur een bericht' in dezelfde kolom. De rest van de paginatekst (adres, 'Showroom bezoeken', 'Advies voor je huis') toont dit sjabloon niet meer en de sectie contact-form van het thema (eigen inleiding met telefoonnummer, vinkje 'Bewaar mijn naam ...') is weg. De paginatekst in Shopify is niet gewijzigd.")
 # 7: /pages/inspiratie op de leespagina (was sectie 'page' van Minimog: h1 gecentreerd, h2 groter dan h1, tekst over de volle breedte, zwarte links)
 _pi9 = json.loads(_out("templates/page.inspiratie.json"))
 assert _pi9["sections"]["main"]["type"] == "page"
@@ -1546,9 +1549,99 @@ log("templates/page.interieuradvies.json", "Ronde 9b (oogronde 9, 28, 33): kruim
 log("assets/inhuys.js", "Ronde 9b: het sleepblokje van de voor-na-foto op de homepage heet 'Sleep om te vergelijken' (label voor schermlezers, was 'Drag'); de knop onder de filters op de zoekpagina zegt 'Toon N resultaten'.")
 log("assets/inhuys.css", "Ronde 9b (oogronde 7 tot en met 10, 19 tot en met 30, 32, 33): één linkerrand (de smalle houder van het thema krijgt de maat van de brede); één paginakop (h1 links, 40 px en 32 px op de telefoon) voor winkelwagen, blog, /collections, zoeken, collectie, leespagina's en beleid; collectietitel in gewone letters; beleidspagina's in een kolom van 780 px met bruine links en een h2 kleiner dan de h1; laatste rij tegels gecentreerd; homepagekoppen één maat; streep in de bovenbalk direct onder de tekst; adres in de voet met de regelhoogte van de tekst eromheen; geen taalkeuze bij één taal; onderbalk met vier even grote iconen; paginering op één regel op de telefoon met de actieve pagina in het merkbruin; zoekpagina en zoeklade (ruimte onder het veld, melding bij nul resultaten, één telling); contactformulier in de leeskolom; koppen van de kaarten op de adviespagina niet vet.")
 
+# ---------------- Spoor C · ronde 10 (22 december 2026, opdracht data/tmp/c/opdracht-10.md: niet bellen, ander beeld bij interieuradvies, testrun 6) ----------------
+# Stijl: inhuys.css sectie 24. Script: inhuys.js (kop met ' · '). Bronnen: thema/onderdelen/inhuys-beeldtekst (nieuw), inhuys-pagina, inhuys-schema.
+# A: niet bellen (besluit eigenaar 21 december 2026). Bovenaan dit bestand: contact_phone_number leeg, de voet zonder tel:-regel, het masker voor tel: weg.
+# Bovenbalk: waar het telefoonnummer stond staat 'WhatsApp' met het icoon, als link naar wa.me; e-mail blijft. De schakelaar show_phone_numb van het thema blijft aan en toont nu deze link.
+_tb10 = open(f"{SRC}/snippets/header__topbar.liquid", encoding="utf-8").read()
+assert _tb10.count("tel:") == 1
+_i10 = _tb10.index('<a href="tel:{{ settings.contact_phone_number }}"'); _j10 = _tb10.index("</a>", _i10) + len("</a>")
+_tb10 = (_tb10[:_i10] + '<a href="https://wa.me/31612932148" class="m-topbar__link m-topbar__whatsapp">\n'
+         "                {%- render 'inhuys-icoon', naam: 'whatsapp', maat: 16, klasse: 'm-svg-icon' -%}\n"
+         "                <span>WhatsApp</span>\n              </a>" + _tb10[_j10:])
+assert "tel:" not in _tb10 and "contact_phone_number" not in _tb10
+dump("snippets/header__topbar.liquid", _tb10, as_json=False)
+log("snippets/header__topbar.liquid", "Ronde 10 (niet bellen): in de bovenbalk staat 'WhatsApp' met het WhatsApp-icoon (inhuys-icoon) als link naar https://wa.me/31612932148 op de plek van het telefoonnummer met tel:-link; het e-mailadres blijft. Nieuw in de build (bron stond al in data/theme-origineel).")
+log("config/settings_data.json", "Ronde 10 (niet bellen): contact_phone_number leeg; het nummer staat alleen nog bij WhatsApp. (H run 6, punt 1) de oogknop op de productkaart uit (show_quickview_button) en de knop 'Kies opties' gaat naar de productpagina (select_option_button_action: link) in plaats van naar de snelle weergave.")
+log("sections/footer-group.json", "Ronde 10 (niet bellen): de telefoonregel met tel:-link is weg uit het showroomblok; de WhatsApp-regel toont 'WhatsApp: +31 6 12932148' (link naar wa.me).")
+log("sections/inhuys-pagina.liquid", "Ronde 10 (niet bellen): de contactlijst heeft geen telefoonregel meer; de WhatsApp-regel toont 'WhatsApp: +31 6 12932148'. Het veld voor het telefoonnummer van de klant in het formulier blijft als vrij veld, met het label 'Telefoonnummer (optioneel, voor WhatsApp)' (locales/nl.json).")
+log("snippets/inhuys-schema.liquid", "Ronde 10 (niet bellen): geen telephone meer in de LocalBusiness-markup.")
+log("layout/theme.liquid", "Ronde 10 (niet bellen): meta-omschrijving van /policies/contact-information zonder 'bel': 'Contactgegevens van InHuys: stuur een WhatsApp, een e-mail of een bericht. ...'.")
+_sd10 = json.loads(_out("config/settings_data.json"))
+assert _sd10["current"]["contact_phone_number"] == ""
+_sd10["current"].update({"show_quickview_button": False, "select_option_button_action": "link"})
+dump("config/settings_data.json", _sd10)
+
+# B: ander beeld bij interieuradvies (voorstel plannen/site-compleet/D-adviesbeeld.md). De alt staat in het sjabloon; de alt van het bestand in Shopify blijft ongemoeid (regel 4).
+dump("sections/inhuys-beeldtekst.liquid", _bron("inhuys-beeldtekst", "inhuys-beeldtekst.liquid"), as_json=False)
+log("sections/inhuys-beeldtekst.liquid", "Nieuw (ronde 10): sectie met tekst en één vierkant beeld ernaast (eigen alt-tekst en brandpunt van de uitsnede in het sjabloon), of alleen tekst als er geen beeld is; de tekst gebruikt de klassen van Minimog 'image-with-text'. Bron thema/onderdelen/inhuys-beeldtekst/.")
+_ix10 = json.loads(_out("templates/index.json"))
+_od10 = _ix10["sections"]["custom_content_KiFzqG"]["blocks"]["text_ADAEHz"]["settings"]
+assert _ix10["sections"]["custom_content_KiFzqG"]["type"] == "custom-content" and _od10["title"] == "Ontwerp dat past"
+_ix10["sections"]["custom_content_KiFzqG"] = {"type": "inhuys-beeldtekst", "settings": {
+    "image": "shopify://shop_images/IMG_2144.jpg", "beeld_alt": "Woonkamer met een wand van donker marmer, haard en televisie tussen donkere maatwerkkasten", "beeld_x": 57, "beeld_rechts": False,
+    "sub_title": _od10["subheading"], "title": _od10["title"], "text": _od10["text"], "button_label": _od10["button_label"], "button_link": _od10["button_link"], "button_style": "m-button--link",
+    "padding_top": 40, "padding_bottom": 40}}
+_sh10 = _ix10["sections"]["showroom"]["settings"]
+assert _ix10["sections"]["showroom"]["type"] == "image-with-text" and _sh10["image"].endswith("Kopie_van_Schetsindeling_meubels.jpg")
+_ix10["sections"]["showroom"] = {"type": "inhuys-beeldtekst", "settings": {
+    "beeld_alt": "", "beeld_x": 50, "beeld_rechts": False,
+    "sub_title": _sh10["sub_title"], "title": _sh10["title"], "text": _sh10["text"], "button_label": _sh10["button_label"], "button_link": _sh10["button_link"], "button_style": "m-button--primary",
+    "padding_top": 40, "padding_bottom": 40}}
+dump("templates/index.json", _ix10)
+log("templates/index.json", "Ronde 10 (beeld bij interieuradvies): 'Ontwerp dat past' is de sectie inhuys-beeldtekst met IMG_2144.jpg als één vierkant beeld (brandpunt 57 %, zodat de fotolijstjes rechts buiten beeld vallen; alt in het sjabloon) in plaats van de voor-na-schuif met een sfeerbeeld van een leverancier; de tekst staat links uitgelijnd naast de foto op de lijnen van 'Ik ben Sylvana' (H run 6, punt 4: de tekst begon 7 px naast de foto). 'Showroom in Purmerend' is dezelfde sectie zonder beeld: het moodboard is weg en het blok is een gecentreerd tekstblok tot er een showroomfoto is. Teksten en knoppen ongewijzigd.")
+_pa10 = json.loads(_out("templates/page.interieuradvies.json"))
+_he10 = _pa10["sections"]["image_with_text_2_pwc7gk"]["settings"]
+assert _he10["image"] == "shopify://shop_images/Foto_Syl.jpg" and _he10["custom_class"] == "inhuys-hero-inleiding" and _he10["text_alignment_mobile"] == "center"
+_he10.update({"image": "shopify://shop_images/Keizersgracht_213A-29.jpg", "image_alt": "Woonkamer met hanglampen, een hoge glazen pui en een ronde salontafel",
+              "custom_class": "inhuys-hero-inleiding inhuys-hero-16x9", "text_alignment_mobile": "left"})
+# C3 (H run 6, punt 3): de tussenkop niet cursief; de tekst in het zandkleurige blok links
+_tk10 = _pa10["sections"]["rich_text_rWADei"]["blocks"]["text_ndthVd"]["settings"]
+assert _tk10["text"] == "<h2><em>Kies de vorm die bij je vraag past</em></h2>"
+_tk10["text"] = "<h2>Kies de vorm die bij je vraag past</h2>"
+assert _pa10["sections"]["rich_text_67JWrW"]["settings"]["content_alignment"] == "center"
+_pa10["sections"]["rich_text_67JWrW"]["settings"]["content_alignment"] = "left"
+dump("templates/page.interieuradvies.json", _pa10)
+log("templates/page.interieuradvies.json", "Ronde 10: (beeld) de hero toont Keizersgracht_213A-29.jpg in plaats van het gezinsportret, met de alt in het sjabloon (image_alt) en de klasse inhuys-hero-16x9, zodat de hero de hoogte van 16:9 houdt (het bestand is 3:2). (H run 6, punt 3) de tussenkop 'Kies de vorm die bij je vraag past' is niet meer cursief; de inleiding in de hero staat op de telefoon links (text_alignment_mobile) en de tekst in het zandkleurige blok links (content_alignment), zoals op de andere tekstpagina's.")
+_patch_out("sections/image-with-text-2.liquid", [
+    ("    assign aspect_ratio_mobile = background_image_mobile.aspect_ratio | default: 1\n",
+     "    assign aspect_ratio_mobile = background_image_mobile.aspect_ratio | default: 1\n    if section.settings.custom_class contains 'inhuys-hero-16x9'\n      assign aspect_ratio = 1.778\n      assign aspect_ratio_mobile = 1.778\n    endif\n", 1),
+    ("                    alt: background_image.alt\n", "                    alt: inh_alt\n", 1),
+    ("                  assign image_height = background_image.width | divided_by: background_image.aspect_ratio | round\n",
+     "                  assign image_height = background_image.width | divided_by: background_image.aspect_ratio | round\n                  assign inh_alt = section.settings.image_alt | default: background_image.alt\n", 1),
+    ('    {\n      "type": "image_picker",\n      "id": "image",\n      "label": "Image"\n    },\n',
+     '    {\n      "type": "image_picker",\n      "id": "image",\n      "label": "Image"\n    },\n    {\n      "type": "text",\n      "id": "image_alt",\n      "label": "Image alt text"\n    },\n', 1)])
+log("sections/image-with-text-2.liquid", "Ronde 10 (beeld bij interieuradvies): nieuwe instelling image_alt (alt-tekst van het beeld in het sjabloon; leeg = de alt van het bestand); met de klasse inhuys-hero-16x9 in custom_class houdt de hero de verhouding 16:9, ook als het bestand een andere verhouding heeft (het beeld vult het vlak met object-fit cover).")
+
+# C (H run 6): 1 productkaart: teksten in LOC bovenaan, oogknop uit (hierboven), stijl in inhuys.css. 5: /cart: kaarten onder 'Recent bekeken' met merkregel. 10: label 'Materiaal'.
+log("locales/nl.json", "Ronde 10: (H run 6, punt 1) knop op de productkaart 'In winkelwagen' (was 'Snel toevoegen') en 'Kies opties' (was 'selecteer opties'); de snelle weergave heet 'Snel bekijken' (was 'Snelle kijk'; de oogknop staat uit). (niet bellen) het veld in het contactformulier heet 'Telefoonnummer (optioneel, voor WhatsApp)'.")
+_ct10 = json.loads(_out("templates/cart.json"))
+assert "show_vendor" not in _ct10["sections"]["recent-viewed-products"]["settings"]
+_ct10["sections"]["recent-viewed-products"]["settings"]["show_vendor"] = True
+dump("templates/cart.json", _ct10)
+log("templates/cart.json", "Ronde 10 (H run 6, punt 5): de kaarten onder 'Recent bekeken' op de winkelwagenpagina hebben de merkregel (show_vendor aan), zoals op de productpagina.")
+_pj10 = json.loads(_out("templates/product.json"))
+_sp10 = _pj10["sections"]["main"]["blocks"]["specificaties_inhuys"]["settings"]
+_sp10_oud = "{%- assign inh_label = 'Materiaal frame' -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endif -%}{%- endif -%}<tr><th>{{ inh_label }}</th>"
+_sp10_nieuw = ("{%- assign inh_label = 'Materiaal frame' -%}{%- endif -%}{%- endfor -%}{%- endif -%}{%- endif -%}"
+               "{%- elsif k == 'materiaal_bekleding' -%}"
+               "{%- assign inh_typen = 'Vazen|Windlichten|Verlichting|Kunstplanten|Decoratie|Kinderkamer' | split: '|' -%}"
+               "{%- if inh_typen contains product.type and product.metafields.inhuys.materiaal_frame == blank -%}"
+               "{%- assign inh_label = 'Materiaal' -%}"
+               "{%- if product.type == 'Kinderkamer' -%}{%- assign inh_titel = product.title | append: ' ' | append: product.handle | downcase -%}{%- assign inh_meubels = 'bank|stoel|tafel|bed|kruk|kast|fauteuil|poef|zitzak|bureau' | split: '|' -%}"
+               "{%- for inh_m in inh_meubels -%}{%- if inh_titel contains inh_m -%}{%- assign inh_label = 'Materiaal bekleding' -%}{%- endif -%}{%- endfor -%}{%- endif -%}"
+               "{%- endif -%}"
+               "{%- endif -%}<tr><th>{{ inh_label }}</th>")
+assert _sp10["custom_liquid"].count(_sp10_oud) == 1
+_sp10["custom_liquid"] = _sp10["custom_liquid"].replace(_sp10_oud, _sp10_nieuw)
+dump("templates/product.json", _pj10)
+log("templates/product.json", "Ronde 10 (H run 6, punt 10): specificatietabel: heeft een product alleen 'Materiaal bekleding' (geen 'Materiaal frame') en is het geen meubel (producttypen Vazen, Windlichten, Verlichting, Kunstplanten, Decoratie en Kinderkamer zonder meubelwoord in titel of handle), dan heet het label 'Materiaal' (kussen-luuma: 'Materiaal: Katoen'). Meubels houden 'Materiaal bekleding'.")
+log("assets/inhuys.js", "Ronde 10 (H run 6, punt 3): een kop met ' · ' in de tekst van de adviespagina ('3D-interieurontwerp compleet · prijs op aanvraag') krijgt het deel na de punt op een eigen regel in kleinere letter; de tekst van de kop blijft gelijk.")
+log("assets/inhuys.css", "Ronde 10: bovenbalk met het WhatsApp-icoon; het masker voor tel:-links in de voet is weg; sectie inhuys-beeldtekst (vierkant beeld naast tekst, of alleen tekst); hero van de adviespagina met een iets donkerder laag (0,58) achter de witte tekst; productkaart in zweeftoestand: één bruine knop op één regel in plaats van een wit vlak; geen lichte strook onder het zandkleurige blok op /pages/inspiratie en /pages/interieuradvies (het formulier van de adviespagina staat op hetzelfde zand); tekst in het zandkleurige blok van de adviespagina links in een kolom van 780 px; 'Opmerking' en 'Kortingscode' op /cart op desktop met het icoon vóór de tekst.")
+
 # ---------------- batches ----------------
 files = {}
-for rel in ["config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
+for rel in ["snippets/header__topbar.liquid", "sections/inhuys-beeldtekst.liquid", "config/settings_data.json", "sections/header-group.json", "sections/footer-group.json", "layout/theme.liquid", "snippets/inhuys-schema.liquid", "snippets/inhuys-uitvoeringen.liquid", "snippets/breadcrumb.liquid",
             "templates/index.json", "templates/page.contact.json", "templates/page.collecties.json", "templates/page.inspiratie.json", "templates/page.interieuradvies.json", "templates/product.json",
             "sections/image-with-text-2.liquid", "sections/header.liquid", "templates/collection.json", "templates/collection.merk-collectie.json", "locales/nl.json",
             "sections/slider.liquid", "snippets/collection-card.liquid", "snippets/header-logo.liquid", "templates/list-collections.json", "templates/cart.json", "templates/blog.json", "snippets/cookie-banner.liquid",

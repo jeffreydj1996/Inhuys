@@ -37,8 +37,8 @@ page("showroom", "Showroom Purmerend", "Showroom Purmerend · InHuys bij Kluster
    ("p","InHuys bij Kluster<br>Netwerk 124<br>1446 WR Purmerend"),
    ("p","De showroom ligt op bedrijventerrein Baanstee, met parkeren voor de deur. Vanuit Amsterdam ben je er in ongeveer een half uur via de A7 of de N235."),
    ("h2","Openingstijden"),
-   ("p","We werken op afspraak, zodat we de tijd voor je hebben en de showroom niet deelt met een andere klant. Afspraken zijn mogelijk op werkdagen, overdag en 's avonds, en in overleg op zaterdag. Bel, app of mail om een moment te kiezen."),
-   ("ul",["Telefoon en WhatsApp: +31 6 12932148","E-mail: info@in-huys.nl"]),
+   ("p","We werken op afspraak, zodat we de tijd voor je hebben en de showroom niet deelt met een andere klant. Afspraken zijn mogelijk op werkdagen, overdag en 's avonds, en in overleg op zaterdag. Stuur een WhatsApp of mail om een moment te kiezen."),
+   ("ul",["WhatsApp: +31 6 12932148","E-mail: info@in-huys.nl"]),
    ("h2","Neem je plattegrond mee"),
    ("p","Een bezoek wordt het nuttigst als je de maten van de ruimte, een paar foto's en eventueel de plattegrond van de verbouwing meeneemt. Dan tekenen we ter plekke hoe een bank of tafel in jouw huis past.")],
   "Nieuwe pagina, aangemaakt als concept. Openingstijden en het wijkdeel (Baanstee) moet de eigenaar bevestigen.")
@@ -54,7 +54,7 @@ page("over-inhuys", "Over InHuys", "Over InHuys · interieurstylist Sylvana · A
    ("h2","Wat je van ons mag verwachten"),
    ("ul",["Een eerlijk advies, ook als dat betekent dat je minder hoeft te kopen","Concrete maten en materialen, geen mooie woorden","Eén aanspreekpunt van gesprek tot plaatsing","Een showroom waar je alles kunt zien en voelen"]),
    ("h2","Bedrijfsgegevens"),
-   ("p","InHuys<br>Netwerk 124, 1446 WR Purmerend<br>InHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01<br>+31 6 12932148 · info@in-huys.nl")],
+   ("p","InHuys<br>Netwerk 124, 1446 WR Purmerend<br>InHuys is een handelsnaam van Kluster · KvK 88545857 · btw NL8680053B01<br>WhatsApp: +31 6 12932148 · info@in-huys.nl")],
   "Nieuwe pagina, aangemaakt als concept. De persoonlijke alinea's zijn een voorzet in Sylvana's stem; zij past ze aan.")
 
 page("projecten", "Projecten", "Projecten · interieurontwerp en inrichting · InHuys",
@@ -81,7 +81,7 @@ page("veelgestelde-vragen", "Veelgestelde vragen", "Veelgestelde vragen · advie
    ("p","<strong>Werken jullie ook buiten Amsterdam?</strong><br>Ons werkgebied is Amsterdam en omgeving, inclusief Purmerend en de regio Waterland. Voor een online Flitsadvies maakt de plaats niet uit."),
    ("p","<strong>Moet ik de meubels bij InHuys kopen?</strong><br>Nee. Het advies staat op zichzelf. Koop je de inrichting bij ons, dan verrekenen we de kosten van het 3D-ontwerp."),
    ("h2","Over de showroom"),
-   ("p","<strong>Kan ik zomaar binnenlopen?</strong><br>We werken op afspraak, zodat we tijd voor je hebben. Bel, app of mail en we plannen een moment, ook buiten kantoortijden."),
+   ("p","<strong>Kan ik zomaar binnenlopen?</strong><br>We werken op afspraak, zodat we tijd voor je hebben. Stuur een WhatsApp of mail en we plannen een moment, ook buiten kantoortijden."),
    ("p","<strong>Staat alles uit de collectie in de showroom?</strong><br>De stoelen, barkrukken en een selectie banken en accessoires staan er. Van de overige stukken hebben we stalen en afbeeldingen."),
    ("h2","Over bestellen en levering"),
    ("p","<strong>Hoe lang is de levertijd?</strong><br>Die staat bij elk product. Stoelen en accessoires zijn meestal binnen twee tot drie weken te leveren; banken en tafels binnen vier tot acht weken; maatwerk binnen zes tot tien weken na akkoord op het ontwerp."),
@@ -105,11 +105,11 @@ EXTRA = {
     ("h2","Zo gaat het"),
     ("p","Gesprek, ontwerp in 3D, materiaal en kleur, inrichting en begeleiding. De volledige werkwijze, met doorlooptijden en tarieven, staat op de pagina Werkwijze."),
     ("h2","Plan een gesprek"),
-    ("p","Vul het formulier in of bel +31 6 12932148. We reageren binnen twee werkdagen met een voorstel voor een moment, online of in de showroom.")]),
+    ("p","Vul het formulier in of stuur een WhatsApp naar +31 6 12932148. We reageren binnen twee werkdagen met een voorstel voor een moment, online of in de showroom.")]),
  "contact": ("Contact (bestaande pagina · nieuwe tekst voor na akkoord)", "Contact · InHuys · Purmerend en Amsterdam",
    "Neem contact op met InHuys: vragen over een product, de showroom in Purmerend of een adviesgesprek. We reageren binnen twee werkdagen.",
-   [("p","Vragen over een product, de showroom of een adviesgesprek? Stuur een bericht via het formulier, of bel of app ons. We reageren binnen twee werkdagen."),
-    ("p","InHuys bij Kluster<br>Netwerk 124, 1446 WR Purmerend<br>+31 6 12932148 · info@in-huys.nl<br>Showroom op afspraak")]),
+   [("p","Vragen over een product, de showroom of een adviesgesprek? Stuur een bericht via het formulier, of stuur ons een WhatsApp. We reageren binnen twee werkdagen."),
+    ("p","InHuys bij Kluster<br>Netwerk 124, 1446 WR Purmerend<br>WhatsApp: +31 6 12932148 · info@in-huys.nl<br>Showroom op afspraak")]),
 }
 
 def to_html(blocks):

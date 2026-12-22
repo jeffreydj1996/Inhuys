@@ -1,0 +1,70 @@
+{%- comment -%}
+  inhuys-beeldtekst (spoor C, ronde 10): tekst met één vierkant beeld ernaast, of alleen tekst als er geen beeld gekozen is.
+  Het beeld krijgt een eigen alt-tekst uit het sjabloon (de alt van het bestand in Shopify blijft ongemoeid) en een brandpunt voor de uitsnede.
+  De tekst gebruikt de klassen van Minimog 'image-with-text', zodat kop, tekst en knop gelijk zijn aan 'Ik ben Sylvana'. Stijl: assets/inhuys.css sectie 24.
+{%- endcomment -%}
+{{ 'image-with-text.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign beeld = section.settings.image
+  assign rij = 'inhuys-beeldtekst__rij--tekst'
+  assign uitlijning = 'center'
+  if beeld != blank
+    assign rij = 'inhuys-beeldtekst__rij--beeld'
+    assign uitlijning = 'left'
+    if section.settings.beeld_rechts
+      assign rij = rij | append: ' inhuys-beeldtekst__rij--rechts'
+    endif
+  endif
+-%}
+<section class="m-section inhuys-beeldtekst" style="--section-padding-top: {{ section.settings.padding_top }}px; --section-padding-bottom: {{ section.settings.padding_bottom }}px;">
+  <div class="container-fluid m-section-my m-section-py">
+    <div class="inhuys-beeldtekst__rij {{ rij }}">
+      {%- if beeld != blank -%}
+        <div class="inhuys-beeldtekst__beeld m:blocks-radius" style="--ih-punt: {{ section.settings.beeld_x }}% 50%;">
+          {{ beeld | image_url: width: 2000 | image_tag: loading: 'lazy', widths: '700, 1000, 1400, 2000', sizes: '(min-width: 768px) 75vw, 170vw', alt: section.settings.beeld_alt }}
+        </div>
+      {%- endif -%}
+      <div class="inhuys-beeldtekst__tekst">
+        <div class="m-content-box m-richtext m-richtext--medium m:w-full m:text-{{ uitlijning }}">
+          {%- if section.settings.sub_title != blank -%}
+            <p class="m-richtext__subtitle m-content-box__subheading h6">{{ section.settings.sub_title }}</p>
+          {%- endif -%}
+          {%- if section.settings.title != blank -%}
+            <h2 class="m-richtext__title m-content-box__heading h2">{{ section.settings.title }}</h2>
+          {%- endif -%}
+          {%- if section.settings.text != blank -%}
+            <div class="m-richtext__description rte m-content-box__description h6">{{ section.settings.text }}</div>
+          {%- endif -%}
+          {%- if section.settings.button_label != blank -%}
+            <div class="m-richtext__button">
+              <a href="{{ section.settings.button_link | default: '#' }}" class="m-button {{ section.settings.button_style }}">{{- section.settings.button_label -}}</a>
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "InHuys beeld en tekst",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Beeld (vierkant uitgesneden; leeg = alleen tekst)" },
+    { "type": "text", "id": "beeld_alt", "label": "Alt-tekst van het beeld" },
+    { "type": "range", "id": "beeld_x", "label": "Brandpunt van de uitsnede (links naar rechts)", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50 },
+    { "type": "checkbox", "id": "beeld_rechts", "label": "Beeld rechts van de tekst", "default": false },
+    { "type": "text", "id": "sub_title", "label": "Bovenregel" },
+    { "type": "text", "id": "title", "label": "Kop" },
+    { "type": "richtext", "id": "text", "label": "Tekst" },
+    { "type": "text", "id": "button_label", "label": "Knoptekst" },
+    { "type": "url", "id": "button_link", "label": "Knoplink" },
+    { "type": "select", "id": "button_style", "label": "Knopstijl", "default": "m-button--primary", "options": [
+      { "value": "m-button--primary", "label": "Gevuld" },
+      { "value": "m-button--link", "label": "Tekstlink" }
+    ] },
+    { "type": "range", "id": "padding_top", "label": "Ruimte boven", "min": 0, "max": 100, "step": 2, "unit": "px", "default": 40 },
+    { "type": "range", "id": "padding_bottom", "label": "Ruimte onder", "min": 0, "max": 100, "step": 2, "unit": "px", "default": 40 }
+  ],
+  "presets": [ { "name": "InHuys beeld en tekst" } ]
+}
+{% endschema %}

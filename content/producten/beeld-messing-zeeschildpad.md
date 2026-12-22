@@ -7,7 +7,7 @@ Categorie: gid://shopify/TaxonomyCategory/hg-3
 Collecties: gid://shopify/Collection/704710738259
 
 Meta-titel (51): Zeeschildpadbeeld van messing op standaard · InHuys  
-Meta-description (156): Beeld van een zeeschildpad in messing met gouden afwerking, op een standaard en met de hand gemaakt in Indonesië. Een klein accent voor kast of vensterbank.
+Meta-description (154): Beeld van een zeeschildpad in messing met gouden afwerking, op een standaard, met de hand gemaakt in Indonesië. Een klein accent voor kast of vensterbank.
 
 **Zin onder de titel:** Een zeeschildpad van messing op een eigen standaard, die met zijn gouden glans een warm accent zet op een boekenplank, een kast of een vensterbank.
 

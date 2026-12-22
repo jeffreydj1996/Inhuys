@@ -127,6 +127,13 @@ Een verse tester heeft elk sjabloon op telefoon en desktop bekeken (`plannen/sit
 3. Blijft liggen: de twee krabben met één artikelnummer (punt 13.13) en 29 oude concepten die een artikelnummer delen met een live product (lijst in `analyse/orderchamp-ronde-2026-12-20.md`); jij kiest welke blijft.
 4. Zes live producten hebben geen voorraad: Brass Dog XL, walvisbeeld, bureau Urban Chique, Cloud karamel set van 2, Fuji eetkamerstoel en de ronde eettafel Urban Chique. Live laten met "Tijdelijk niet leverbaar", of naar concept?
 
+## 16 · Niet bellen en ander beeld (22 december)
+
+1. De live contactpagina toont in het huidige thema een Engelse demotekst ("We would love to hear from you ...") en de knop "Bevestig nu": het oude thema laat onze paginatekst daar niet zien. In de werkversie is dat opgelost; op de huidige site kun jij het alleen zelf aanpassen in de thema-editor (pagina Contact > sectie met het formulier), of het verdwijnt bij "akkoord fase 4".
+2. `/policies/contact-information` toont "Telefoonnummer: +31612932148" uit de winkelgegevens van Shopify (Instellingen > Winkelgegevens). Wil je daar niet gebeld worden, haal het nummer daar dan weg of zet er "WhatsApp" bij.
+3. De conceptpagina Herroepen noemt nog "of bel"; die tekst wacht op het herroepformulier in Shopify Forms (punt 13.5) en gaat dan mee.
+4. Foto's: zijn `Keizersgracht_213A-26`, `-29` en `IMG_2144` eigen projecten die op de site mogen (bewoners en fotograaf akkoord)? Ze staan nu in de werkversie; zonder bevestiging gaan ze er vóór fase 4 weer uit. Aanleveren voor de lege plekken: een 3D-render, een foto van de showroom, en een voor- en nafoto van dezelfde kamer.
+
 ## Loopt vanzelf
 
 Elke zondag 07:44 uur draait de Orderchamp-ronde (regel 2g): alle nieuwe imports krijgen een volledige productpagina, in batches van 10 modellen, en gaan live als ze voorraad hebben; gewijzigde producten worden bijgewerkt; verwijderde opgeruimd. Je krijgt een kort verslag.

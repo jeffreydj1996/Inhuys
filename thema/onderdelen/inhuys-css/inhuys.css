@@ -359,10 +359,10 @@ body a.m-collection-card__link { box-sizing: border-box; align-items: flex-start
   body .inhuys-hero-inleiding .m-hero__text { max-width: min(540px, calc(50vw - 45px)); }
   /* zelfde rustige donkere laag als in de hero van de homepage, tot waar de mensen beginnen: ook een lichte glimp in de foto (de stemknop van de gitaar) blijft onder de tekst boven 4,5:1 */
   body .inhuys-hero-inleiding .m-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none;
-    background: linear-gradient(90deg, rgba(31, 26, 21, 0.52) 0, rgba(31, 26, 21, 0.52) 47%, rgba(31, 26, 21, 0) 57%); }
+    background: linear-gradient(90deg, rgba(31, 26, 21, 0.58) 0, rgba(31, 26, 21, 0.58) 47%, rgba(31, 26, 21, 0) 57%); }
 }
 /* De rest van de paginatekst in het blok eronder (klasse inhuys-zonder-inleiding): leesbreedte in plaats van regels over de hele breedte. */
-body .inhuys-zonder-inleiding .m-richtext { max-width: 760px; margin-left: auto; margin-right: auto; }
+body .inhuys-zonder-inleiding .m-richtext { max-width: 780px; margin-left: 0; margin-right: auto; text-align: left; }
 /* Tussenkop 'Kies de vorm die bij je vraag past' is een h2 (kopreeks h1, h2, h3) met de maat van een h3, zoals hij stond. */
 body .inhuys-tussenkop .rte h2 { font-size: calc(((var(--font-h3-mobile)) / (var(--font-base-size))) * 1rem); line-height: 1.36; }
 @media (min-width: 768px) {
@@ -541,3 +541,46 @@ body .inhuys-bericht__breed { grid-column: 1 / -1; }
 }
 /* 28 · Adviespagina: koppen in één gewicht (de titels van de twee kaarten stonden vet). */
 body .text-card-with-image :is(h2, h3, h4) strong { font-weight: inherit; }
+
+/* ---------- 24. Ronde 10 (niet bellen, beeld bij interieuradvies, testrun 6) ---------- */
+/* A · Bovenbalk: 'WhatsApp' met het lijnicoon uit inhuys-icoon, op de plek waar het telefoonnummer stond (zelfde maat als het icoon bij het e-mailadres). */
+body .m-topbar__whatsapp .inhuys-icoon { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; }
+/* B · Sectie inhuys-beeldtekst (homepage 'Ontwerp dat past' en 'Showroom in Purmerend'): vierkant beeld naast de tekst, op dezelfde lijnen als 'Ik ben Sylvana'
+   (twee kolommen van gelijke breedte met 100 px ertussen, tekst links en verticaal in het midden van de foto); zonder beeld een gecentreerd tekstblok. */
+body .inhuys-beeldtekst__rij { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 30px; align-items: center; }
+body .inhuys-beeldtekst__beeld { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background-color: var(--ih-zand); }
+body .inhuys-beeldtekst__beeld img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--ih-punt, 50% 50%); }
+body .inhuys-beeldtekst__rij--tekst .inhuys-beeldtekst__tekst { max-width: 720px; margin-left: auto; margin-right: auto; }
+@media (min-width: 768px) {
+  body .inhuys-beeldtekst__rij--beeld { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 50px; }
+  body .inhuys-beeldtekst__rij--rechts .inhuys-beeldtekst__beeld { order: 2; }
+}
+@media (min-width: 1024px) {
+  body .inhuys-beeldtekst__rij--beeld { column-gap: 100px; }
+}
+/* 1 · Productkaart in zweeftoestand (desktop): één knop op één regel in de huisstijl ('In winkelwagen' of 'Kies opties'); stond als wit vlak van 147 x 68 px met de tekst in twee regels over de foto. */
+@media (min-width: 1024px) {
+  body .m-product-card__action:not(.m-product-card__action--top) { left: 10px; right: 10px; bottom: 10px; width: auto; }
+  body .m-product-card__action:not(.m-product-card__action--top) .m-button { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; height: 44px; padding: 0 8px;
+    font-size: 15px; line-height: 1.2; white-space: nowrap; background-color: var(--ih-bruin); border-color: var(--ih-bruin); color: #fff; box-shadow: none; }
+  body .m-product-card__action:not(.m-product-card__action--top) .m-button:hover,
+  body .m-product-card__action:not(.m-product-card__action--top) .m-button:focus-visible { background-color: var(--ih-bruin-donker); border-color: var(--ih-bruin-donker); color: #fff; }
+}
+/* 2 · /pages/inspiratie en /pages/interieuradvies eindigen met een zandkleurig blok: geen lichte strook (onderruimte van main, 48 en 80 px) tussen dat blok en de voet.
+   Op de adviespagina staat het formulier (app) onder de tekst: dat krijgt hetzelfde zand en zijn eigen ruimte, zodat het één vlak is met de tekst erboven. */
+body.template-page.inspiratie #MainContent,
+body.template-page.interieuradvies #MainContent { padding-bottom: 0; }
+body.template-page.interieuradvies .m-app-section { background-color: var(--ih-zand); padding-bottom: 56px; }
+body.template-page.interieuradvies .m-app-section > .m-section-my { margin-top: 0; margin-bottom: 0; }
+body.template-page.inspiratie .m-footer,
+body.template-page.interieuradvies .m-footer { border-top: 1px solid #cfc5b8; }
+/* 3 · Adviespagina: een kop met ' · ' ('3D-interieurontwerp compleet · prijs op aanvraag') krijgt het deel na de punt op een eigen regel in kleinere letter
+   (assets/inhuys.js zet de klassen; de tekst van de kop blijft gelijk, de punt is alleen niet zichtbaar). */
+body .inhuys-kop-sub { display: block; margin-top: 4px; font-size: 0.62em; line-height: 1.3; }
+body .inhuys-kop-punt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: pre; }
+/* 5 · /cart op desktop: 'Opmerking' en 'Kortingscode' met het icoon vóór de tekst, zoals in de lade en op de telefoon (het icoon stond boven de tekst, 61 px hoog). */
+@media (min-width: 768px) {
+  body .m-cart-addon--trigger-button { flex-direction: row; align-items: center; justify-content: center; min-height: 44px; }
+  body .m-cart-addon--trigger-button svg { flex: none; }
+  body .m-cart-addon__header button .m-cart-addon__text { margin: 0 0 0 6px; }
+}

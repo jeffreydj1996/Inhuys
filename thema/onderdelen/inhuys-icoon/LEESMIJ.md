@@ -20,7 +20,7 @@ Aanroep: `{% render 'inhuys-icoon', naam: 'levering', maat: 24, klasse: '' %}`
 | materiaal | materiaal, stalen, "Waarom InHuys" (eerlijk over materiaal) |
 | onderhoud | onderhoud en verzorging |
 | afmeting | maten, afmetingen, maatvoering |
-| telefoon | telefoonnummer (voet, contact) |
+| telefoon | niet in gebruik sinds 22 december 2026 (besluit eigenaar: niet bellen); de naam blijft bestaan |
 | email | e-mail (voet, contact) |
 | whatsapp | WhatsApp (voet, contact, mobiele onderbalk) |
 | filter | filterknop en filterlade |

@@ -317,3 +317,54 @@ Open na ronde 9b:
 - Het formulier van Shopify Forms (adviespagina, homepage) laadt niet in de meetbrowser. De knopkleur (#695b4d) staat in het sjabloon, maar is niet met het oog bevestigd; de teksten van dat formulier zijn van de eigenaar (app).
 - `snippets/inhuys-schema.liquid` is niet gewijzigd: de BreadcrumbList in JSON-LD noemt de blog "Inspiratie" met het adres van de blog, het zichtbare kruimelpad zegt nu Inspiratie (pagina) › Alle artikelen. Voor F en C samen.
 - Hoofdsessie: nieuwe namen voor `afspraken.md`: bronmap `thema/onderdelen/inhuys-kop/` (snippet `page-title`), klassen `inhuys-kop`, `inhuys-pagina__kolom`, `inhuys-kop-verborgen`, `inhuys-zoek-leeg`, `inhuys-bericht`; instellingen `tekst_deel` en `toon_contactformulier` van `inhuys-pagina`.
+
+## Uitkomst ronde 10 (22 december 2026, opdracht `data/tmp/c/opdracht-10.md`: niet bellen, ander beeld bij interieuradvies, testrun 6)
+
+Werkwijze als in 9b: build van 9b bewaard als vergelijking (`data/tmp/c/10/build-start/`), de kopie bij de start per bestand vergeleken met de build (gelijk, op de bekende slotregel van `inhuys.css` en de opmaak van `settings_data.json` na), stand vóór gemeten (`data/tmp/c/10/voor*.json`, afdrukken `c10-voor-*`), bron aangepast, gebouwd, stijl en script eerst met de lokale build over de voorvertoning gemeten (ook het nieuwe hero-beeld als proef in de browser), daarna geüpload en opnieuw gemeten op de kopie (210233098579, `Shopify.theme.id` op elke lading, 2 s tussen ladingen, geen 429). Vijftien bestanden geüpload in negen aanroepen: `sections/inhuys-beeldtekst.liquid` (nieuw), `snippets/header__topbar.liquid` (nieuw in de build), `sections/inhuys-pagina.liquid`, `sections/image-with-text-2.liquid`, `snippets/inhuys-schema.liquid`, `layout/theme.liquid`, `sections/footer-group.json`, `templates/cart.json`, `config/settings_data.json`, `templates/index.json`, `templates/page.interieuradvies.json`, `templates/product.json`, `locales/nl.json`, `assets/inhuys.js`, `assets/inhuys.css`. Na elke aanroep is het verzonden bestand met de build vergeleken (`data/tmp/c/10/verzonden10.py`) en de checksum teruggelezen (`r10-md5-na.txt`): dertien gelijk aan de build, `header__topbar.liquid` één slotregel korter, `settings_data.json` door Shopify opgemaakt (verzonden gelijk aan de build; instellingen gemeten in de voorvertoning). Rol van de kopie voor en na UNPUBLISHED. Afdrukken: `analyse/schermafdrukken/2026-12-22/c10-*.png` (`c10-voor-*` vóór de ronde, `c10-na-*` de veertien pagina's van de hermeting op 390 en 1280 px, de overige per onderdeel).
+
+### Onderdeel A · Niet bellen
+
+| Plek | Voor | Na |
+|---|---|---|
+| Bovenbalk (1280) | telefoonicoon met "+31 6 12932148" als `tel:`-link, e-mail | "WhatsApp" met het WhatsApp-icoon (16 px) naar `https://wa.me/31612932148`, e-mail (`c10-A-bovenbalk-1280.png`); `snippets/header__topbar.liquid` gepatcht, `contact_phone_number` leeg |
+| Voet | vier regels: adres, telefoon (`tel:`), e-mail, "WhatsApp" | drie regels: adres, e-mail, "WhatsApp: +31 6 12932148" naar wa.me (`c10-A-voet-*.png`); het masker voor `tel:` is uit de stijl |
+| Contactpagina | lijst met telefoon, e-mail, "WhatsApp", adres, showroom | lijst met e-mail, "WhatsApp: +31 6 12932148", adres, showroom; veld in het formulier "Telefoonnummer (optioneel, voor WhatsApp)" (`c10-A-contact-*.png`). De inleiding komt uit de paginatekst en zegt nu "of stuur ons een WhatsApp" (geplaatst door E) |
+| Menu op de telefoon | geen nummer | geen nummer (`c10-A-menu-390.png`) |
+| Gestructureerde gegevens | `"telephone": "+31612932148"` | geen `telephone` |
+| Meta-omschrijving `/policies/contact-information` | "bel, mail of stuur een bericht" | "stuur een WhatsApp, een e-mail of een bericht" |
+| `tools/pages.py` (niet in de bouw), logregels, `inhuys-icoon/LEESMIJ.md` | zeven zinnen met bellen | gelijk aan `content/paginas/`; het icoon `telefoon` blijft als naam en wordt niet gebruikt |
+
+Telling (`data/tmp/c/10/tel.js`, uitkomst `tel.json`): twaalf pagina's (homepage, `/collections/banken`, `/products/bank-new-york-middendeel`, `/cart`, `/pages/contact`, `/pages/interieuradvies`, `/pages/werkwijze`, `/pages/inspiratie`, `/blogs/trends`, artikel `boucle-onderhouden-zo-blijft-je-bank-mooi`, `/policies/privacy-policy`, `/bestaat-niet-c10`), telefoon en desktop, ruwe HTML van de server en de zichtbare tekst na het laden: `tel:` 0, `"telephone"` 0, het losse woord "bel" (ook "bellen", "belt", "gebeld") 0, op alle 24 ladingen. Geen treffer uit paginainhoud of beleid op deze twaalf pagina's. Het nummer staat alleen nog bij WhatsApp: in de voet, in de contactlijst en in de zin "Vul het formulier in of stuur een WhatsApp naar +31 6 12932148" op de adviespagina (paginatekst). Buiten de twaalf: `/policies/contact-information` toont "Telefoonnummer: +31612932148" uit de winkelgegevens van Shopify; dat beheert de eigenaar.
+
+### Onderdeel B · Ander beeld bij interieuradvies
+
+| Plek | Voor | Na |
+|---|---|---|
+| Adviespagina, hero | `Foto_Syl.jpg` (gezinsportret), 1280 x 720 en 390 x 219, alt leeg (door het script gevuld met de kop) | `Keizersgracht_213A-29.jpg`, zelfde maat (1280 x 720, 390 x 219, 1920 x 1080; uitsnede 16:9 uit het midden met `object-fit: cover`), alt "Woonkamer met hanglampen, een hoge glazen pui en een ronde salontafel" in het sjabloon (`c10-B-hero-advies-<breedte>.png`) |
+| Hero, contrast van de witte tekst | laag 0,52 | laag 0,58; laagste contrast per pixel achter de tekst: 5,21 (768), 6,26 (1024), 6,17 (1280), 6,55 (1920); op 390 staat de tekst donker onder de foto (15,0 en 5,42). Meting: `data/tmp/c/10/hero.js`, uitkomst `hero-kopie.json` |
+| Homepage, "Ontwerp dat past" | voor-na-schuif met een sfeerbeeld van een leverancier, tekst gecentreerd in de kolom ernaast (kolom vanaf x 640, foto tot x 640) | `IMG_2144.jpg` als één vierkant beeld (525 x 525 op 1280, 360 x 360 op 390), brandpunt 57 %: de fotolijstjes vallen buiten beeld; alt in het sjabloon; tekst links uitgelijnd op x 690 (foto 65 tot 590), dezelfde lijnen als "Ik ben Sylvana"; kop h2, 40 en 28 px (`c10-B-ontwerp-dat-past-*.png`) |
+| Homepage, "Showroom in Purmerend" | moodboard rechts naast de tekst | geen beeld en geen lege kolom: gecentreerd tekstblok van 720 px met bovenregel, kop, tekst en knop (`c10-B-showroom-*.png`) |
+
+Keuze: beide blokken zijn de nieuwe eigen sectie `inhuys-beeldtekst` (4 kB), omdat `sections/custom-content.liquid` (170 kB) geen alt-veld heeft en niet opnieuw te uploaden is. De overige plekken (twee kaarten op de adviespagina, "Ik ben Sylvana", homepage-hero, product Flitsadvies) zijn ongewijzigd. De alt van de beeldbestanden in Shopify is niet aangeraakt.
+
+### Onderdeel C · Punten uit testrun 6
+
+| Nr | Uitkomst | Voor | Na |
+|---|---|---|---|
+| 1 Productkaart in zweeftoestand (1280) | gedaan | wit vlak van 147 x 68 px met "Snel / toevoegen" of "selecteer / opties" in twee regels; oogknop "Snelle kijk" | één knop van 167 x 44 px op één regel, bruin met witte tekst: "In winkelwagen" (product zonder varianten; voegt toe en opent de lade) of "Kies opties" (met varianten; gaat naar de productpagina). De oogknop staat uit: de snelle weergave is niet aantoonbaar goed (`c10-C1-*.png`). Op de telefoon staat er geen knop over de foto (`c10-koop-1-collectie-390.png`) |
+| 2 Lichte strook | gedaan | 48 px (390) en 80 px (1280) licht tussen het zandkleurige blok en de voet | 0 px op `/pages/inspiratie` en `/pages/interieuradvies`, beide breedtes; een dunne rand scheidt het blok van de voet (`c10-C2-strook-*.png`). Op de adviespagina staat het formulier (app) op hetzelfde zand |
+| 3 Adviespagina | gedaan | tussenkop cursief; lopende tekst en hero-inleiding (390) gecentreerd; kop "3D-interieurontwerp compleet · prijs op aanvraag" brak in de woordgroep | tussenkop in de gewone kopletter; tekst en koppen in het zandkleurige blok links in een kolom van 780 px (x 65 op 1280, x 15 op 390); hero-inleiding op 390 links; "prijs op aanvraag" en "gratis" staan als eigen regel in kleinere letter onder de kop (18 px op 390, 26 px op 1280), de paginatekst is ongewijzigd (`c10-C3-*.png`, `c10-advies-*.png`) |
+| 5 `/cart` | gedaan | 0 van 3 kaarten onder "Recent bekeken" met merkregel; "Opmerking" en "Kortingscode" op desktop 208 x 61 met het icoon boven de tekst | 3 van 3 met merkregel ("Pole To Pole"); knoppen 208 x 44 met het icoon vóór de tekst, zoals in de lade en op de telefoon (`c10-C5-cart-*.png`) |
+| 10 Specificatietabel | gedaan | `kussen-luuma`: "Materiaal bekleding: Katoen" | "Materiaal: Katoen"; `bank-new-york-middendeel` houdt "Materiaal frame" en "Materiaal bekleding" (`c10-C10-tabel-luuma-*.png`) |
+
+Hermeting (`data/tmp/c/10/na.js kopie`, meetfuncties `site_test.JS` en `site_test.JS2`, ongewijzigd; uitkomst `na-kopie.txt` en `.json`) op veertien pagina's, telefoon 390 en desktop 1280: homepage, `/collections`, `/collections/banken`, `/search?q=bank`, `/cart` gevuld, `/pages/contact`, `/pages/interieuradvies`, `/pages/inspiratie`, `/pages/werkwijze`, `/blogs/trends`, artikel `eetkamerstoelen-bij-een-ronde-tafel`, `/policies/privacy-policy`, `/products/kussen-luuma`, `/products/bank-new-york-middendeel`. Alle 28 ladingen status 200 op thema 210233098579: overloop 0, tikdoelen onder 44 px 0, tekst onder 14 px 0, contrast 0, kopsprongen 0, één h1 per pagina, scriptfouten 0, `JS2` (dubbele tekst, afgekapte tekst, rijruimte, afgekapte keuzelijst, hoofdletter op een keuzeknop) vijf keer 0.
+
+Koopstroom op de telefoon (`koop.js`): collectie `/collections/vazen` (20 kaarten met merk en titel), tik op de eerste kaart opent `/products/vaas-anyar`, "In winkelwagen" opent de lade met het product, "Afrekenen", "Opmerking", "Kortingscode" en "Maak het compleet"; vier stappen goed, geen scriptfouten (`c10-koop-*.png`). Desktop (`kaartklik.js`): "In winkelwagen" op de kaart voegt toe en opent de lade; "Kies opties" opent `/products/vaas-hana` met de knoppen S, M, L.
+
+Open na ronde 10:
+- Het formulier van Shopify Forms laadt niet in de meetbrowser; dat het op de adviespagina op het zand staat is in de stijl gezet, niet met het oog bevestigd.
+- `/policies/contact-information` toont het telefoonnummer uit de winkelgegevens van Shopify (eigenaar).
+- De snelle weergave is uit en niet verder onderzocht; wil de eigenaar hem terug, dan eerst toetsen of hij op telefoon en desktop goed werkt.
+- Beeld dat nog aangeleverd moet worden: showroomfoto, 3D-render, eigen voor- en nafoto (`D-adviesbeeld.md` §6). De vraag of de drie interieurfoto's eigen projecten zijn staat nog open; de alt-teksten noemen daarom geen "ingericht door InHuys".
+- Hoofdsessie: nieuwe namen voor `afspraken.md` (sectie `inhuys-beeldtekst`, klassen `inhuys-hero-16x9`, `inhuys-kop-sub`, `inhuys-kop-punt`, `m-topbar__whatsapp`, instelling `image_alt`).
+

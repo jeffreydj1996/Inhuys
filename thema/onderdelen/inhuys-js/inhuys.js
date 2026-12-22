@@ -3,7 +3,8 @@
    2. Ronde 3: galerij lui laden, filterlade, 'Lees meer'. (De vertrouwensregel in de lade staat nu in snippets/cart-drawer.liquid.)
    3. Ronde 8: geen bediening bij een schuiver met één dia; 'Terug naar boven' op de telefoon alleen bij omhoog scrollen.
    4. Ronde 9a: ruimte onder de voet gelijk aan de vaste koopbalk; onder de productfoto geen bolletje bij één foto en een teller bij meer dan acht.
-   5. Ronde 9b: het sleepblokje van de voor-na-foto heet 'Sleep om te vergelijken' (label 'Drag'); de knop onder de filters op de zoekpagina telt resultaten. */
+   5. Ronde 9b: het sleepblokje van de voor-na-foto heet 'Sleep om te vergelijken' (label 'Drag'); de knop onder de filters op de zoekpagina telt resultaten.
+   6. Ronde 10: een kop met ' · ' in de tekst van de adviespagina krijgt het deel na de punt op een eigen regel. */
 (function () {
   var VERTAAL = { 'Previous': 'Vorige', 'Next': 'Volgende', 'Submit': 'Verzenden', 'Close': 'Sluiten', 'product': 'Home', 'collection': 'Collectie', 'wishlist': 'Verlanglijst', 'account': 'Account', 'Drag': 'Sleep om te vergelijken' };
   function vertaal() {
@@ -138,8 +139,22 @@
       }
     });
   }
+  // Ronde 10: een kop in de tekst van de adviespagina met ' · ' ('3D-interieurontwerp compleet · prijs op aanvraag') brak midden in de woordgroep. Het deel na de punt
+  // komt op een eigen regel in kleinere letter (klassen inhuys-kop-sub en inhuys-kop-punt, stijl in inhuys.css); de tekst van de kop blijft gelijk.
+  function kopsub() {
+    document.querySelectorAll('.inhuys-zonder-inleiding .rte h2').forEach(function (h) {
+      if (h.dataset.inhuysSub) return;
+      h.dataset.inhuysSub = '1';
+      var tekst = h.textContent, i = tekst.lastIndexOf(' \u00b7 ');
+      if (h.children.length || i < 1) return;
+      var sub = document.createElement('span'), punt = document.createElement('span');
+      sub.className = 'inhuys-kop-sub'; punt.className = 'inhuys-kop-punt'; punt.textContent = ' \u00b7 ';
+      sub.appendChild(punt); sub.appendChild(document.createTextNode(tekst.slice(i + 3)));
+      h.textContent = tekst.slice(0, i); h.appendChild(sub);
+    });
+  }
   var t;
-  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); alts(); dias(); boven(); koopbalk(); fotos(); }, 60); }
+  function plan() { clearTimeout(t); t = setTimeout(function () { vertaal(); meer(); lazy(); filters(); alts(); dias(); boven(); koopbalk(); fotos(); kopsub(); }, 60); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', plan); else plan();
   new MutationObserver(plan).observe(document.documentElement, { childList: true, subtree: true });
 })();

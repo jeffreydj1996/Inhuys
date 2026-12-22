@@ -1,6 +1,6 @@
 # Bouclé onderhouden: zo blijft je bank of stoel jaren mooi
 
-Handle: `/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi` · Status: concept (niet gepubliceerd) in blog Trends · Auteur: Sylvana, InHuys · Tekst van 3 december 2026. Feitenbasis voor het assortiment: `data/orderchamp/media-2026-12-01.json` (actief met bouclé: het middendeel van de New York bank in Sand Bouclé; de complete banken en de Cairo in bouclé zijn concept). De URL-handle blijft `boucle-...`; de blog heet voorlopig `trends` (hernoemen naar `inspiratie` is fase 4).
+Handle: `/blogs/trends/boucle-onderhouden-zo-blijft-je-bank-mooi` · Status: concept (niet gepubliceerd) in blog Trends · Auteur: Sylvana, InHuys · Tekst van 3 december 2026. Feitenbasis voor het assortiment: `data/orderchamp/media-2026-12-01.json` (actief met bouclé: het middendeel van de New York bank in Zand bouclé; de complete banken en de Cairo in bouclé zijn concept). De URL-handle blijft `boucle-...`; de blog heet voorlopig `trends` (hernoemen naar `inspiratie` is fase 4).
 
 Meta-titel (52): Bouclé onderhouden · zo blijft je bank mooi · InHuys  
 Samenvatting / meta-description: Bouclé is zacht en vraagt een andere aanpak dan een gladde stof. Dit werkt bij stofzuigen, vlekken en pillen, uit onze praktijk.
@@ -45,7 +45,7 @@ Schud kussens met een vezelvulling elke week op. Een kussen van schuim schud je 
 
 ## Bouclé bij InHuys
 
-Op dit moment hebben we bouclé in één stuk in de winkel: het [middendeel van de New York bank](/products/bank-new-york-middendeel) in Sand Bouclé. Je zet het tussen de andere delen van de bank, die er in beige en kokos zijn, en zo komt er textuur naast een gladde stof. Meer banken bekijk je in de [collectie banken](/collections/banken).
+Op dit moment hebben we bouclé in één stuk in de winkel: het [middendeel van de New York bank](/products/bank-new-york-middendeel) in zand bouclé. Je zet het tussen de andere delen van de bank, die er in beige en coco zijn, en zo komt er textuur naast een gladde stof. Meer banken bekijk je in de [collectie banken](/collections/banken).
 
 Wil je een complete bank of stoel in bouclé, dan denken we met je mee via [interieuradvies](/pages/interieuradvies). Twijfel je of bouclé bij je huishouden past, bijvoorbeeld met jonge kinderen of huisdieren, bespreek het dan in een Flitsadvies.
 
