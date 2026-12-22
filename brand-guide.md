@@ -52,7 +52,7 @@ Dit document legt vast wat Inhuys nu uitstraalt en waar het merk naartoe wil. He
 
 **Secundair: de afwerker**
 - Heeft net verbouwd of verhuisd en wil het resultaat afmaken met een paar goed gekozen stukken.
-- Zoekt op concrete producten: design eetkamerstoel, hoekbank boucle, travertin vaas.
+- Zoekt op concrete producten: design eetkamerstoel, hoekbank bouclé, travertin vaas.
 - Bereid om meer te betalen voor materiaal, maatvoering en een onderbouwd advies.
 - Dit is de doelgroep waarmee de productpagina's en collecties in Google moeten scoren.
 
@@ -86,7 +86,7 @@ Dit document legt vast wat Inhuys nu uitstraalt en waar het merk naartoe wil. He
 
 1. Eén gedachte per zin. Korte zinnen, actieve vorm.
 2. Begin met het effect in de ruimte, daarna het product, daarna de specificaties.
-3. Noem materiaal, afmeting en afwerking altijd concreet. "Boucle, zandkleurig, zithoogte 47 cm" in plaats van "hoogwaardige afwerking".
+3. Noem materiaal, afmeting en afwerking altijd concreet. "Bouclé, zandkleurig, zithoogte 47 cm" in plaats van "hoogwaardige afwerking".
 4. Geen superlatieven zonder onderbouwing. "Tijdloos" alleen als je uitlegt waarom.
 5. Schrijf alles zelf. Fabrikantteksten zijn een bron voor feiten, nooit voor zinnen. De huidige ingeplakte fabrikantzinnen worden bij het herschrijven verwijderd.
 6. Nederlandse samenstellingen aan elkaar: eetkamerstoel, kaarsenhouder, windlicht, barkruk, hoekbank.

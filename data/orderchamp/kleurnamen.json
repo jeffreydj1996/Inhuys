@@ -45,7 +45,11 @@
   "Color": "Kleur",
   "Materiaal/farbe": "Uitvoering",
   "diameter": "Diameter",
-  "size": "Maat"
+  "size": "Maat",
+  "Size": "Maat",
+  "SIZE": "Maat",
+  "Diameter": "Diameter",
+  "COLOR": "Kleur"
  },
  "zoekwoorden": {
   "Umber": [
