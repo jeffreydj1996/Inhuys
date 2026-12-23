@@ -116,9 +116,11 @@ body .m-footer .rte ul a:hover { text-decoration: underline; }
 
 /* ---------- 6. Productkaart: acties ---------- */
 @media (max-width: 1023px) {
-  /* de ronde knoppen (tas, oog) lagen op de telefoon over de onderkant van de foto en zijn daar verborgen; het hart staat sinds ronde 9a overal uit (er is geen verlanglijstpagina) */
+  /* de ronde knoppen (tas, oog) lagen op de telefoon over de onderkant van de foto en zijn daar verborgen; het hart staat sinds ronde 9a overal uit (er is geen verlanglijstpagina).
+     Ronde 11: sinds 'Kies opties' een link is (ronde 10) staat de tasknop van een product met varianten los in de rij, buiten .m-product-form; ook die is hier verborgen. De kaart zelf is de link naar het product. */
   body .m-product-card__action--top { top: 6px; right: 6px; left: auto; bottom: auto; flex-direction: column; }
   body .m-product-card__action--top .m-product-form,
+  body .m-product-card__action--top .m-product-card__atc-button,
   body .m-product-card__action--top .m-product-quickview-button { display: none; }
   body .m-product-card__action--top .m-wishlist-button { width: 44px; height: 44px; }
 }

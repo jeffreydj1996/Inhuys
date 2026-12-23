@@ -23,6 +23,7 @@ Bron O = Orderchamp-concept (data/orderchamp/tierra-gloed.json, importtekst, 202
 | materiaal frame (voet) | Keramiek (O en F: Ceramic) | O; F-pagina's | 2026-11-30 |
 | materiaal bekleding (kap) | O: lichte stoffen lampenkap; materiaal van de stof niet gevonden | O | 2026-11-30 |
 | kleuren / afwerkingen | Orderchamp: Beige; fabrikant wijkt af: Terra, White, Beige genoemd bij elke SKU (dit concept bevat alleen de varianten S, L, XL zonder kleuroptie) | O; F-pagina's | 2026-11-30 |
+| tekening van de voet | O-importtekst: keramische voet met verticale kleuraccenten; productfoto's (15 beelden, afdruk `analyse/schermafdrukken/2026-12-22/h-r7-p-tierra-gloed-1280-1.png`): verticale strepen in terracotta en wit, witte stoffen kap; de kleuren Terra, White en Beige van de fabrikant zijn daarmee gelezen als de kleuren van voet en kap, niet als varianten | O; foto's Orderchamp; F-pagina's | 2026-12-23 |
 | set-inhoud | 1 lamp per variant; fabrikant: doosinhoud 4 (verkoopeenheid niet nader vermeld) | F-pagina's | 2026-11-30 |
 | lichtbron / fitting / snoer / wattage | niet gevonden | - | - |
 | montage | Assembly Required: No (S, L, XL) | F-pagina's | 2026-11-30 |

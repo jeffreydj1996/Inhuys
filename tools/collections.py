@@ -7,32 +7,32 @@ def col(title, handle, seo_title, seo_desc, paragraphs, rules=None, disj=True, p
     C.append(dict(title=title, handle=handle, seo_title=seo_title, seo_desc=seo_desc, paragraphs=paragraphs,
                   rules=rules, disj=disj, products=products or [], note=note, beeld=beeld))
 
-col("Banken", "banken", "Design banken en hoekbanken · boucle en stof · InHuys",
+col("Banken", "banken", "Design banken en hoekbanken · bouclé en stof · InHuys",
     "Banken, hoekbanken en loungebanken van 2,5 tot 6 zits, met of zonder ottoman. Gekozen op zitcomfort, maat en stof. Te zien in de showroom in Purmerend.",
-    ["Een bank bepaalt hoe een woonkamer voelt. Niet alleen door de vorm, maar door de verhouding tot de ruimte, de zitdiepte en de stof. Wij kiezen banken die rust brengen: zachte lijnen, een lage rug, bekleding in boucle of een stevige weefstof, en kleuren die het licht in huis volgen.",
+    ["Een bank bepaalt hoe een woonkamer voelt. Niet alleen door de vorm, maar door de verhouding tot de ruimte, de zitdiepte en de stof. Wij kiezen banken die rust brengen: zachte lijnen, een lage rug, bekleding in bouclé of een stevige weefstof, en kleuren die het licht in huis volgen.",
      "In deze collectie vind je banken van 2,5 tot 6 zits, hoekbanken en loungebanken met ottoman. Elke serie is er in meerdere opstellingen, zodat de bank past bij de plattegrond in plaats van andersom. Bij elke bank staan de buitenmaten, de zithoogte en de zitdiepte, zodat je thuis kunt uitmeten of hij past.",
      "Twijfel je over de maat of de opstelling? Kom zitten in de showroom in Purmerend, of plan een Flitsadvies. Dan tekenen we de bank in jouw plattegrond en kijken we meteen naar de rest van de ruimte: de looproute, de plek van de tafel en het licht van het raam."],
     rules=[("TYPE","EQUALS","Banken")], note="Regel TYPE EQUALS Banken.", beeld="Sfeerbeeld van een hoekbank in een lichte woonkamer, bij voorkeur uit een eigen project.")
 
-col("Stoelen", "stoelen", "Design eetkamerstoelen · boucle, velvet en staal · InHuys",
-    "Eetkamerstoelen per set van twee, met of zonder armleuning, in boucle, velvet en weefstof. Met zithoogte, zitdiepte en combinatie-advies bij elke stoel.",
+col("Stoelen", "stoelen", "Design eetkamerstoelen · bouclé, velvet en staal · InHuys",
+    "Eetkamerstoelen per set van twee, met of zonder armleuning, in bouclé, velvet en weefstof. Met zithoogte, zitdiepte en combinatie-advies bij elke stoel.",
     ["Een eetkamerstoel moet twee dingen kunnen: lang comfortabel zitten en mooi blijven bij de tafel die je al hebt. Daarom letten we bij elke stoel op zithoogte, zitdiepte, rugsteun en de verhouding tot tafelhoogtes van 75 tot 78 cm.",
-     "De collectie bestaat uit eetkamerstoelen per set van twee, in verschillende modellen: met een hoge, zachte rug, met een ronde kuip, met of zonder armleuning. De bekleding varieert van boucle en velvet tot een gladde weefstof; de poten zijn van gepoedercoat staal of hout. Kleuren lopen van crème en beige tot karamel, taupe en zwart, zodat je kunt afstemmen op vloer, tafel en wand.",
+     "De collectie bestaat uit eetkamerstoelen per set van twee, in verschillende modellen: met een hoge, zachte rug, met een ronde kuip, met of zonder armleuning. De bekleding varieert van bouclé en velvet tot een gladde weefstof; de poten zijn van gepoedercoat staal of hout. Kleuren lopen van crème en beige tot karamel, taupe en zwart, zodat je kunt afstemmen op vloer, tafel en wand.",
      "Bij elke stoel staat met welke tafels hij goed combineert en hoeveel stoelen er om een tafel van 160, 180 of 220 cm passen. Wil je zeker weten dat het klopt? Vraag een Flitsadvies aan of kom proefzitten in de showroom in Purmerend. Neem een foto van je tafel mee; dan kiezen we ter plekke."],
     rules=[("TYPE","EQUALS","Stoelen")], note="Regel TYPE EQUALS Stoelen (eetkamerstoelen; draaistoelen en loungestoelen hebben type Fauteuils).", beeld="Set van twee stoelen aan een ovale tafel bij daglicht.")
 
-col("Fauteuils en loungestoelen", "fauteuils", "Fauteuils en loungestoelen · boucle en weefstof · InHuys",
+col("Fauteuils en loungestoelen", "fauteuils", "Fauteuils en loungestoelen · bouclé en weefstof · InHuys",
     "Fauteuils, loungestoelen en draaifauteuils voor de leeshoek, de erker of naast de bank. Geselecteerd op zitcomfort en rust in de ruimte.",
     ["Een fauteuil is de plek waar je neerstrijkt met een boek of een kop koffie. Hij hoeft niet bij de bank te passen; hij moet erbij passen. Een andere stof, een andere kleur of een andere vorm geeft de zithoek diepte.",
-     "Hier vind je fauteuils met een omsluitende rug, loungestoelen met een lage, brede zit en draaifauteuils voor een hoek met uitzicht. De bekleding is boucle of een stevige weefstof; de onderstellen zijn van staal of hout. Bij elk model staan de buitenmaten en de zithoogte.",
+     "Hier vind je fauteuils met een omsluitende rug, loungestoelen met een lage, brede zit en draaifauteuils voor een hoek met uitzicht. De bekleding is bouclé of een stevige weefstof; de onderstellen zijn van staal of hout. Bij elk model staan de buitenmaten en de zithoogte.",
      "Weet je niet of een fauteuil in de hoek past zonder de loop te blokkeren? Stuur de maten van de ruimte mee met een Flitsadvies, dan tekenen we hem in. Een fauteuil heeft rondom minstens 60 cm vrije ruimte nodig om echt uit te nodigen; met een bijzettafel en een lamp ernaast wordt het een plek in plaats van een stoel."],
     rules=[("TYPE","EQUALS","Fauteuils")],
     note="Regel TYPE EQUALS Fauteuils (fauteuils, loungestoelen en draaistoelen; handmatige selectie vervallen).", beeld="Eén fauteuil in een erker of leeshoek.")
 
-col("Barkrukken", "barkrukken", "Barkrukken en keukenbarkrukken · boucle · InHuys",
-    "Barkrukken met rugleuning voor keukeneilanden en bars, in twee zithoogtes. Boucle in crème en karamel, poten in gepoedercoat staal.",
+col("Barkrukken", "barkrukken", "Barkrukken en keukenbarkrukken · bouclé · InHuys",
+    "Barkrukken met rugleuning voor keukeneilanden en bars, in twee zithoogtes. Bouclé in crème en karamel, poten in gepoedercoat staal.",
     ["Een barkruk zit pas goed als de zithoogte klopt met het blad. Daarom maken we het verschil tussen keukenbarkrukken (voor bladen rond 90 cm) en barkrukken (voor bladen rond 105 cm) in elke productnaam zichtbaar.",
-     "De krukken in deze collectie hebben allemaal een rugleuning en een zachte, ronde zitting in boucle, met een stalen onderstel. Ze zijn er in crème en karamel en passen bij een keukeneiland in hout, keramiek of steen.",
+     "De krukken in deze collectie hebben allemaal een rugleuning en een zachte, ronde zitting in bouclé, met een stalen onderstel. Ze zijn er in crème en karamel en passen bij een keukeneiland in hout, keramiek of steen.",
      "Hoeveel krukken passen er aan jouw eiland? Reken op 60 cm per kruk en houd aan de kopse kant ruimte vrij om langs te lopen. Bij twijfel helpt een Flitsadvies: we kijken dan meteen naar de looproute rond het eiland, de hoogte van het blad en de plek van het licht erboven. Zo zit je straks goed, ook na een lang etentje aan de bar."],
     rules=[("TYPE","EQUALS","Barkrukken")],
     note="Regel TYPE EQUALS Barkrukken (de typen Barstoel en Keukenbarstoel zijn samengevoegd).", beeld="Twee krukken aan een keukeneiland.")

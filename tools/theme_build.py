@@ -629,23 +629,27 @@ dump("locales/nl.json", loc_head + json.dumps(loc_obj, ensure_ascii=False, inden
 # Waarde die naar formulier of server gaat (input value, data-value, data-option-name, variant-id) blijft de originele naam.
 # Checkout, orderbevestiging en e-mails lezen de Shopify-gegevens en zijn niet via het thema te vertalen.
 _K = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "orderchamp", "kleurnamen.json"), encoding="utf-8"))
+# Ronde 11 (23 december): de vergelijking is ongevoelig voor hoofdletters. Orderchamp levert dezelfde naam in wisselende
+# schrijfwijze ('size', 'Size', 'SIZE'); de sleutels gaan in kleine letters de tabel in en de snippet vergelijkt de naam in kleine letters.
 _tabel = {}
 for _sec in ("waarden", "opties"):
     for _k2, _v2 in _K[_sec].items():
-        assert _tabel.get(_k2, _v2) == _v2, f"sleutel {_k2!r} dubbel met ander resultaat"
+        _k2 = _k2.lower().strip()
+        assert _tabel.get(_k2, _v2) == _v2, f"sleutel {_k2!r} dubbel (in kleine letters) met ander resultaat"
         _tabel[_k2] = _v2
 def _lq(t):  # Liquid kent geen escapes in tekenreeksen: kies de aanhalingstekens die niet in de tekst voorkomen
     assert "%}" not in t and "{{" not in t, t
     if "'" not in t: return "'" + t + "'"
     assert '"' not in t, f"naam met beide soorten aanhalingstekens: {t!r}"
     return '"' + t + '"'
-_kn = ["{%- comment -%}Gegenereerd door tools/theme_build.py uit data/orderchamp/kleurnamen.json. Gebruik: render 'inhuys-kleurnaam' met naam: x. Onbekende naam blijft ongewijzigd. Alleen voor getoonde tekst, nooit voor de waarde die naar het formulier gaat.{%- endcomment -%}",
-       "{%- assign naam_tekst = naam | append: '' -%}", "{%- case naam_tekst -%}"]
+_kn = ["{%- comment -%}Gegenereerd door tools/theme_build.py uit data/orderchamp/kleurnamen.json. Gebruik: render 'inhuys-kleurnaam' met naam: x. De vergelijking is ongevoelig voor hoofdletters (sleutels in kleine letters). Onbekende naam blijft ongewijzigd. Alleen voor getoonde tekst, nooit voor de waarde die naar het formulier gaat.{%- endcomment -%}",
+       "{%- assign naam_tekst = naam | append: '' -%}", "{%- assign naam_klein = naam_tekst | downcase | strip -%}", "{%- case naam_klein -%}"]
 for _k2, _v2 in _tabel.items():
     _kn.append("  {%- when " + _lq(_k2) + " -%}" + _v2)
 _kn += ["  {%- else -%}{{- naam_tekst -}}", "{%- endcase -%}", ""]
 dump("snippets/inhuys-kleurnaam.liquid", "\n".join(_kn), as_json=False)
 log("snippets/inhuys-kleurnaam.liquid", f"Nieuw (24 november): vertaaltabel voor machinevertaalde kleur- en optienamen ({len(_K['waarden'])} waarden, {len(_K['opties'])} optienamen) als case/when, gegenereerd uit data/orderchamp/kleurnamen.json. {{% render 'inhuys-kleurnaam', naam: x %}} geeft de vertaling, een onbekende naam blijft ongewijzigd.")
+log("snippets/inhuys-kleurnaam.liquid", f"Ronde 11 (23 december): de vergelijking is ongevoelig voor hoofdletters ({len(_tabel)} sleutels in kleine letters, de naam gaat door downcase en strip). Reden: de optie heet bij zeven producten 'Size' met hoofdletter en de tabel kende alleen 'size', waardoor 'Size:' boven de maatknoppen, in de lade en op /cart stond. Geldt voor optienamen en optiewaarden.")
 dump("snippets/inhuys-variantnaam.liquid", "{%- comment -%}Gegenereerd door tools/theme_build.py. Vervangt variant.title in getoonde tekst: de optiewaarden van de variant, elk vertaald via inhuys-kleurnaam, met ' / ' ertussen.{%- endcomment -%}\n{%- for optie_waarde in variant.options -%}{%- unless forloop.first %} / {% endunless -%}{%- render 'inhuys-kleurnaam', naam: optie_waarde -%}{%- endfor -%}\n", as_json=False)
 log("snippets/inhuys-variantnaam.liquid", "Nieuw: variantnaam opgebouwd uit de vertaalde optiewaarden met ' / ' (vervanger van variant.title in getoonde tekst).")
 
