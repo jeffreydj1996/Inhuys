@@ -368,3 +368,10 @@ Open na ronde 10:
 - Beeld dat nog aangeleverd moet worden: showroomfoto, 3D-render, eigen voor- en nafoto (`D-adviesbeeld.md` §6). De vraag of de drie interieurfoto's eigen projecten zijn staat nog open; de alt-teksten noemen daarom geen "ingericht door InHuys".
 - Hoofdsessie: nieuwe namen voor `afspraken.md` (sectie `inhuys-beeldtekst`, klassen `inhuys-hero-16x9`, `inhuys-kop-sub`, `inhuys-kop-punt`, `m-topbar__whatsapp`, instelling `image_alt`).
 
+
+## Uitkomst ronde 11 (23 december, twee punten uit testrun 7)
+
+- **Rond knopje op de productkaart (telefoon):** oorzaak was de losse knop `.m-product-card__atc-button` die sinds ronde 10 bij producten met varianten wordt getoond; één regel in blok 6 van `thema/onderdelen/inhuys-css/inhuys.css` verbergt hem tot 1023 px. Desktop houdt de knop in zweeftoestand.
+- **"Size:" in het Engels:** de optie heet in Shopify bij zeven producten `Size` met hoofdletter; `snippets/inhuys-kleurnaam.liquid` vergeleek hoofdlettergevoelig. De generator in `tools/theme_build.py` zet de sleutels nu in kleine letters en de snippet vergelijkt in kleine letters, voor optienamen en optiewaarden.
+- **Geüpload:** `snippets/inhuys-kleurnaam.liquid` en `assets/inhuys.css`; checksums gelijk aan de build; rol van de kopie UNPUBLISHED.
+- **Nameting door de hoofdsessie (23 december, kopie 210233098579, 390 en 1280 px):** op `/collections/vazen`, `/search?q=vaas`, `vaas-hana`, `kunstplant-olijfboom` en `kaarsenhouder-pebble` staan 0 zichtbare kaartknoppen op de telefoon en 0 labels "Size", "Color" of "Colour"; de labels tonen "Maat: L" en "Maat: 180 cm". De volledige hermeting en de koopstroom gaan mee in testrun 8.
