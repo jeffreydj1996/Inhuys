@@ -134,6 +134,12 @@ Een verse tester heeft elk sjabloon op telefoon en desktop bekeken (`plannen/sit
 3. De conceptpagina Herroepen noemt nog "of bel"; die tekst wacht op het herroepformulier in Shopify Forms (punt 13.5) en gaat dan mee.
 4. Foto's: zijn `Keizersgracht_213A-26`, `-29` en `IMG_2144` eigen projecten die op de site mogen (bewoners en fotograaf akkoord)? Ze staan nu in de werkversie; zonder bevestiging gaan ze er vóór fase 4 weer uit. Aanleveren voor de lege plekken: een 3D-render, een foto van de showroom, en een voor- en nafoto van dezelfde kamer.
 
+## 17 · Uit testrun 8 (23 december)
+
+1. Vaas Kiko: Orderchamp noemt de kleur "Beige", de foto's tonen een donker grijsbruine vaas (de fabrikant zegt "Brown, Beige"). Onze tekst volgt Orderchamp. Klopt de naam, of horen er andere foto's bij?
+2. Vaas Kiko, maat S (€ 249,95) en L (€ 299,95): Orderchamp geeft voor beide dezelfde afmetingen (44 × 35 × 35 cm); de fabrikant geeft voor L 32 × 32 × 55 cm. Welke maten kloppen?
+3. In de collectie Stoelen zijn 8 van de 34 producten niet op voorraad. In de werkversie krijgen zulke producten het label "Uitverkocht" op de kaart; ze blijven zichtbaar. Wil je ze liever verbergen of achteraan zetten, zeg het dan.
+
 ## Loopt vanzelf
 
 Elke zondag 07:44 uur draait de Orderchamp-ronde (regel 2g): alle nieuwe imports krijgen een volledige productpagina, in batches van 10 modellen, en gaan live als ze voorraad hebben; gewijzigde producten worden bijgewerkt; verwijderde opgeruimd. Je krijgt een kort verslag.
