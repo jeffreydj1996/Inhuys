@@ -586,3 +586,14 @@ body .inhuys-kop-punt { position: absolute; width: 1px; height: 1px; overflow: h
   body .m-cart-addon--trigger-button svg { flex: none; }
   body .m-cart-addon__header button .m-cart-addon__text { margin: 0 0 0 6px; }
 }
+
+/* ---------- 25. Ronde 12 (testrun 8: uitverkocht op de kaart, zoeklade) ---------- */
+/* 2 · Label 'Uitverkocht' op het beeld van een productkaart zonder leverbare variant. Het label komt van het thema (instelling show_badge_soldout in
+   snippets/product-card-1.liquid); het thema toonde het als rondje van 54 px midden op de foto met hoofdletters van 10 px die buiten het rondje liepen.
+   Hier: een vlak linksboven op het beeld in zand met donkere tekst van 14 px (contrast 11,0:1). Het label vangt geen tik: de hele foto blijft de link.
+   De weergave (display) blijft van het thema: het script van de kleurbolletjes zet het label aan en uit met een inline-stijl. */
+body .m-product-card .m-product-tag--soldout { position: absolute; top: 8px; left: 8px; right: auto; bottom: auto; transform: none; z-index: 2; width: auto; height: auto; min-width: 0; min-height: 0; max-width: calc(100% - 16px);
+  margin: 0; padding: 4px 10px; border-radius: 4px; font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: 0; text-transform: none; white-space: nowrap;
+  background: var(--ih-zand); color: var(--ih-tekst); pointer-events: none; }
+/* Zoeklade: het beeld is daar 70 px breed, te smal voor een label van 14 px; 'Uitverkocht' staat als eigen regel onder de prijs (sections/predictive-search.liquid). */
+body .inhuys-uitverkocht { display: inline-block; margin-top: 6px; padding: 2px 8px; border-radius: 4px; font-size: 14px; line-height: 20px; font-weight: 500; white-space: nowrap; background: var(--ih-zand); color: var(--ih-tekst); }

@@ -1118,8 +1118,13 @@ _CSSKLEUREN = ("aliceblue antiquewhite aqua aquamarine azure beige bisque black 
     "mediumspringgreen mediumturquoise mediumvioletred midnightblue mintcream mistyrose moccasin navajowhite navy oldlace olive olivedrab orange orangered orchid palegoldenrod palegreen paleturquoise "
     "palevioletred papayawhip peachpuff peru pink plum powderblue purple rebeccapurple red rosybrown royalblue saddlebrown salmon sandybrown seagreen seashell sienna silver skyblue slateblue slategray "
     "slategrey snow springgreen steelblue tan teal thistle tomato turquoise violet wheat white whitesmoke yellow yellowgreen").split()
-_NL_KLEUR = [("wit", "white"), ("zwart", "black"), ("grijs", "gray"), ("bruin", "brown"), ("blauw", "blue"), ("lichtblauw", "lightblue"), ("groen", "green"), ("roze", "pink"), ("rood", "red"),
-    ("geel", "yellow"), ("oranje", "orange"), ("paars", "purple"), ("zilver", "silver"), ("goud", "gold"), ("ivoor", "ivory"), ("olijf", "olive"), ("koper", "#b87333"), ("creme", "#f1f2e2")]
+_NL_KLEUR = [("wit", "white"), ("zwart", "black"), ("grijs", "gray"), ("blauw", "blue"), ("lichtblauw", "lightblue"), ("groen", "green"), ("roze", "pink"), ("rood", "red"),
+    ("geel", "yellow"), ("oranje", "orange"), ("paars", "purple"), ("zilver", "silver"), ("ivoor", "ivory"), ("olijf", "olive"), ("koper", "#b87333"), ("creme", "#f1f2e2")]
+# Ronde 12 (23 december, testrun 8 punt 3): 'goud' en 'bruin' gaven de CSS-kleuren gold (felgeel, 255 215 0) en brown (roodbruin, 165 42 42); de stof op de foto's is oker en zacht bruin.
+# Goud: gemeten in het midden van de stof op de foto van de Egg in Goud (rug 153 111 64, zitting 169 123 72; het midden is #a17544). Bruin: het zachte bruin dat het thema al aan 'brown' geeft (product_colors).
+_NL_KLEUR += [("goud", "#a17544"), ("gold", "#a17544"), ("bruin", "#836953")]
+# Hele namen die op een basiskleur eindigen en daardoor de verkeerde tint kregen ('Zand Wit' werd wit; de stof van de Rainbow is zandkleurig: rug 143 125 110, zitting 167 148 130, het midden is #9b8978)
+_HELE_NAAM = [("zand wit", "#9b8978"), ("zandwit", "#9b8978")]
 # Tinten voor namen van materiaal of kleur zonder CSS-naam (besluit hoofdsessie 3 december): rustige waarden binnen het palet; de sleutel is het laatste woord van de (vertaalde) naam
 _EIGEN_TINT = [("marble", "#e6e8ea"), ("marmer", "#e6e8ea"), ("travertine", "#d8c6a6"), ("travertijn", "#d8c6a6"), ("natural", "#e0d3b8"), ("naturel", "#e0d3b8"),
     ("karamel", "#b7814b"), ("caramel", "#b7814b"), ("kameel", "#c19a6b"), ("taupe", "#8c7b6b"), ("espresso", "#3d2c25"), ("latte", "#c9b59c"), ("umber", "#6f5742"), ("omber", "#6f5742"),
@@ -1132,6 +1137,7 @@ _tint = ["{%- comment -%}Gegenereerd door tools/theme_build.py (ronde 5). Geeft 
     "    if pn == alles", "      assign tint = delen.last | strip", "      break", "    endif", "  endfor",
     "  if tint == ''", "    for pc in pcs", "      assign delen = pc | strip | split: ':'", "      assign pn = delen.first | downcase | strip",
     "      if pn == w", "        assign tint = delen.last | strip", "        break", "      endif", "    endfor", "  endif",
+    "  if tint == ''", "    case alles"] + [f"      when '{_n}'\n        assign tint = '{_t}'" for _n, _t in _HELE_NAAM] + ["    endcase", "  endif",
     "  if tint == ''", "    case w"]
 for _nl, _en in _NL_KLEUR: _tint.append(f"      when '{_nl}'\n        assign tint = '{_en}'")
 _tint += ["      else", "        assign zoek = '|' | append: w | append: '|'", "        assign css = '|" + "|".join(_CSSKLEUREN) + "|'",
@@ -1642,6 +1648,25 @@ dump("templates/product.json", _pj10)
 log("templates/product.json", "Ronde 10 (H run 6, punt 10): specificatietabel: heeft een product alleen 'Materiaal bekleding' (geen 'Materiaal frame') en is het geen meubel (producttypen Vazen, Windlichten, Verlichting, Kunstplanten, Decoratie en Kinderkamer zonder meubelwoord in titel of handle), dan heet het label 'Materiaal' (kussen-luuma: 'Materiaal: Katoen'). Meubels houden 'Materiaal bekleding'.")
 log("assets/inhuys.js", "Ronde 10 (H run 6, punt 3): een kop met ' · ' in de tekst van de adviespagina ('3D-interieurontwerp compleet · prijs op aanvraag') krijgt het deel na de punt op een eigen regel in kleinere letter; de tekst van de kop blijft gelijk.")
 log("assets/inhuys.css", "Ronde 10: bovenbalk met het WhatsApp-icoon; het masker voor tel:-links in de voet is weg; sectie inhuys-beeldtekst (vierkant beeld naast tekst, of alleen tekst); hero van de adviespagina met een iets donkerder laag (0,58) achter de witte tekst; productkaart in zweeftoestand: één bruine knop op één regel in plaats van een wit vlak; geen lichte strook onder het zandkleurige blok op /pages/inspiratie en /pages/interieuradvies (het formulier van de adviespagina staat op hetzelfde zand); tekst in het zandkleurige blok van de adviespagina links in een kolom van 780 px; 'Opmerking' en 'Kortingscode' op /cart op desktop met het icoon vóór de tekst.")
+
+# ---------------- Spoor C · ronde 12 (23 december 2026, bron: testrun 8, `H-test.md` "Achtste run", punt 1 tot en met 3) ----------------
+# 1: de zoeklade riep snippets/product-prices aan met use_variant (prijs van de eerste leverbare variant, nooit 'Vanaf'); de kaart (snippets/product-card-1.liquid) roept
+#    dezelfde snippet aan met is_product_card (laagste prijs, 'Vanaf' als de prijzen verschillen, doorgestreepte prijs van het product). De lade doet nu dezelfde aanroep als de kaart.
+# 2: 'Uitverkocht' in de lade als eigen regel onder de prijs (het beeld is 70 px breed); stond als label van het thema over het beeld.
+_patch_out("sections/predictive-search.liquid", [
+    ("                    {% unless product.available %}\n                      <span class=\"m:flex m-product-tag m-product-tag--soldout m-gradient m-color-{{ settings.soldout_badge_color_scheme }}\">\n                        {{ 'products.product.sold_out' | t }}\n                      </span>\n                    {% endunless %}\n                  </div>\n",
+     "                  </div>\n", 1),
+    ("                      {% render 'product-prices', product: product, use_variant: true, show_badges: false %}\n                    </div>\n",
+     "                      {% render 'product-prices', product: product, is_product_card: true %}\n                    </div>\n                    {%- unless product.available -%}\n                      <span class=\"inhuys-uitverkocht\">{{ 'products.product.sold_out' | t }}</span>\n                    {%- endunless -%}\n", 1)])
+log("sections/predictive-search.liquid", "Ronde 12 (H run 8, punt 1 en 2): de prijs in de zoeklade komt uit dezelfde aanroep als op de productkaart (render 'product-prices' met is_product_card): de laagste prijs met 'Vanaf' als de varianten in prijs verschillen, één bedrag als ze gelijk zijn; stond op de prijs van de eerste leverbare variant zonder 'Vanaf' (Cloud €439,80 tegenover 'Vanaf €249,95' op de kaart). Een product zonder leverbare variant krijgt 'Uitverkocht' als regel onder de prijs (klasse inhuys-uitverkocht); het label van het thema over het beeld van 70 px is weg.")
+# 2: label 'Uitverkocht' op de productkaart: de instelling van het thema (snippets/product-card-1.liquid toont het label als product.available false is); de vorm staat in inhuys.css sectie 25.
+_sd12 = json.loads(_out("config/settings_data.json"))
+assert _sd12["current"]["show_badge_soldout"] is False and "soldout_badge_color_scheme" not in _sd12["current"]
+_sd12["current"]["show_badge_soldout"] = True
+dump("config/settings_data.json", _sd12)
+log("config/settings_data.json", "Ronde 12 (H run 8, punt 2): show_badge_soldout aan: de productkaart van een product zonder leverbare variant toont het label 'Uitverkocht' op het beeld (collectie, zoeken, 'Recent bekeken', homepage, aanbevolen producten). Een product waarvan een deel van de varianten op is krijgt geen label. 'Maak het compleet' toont alleen leverbare producten en heeft geen label nodig.")
+log("assets/inhuys.css", "Ronde 12 (H run 8, punt 2): het label 'Uitverkocht' van het thema staat linksboven op het beeld van de kaart als vlak in zand met donkere tekst van 14 px (was een rondje van 54 px midden op de foto met hoofdletters van 10 px); in de zoeklade staat 'Uitverkocht' als regel onder de prijs.")
+log("snippets/inhuys-kleurtint.liquid", "Ronde 12 (H run 8, punt 3): 'Goud' en 'Gold' geven oker #a17544, gemeten in het midden van de stof op de foto van de Egg in Goud (was de CSS-kleur gold, felgeel); 'Bruin' geeft het zachte bruin #836953 dat het thema al aan 'brown' gaf (was de CSS-kleur brown, roodbruin; Rock eetkamerstoel); de hele naam 'Zand Wit' geeft zand #9b8978, gemeten op de foto van de Rainbow (werd wit door het laatste woord).")
 
 # ---------------- batches ----------------
 files = {}
